@@ -1,5 +1,5 @@
-Feed status, 2026-12-04 04:02Z
-OK     The Hill  15 of 15 fresh; newest 2026-12-04 02:04Z
+Feed status, 2026-12-04 04:07Z
+OK     The Hill  15 of 15 fresh; newest 2026-12-04 03:56Z
 OK     NPR  10 of 10 fresh; newest 2026-12-03 16:55Z
 OK     Christian Science Monitor  10 of 10 fresh; newest 2026-12-03 19:04Z
 OK     Washington Examiner  10 of 10 fresh; newest 2026-12-04 03:33Z
@@ -96,7 +96,7 @@ FAIL   Associated Construction Publications  mismatched tag: line 37, column 115
 FAIL   Midwest Contractor  HTTP Error 403: Forbidden
 STALE  BidClerk  newest 2023-12-05
 STALE  Dodge Construction Network  newest 2026-11-19
-EMPTY  PlanHub blog  
+FAIL   PlanHub blog  HTTP Error 403: Forbidden
 FAIL   MnDOT news  HTTP Error 404: Not Found
 FAIL   NDDOT news  HTTP Error 404: Not Found
 FAIL   SDDOT news  HTTP Error 404: Not Found

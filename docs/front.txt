@@ -1,4 +1,4 @@
-Untold digest file: front. Built 2026-12-04 04:02Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
 [NEW] Democrats hit 260 House seats after Minnesota flip
@@ -20,13 +20,13 @@ Untold digest file: front. Built 2026-12-04 04:02Z. Sections: news, government, 
 - [N] DOJ warns public schools could lose federal funding for hiding student gender transitions from parents | Fox News | 12-03 | https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents
 - [N] AI’s breakthroughs are raising alarms about encryption. Here’s why. | Christian Science Monitor | 12-03 | https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security?icid=rss
 - [N] 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony | PBS NewsHour +1 | 12-03 | https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony
+- [N] Warren: Huang's answers in hearing don’t let him 'off the hook' | The Hill | 12-04 | https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/
 - [N] MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run
 - [N] Giants ace Logan Webb, other MLB pitchers and managers map out offseason as lockout clouds what’s next | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/giants-ace-logan-webb-mlb-pitchers-managers-map-offseason-lockout-clouds-whats-next
 - [N] Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing | Washington Examiner | 12-04 | https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/
 - [N] GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang | The Hill | 12-04 | https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/
 - [N] Democrats have flipped 49 House seats. Here's the breakdown. | CBS News | 12-03 | https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/
 - [N] Judge orders immediate release of Princeton student detained by ICE | CBS News | 12-03 | https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/
-- [N] US military leaders press Congress to pass NDAA | The Hill | 12-04 | https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/
 - [N] 19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/
 - [N] Washington judge halts new ban on transgender girls from girls school sports | PBS NewsHour | 12-03 | https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports
 - [N] Trump Defends Nvidia CEO Jensen Huang as ‘Babe Ruth’ of Chip Industry, Calls Out Warren, Blumenthal, Warnock | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/

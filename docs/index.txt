@@ -7,3 +7,4 @@ faithlocal.txt  faith 9, local 12, health 6
 letters.txt  poetry 3, deepdives 6, latin 3
 blindspots.txt
 status.txt
+watch.txt (changed watched pages)
