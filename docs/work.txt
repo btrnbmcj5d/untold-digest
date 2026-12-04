@@ -1,4 +1,4 @@
-Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-04 03:59Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## concrete (12)
 [NEW] Data center development in flux after midterm election results
@@ -24,8 +24,8 @@ Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplycha
 - [N] Stop resetting the breaker: A trip is a fault report, not the problem. | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/
 - [N] Lego plant will use solar, battery storage for 80% of its energy | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/
 - [N] GE Vernova sees 5-10 year window for getting SMR costs down: CEO | Utility Dive | 12-03 | https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/
-- [N] Security in Richmond, Virginia, facilities would benefit from citywide standards and processes, audit finds | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/security-in-richmond-virginia-facilities-would-benefit-from-citywide-stan/876265/
 - [N] Rockefeller Group taps managing director for Western development | Multifamily Dive | 12-02 | https://www.multifamilydive.com/news/rockefeller-group-hire-david-allen-managing-director-western-development/876151/
+- [N] Efforts to prohibit connected vehicles from military properties gain steam | Facilities Dive | 12-02 | https://www.facilitiesdive.com/news/efforts-to-prohibit-connected-vehicles-from-military-properties-gain-steam/876091/
 
 ## supplychain (12)
 [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
@@ -47,13 +47,13 @@ Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplycha
 - [N] ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles | Supply Chain Dive +1 | 12-02 | https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/
 - [N] Why Trucking Capacity Is Breaking Right Now | FreightWaves | 12-03 | https://www.freightwaves.com/news/why-trucking-capacity-is-breaking-right-now
 - [N] Why Freight Spot Rates Will Drop 30% by 2027 | FreightWaves | 12-03 | https://www.freightwaves.com/news/why-freight-spot-rates-will-drop-30-by-2027
-- [N] US Steel challenges Pennsylvania county’s $2.4M emissions fine | Manufacturing Dive | 12-03 | https://www.manufacturingdive.com/news/us-steel-appeals-2m-emissions-fine-allegheny-county-pennsylvania/876275/
+- [N] US Steel challenges Pennsylvania County’s $2.4M emissions fine | Manufacturing Dive | 12-03 | https://www.manufacturingdive.com/news/us-steel-appeals-2m-emissions-fine-allegheny-county-pennsylvania/876275/
 - [N] J&J invests $850M to expand manufacturing in California, Puerto Rico | Manufacturing Dive | 12-03 | https://www.manufacturingdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876251/
 - [N] Old Dominion Freight Line adds specialized time-sensitive freight service | Trucking Dive | 12-03 | https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/
 - [N] JB Hunt fine-tunes freight billing with AI tool | Trucking Dive | 12-02 | https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/
 - [N] PMI expands in November for 11th consecutive month | Trucking Dive | 12-02 | https://www.truckingdive.com/news/pmi-expands-november-consecutive-month/876047/
 
-## business (18)
+## business (20)
 [NEW] Could more store associates solve Dollar General’s FTC woes?
   2026-12-03 12:01Z | Retail Dive (Center?)
   The retailer wouldn’t comment directly on the lawsuit, which alleged pricing discrepancies, but defended its existing labor investments.
@@ -62,16 +62,19 @@ Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplycha
   2026-12-03 07:00Z | CIO Dive (Center?)
   The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters said.
   https://www.ciodive.com/news/transamerica-scales-ai-central-platform/876183/
+[NEW] EY-Parthenon rolls out AI agents for M&A advisory work
+  2026-12-02 15:57Z | CFO Dive (Center?)
+  The new platform reflects a broader push by consulting firms to use AI across the deal lifecycle.
+  https://www.cfodive.com/news/ey-parthenon-rolls-out-ai-agents-mergers-acquisitions-advisory-work/876224/
 [NEW] Cybersecurity experts urge calm as government encryption warnings spark confusion
   2026-12-03 15:28Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
   There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the
   https://www.ciodive.com/news/cybersecurity-experts-urge-calm-as-government-encryption-warnings-spark-con/876294/
   https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/
-[NEW] Democrats lament crumbling bipartisanship of EEOC at Zandi hearing
-  2026-12-03 16:03Z | HR Dive (Center?)
-  Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.
-  https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/
-- [N] All employees want for the holidays is a bonus — not a party | HR Dive | 12-03 | https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/
+- [N] Fanatics Betting hires ex-Peloton CFO | CFO Dive | 12-03 | https://www.cfodive.com/news/fanatics-betting-hires-ex-peloton-cfo-sports/876369/
+- [N] Senators say Huang prioritized Nvidia profit over national security | CFO Dive | 12-03 | https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/
+- [N] Democrats lament crumbling bipartisanship of EEOC at Zandi hearing | HR Dive | 12-03 | https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/
+- [N] 10 distinctly human skills are needed for working with AI, Resume Now finds | HR Dive | 12-03 | https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/
 - [N] Bill that would codify ‘direct and immediate’ joint employment standard passes the House | HR Dive | 12-03 | https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/
 - [N] Cracker Barrel’s guest satisfaction metrics approach all-time highs | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/cracker-barrels-guest-satisfaction-metrics-approach-all-time-highs/876258/
 - [N] Destination XL joins Meta’s Muse as shoppers shift to AI | Retail Dive | 12-03 | https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/
@@ -80,11 +83,10 @@ Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplycha
 - [N] Sally Beauty teams with Uber for value-focused holiday campaign | Marketing Dive | 12-03 | https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/
 - [N] AI agents obscure advertisers’ view into customer journey data: report | Marketing Dive | 12-03 | https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/
 - [N] UK to enact ransomware payments ban for public sector and critical infrastructure | Cybersecurity Dive | 12-03 | https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/
+- [N] FedNow adds cross-border option | Payments Dive | 12-03 | https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/
 - [N] Foxconn confirms cyberattack following threat actor breach claim | Cybersecurity Dive | 12-03 | https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/
+- [N] How PayPal is wooing merchants | Payments Dive | 12-03 | https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/
 - [N] Companies let AI decide without oversight in place | CIO Dive | 12-03 | https://www.ciodive.com/news/AI-making-decisions-without-oversight/876217/
-- [N] Doherty, Rose Group acquire 31 Qdoba restaurants | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/qdoba-doherty-rose-mid-atlantic-franchising-deal/876207/
-- [N] Grubhub to pay $9.5M to Chicago restaurants | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/grubhub-chicago-17-million-dollar-settlement/876218/
-- [N] Attackers use AI to target Linux systems at key firms | Cybersecurity Dive | 12-02 | https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/
 
 ## agriculture (3)
 [NEW] Farmers Choice Grows Its North Dakota Footprint

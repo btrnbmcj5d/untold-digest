@@ -5,16 +5,6 @@ Top items across all sections, best first. Read this and index.txt first; open a
   arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-sho
   https://arxiv.org/abs/2612.03705
 
-(science) [NEW] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction
-  2026-11-30 19:34Z | Fermilab news (Not rated)
-  Fermilab, IBM and Nvidia are partnering to build a module quantum platform. Fermilab's role will focus on quantum error correction and on ap
-  https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
-
-(science) [NEW] Fermilab Director Norbert Holtkamp visits KEK
-  2026-11-20 20:28Z | Fermilab news (Not rated)
-  Recently, Fermilab Director Norbert Holtkamp visited the High Energy Accelerator Research Organization in Japan to meet with KEK Director Ge
-  https://www.kek.jp/en/topics/202611191600
-
 (government) [NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
   2026-12-03 18:15Z | North Dakota Monitor (Not rated)
   North Dakota Gov. Kelly Armstrong on Thursday proposed an essentially flat $20.38 billion state budget for the next two years in his efforts
@@ -34,11 +24,6 @@ Top items across all sections, best first. Read this and index.txt first; open a
   2026-12-03 13:10Z | Physics World (Center?)
   Accelerator physicist Carsten Welsch is our podcast guest The post Sustainable particle accelerators deliver benefits to science and medicin
   https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/
-
-(science) [NEW] Fermilab scientist Steve Nahn named 2026 APS Fellow
-  2026-11-24 14:37Z | Fermilab news (Not rated)
-  The recognition highlights Nahn’s significant contributions to particle physics research. The post Fermilab scientist Steve Nahn named 2026 
-  https://news.fnal.gov/2026/11/fermilab-scientist-steve-nahn-named-2026-aps-fellow/
 
 (science) [NEW] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
   2026-12-03 00:00Z | Nature News (Center?)
@@ -125,3 +110,19 @@ Top items across all sections, best first. Read this and index.txt first; open a
   2026-12-02 11:45Z | Manufacturing Dive (Center?)
   Minnesota-based Ecolab once again scored the highest for its plans to phase out PFAS use by the end of 2026. Solstice Advanced Materials mad
   https://www.manufacturingdive.com/news/chemsec-2026-score-3m-dupont-chemours-dow-ecolab-exxon-chevron-solstice/876036/
+
+(supplychain) [NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
+  2026-12-02 10:48Z | Supply Chain Dive (Center?)
+  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
+  https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/
+
+(agriculture) [NEW] Actual HFR Payments Likely Below $8 Billion Limit
+  2026-12-02 14:26Z | Red River Farm Network (Not rated)
+  Farm CPA Paul Neiffer estimates USDA’s Harvest Fuel Relief Program will likely pay out $4 billion to $5 billion, well[more] The post Actual 
+  https://www.rrfn.com/2026/12/02/actual-hfr-payments-likely-below-8-billion-limit/
+
+(government) [NEW] Feds move to define ultra-processed foods, with eye toward regulation
+  2026-12-03 23:25Z | North Dakota Monitor (Not rated); Stateline (Not rated)
+  The Trump administration proposed the first federal definition for ultra-processed foods on Wednesday, meeting a long-standing goal of U.S. 
+  https://northdakotamonitor.com/2026/12/03/repub/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/
+  https://stateline.org/2026/12/03/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/

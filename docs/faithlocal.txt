@@ -1,4 +1,4 @@
-Untold digest file: faithlocal. Built 2026-12-04 03:55Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-04 03:59Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## faith (9)
 [NEW] The Church Is Where Christians Belong
@@ -23,7 +23,7 @@ Untold digest file: faithlocal. Built 2026-12-04 03:55Z. Sections: faith, local,
 - [N] Why Do We Crave Liturgy? A Q&A with Trevin Wax | Christianity Today | 12-02 | https://www.christianitytoday.com/2026/12/why-we-crave-liturgy-q-and-a-trevin-wax/
 - [N] Student Pro-Lifers Try to Change Hearts the Old-Fashioned Way | Christianity Today | 12-02 | https://www.christianitytoday.com/2026/12/student-pro-life-abortion-politics-dobbs-college-activism/
 
-## local (9)
+## local (12)
 [NEW] Schools can salvage learning opportunities from food waste, World Wildlife Fund says
   2026-12-03 05:00Z | K-12 Dive (Center?)
   The more than 530,000 tons of annual food waste in K-12 are ripe for hands-on STEM lessons in everything from composting projects to distric
@@ -40,9 +40,12 @@ Untold digest file: faithlocal. Built 2026-12-04 03:55Z. Sections: faith, local,
   2026-12-02 11:20Z | Smart Cities Dive (Center?)
   The legislation limits environmental reviews, state water protections and community project challenges and changes wastewater permit terms. 
   https://www.smartcitiesdive.com/news/baaja-permitting-bill-passes-us-house/876153/
+- [N] Shrinking of Education Department research arm puts mission at risk, GAO says | Higher Ed Dive +1 | 12-02 | https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/
 - [N] Factbox-An overview of capital punishment in the United States | KFGO (Fargo) | 12-04 | https://kfgo.com/2026/12/03/factbox-an-overview-of-capital-punishment-in-the-united-states-2/
 - [N] North Korea’s first nuclear-powered submarine in final construction stage, Seoul says | KFGO (Fargo) | 12-04 | https://kfgo.com/2026/12/03/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says/
 - [N] US administration officials met with signers of AI accord on Thursday | KFGO (Fargo) | 12-04 | https://kfgo.com/2026/12/03/us-administration-officials-met-with-signers-of-ai-accord-on-thursday/
+- [N] University of Arkansas System board green-lights merger plans with National Park College | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/
+- [N] Nvidia partners with colleges, universities to develop training courses | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876356/
 - [N] Bike-sharing is back: US rides grew by 800K in 2026 | Smart Cities Dive | 12-03 | https://www.smartcitiesdive.com/news/bureau-transportation-statistics-bike-share-data/875920/
 - [N] Landfill eruption exposes cracks in Los Angeles County emergency response | Smart Cities Dive | 12-03 | https://www.smartcitiesdive.com/news/waste-connections-chiquita-canyon-landfill-eruption-public-health-response/876203/
 

@@ -1,4 +1,4 @@
-Feed status, 2026-12-04 03:55Z
+Feed status, 2026-12-04 03:59Z
 OK     The Hill  15 of 15 fresh; newest 2026-12-04 02:04Z
 OK     NPR  10 of 10 fresh; newest 2026-12-03 16:55Z
 OK     Christian Science Monitor  10 of 10 fresh; newest 2026-12-03 19:04Z
@@ -15,7 +15,7 @@ SKIP   Liberty Street Economics  slow feed, next check due later
 OK     Defense One  5 of 23 fresh; newest 2026-12-03 17:06Z
 OK     Breaking Defense  14 of 15 fresh; newest 2026-12-03 21:21Z
 OK     War on the Rocks  6 of 100 fresh; newest 2026-12-03 15:11Z
-OK     Fermilab news  8 of 10 fresh; newest 2026-12-03 15:51Z
+SKIP   Fermilab news  slow feed, next check due later
 OK     Quanta Magazine  2 of 5 fresh; newest 2026-12-02 14:55Z
 OK     Physics (APS)  8 of 100 fresh; newest 2026-12-03 10:00Z
 OK     IEEE Spectrum  7 of 30 fresh; newest 2026-12-03 19:00Z
@@ -44,9 +44,9 @@ OK     Noema  3 of 10 fresh; newest 2026-12-03 14:19Z
 OK     arXiv physics.acc-ph  7 of 7 fresh; newest 2026-12-03 00:00Z
 OK     arXiv hep-ex  4 of 4 fresh; newest 2026-12-03 00:00Z
 OK     Retail Dive  10 of 10 fresh; newest 2026-12-03 13:23Z
-FAIL   CFO Dive  <urlopen error [Errno -2] Name or service not known>
+OK     CFO Dive  7 of 10 fresh; newest 2026-12-03 16:31Z
 OK     Banking Dive  10 of 10 fresh; newest 2026-12-03 12:17Z
-FAIL   Payments Dive  <urlopen error [Errno -2] Name or service not known>
+OK     Payments Dive  4 of 10 fresh; newest 2026-12-03 10:31Z
 OK     Supply Chain Dive  8 of 10 fresh; newest 2026-12-03 16:02Z
 OK     Marketing Dive  9 of 10 fresh; newest 2026-12-03 11:27Z
 OK     Restaurant Dive  7 of 10 fresh; newest 2026-12-03 14:13Z
@@ -55,12 +55,12 @@ OK     Cybersecurity Dive  5 of 10 fresh; newest 2026-12-03 10:47Z
 OK     HR Dive  10 of 10 fresh; newest 2026-12-03 16:03Z
 OK     Utility Dive  8 of 10 fresh; newest 2026-12-03 12:58Z
 OK     Manufacturing Dive  5 of 10 fresh; newest 2026-12-03 12:36Z
-OK     Facilities Dive  6 of 10 fresh; newest 2026-12-03 10:56Z
+OK     Facilities Dive  5 of 10 fresh; newest 2026-12-03 10:56Z
 OK     Multifamily Dive  5 of 10 fresh; newest 2026-12-03 15:43Z
 OK     Smart Cities Dive  7 of 10 fresh; newest 2026-12-03 11:21Z
 OK     Trucking Dive  5 of 10 fresh; newest 2026-12-03 10:12Z
 OK     K-12 Dive  7 of 10 fresh; newest 2026-12-03 16:34Z
-FAIL   Higher Ed Dive  <urlopen error [Errno -2] Name or service not known>
+OK     Higher Ed Dive  7 of 10 fresh; newest 2026-12-03 17:23Z
 OK     Healthcare Dive  8 of 10 fresh; newest 2026-12-03 13:04Z
 OK     FreightWaves  40 of 56 fresh; newest 2026-12-04 00:13Z
 OK     Physics World  8 of 160 fresh; newest 2026-12-03 13:10Z
@@ -99,9 +99,9 @@ SKIP   Dodge Construction Network  slow feed, next check due later
 SKIP   PlanHub blog  slow feed, next check due later
 FAIL   MnDOT news  HTTP Error 404: Not Found
 FAIL   NDDOT news  HTTP Error 404: Not Found
-FAIL   SDDOT news  HTTP Error 404: Not Found
+FAIL   SDDOT news  HTTP Error 502: Bad Gateway
 FAIL   Fargo-Moorhead Builders Exchange  HTTP Error 404: Not Found
-FAIL   Sioux Falls Builders Exchange  <urlopen error [Errno 104] Connection reset by peer>
+FAIL   Sioux Falls Builders Exchange  <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of 
 FAIL   Plains Builders Exchange  <urlopen error [Errno -2] Name or service not known>
 OK     Quanta (math)  1 of 5 fresh; newest 2026-12-02 14:55Z
 SKIP   AMS blogs  slow feed, next check due later
