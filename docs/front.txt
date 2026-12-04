@@ -1,6 +1,10 @@
-Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-04 10:26Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
+[NEW] Republicans Are Only Beginning to Grapple with Trump’s Nvidia Problem
+  2026-12-04 06:01Z | The Dispatch (Lean Right)
+  The growing divide between congressional Republicans and Trump over how Jensen Huang compromised national security.
+  https://thedispatch.com/article/jensen-huang-nvidia-congressional-hearings-gop-reaction/
 [NEW] Democrats hit 260 House seats after Minnesota flip
   2026-12-04 03:33Z | Washington Examiner (Right)
   Democrats have secured 260 seats in the next Congress, flipping their latest seat in Minnesota’s 1st Congressional District, where Democrat 
@@ -13,26 +17,22 @@ Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, 
   2026-12-03 21:16Z | CBS News (Lean Left?)
   Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican R
   https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/
-[NEW] Democrat flips Finstad's Minnesota House seat
-  2026-12-04 00:26Z | The Hill (Center)
-  Democrat Jake Johnson is projected to win Minnesota's 1st District, according to Decision Desk HQ (DDHQ). Johnson narrowly defeated incumben
-  https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/
-- [N] DOJ warns public schools could lose federal funding for hiding student gender transitions from parents | Fox News | 12-03 | https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents
+- [N] Democrat flips Finstad's Minnesota House seat | The Hill | 12-04 | https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/
 - [N] AI’s breakthroughs are raising alarms about encryption. Here’s why. | Christian Science Monitor | 12-03 | https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security?icid=rss
 - [N] 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony | PBS NewsHour +1 | 12-03 | https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony
-- [N] Warren: Huang's answers in hearing don’t let him 'off the hook' | The Hill | 12-04 | https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/
-- [N] MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run
-- [N] Giants ace Logan Webb, other MLB pitchers and managers map out offseason as lockout clouds what’s next | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/giants-ace-logan-webb-mlb-pitchers-managers-map-offseason-lockout-clouds-whats-next
-- [N] Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing | Washington Examiner | 12-04 | https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/
-- [N] GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang | The Hill | 12-04 | https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/
-- [N] Democrats have flipped 49 House seats. Here's the breakdown. | CBS News | 12-03 | https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/
-- [N] Judge orders immediate release of Princeton student detained by ICE | CBS News | 12-03 | https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/
-- [N] 19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/
-- [N] Washington judge halts new ban on transgender girls from girls school sports | PBS NewsHour | 12-03 | https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports
-- [N] Trump Defends Nvidia CEO Jensen Huang as ‘Babe Ruth’ of Chip Industry, Calls Out Warren, Blumenthal, Warnock | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/
-- [N] Nigeria Launches Investigation into Chinese Takeover of Retail Sector | Breitbart | 12-04 | https://www.breitbart.com/africa/2026/12/03/nigeria-launches-investigation-into-chinese-takeover-of-retail-sector/
-- [N] Much of Gaza’s healthcare system is destroyed. Thousands seek help abroad. | Christian Science Monitor | 12-03 | https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad?icid=rss
-- [N] Nvidia CEO grilled over chip smuggling, alleged spy ties and national security | PBS NewsHour | 12-03 | https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security
+- [N] These 2026 cookbooks share a common ingredient: Joy | Christian Science Monitor | 12-04 | https://www.csmonitor.com/Arts-Culture/Books/2026/1204/cookbooks-joy-food-common-ingredient?icid=rss
+- [N] Explosive report sparks online uproar over data showing true cost of immigrant household welfare | Fox News | 12-04 | https://www.foxnews.com/politics/explosive-report-sparks-online-uproar-over-data-showing-true-cost-immigrant-household-welfare
+- [N] Helping parents build stable homes also helps them in another huge way | Fox News | 12-04 | https://www.foxnews.com/opinion/helping-parents-build-stable-homes-helps-another-huge-way
+- [N] I was at USAID and saw the horrible abuses. Congress has a simple fix | Fox News | 12-04 | https://www.foxnews.com/opinion/usaid-horrible-abuses-congress-simple-fix
+- [N] What has an AI company done now?! The quiz has the answer | NPR | 12-04 | https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz
+- [N] AI agents can save you money — but this is what you have to give up | NPR | 12-04 | https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping
+- [N] They left Iraq for a better life. They died on the front lines of Russia's war | NPR | 12-04 | https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries
+- [N] DC’s wise rejection of online casinos | Washington Examiner | 12-04 | https://www.washingtonexaminer.com/opinion/editorials/4821781/washington-wise-rejection-online-casinos/
+- [N] Lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes | The Hill | 12-04 | https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/
+- [N] The Nvidia Scandal Splinters the GOP | The Dispatch | 12-04 | https://thedispatch.com/podcast/dispatch-podcast/the-nvidia-scandal-splinters-the-gop/
+- [N] Judge extends block on arch, siding with veterans and Kennedy family | CBS News | 12-04 | https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/
+- [N] Tariffs Are Back. The Arguments for Them Are Still Bad. | The Dispatch | 12-04 | https://thedispatch.com/article/trump-tariffs-trade-representative-greer-costs-americans/
+- [N] DHS Chief Says 5,188 Migrant Truckers Taken off the Road | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/dhs-chief-says-5188-migrant-truckers-taken-off-the-road/
 
 ## government (18)
 [NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
@@ -55,16 +55,16 @@ Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, 
 - [N] Feds move to define ultra-processed foods, with eye toward regulation | North Dakota Monitor +1 | 12-03 | https://northdakotamonitor.com/2026/12/03/repub/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/
 - [N] Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations | Reason | 12-03 | https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/
 - [N] Fort Hood shooter asks Supreme Court to put his execution on hold | SCOTUSblog | 12-03 | https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
-- [N] US Supreme Court appears split over bans on AR-15s in major gun rights case | Stateline | 12-02 | https://stateline.org/2026/12/02/repub/us-supreme-court-appears-split-over-bans-on-ar-15s-in-major-gun-rights-case/
 - [N] Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment | SCOTUSblog | 12-02 | https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/
-- [N] House Democrat #260 has a warning for his party | Politico Politics | 12-02 | https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948
 - [N] Trump signs measure to speed federal environmental reviews | Minnesota Reformer +1 | 12-03 | https://minnesotareformer.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/
-- [N] Second Amendment Roundup: The "Lone Wolf" Argument Gets Repeated in Khaya | Reason | 12-04 | https://reason.com/volokh/2026/12/03/second-amendment-roundup-the-lone-wolf-argument-gets-repeated-in-khaya/
-- [N] Satanic Temple Likely Not Entitled Have Krampus Display in Iowa State Capitol Rotunda | Reason | 12-04 | https://reason.com/volokh/2026/12/03/satanic-temple-likely-not-entitled-have-krampus-display-in-iowa-state-capitol-rotunda/
+- [N] Some communities try adding telehealth to residents’ water bills | Stateline | 12-04 | https://stateline.org/2026/12/04/some-communities-try-adding-telehealth-to-residents-water-bills/
+- [N] The nation’s cartoonists on the week in politics | Politico Politics | 12-04 | https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390
+- [N] Brickbat: Are You Now or Have You Ever Been…? | Reason | 12-04 | https://reason.com/2026/12/04/brickbat-are-you-now-or-have-you-ever-been-2/
+- [N] Open Thread | Reason | 12-04 | https://reason.com/volokh/2026/12/04/open-thread-408/
+- [N] Gavin Newsom wants ‘speed limits’ on AI. Can California set them? | Politico Politics | 12-04 | https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560
 - [N] Court declines to block enforcement of school vaccine requirement | SCOTUSblog | 12-03 | https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/
 - [N] Pregnant women in rural areas face higher rate of death from related complications, new data says | Stateline | 12-03 | https://stateline.org/2026/12/03/pregnant-women-in-rural-areas-face-higher-rate-of-death-from-related-complications-new-data-says/
 - [N] Forest Service names new chief after unexpected departure | Stateline | 12-03 | https://stateline.org/2026/12/03/forest-service-names-new-chief-after-unexpected-departure/
-- [N] Huang takes the hot seat | Politico Politics | 12-03 | https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408
 
 ## economics (8)
 [NEW] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
@@ -89,6 +89,10 @@ Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, 
 - [N] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
 ## defense (12)
+[NEW] The Missing Evidence Behind Hegseth’s War College Reforms
+  2026-12-04 08:30Z | War on the Rocks (Not rated)
+  A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into w
+  https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/
 [NEW] Nvidia CEO says he never reported affair that raised Chinese spying concerns
   2026-12-03 17:06Z | Defense One (Not rated)
   Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman’s close access to him hadn’t raised alarms. He claimed officials 
@@ -101,15 +105,11 @@ Untold digest file: front. Built 2026-12-04 04:07Z. Sections: news, government, 
   2026-12-03 20:40Z | Defense News (Center?)
   The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.
   https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/
-[NEW] Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges
-  2026-12-03 19:21Z | Breaking Defense (Not rated)
-  An official from ATEC said 150 companies have indicated they’d like to participate in the program, and thus far, the Army has completed arou
-  https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/
+- [N] Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges | Breaking Defense | 12-03 | https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/
 - [N] US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says | Defense News | 12-03 | https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/
 - [N] Pentagon turns cybersecurity focus to weapons systems, operational technology | Defense News | 12-03 | https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/
 - [N] NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says | Breaking Defense | 12-03 | https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/
 - [N] Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously. | War on the Rocks | 12-03 | https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/
-- [N] The Cyber Conflict We See and the One We Miss | War on the Rocks | 12-02 | https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss/
 - [N] Money, Machines, and Malice: The AI Race Against Ourselves | War on the Rocks | 12-03 | https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/
 - [N] Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more | Defense One | 12-03 | https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/
 - [N] China’s recent space test adds to orbital weapon drumbeat | Defense One | 12-02 | https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/

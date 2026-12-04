@@ -1,6 +1,14 @@
-Untold digest file: science. Built 2026-12-04 04:07Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-04 10:26Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
+[NEW] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction
+  2026-11-30 19:34Z | Fermilab news (Not rated)
+  Fermilab, IBM and Nvidia are partnering to build a module quantum platform. Fermilab's role will focus on quantum error correction and on ap
+  https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
+[NEW] Fermilab Director Norbert Holtkamp visits KEK
+  2026-11-20 20:28Z | Fermilab news (Not rated)
+  Recently, Fermilab Director Norbert Holtkamp visited the High Energy Accelerator Research Organization in Japan to meet with KEK Director Ge
+  https://www.kek.jp/en/topics/202611191600
 [NEW] The accelerator gap in cancer therapy
   2026-11-13 13:27Z | CERN Courier (Not rated)
   More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
@@ -9,50 +17,41 @@ Untold digest file: science. Built 2026-12-04 04:07Z. Sections: science, atom, c
   2026-12-03 13:10Z | Physics World (Center?)
   Accelerator physicist Carsten Welsch is our podcast guest The post Sustainable particle accelerators deliver benefits to science and medicin
   https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/
-[NEW] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
-  2026-12-03 00:00Z | Nature News (Center?)
-  Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveal
-  https://www.nature.com/articles/s41586-026-11476-6
-[NEW] Ukraine’s place in particle physics
-  2026-11-13 13:07Z | CERN Courier (Not rated)
-  Tetiana Hryn’ova recounts more than a century of Ukrainian contributions to fundamental physics. The post Ukraine’s place in particle physic
-  https://cerncourier.com/a/ukraines-place-in-particle-physics/
+- [N] Fermilab scientist Steve Nahn named 2026 APS Fellow | Fermilab news | 11-24 | https://news.fnal.gov/2026/11/fermilab-scientist-steve-nahn-named-2026-aps-fellow/
+- [N] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults | Nature News | 12-03 | https://www.nature.com/articles/s41586-026-11476-6
+- [N] Ukraine’s place in particle physics | CERN Courier | 11-13 | https://cerncourier.com/a/ukraines-place-in-particle-physics/
 - [N] Francis Halzen wins the Nobel Prize | CERN Courier | 11-13 | https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
+- [N] Quantum position verification could help outwit hackers | Physics World | 12-04 | https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/
 - [N] Keeping Time with Correlated Quantum Ticks | Physics (APS) | 12-02 | http://link.aps.org/doi/10.1103/Physics.19.164
-- [N] Simple crystal validates quantum critical scaling laws | Physics World | 12-02 | https://physicsworld.com/a/simple-crystal-validates-quantum-critical-scaling-laws/
-- [N] Microscopy in extreme conditions reveals hidden quantum edge channels in a layered crystal | Phys.org Physics | 12-03 | https://phys.org/news/2026-12-microscopy-extreme-conditions-reveals-hidden.html
-- [N] Breaking the intensity barrier for heavy-ion beams | Phys.org Physics | 12-03 | https://phys.org/news/2026-12-intensity-barrier-heavy-ion.html
 - [N] X Rays Expose Entanglement | Physics (APS) | 12-03 | http://link.aps.org/doi/10.1103/Physics.19.s156
-- [N] Internet security needs urgent ‘post-quantum’ upgrade — what you need to know | Nature News | 12-03 | https://www.nature.com/articles/d41586-026-03971-7
-- [N] A Review on trap-dominated physics in indoor organic photovoltaics | Physics World | 12-02 | https://physicsworld.com/a/a-review-on-trap-dominated-physics-in-indoor-organic-photovoltaics/
 - [N] Poetry for Engineers: Prompt Engineering for Odysseus | IEEE Spectrum | 11-28 | https://spectrum.ieee.org/poetry-for-engineers-odysseus
+- [N] Random thermal fluctuations can enhance superconductivity, theoretical study finds | Phys.org Physics | 12-04 | https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html
 - [N] Researchers engineer giant atom that reshapes how light and matter interact | Phys.org Physics | 12-03 | https://phys.org/news/2026-12-giant-atom-reshapes-interact.html
 - [N] Modeling Radiation Damage in Nuclear Fusion Reactors | Physics (APS) | 12-03 | http://link.aps.org/doi/10.1103/Physics.19.s155
+- [N] Physicists crack the biomechanics of eggshells | Physics World | 12-02 | https://physicsworld.com/a/physicists-crack-the-biomechanics-of-eggshells/
 - [N] Glenn Zorpette: The Editor Who Went to See for Himself | IEEE Spectrum | 12-01 | https://spectrum.ieee.org/glenn-zorpette-retires
 - [N] With a Counterexample, Mathematicians Show That It’s an Unfair World | Quanta Magazine +1 | 12-02 | https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
-- [N] Mainline Linux on a Mac Plus | Hackaday | 12-04 | https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/
-- [N] Vintage VFDs Meet Vintage ICs in Modern Clock Build | Hackaday | 12-04 | https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/
-- [N] A Robot Dog For The Rest Of Us | Hackaday | 12-03 | https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/
+- [N] Magic Cards Head to the Bottom of the Ocean | Hackaday | 12-04 | https://hackaday.com/2026/12/04/magic-cards-head-to-the-bottom-of-the-ocean/
+- [N] New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations | Phys.org Physics | 12-04 | https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html
 
-## atom (9)
-[NEW] Identification of Critical Slippage Effects on Laser-Plasma-Accelerator Driven Free-Electron Lasers
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-sho
-  https://arxiv.org/abs/2612.03705
-[NEW] First continuous-wave superconducting accelerator-based X-ray free-electron laser
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.02644v1 Announce Type: new Abstract: The first continuous-wave superconducting accelerator-based X-ray free-electron laser has be
-  https://arxiv.org/abs/2612.02644
-[NEW] Development of a Proton Therapy Research Beamline with FLASH and Minibeam Capabilities at the 18 MeV Bern Medical Cyclotron
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2605.05441v4 Announce Type: replace-cross Abstract: Advanced radiotherapy approaches such as FLASH irradiation and spatially fractiona
-  https://arxiv.org/abs/2605.05441
-[NEW] Status of the Mu2e experiment at Fermilab
-  2026-12-03 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.04125v1 Announce Type: new Abstract: The Mu2e experiment at Fermilab will search for the charged lepton flavor violating (CLFV), 
-  https://arxiv.org/abs/2612.04125
-- [N] Observation of $\eta_c\to p \bar n\pi^-+c.c.$ via $\psi(3686)\to \pi^0h_c,h_c\to \gamma \eta_c$ | arXiv hep-ex | 12-03 | https://arxiv.org/abs/2612.03232
-- [N] Comb-referenced co-resonant ring-cavity polarimetry with squeezed-light readout for ultralight axion dark matter | arXiv hep-ex | 12-03 | https://arxiv.org/abs/2612.03367
+## atom (8)
+[NEW] Diagnostics in Light Sources I: Front-end X-ray Beam Position Monitors
+  2026-12-04 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.04675v1 Announce Type: new Abstract: Front-end X-ray Beam Position Monitors (FE-XBPMs) provide non-invasive measurement of photon
+  https://arxiv.org/abs/2612.04675
+[NEW] Machine learning for polarisation tagging of hadronic boosted bosons: a community roadmap
+  2026-12-04 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.04515v1 Announce Type: cross Abstract: While the experimental extraction of electroweak (EW) boson polarisation from LHC data is 
+  https://arxiv.org/abs/2612.04515
+[NEW] The N=126 Factory: A New Multi-Nucleon Transfer Reaction Facility
+  2026-12-04 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2603.12359v2 Announce Type: replace Abstract: Multi-nucleon transfer (MNT) reactions between two heavy ions offer an effective method 
+  https://arxiv.org/abs/2603.12359
+[NEW] The Discovery of the Gluon
+  2026-12-04 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.04547v1 Announce Type: new Abstract: One of the most important achievements at PETRA, the $e^+ e^-$ storage ring at DESY, was the
+  https://arxiv.org/abs/2612.04547
+- [N] Measurement of $\sin 2\phi_1$ in $B^0 \to \psi K^0$ decays at Belle II | arXiv hep-ex | 12-04 | https://arxiv.org/abs/2612.04684
 - [N] Resonances as Signatures of Scalar Clouds in Eccentric Extreme-Mass-Ratio Inspirals | Physical Review Letters | 12-02 | http://link.aps.org/doi/10.1103/4f66-zbcw
 - [N] Learning the Generating Functional for Variance Reduction in Lattice QCD | Physical Review Letters | 12-02 | http://link.aps.org/doi/10.1103/kbxl-ppgc
 - [N] Multinucleon Transfer Reactions and the Emergence and the Evolution of the Compound Nucleus | Physical Review Letters | 12-02 | http://link.aps.org/doi/10.1103/k3xw-68xl
@@ -115,16 +114,16 @@ Untold digest file: science. Built 2026-12-04 04:07Z. Sections: science, atom, c
   2026-12-03 14:36Z | IACR News (Center?)
   ePrint Report: Quantum Algorithms for Orthogonal Lattice Decomposition Kaijie Jiang, Anyu Wang, Xiaoyun Wang We give a quantum algorithm for
   https://iacr.org/news/item/30810
-[NEW] Dynamic Distributed Key Generation for Schnorr-based Threshold Signatures
-  2026-12-03 14:36Z | IACR News (Center?)
-  ePrint Report: Dynamic Distributed Key Generation for Schnorr-based Threshold Signatures Will Wang, Syh-Yuan Tan, Ryan Chow, Chanson Chan, M
-  https://iacr.org/news/item/30806
 [NEW] NSA Urging Rapid Transition to Post-Quantum Cryptography
   2026-12-03 12:25Z | Schneier on Security (Center?)
   The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”
   https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
-- [N] UK Forced to Admit it Served Apple with a Secret Decryption Order | Schneier on Security | 12-03 | https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
+[NEW] UK Forced to Admit it Served Apple with a Secret Decryption Order
+  2026-12-03 12:07Z | Schneier on Security (Center?)
+  We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially be
+  https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
 - [N] Answering your questions about Anthropic's lattice cryptography results | Trail of Bits | 12-01 | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+- [N] CURE: Robust Blind Side-Channel Analysis under Noisy Pseudo-Labels | IACR News | 12-04 | https://iacr.org/news/item/30816
 - [N] Location Detection Using Quantum Mechanics | Schneier on Security | 12-02 | https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html
 - [N] NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones | NIST Cryptography | 12-02 | https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger
 - [N] New website: estimating human cryptanalytic work | Cryptographic Engineering (Green) | 10-11 | https://blog.cryptographyengineering.com/2026/10/11/new-website-estimating-human-cryptanalytic-work/

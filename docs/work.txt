@@ -1,4 +1,4 @@
-Untold digest file: work. Built 2026-12-04 04:07Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-04 10:26Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## concrete (15)
 [NEW] Data center development in flux after midterm election results
@@ -26,8 +26,8 @@ Untold digest file: work. Built 2026-12-04 04:07Z. Sections: concrete, supplycha
 - [N] Stop resetting the breaker: A trip is a fault report, not the problem. | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/
 - [N] Lego plant will use solar, battery storage for 80% of its energy | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/
 - [N] GE Vernova sees 5-10 year window for getting SMR costs down: CEO | Utility Dive | 12-03 | https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/
+- [N] Security in Richmond, Virginia, facilities would benefit from citywide standards and processes, audit finds | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/security-in-richmond-virginia-facilities-would-benefit-from-citywide-stan/876265/
 - [N] Rockefeller Group taps managing director for Western development | Multifamily Dive | 12-02 | https://www.multifamilydive.com/news/rockefeller-group-hire-david-allen-managing-director-western-development/876151/
-- [N] Efforts to prohibit connected vehicles from military properties gain steam | Facilities Dive | 12-02 | https://www.facilitiesdive.com/news/efforts-to-prohibit-connected-vehicles-from-military-properties-gain-steam/876091/
 - [N] Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard | Federal Register: cement | 11-27 | https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide
 - [N] Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference | Federal Register: cement | 11-24 | https://www.federalregister.gov/documents/2026/11/24/2026-23859/oil-and-gas-and-sulfur-operations-in-the-outer-continental-shelf-documents-incorporated-by-reference
 
@@ -78,7 +78,7 @@ Untold digest file: work. Built 2026-12-04 04:07Z. Sections: concrete, supplycha
 - [N] Fanatics Betting hires ex-Peloton CFO | CFO Dive | 12-03 | https://www.cfodive.com/news/fanatics-betting-hires-ex-peloton-cfo-sports/876369/
 - [N] Senators say Huang prioritized Nvidia profit over national security | CFO Dive | 12-03 | https://www.cfodive.com/news/senators-say-huang-prioritized-nvidia-profit-over-national-security/876363/
 - [N] Democrats lament crumbling bipartisanship of EEOC at Zandi hearing | HR Dive | 12-03 | https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/
-- [N] 10 distinctly human skills are needed for working with AI, Resume Now finds | HR Dive | 12-03 | https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/
+- [N] All employees want for the holidays is a bonus — not a party | HR Dive | 12-03 | https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/
 - [N] Bill that would codify ‘direct and immediate’ joint employment standard passes the House | HR Dive | 12-03 | https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/
 - [N] Cracker Barrel’s guest satisfaction metrics approach all-time highs | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/cracker-barrels-guest-satisfaction-metrics-approach-all-time-highs/876258/
 - [N] Destination XL joins Meta’s Muse as shoppers shift to AI | Retail Dive | 12-03 | https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/

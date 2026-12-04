@@ -1,14 +1,9 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(atom) [NEW] Identification of Critical Slippage Effects on Laser-Plasma-Accelerator Driven Free-Electron Lasers
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-sho
-  https://arxiv.org/abs/2612.03705
-
-(science) [NEW] The accelerator gap in cancer therapy
-  2026-11-13 13:27Z | CERN Courier (Not rated)
-  More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
-  https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
+(science) [NEW] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction
+  2026-11-30 19:34Z | Fermilab news (Not rated)
+  Fermilab, IBM and Nvidia are partnering to build a module quantum platform. Fermilab's role will focus on quantum error correction and on ap
+  https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
 
 (government) [NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
   2026-12-03 18:15Z | North Dakota Monitor (Not rated)
@@ -20,15 +15,40 @@ Top items across all sections, best first. Read this and index.txt first; open a
   The North Dakota Legislature is looking to hire about a dozen procedural and technology clerks ahead of the 2027 legislative session beginni
   https://northdakotamonitor.com/2026/12/03/north-dakota-legislature-recruits-staff-for-2027-session/
 
-(atom) [NEW] First continuous-wave superconducting accelerator-based X-ray free-electron laser
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.02644v1 Announce Type: new Abstract: The first continuous-wave superconducting accelerator-based X-ray free-electron laser has be
-  https://arxiv.org/abs/2612.02644
+(science) [NEW] Fermilab Director Norbert Holtkamp visits KEK
+  2026-11-20 20:28Z | Fermilab news (Not rated)
+  Recently, Fermilab Director Norbert Holtkamp visited the High Energy Accelerator Research Organization in Japan to meet with KEK Director Ge
+  https://www.kek.jp/en/topics/202611191600
+
+(science) [NEW] The accelerator gap in cancer therapy
+  2026-11-13 13:27Z | CERN Courier (Not rated)
+  More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
+  https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
 
 (science) [NEW] Sustainable particle accelerators deliver benefits to science and medicine
   2026-12-03 13:10Z | Physics World (Center?)
   Accelerator physicist Carsten Welsch is our podcast guest The post Sustainable particle accelerators deliver benefits to science and medicin
   https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/
+
+(science) [NEW] Fermilab scientist Steve Nahn named 2026 APS Fellow
+  2026-11-24 14:37Z | Fermilab news (Not rated)
+  The recognition highlights Nahn’s significant contributions to particle physics research. The post Fermilab scientist Steve Nahn named 2026 
+  https://news.fnal.gov/2026/11/fermilab-scientist-steve-nahn-named-2026-aps-fellow/
+
+(government) [NEW] U.S. Rep. Jake Johnson wins recount, headed to Congress from Minnesota’s 1st District
+  2026-12-04 02:48Z | Minnesota Reformer (Lean Left?)
+  U.S. Rep.-elect Jake Johnson is the projected winner of Minnesota’s 1st Congressional District after a recount, confirming his victory over 
+  https://minnesotareformer.com/2026/12/03/u-s-rep-jake-johnson-wins-recount-headed-to-congress-from-minnesotas-1st-district/
+
+(government) [NEW] Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory
+  2026-12-03 20:06Z | Politico Politics (Lean Left?)
+  Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.
+  https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813
+
+(government) [NEW] Minnesota Democrats to assume majority in 2027 with improved budget outlook
+  2026-12-03 16:26Z | Minnesota Reformer (Lean Left?)
+  Gov.-elect Amy Klobuchar and Democratic-Farmer-Labor lawmakers will assume a trifecta in state government next year with a projected $5.7 bi
+  https://minnesotareformer.com/2026/12/03/minnesota-democrats-to-assume-majority-in-2027-with-improved-budget-outlook/
 
 (science) [NEW] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
   2026-12-03 00:00Z | Nature News (Center?)
@@ -45,20 +65,15 @@ Top items across all sections, best first. Read this and index.txt first; open a
   Francis Halzen was awarded the 2026 Nobel Prize in Physics for his decisive contributions to the IceCube Neutrino Observatory. The post Fran
   https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
 
-(government) [NEW] U.S. Rep. Jake Johnson wins recount, headed to Congress from Minnesota’s 1st District
-  2026-12-04 02:48Z | Minnesota Reformer (Lean Left?)
-  U.S. Rep.-elect Jake Johnson is the projected winner of Minnesota’s 1st Congressional District after a recount, confirming his victory over 
-  https://minnesotareformer.com/2026/12/03/u-s-rep-jake-johnson-wins-recount-headed-to-congress-from-minnesotas-1st-district/
+(faith) [NEW] The Church Is Where Christians Belong
+  2026-12-02 15:31Z | Lutheran Witness (Not rated)
+  Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
+  https://witness.lcms.org/2026/the-church-is-where-christians-belong/
 
-(government) [NEW] Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory
-  2026-12-03 20:06Z | Politico Politics (Lean Left?)
-  Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.
-  https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813
-
-(government) [NEW] Minnesota Democrats to assume majority in 2027 with improved budget outlook
-  2026-12-03 16:26Z | Minnesota Reformer (Lean Left?)
-  Gov.-elect Amy Klobuchar and Democratic-Farmer-Labor lawmakers will assume a trifecta in state government next year with a projected $5.7 bi
-  https://minnesotareformer.com/2026/12/03/minnesota-democrats-to-assume-majority-in-2027-with-improved-budget-outlook/
+(faith) [NEW] Lutheran Witness: December 2026
+  2026-12-01 14:34Z | Lutheran Witness (Not rated)
+  The December issue of The Lutheran Witness offers a closer look at the Gospel according to Matthew.
+  https://witness.lcms.org/2026/lutheran-witness-december-2026/
 
 (supplychain) [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
   2026-12-03 07:34Z | Supply Chain Dive (Center?)
@@ -80,26 +95,6 @@ Top items across all sections, best first. Read this and index.txt first; open a
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
   https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 
-(faith) [NEW] The Church Is Where Christians Belong
-  2026-12-02 15:31Z | Lutheran Witness (Not rated)
-  Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
-  https://witness.lcms.org/2026/the-church-is-where-christians-belong/
-
-(faith) [NEW] Lutheran Witness: December 2026
-  2026-12-01 14:34Z | Lutheran Witness (Not rated)
-  The December issue of The Lutheran Witness offers a closer look at the Gospel according to Matthew.
-  https://witness.lcms.org/2026/lutheran-witness-december-2026/
-
-(atom) [NEW] Development of a Proton Therapy Research Beamline with FLASH and Minibeam Capabilities at the 18 MeV Bern Medical Cyclotron
-  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2605.05441v4 Announce Type: replace-cross Abstract: Advanced radiotherapy approaches such as FLASH irradiation and spatially fractiona
-  https://arxiv.org/abs/2605.05441
-
-(atom) [NEW] Status of the Mu2e experiment at Fermilab
-  2026-12-03 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.04125v1 Announce Type: new Abstract: The Mu2e experiment at Fermilab will search for the charged lepton flavor violating (CLFV), 
-  https://arxiv.org/abs/2612.04125
-
 (agriculture) [NEW] Farmers Choice Grows Its North Dakota Footprint
   2026-12-03 01:28Z | Red River Farm Network (Not rated)
   Farmers Choice celebrated the opening of its new location in Rugby, North Dakota, with a ribbon cutting ceremony Wednesday. Farmers[more] Th
@@ -111,17 +106,22 @@ Top items across all sections, best first. Read this and index.txt first; open a
   https://www.constructiondive.com/news/data-center-development-in-flux-after-midterm-election-results/876255/
   https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/
 
+(science) [NEW] Quantum position verification could help outwit hackers
+  2026-12-04 09:45Z | Physics World (Center?)
+  Procedure can verify that untrusted parties are where they say they are – or prove that they're lying The post Quantum position verification
+  https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/
+
 (science) [NEW] Keeping Time with Correlated Quantum Ticks
   2026-12-02 10:00Z | Physics (APS) (Not rated)
   Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors, 
   http://link.aps.org/doi/10.1103/Physics.19.164
 
-(science) [NEW] Simple crystal validates quantum critical scaling laws
-  2026-12-02 08:15Z | Physics World (Center?)
-  Experiments confirm theoretical predictions of universality near a quantum critical point The post Simple crystal validates quantum critical
-  https://physicsworld.com/a/simple-crystal-validates-quantum-critical-scaling-laws/
-
 (supplychain) [NEW] ATSG wins contract for air freight charter service to Latin America
   2026-12-03 22:43Z | FreightWaves (Center?)
   Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contra
   https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america
+
+(supplychain) [NEW] US chemical makers rank low on 2026 ChemSec performance report
+  2026-12-02 11:45Z | Manufacturing Dive (Center?)
+  Minnesota-based Ecolab once again scored the highest for its plans to phase out PFAS use by the end of 2026. Solstice Advanced Materials mad
+  https://www.manufacturingdive.com/news/chemsec-2026-score-3m-dupont-chemours-dow-ecolab-exxon-chevron-solstice/876036/
