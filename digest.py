@@ -70,7 +70,7 @@ from concurrent.futures import ThreadPoolExecutor
 fetched = state.setdefault("_fetched", {})
 def run(f):
     if f.get("off"): return f, "OFF", "", None
-    every = f.get("every_hours", 168 if f.get("max_age_hours", 48) >= 336 else 0)
+    every = f.get("every_hours", 168 if f.get("max_age_hours", 48) >= 99999999 else 0)
     last = fetched.get(f["name"])
     if every and last and NOW - datetime.fromisoformat(last) < timedelta(hours=every - 1):
         return f, "SKIP", "slow feed, next check due later", None
