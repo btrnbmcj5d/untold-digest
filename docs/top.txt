@@ -5,6 +5,11 @@ Top items across all sections, best first. Read this and index.txt first; open a
   arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-sho
   https://arxiv.org/abs/2612.03705
 
+(science) [NEW] The accelerator gap in cancer therapy
+  2026-11-13 13:27Z | CERN Courier (Not rated)
+  More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
+  https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
+
 (government) [NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
   2026-12-03 18:15Z | North Dakota Monitor (Not rated)
   North Dakota Gov. Kelly Armstrong on Thursday proposed an essentially flat $20.38 billion state budget for the next two years in his efforts
@@ -29,6 +34,16 @@ Top items across all sections, best first. Read this and index.txt first; open a
   2026-12-03 00:00Z | Nature News (Center?)
   Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveal
   https://www.nature.com/articles/s41586-026-11476-6
+
+(science) [NEW] Ukraine’s place in particle physics
+  2026-11-13 13:07Z | CERN Courier (Not rated)
+  Tetiana Hryn’ova recounts more than a century of Ukrainian contributions to fundamental physics. The post Ukraine’s place in particle physic
+  https://cerncourier.com/a/ukraines-place-in-particle-physics/
+
+(science) [NEW] Francis Halzen wins the Nobel Prize
+  2026-11-13 13:01Z | CERN Courier (Not rated)
+  Francis Halzen was awarded the 2026 Nobel Prize in Physics for his decisive contributions to the IceCube Neutrino Observatory. The post Fran
+  https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
 
 (government) [NEW] U.S. Rep. Jake Johnson wins recount, headed to Congress from Minnesota’s 1st District
   2026-12-04 02:48Z | Minnesota Reformer (Lean Left?)
@@ -59,6 +74,11 @@ Top items across all sections, best first. Read this and index.txt first; open a
   2026-12-01 18:53Z | Tax Foundation (Not rated)
   Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and
   https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/
+
+(math) [NEW] “…and the proof is checked in Lean”
+  2026-11-12 00:50Z | Xena Project (Center?)
+  This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
+  https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 
 (faith) [NEW] The Church Is Where Christians Belong
   2026-12-02 15:31Z | Lutheran Witness (Not rated)
@@ -105,24 +125,3 @@ Top items across all sections, best first. Read this and index.txt first; open a
   2026-12-03 22:43Z | FreightWaves (Center?)
   Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contra
   https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america
-
-(supplychain) [NEW] US chemical makers rank low on 2026 ChemSec performance report
-  2026-12-02 11:45Z | Manufacturing Dive (Center?)
-  Minnesota-based Ecolab once again scored the highest for its plans to phase out PFAS use by the end of 2026. Solstice Advanced Materials mad
-  https://www.manufacturingdive.com/news/chemsec-2026-score-3m-dupont-chemours-dow-ecolab-exxon-chevron-solstice/876036/
-
-(supplychain) [NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
-  2026-12-02 10:48Z | Supply Chain Dive (Center?)
-  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
-  https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/
-
-(agriculture) [NEW] Actual HFR Payments Likely Below $8 Billion Limit
-  2026-12-02 14:26Z | Red River Farm Network (Not rated)
-  Farm CPA Paul Neiffer estimates USDA’s Harvest Fuel Relief Program will likely pay out $4 billion to $5 billion, well[more] The post Actual 
-  https://www.rrfn.com/2026/12/02/actual-hfr-payments-likely-below-8-billion-limit/
-
-(government) [NEW] Feds move to define ultra-processed foods, with eye toward regulation
-  2026-12-03 23:25Z | North Dakota Monitor (Not rated); Stateline (Not rated)
-  The Trump administration proposed the first federal definition for ultra-processed foods on Wednesday, meeting a long-standing goal of U.S. 
-  https://northdakotamonitor.com/2026/12/03/repub/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/
-  https://stateline.org/2026/12/03/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/

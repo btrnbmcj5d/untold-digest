@@ -1,4 +1,4 @@
-Untold digest file: front. Built 2026-12-04 03:59Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-04 04:02Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
 [NEW] Democrats hit 260 House seats after Minnesota flip
@@ -66,7 +66,7 @@ Untold digest file: front. Built 2026-12-04 03:59Z. Sections: news, government, 
 - [N] Forest Service names new chief after unexpected departure | Stateline | 12-03 | https://stateline.org/2026/12/03/forest-service-names-new-chief-after-unexpected-departure/
 - [N] Huang takes the hot seat | Politico Politics | 12-03 | https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408
 
-## economics (6)
+## economics (8)
 [NEW] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
   2026-12-03 09:00Z | Tax Foundation (Not rated)
   In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
@@ -83,8 +83,10 @@ Untold digest file: front. Built 2026-12-04 03:59Z. Sections: news, government, 
   2026-12-01 21:30Z | Tax Foundation (Not rated)
   The new tariffs are estimated to cost US households an additional $130 in 2027, bringing the combined cost of US tariff policy to an average
   https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/
+- [N] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
 - [N] USAA pursues physical expansion | Banking Dive | 12-03 | https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/
 - [N] BCB Bancorp to exit cannabis business | Banking Dive | 12-03 | https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248/
+- [N] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
 ## defense (12)
 [NEW] Nvidia CEO says he never reported affair that raised Chinese spying concerns

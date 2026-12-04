@@ -1,4 +1,4 @@
-Feed status, 2026-12-04 03:59Z
+Feed status, 2026-12-04 04:02Z
 OK     The Hill  15 of 15 fresh; newest 2026-12-04 02:04Z
 OK     NPR  10 of 10 fresh; newest 2026-12-03 16:55Z
 OK     Christian Science Monitor  10 of 10 fresh; newest 2026-12-03 19:04Z
@@ -10,18 +10,18 @@ OK     North Dakota Monitor  14 of 100 fresh; newest 2026-12-03 23:25Z
 OK     Minnesota Reformer  13 of 100 fresh; newest 2026-12-04 02:48Z
 OK     SCOTUSblog  9 of 25 fresh; newest 2026-12-03 23:23Z
 STALE  Federal Reserve press releases  newest 2026-12-01
-SKIP   NBER new working papers  slow feed, next check due later
-SKIP   Liberty Street Economics  slow feed, next check due later
+STALE  NBER new working papers  newest undated
+OK     Liberty Street Economics  2 of 100 fresh; newest 2026-11-24 14:00Z
 OK     Defense One  5 of 23 fresh; newest 2026-12-03 17:06Z
 OK     Breaking Defense  14 of 15 fresh; newest 2026-12-03 21:21Z
 OK     War on the Rocks  6 of 100 fresh; newest 2026-12-03 15:11Z
-SKIP   Fermilab news  slow feed, next check due later
+FAIL   Fermilab news  The read operation timed out
 OK     Quanta Magazine  2 of 5 fresh; newest 2026-12-02 14:55Z
 OK     Physics (APS)  8 of 100 fresh; newest 2026-12-03 10:00Z
 OK     IEEE Spectrum  7 of 30 fresh; newest 2026-12-03 19:00Z
 OK     Hackaday  7 of 7 fresh; newest 2026-12-04 03:00Z
-SKIP   Knowable Magazine  slow feed, next check due later
-SKIP   CERN Courier  slow feed, next check due later
+OK     Knowable Magazine  3 of 20 fresh; newest 2026-12-02 00:00Z
+OK     CERN Courier  28 of 160 fresh; newest 2026-11-13 13:28Z
 OK     Construction Dive  8 of 10 fresh; newest 2026-12-03 15:59Z
 OFF    Global Cement  
 OK     Red River Farm Network  10 of 10 fresh; newest 2026-12-03 01:32Z
@@ -36,7 +36,7 @@ OK     Tangle  6 of 15 fresh; newest 2026-12-03 16:54Z
 OK     KFGO (Fargo)  10 of 10 fresh; newest 2026-12-04 03:15Z
 OK     Tax Foundation  7 of 20 fresh; newest 2026-12-03 18:54Z
 FAIL   USDA releases  HTTP Error 403: Forbidden
-SKIP   Federal Register: cement  slow feed, next check due later
+OK     Federal Register: cement  4 of 9 fresh; newest 2026-12-03 05:00Z
 OK     Lutheran Witness  3 of 80 fresh; newest 2026-12-03 16:28Z
 OK     Literary Hub  10 of 10 fresh; newest 2026-12-03 16:30Z
 OK     Aeon  7 of 20 fresh; newest 2026-12-03 11:01Z
@@ -79,12 +79,12 @@ FAIL   Sub Club (new calls)  HTTP Error 403: Forbidden
 FAIL   Chill Subs blog  HTTP Error 404: Not Found
 FAIL   SciPost Physics  HTTP Error 404: Not Found
 FAIL   C&EN  HTTP Error 404: Not Found
-SKIP   Nature Chemistry  slow feed, next check due later
+OK     Nature Chemistry  8 of 8 fresh; newest 2026-11-30 00:00Z
 FAIL   RSC Chemistry World  not well-formed (invalid token): line 16, column 102
 FAIL   Education in Chemistry  HTTP Error 404: Not Found
 FAIL   ACS Publications (JACS)  HTTP Error 403: Forbidden
-SKIP   ACS Organic Chemistry Division  slow feed, next check due later
-SKIP   Cell Press (Chem)  slow feed, next check due later
+OK     ACS Organic Chemistry Division  7 of 50 fresh; newest 2026-11-25 19:10Z
+STALE  Cell Press (Chem)  newest 2026-11-12
 FAIL   ABA Journal  HTTP Error 403: Forbidden
 OK     Above the Law  30 of 30 fresh; newest 2026-12-04 00:32Z
 FAIL   Law.com  HTTP Error 403: Forbidden
@@ -94,34 +94,34 @@ FAIL   MN Legislature news  HTTP Error 404: Not Found
 FAIL   Midwest Builders Exchange  <urlopen error [Errno -2] Name or service not known>
 FAIL   Associated Construction Publications  mismatched tag: line 37, column 115
 FAIL   Midwest Contractor  HTTP Error 403: Forbidden
-SKIP   BidClerk  slow feed, next check due later
-SKIP   Dodge Construction Network  slow feed, next check due later
-SKIP   PlanHub blog  slow feed, next check due later
+STALE  BidClerk  newest 2023-12-05
+STALE  Dodge Construction Network  newest 2026-11-19
+EMPTY  PlanHub blog  
 FAIL   MnDOT news  HTTP Error 404: Not Found
 FAIL   NDDOT news  HTTP Error 404: Not Found
-FAIL   SDDOT news  HTTP Error 502: Bad Gateway
+FAIL   SDDOT news  HTTP Error 404: Not Found
 FAIL   Fargo-Moorhead Builders Exchange  HTTP Error 404: Not Found
 FAIL   Sioux Falls Builders Exchange  <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of 
 FAIL   Plains Builders Exchange  <urlopen error [Errno -2] Name or service not known>
 OK     Quanta (math)  1 of 5 fresh; newest 2026-12-02 14:55Z
-SKIP   AMS blogs  slow feed, next check due later
-SKIP   The Aperiodical  slow feed, next check due later
-SKIP   MAA  slow feed, next check due later
-SKIP   Math N Programming  slow feed, next check due later
-SKIP   Terence Tao  slow feed, next check due later
-SKIP   Math with Bad Drawings  slow feed, next check due later
-SKIP   Wolfram Writings  slow feed, next check due later
-SKIP   Xena Project  slow feed, next check due later
+STALE  AMS blogs  newest 2017-03-16
+OK     The Aperiodical  7 of 10 fresh; newest 2026-12-02 08:45Z
+OK     MAA  3 of 10 fresh; newest 2026-12-03 14:00Z
+OK     Math N Programming  8 of 333 fresh; newest 2026-11-30 15:08Z
+OK     Terence Tao  10 of 10 fresh; newest 2026-12-03 17:22Z
+STALE  Math with Bad Drawings  newest 2026-03-11
+STALE  Wolfram Writings  newest 2026-10-23
+OK     Xena Project  4 of 10 fresh; newest 2026-11-21 17:16Z
 FAIL   ProofWiki recent changes  HTTP Error 403: Forbidden
-SKIP   Math Doubts  slow feed, next check due later
+STALE  Math Doubts  newest 2026-02-20
 FAIL   Hexagon Math  <urlopen error [Errno -2] Name or service not known>
 FAIL   Proofs and Prompts  HTTP Error 403: Forbidden
 STALE  IACR ePrint  newest 2026-11-30
 OK     IACR News  64 of 64 fresh; newest 2026-12-03 14:36Z
-SKIP   Cryptographic Engineering (Green)  slow feed, next check due later
-SKIP   Trail of Bits  slow feed, next check due later
+OK     Cryptographic Engineering (Green)  1 of 10 fresh; newest 2026-10-11 14:14Z
+OK     Trail of Bits  1 of 20 fresh; newest 2026-12-01 13:30Z
 OK     Schneier on Security  6 of 10 fresh; newest 2026-12-03 12:25Z
-SKIP   NIST Cryptography  slow feed, next check due later
+OK     NIST Cryptography  1 of 40 fresh; newest 2026-12-02 12:00Z
 FAIL   Transparent Language Latin  HTTP Error 504: Gateway Time-out
 OK     Rogue Classicism (Nuntii Latini Graecique)  6 of 15 fresh; newest 2026-12-03 16:33Z
 FAIL   Latinitium  HTTP Error 404: Not Found
