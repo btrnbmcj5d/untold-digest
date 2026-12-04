@@ -1,4 +1,4 @@
-Untold digest file: front. Built 2026-12-04 03:40Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-04 03:55Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
 [NEW] Democrats hit 260 House seats after Minnesota flip
@@ -20,8 +20,8 @@ Untold digest file: front. Built 2026-12-04 03:40Z. Sections: news, government, 
 - [N] DOJ warns public schools could lose federal funding for hiding student gender transitions from parents | Fox News | 12-03 | https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents
 - [N] AI’s breakthroughs are raising alarms about encryption. Here’s why. | Christian Science Monitor | 12-03 | https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security?icid=rss
 - [N] 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony | PBS NewsHour +1 | 12-03 | https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony
-- [N] Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties | Fox News | 12-03 | https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties
-- [N] China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns | Fox News | 12-03 | https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns
+- [N] MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run
+- [N] Giants ace Logan Webb, other MLB pitchers and managers map out offseason as lockout clouds what’s next | Fox News | 12-03 | https://www.foxnews.com/outkick-sports/giants-ace-logan-webb-mlb-pitchers-managers-map-offseason-lockout-clouds-whats-next
 - [N] Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing | Washington Examiner | 12-04 | https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/
 - [N] GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang | The Hill | 12-04 | https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/
 - [N] Democrats have flipped 49 House seats. Here's the breakdown. | CBS News | 12-03 | https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/
@@ -66,7 +66,7 @@ Untold digest file: front. Built 2026-12-04 03:40Z. Sections: news, government, 
 - [N] Forest Service names new chief after unexpected departure | Stateline | 12-03 | https://stateline.org/2026/12/03/forest-service-names-new-chief-after-unexpected-departure/
 - [N] Huang takes the hot seat | Politico Politics | 12-03 | https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408
 
-## economics (8)
+## economics (6)
 [NEW] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
   2026-12-03 09:00Z | Tax Foundation (Not rated)
   In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
@@ -83,10 +83,8 @@ Untold digest file: front. Built 2026-12-04 03:40Z. Sections: news, government, 
   2026-12-01 21:30Z | Tax Foundation (Not rated)
   The new tariffs are estimated to cost US households an additional $130 in 2027, bringing the combined cost of US tariff policy to an average
   https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/
-- [N] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
 - [N] USAA pursues physical expansion | Banking Dive | 12-03 | https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/
 - [N] BCB Bancorp to exit cannabis business | Banking Dive | 12-03 | https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248/
-- [N] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
 ## defense (12)
 [NEW] Nvidia CEO says he never reported affair that raised Chinese spying concerns

@@ -1,16 +1,11 @@
-Untold digest file: work. Built 2026-12-04 03:40Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-04 03:55Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (15)
+## concrete (12)
 [NEW] Data center development in flux after midterm election results
   2026-12-03 10:18Z | Construction Dive (Not rated); Manufacturing Dive (Center?)
   Policies that pass utility costs to the data center owner and restrict clean water usage will help to alleviate local concerns and ultimatel
   https://www.constructiondive.com/news/data-center-development-in-flux-after-midterm-election-results/876255/
   https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/
-[NEW] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors
-  2026-12-03 05:00Z | Federal Register: cement (Not rated); Federal Register: cement (Not rated)
-  The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to str
-  https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
-  https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
 [NEW] Not every planned data center is a reliable infrastructure investment: NextEra business manager
   2026-12-03 08:50Z | Utility Dive (Center?)
   With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial 
@@ -19,17 +14,18 @@ Untold digest file: work. Built 2026-12-04 03:40Z. Sections: concrete, supplycha
   2026-12-02 09:45Z | Construction Dive (Not rated)
   Community benefit agreements, zoning changes and enforceable operating agreements are key to getting more out of data center negotiations, s
   https://www.constructiondive.com/news/cities-have-leverage-over-data-center-developers-experts-say/876111/
-- [N] Clayco launches sports construction arm quarterbacked by former AECOM Hunt execs | Construction Dive | 12-03 | https://www.constructiondive.com/news/clayco-launches-sports-construction-arm-aecom-hunt-execs/876358/
+[NEW] Clayco launches sports construction arm quarterbacked by former AECOM Hunt execs
+  2026-12-03 15:59Z | Construction Dive (Not rated)
+  The contractor is bringing on board a new team of pros under former AECOM Hunt President Bob Hart, as sports franchises pour billions into n
+  https://www.constructiondive.com/news/clayco-launches-sports-construction-arm-aecom-hunt-execs/876358/
 - [N] MAA, Brookfield, RPM to pay $434,000 to settle DC’s junk-fee allegations | Multifamily Dive | 12-03 | https://www.multifamilydive.com/news/maa-brookfield-rpm-dc-junk-fee-settlement/876260/
 - [N] Hamilton Point Investments acquires 311 units in the Tampa area | Multifamily Dive | 12-03 | https://www.multifamilydive.com/news/tampa-multifamily-berkadia-hamilton-point-investments/876336/
 - [N] What the permitting reform bill could do for renewable energy | Utility Dive | 12-03 | https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/
 - [N] Stop resetting the breaker: A trip is a fault report, not the problem. | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/
 - [N] Lego plant will use solar, battery storage for 80% of its energy | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/
 - [N] GE Vernova sees 5-10 year window for getting SMR costs down: CEO | Utility Dive | 12-03 | https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/
+- [N] Security in Richmond, Virginia, facilities would benefit from citywide standards and processes, audit finds | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/security-in-richmond-virginia-facilities-would-benefit-from-citywide-stan/876265/
 - [N] Rockefeller Group taps managing director for Western development | Multifamily Dive | 12-02 | https://www.multifamilydive.com/news/rockefeller-group-hire-david-allen-managing-director-western-development/876151/
-- [N] Efforts to prohibit connected vehicles from military properties gain steam | Facilities Dive | 12-02 | https://www.facilitiesdive.com/news/efforts-to-prohibit-connected-vehicles-from-military-properties-gain-steam/876091/
-- [N] Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard | Federal Register: cement | 11-27 | https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide
-- [N] Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference | Federal Register: cement | 11-24 | https://www.federalregister.gov/documents/2026/11/24/2026-23859/oil-and-gas-and-sulfur-operations-in-the-outer-continental-shelf-documents-incorporated-by-reference
 
 ## supplychain (12)
 [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
@@ -75,7 +71,7 @@ Untold digest file: work. Built 2026-12-04 03:40Z. Sections: concrete, supplycha
   2026-12-03 16:03Z | HR Dive (Center?)
   Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.
   https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/
-- [N] 10 distinctly human skills are needed for working with AI, Resume Now finds | HR Dive | 12-03 | https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/
+- [N] All employees want for the holidays is a bonus — not a party | HR Dive | 12-03 | https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/
 - [N] Bill that would codify ‘direct and immediate’ joint employment standard passes the House | HR Dive | 12-03 | https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/
 - [N] Cracker Barrel’s guest satisfaction metrics approach all-time highs | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/cracker-barrels-guest-satisfaction-metrics-approach-all-time-highs/876258/
 - [N] Destination XL joins Meta’s Muse as shoppers shift to AI | Retail Dive | 12-03 | https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/

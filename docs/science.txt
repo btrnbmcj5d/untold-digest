@@ -1,23 +1,23 @@
-Untold digest file: science. Built 2026-12-04 03:40Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-04 03:55Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] The accelerator gap in cancer therapy
-  2026-11-13 13:27Z | CERN Courier (Not rated)
-  More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
-  https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
+[NEW] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction
+  2026-11-30 19:34Z | Fermilab news (Not rated)
+  Fermilab, IBM and Nvidia are partnering to build a module quantum platform. Fermilab's role will focus on quantum error correction and on ap
+  https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
+[NEW] Fermilab Director Norbert Holtkamp visits KEK
+  2026-11-20 20:28Z | Fermilab news (Not rated)
+  Recently, Fermilab Director Norbert Holtkamp visited the High Energy Accelerator Research Organization in Japan to meet with KEK Director Ge
+  https://www.kek.jp/en/topics/202611191600
 [NEW] Sustainable particle accelerators deliver benefits to science and medicine
   2026-12-03 13:10Z | Physics World (Center?)
   Accelerator physicist Carsten Welsch is our podcast guest The post Sustainable particle accelerators deliver benefits to science and medicin
   https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/
-[NEW] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
-  2026-12-03 00:00Z | Nature News (Center?)
-  Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveal
-  https://www.nature.com/articles/s41586-026-11476-6
-[NEW] Ukraine’s place in particle physics
-  2026-11-13 13:07Z | CERN Courier (Not rated)
-  Tetiana Hryn’ova recounts more than a century of Ukrainian contributions to fundamental physics. The post Ukraine’s place in particle physic
-  https://cerncourier.com/a/ukraines-place-in-particle-physics/
-- [N] Francis Halzen wins the Nobel Prize | CERN Courier | 11-13 | https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
+[NEW] Fermilab scientist Steve Nahn named 2026 APS Fellow
+  2026-11-24 14:37Z | Fermilab news (Not rated)
+  The recognition highlights Nahn’s significant contributions to particle physics research. The post Fermilab scientist Steve Nahn named 2026 
+  https://news.fnal.gov/2026/11/fermilab-scientist-steve-nahn-named-2026-aps-fellow/
+- [N] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults | Nature News | 12-03 | https://www.nature.com/articles/s41586-026-11476-6
 - [N] Keeping Time with Correlated Quantum Ticks | Physics (APS) | 12-02 | http://link.aps.org/doi/10.1103/Physics.19.164
 - [N] Simple crystal validates quantum critical scaling laws | Physics World | 12-02 | https://physicsworld.com/a/simple-crystal-validates-quantum-critical-scaling-laws/
 - [N] Microscopy in extreme conditions reveals hidden quantum edge channels in a layered crystal | Phys.org Physics | 12-03 | https://phys.org/news/2026-12-microscopy-extreme-conditions-reveals-hidden.html
@@ -57,56 +57,11 @@ Untold digest file: science. Built 2026-12-04 03:40Z. Sections: science, atom, c
 - [N] Learning the Generating Functional for Variance Reduction in Lattice QCD | Physical Review Letters | 12-02 | http://link.aps.org/doi/10.1103/kbxl-ppgc
 - [N] Multinucleon Transfer Reactions and the Emergence and the Evolution of the Compound Nucleus | Physical Review Letters | 12-02 | http://link.aps.org/doi/10.1103/k3xw-68xl
 
-## chemistry (6)
-[NEW] The power of O vacancies in electrocatalysis
-  2026-11-26 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to che
-  https://www.nature.com/articles/s41557-026-02316-1
-[NEW] Division of Organic Chemistry 2026 Elections
-  2026-11-17 15:54Z | ACS Organic Chemistry Division (Center?)
-  The results for the Division of Organic Chemistry 2026 Elections are in: Chair-Elect: John Wood Treasurer (2028-31): Joe Ward (Michigan) Cou
-  https://www.organicdivision.org/blog/news/division-of-organic-chemistry-2026-elections/
-[NEW] Virtual Textbook of Organic Chemistry
-  2026-11-07 20:31Z | ACS Organic Chemistry Division (Center?)
-  The Virtual Textbook of Organic Chemistry’s new home is within the DOC! This resource was developed and curated over 2 decades by Professor 
-  https://www.organicdivision.org/blog/news/virtual-textbook-of-organic-chemistry/
-[NEW] Sustainable organofluorine challenges require teamwork
-  2026-11-30 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide 
-  https://www.nature.com/articles/s41557-026-02319-y
-- [N] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16 | ACS Organic Chemistry Division | 11-25 | https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
-- [N] Molar-mass- and sequence-defined vinyl macromolecules via iterative photoredox decarboxylative addition of α-substituted acrylates | Nature Chemistry | 11-25 | https://www.nature.com/articles/s41557-026-02303-6
+## chemistry (0)
 
-## math (15)
-[NEW] “…and the proof is checked in Lean”
-  2026-11-12 00:50Z | Xena Project (Center?)
-  This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
-  https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
-[NEW] On a Physicist’s Version of Proofs and Prompts
-  2026-11-30 23:57Z | Terence Tao (Center?)
-  [This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format
-  https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/
-[NEW] G.R.H. Polymath
-  2026-11-25 05:29Z | Terence Tao (Center?)
-  [This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containin
-  https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
-[NEW] Lean for the working mathematician
-  2026-11-21 17:16Z | Xena Project (Center?)
-  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
-  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
-- [N] Even more of my interviews and talks | Terence Tao | 12-02 | https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/
-- [N] Double Maths First Thing: Issue 75 | The Aperiodical +1 | 12-02 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/
-- [N] Risk-Taking Grading: Giving Credit for the Right Kind of Wrong | MAA | 12-03 | https://maa.org/math-values/risk-taking-grading-giving-credit-for-the-right-kind-of-wrong/
-- [N] Carnival of Maths 257 | The Aperiodical | 12-01 | https://aperiodical.com/2026/12/carnival-of-maths-257/
-- [N] When Did Humans Acquire the Capacity for Mathematical Thinking? | MAA | 12-01 | https://maa.org/math-values/when-did-humans-acquire-the-capacity-for-mathematical-thinking/
-- [N] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
-- [N] Homomorphically Encrypted Llama3-8B at 2 tokens/sec | Math N Programming | 11-30 | https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/
-- [N] Tiling Trials | MAA | 11-28 | https://maa.org/math-values/tiling-trials/
-- [N] Product of Sums of Consecutive Unit Fraction Pairs | The Aperiodical | 11-28 | https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/
-- [N] Daring theory to care about the real world | Math N Programming | 11-23 | https://www.jeremykun.com/shortform/2026-11-23-2007/
-- [N] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
+## math (0)
 
-## crypto (9)
+## crypto (6)
 [NEW] A Finite-Width Threshold for Sampling Shifted Lattice Gaussians
   2026-12-03 14:36Z | IACR News (Center?)
   ePrint Report: A Finite-Width Threshold for Sampling Shifted Lattice Gaussians Yuntian Chen, Tianpei Lu, Jingjuan Yu, Yuxiang Luan, Lu Huang
@@ -124,7 +79,4 @@ Untold digest file: science. Built 2026-12-04 03:40Z. Sections: science, atom, c
   The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”
   https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
 - [N] UK Forced to Admit it Served Apple with a Secret Decryption Order | Schneier on Security | 12-03 | https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
-- [N] Answering your questions about Anthropic's lattice cryptography results | Trail of Bits | 12-01 | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
 - [N] Location Detection Using Quantum Mechanics | Schneier on Security | 12-02 | https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html
-- [N] NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones | NIST Cryptography | 12-02 | https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger
-- [N] New website: estimating human cryptanalytic work | Cryptographic Engineering (Green) | 10-11 | https://blog.cryptographyengineering.com/2026/10/11/new-website-estimating-human-cryptanalytic-work/
