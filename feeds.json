@@ -520,7 +520,7 @@
    "name": "CFO Dive",
    "section": "business",
    "rating": "Center?",
-   "url": "https://www.cfodivedive.com/feeds/news/"
+   "url": "https://www.cfodive.com/feeds/news/"
   },
   {
    "name": "Banking Dive",
@@ -532,7 +532,7 @@
    "name": "Payments Dive",
    "section": "business",
    "rating": "Center?",
-   "url": "https://www.paymentsdivedive.com/feeds/news/"
+   "url": "https://www.paymentsdive.com/feeds/news/"
   },
   {
    "name": "Supply Chain Dive",
@@ -616,7 +616,7 @@
    "name": "Higher Ed Dive",
    "section": "local",
    "rating": "Center?",
-   "url": "https://www.highereddivedive.com/feeds/news/"
+   "url": "https://www.highereddive.com/feeds/news/"
   },
   {
    "name": "Healthcare Dive",
