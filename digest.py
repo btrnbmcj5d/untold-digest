@@ -172,3 +172,4 @@ open(os.path.join(OUT, "index.txt"), "w", encoding="utf-8").write(
 cut = (NOW - timedelta(days=21)).strftime("%Y-%m-%d")
 json.dump({k: v for k, v in state.items() if k == "_fetched" or v >= cut}, open(STATE_P, "w"))
 print("sections:", {s: len(v) for s, v in files.items()}); print("\n".join(f"{s:6} {n} {d}" for n, s, d in status))
+exec(open("watch.py").read())
