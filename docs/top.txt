@@ -1,0 +1,127 @@
+Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
+
+(atom) [NEW] Identification of Critical Slippage Effects on Laser-Plasma-Accelerator Driven Free-Electron Lasers
+  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-sho
+  https://arxiv.org/abs/2612.03705
+
+(science) [NEW] The accelerator gap in cancer therapy
+  2026-11-13 13:27Z | CERN Courier (Not rated)
+  More compact, reliable and affordable accelerators could narrow the gap in access to modern radiotherapy. The post The accelerator gap in ca
+  https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
+
+(government) [NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
+  2026-12-03 18:15Z | North Dakota Monitor (Not rated)
+  North Dakota Gov. Kelly Armstrong on Thursday proposed an essentially flat $20.38 billion state budget for the next two years in his efforts
+  https://northdakotamonitor.com/2026/12/03/north-dakota-governor-outlines-plan-to-trim-budget-gap-boost-property-tax-break/
+
+(government) [NEW] North Dakota Legislature recruits staff for 2027 session
+  2026-12-03 11:00Z | North Dakota Monitor (Not rated)
+  The North Dakota Legislature is looking to hire about a dozen procedural and technology clerks ahead of the 2027 legislative session beginni
+  https://northdakotamonitor.com/2026/12/03/north-dakota-legislature-recruits-staff-for-2027-session/
+
+(atom) [NEW] First continuous-wave superconducting accelerator-based X-ray free-electron laser
+  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.02644v1 Announce Type: new Abstract: The first continuous-wave superconducting accelerator-based X-ray free-electron laser has be
+  https://arxiv.org/abs/2612.02644
+
+(science) [NEW] Sustainable particle accelerators deliver benefits to science and medicine
+  2026-12-03 13:10Z | Physics World (Center?)
+  Accelerator physicist Carsten Welsch is our podcast guest The post Sustainable particle accelerators deliver benefits to science and medicin
+  https://physicsworld.com/a/sustainable-particle-accelerators-deliver-benefits-to-science-and-medicine/
+
+(science) [NEW] Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
+  2026-12-03 00:00Z | Nature News (Center?)
+  Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveal
+  https://www.nature.com/articles/s41586-026-11476-6
+
+(science) [NEW] Ukraine’s place in particle physics
+  2026-11-13 13:07Z | CERN Courier (Not rated)
+  Tetiana Hryn’ova recounts more than a century of Ukrainian contributions to fundamental physics. The post Ukraine’s place in particle physic
+  https://cerncourier.com/a/ukraines-place-in-particle-physics/
+
+(science) [NEW] Francis Halzen wins the Nobel Prize
+  2026-11-13 13:01Z | CERN Courier (Not rated)
+  Francis Halzen was awarded the 2026 Nobel Prize in Physics for his decisive contributions to the IceCube Neutrino Observatory. The post Fran
+  https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
+
+(government) [NEW] U.S. Rep. Jake Johnson wins recount, headed to Congress from Minnesota’s 1st District
+  2026-12-04 02:48Z | Minnesota Reformer (Lean Left?)
+  U.S. Rep.-elect Jake Johnson is the projected winner of Minnesota’s 1st Congressional District after a recount, confirming his victory over 
+  https://minnesotareformer.com/2026/12/03/u-s-rep-jake-johnson-wins-recount-headed-to-congress-from-minnesotas-1st-district/
+
+(government) [NEW] Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory
+  2026-12-03 20:06Z | Politico Politics (Lean Left?)
+  Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.
+  https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813
+
+(government) [NEW] Minnesota Democrats to assume majority in 2027 with improved budget outlook
+  2026-12-03 16:26Z | Minnesota Reformer (Lean Left?)
+  Gov.-elect Amy Klobuchar and Democratic-Farmer-Labor lawmakers will assume a trifecta in state government next year with a projected $5.7 bi
+  https://minnesotareformer.com/2026/12/03/minnesota-democrats-to-assume-majority-in-2027-with-improved-budget-outlook/
+
+(supplychain) [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
+  2026-12-03 07:34Z | Supply Chain Dive (Center?)
+  The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.
+  https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/
+
+(economics) [NEW] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
+  2026-12-03 09:00Z | Tax Foundation (Not rated)
+  In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
+  https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/
+
+(economics) [NEW] Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline
+  2026-12-01 18:53Z | Tax Foundation (Not rated)
+  Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and
+  https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/
+
+(math) [NEW] “…and the proof is checked in Lean”
+  2026-11-12 00:50Z | Xena Project (Center?)
+  This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
+  https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+
+(faith) [NEW] The Church Is Where Christians Belong
+  2026-12-02 15:31Z | Lutheran Witness (Not rated)
+  Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
+  https://witness.lcms.org/2026/the-church-is-where-christians-belong/
+
+(faith) [NEW] Lutheran Witness: December 2026
+  2026-12-01 14:34Z | Lutheran Witness (Not rated)
+  The December issue of The Lutheran Witness offers a closer look at the Gospel according to Matthew.
+  https://witness.lcms.org/2026/lutheran-witness-december-2026/
+
+(atom) [NEW] Development of a Proton Therapy Research Beamline with FLASH and Minibeam Capabilities at the 18 MeV Bern Medical Cyclotron
+  2026-12-03 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2605.05441v4 Announce Type: replace-cross Abstract: Advanced radiotherapy approaches such as FLASH irradiation and spatially fractiona
+  https://arxiv.org/abs/2605.05441
+
+(atom) [NEW] Status of the Mu2e experiment at Fermilab
+  2026-12-03 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.04125v1 Announce Type: new Abstract: The Mu2e experiment at Fermilab will search for the charged lepton flavor violating (CLFV), 
+  https://arxiv.org/abs/2612.04125
+
+(agriculture) [NEW] Farmers Choice Grows Its North Dakota Footprint
+  2026-12-03 01:28Z | Red River Farm Network (Not rated)
+  Farmers Choice celebrated the opening of its new location in Rugby, North Dakota, with a ribbon cutting ceremony Wednesday. Farmers[more] Th
+  https://www.rrfn.com/2026/12/02/farmers-choice-grows-its-north-dakota-footprint/
+
+(concrete) [NEW] Data center development in flux after midterm election results
+  2026-12-03 10:18Z | Construction Dive (Not rated); Manufacturing Dive (Center?)
+  Policies that pass utility costs to the data center owner and restrict clean water usage will help to alleviate local concerns and ultimatel
+  https://www.constructiondive.com/news/data-center-development-in-flux-after-midterm-election-results/876255/
+  https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/
+
+(science) [NEW] Keeping Time with Correlated Quantum Ticks
+  2026-12-02 10:00Z | Physics (APS) (Not rated)
+  Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors, 
+  http://link.aps.org/doi/10.1103/Physics.19.164
+
+(science) [NEW] Simple crystal validates quantum critical scaling laws
+  2026-12-02 08:15Z | Physics World (Center?)
+  Experiments confirm theoretical predictions of universality near a quantum critical point The post Simple crystal validates quantum critical
+  https://physicsworld.com/a/simple-crystal-validates-quantum-critical-scaling-laws/
+
+(supplychain) [NEW] ATSG wins contract for air freight charter service to Latin America
+  2026-12-03 22:43Z | FreightWaves (Center?)
+  Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contra
+  https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america

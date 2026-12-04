@@ -1,0 +1,105 @@
+Untold digest file: work. Built 2026-12-04 03:40Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+
+## concrete (15)
+[NEW] Data center development in flux after midterm election results
+  2026-12-03 10:18Z | Construction Dive (Not rated); Manufacturing Dive (Center?)
+  Policies that pass utility costs to the data center owner and restrict clean water usage will help to alleviate local concerns and ultimatel
+  https://www.constructiondive.com/news/data-center-development-in-flux-after-midterm-election-results/876255/
+  https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/
+[NEW] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors
+  2026-12-03 05:00Z | Federal Register: cement (Not rated); Federal Register: cement (Not rated)
+  The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to str
+  https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
+  https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
+[NEW] Not every planned data center is a reliable infrastructure investment: NextEra business manager
+  2026-12-03 08:50Z | Utility Dive (Center?)
+  With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial 
+  https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/
+[NEW] Cities have leverage over data center developers, experts say
+  2026-12-02 09:45Z | Construction Dive (Not rated)
+  Community benefit agreements, zoning changes and enforceable operating agreements are key to getting more out of data center negotiations, s
+  https://www.constructiondive.com/news/cities-have-leverage-over-data-center-developers-experts-say/876111/
+- [N] Clayco launches sports construction arm quarterbacked by former AECOM Hunt execs | Construction Dive | 12-03 | https://www.constructiondive.com/news/clayco-launches-sports-construction-arm-aecom-hunt-execs/876358/
+- [N] MAA, Brookfield, RPM to pay $434,000 to settle DC’s junk-fee allegations | Multifamily Dive | 12-03 | https://www.multifamilydive.com/news/maa-brookfield-rpm-dc-junk-fee-settlement/876260/
+- [N] Hamilton Point Investments acquires 311 units in the Tampa area | Multifamily Dive | 12-03 | https://www.multifamilydive.com/news/tampa-multifamily-berkadia-hamilton-point-investments/876336/
+- [N] What the permitting reform bill could do for renewable energy | Utility Dive | 12-03 | https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/
+- [N] Stop resetting the breaker: A trip is a fault report, not the problem. | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/
+- [N] Lego plant will use solar, battery storage for 80% of its energy | Facilities Dive | 12-03 | https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/
+- [N] GE Vernova sees 5-10 year window for getting SMR costs down: CEO | Utility Dive | 12-03 | https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/
+- [N] Rockefeller Group taps managing director for Western development | Multifamily Dive | 12-02 | https://www.multifamilydive.com/news/rockefeller-group-hire-david-allen-managing-director-western-development/876151/
+- [N] Efforts to prohibit connected vehicles from military properties gain steam | Facilities Dive | 12-02 | https://www.facilitiesdive.com/news/efforts-to-prohibit-connected-vehicles-from-military-properties-gain-steam/876091/
+- [N] Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard | Federal Register: cement | 11-27 | https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide
+- [N] Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference | Federal Register: cement | 11-24 | https://www.federalregister.gov/documents/2026/11/24/2026-23859/oil-and-gas-and-sulfur-operations-in-the-outer-continental-shelf-documents-incorporated-by-reference
+
+## supplychain (12)
+[NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
+  2026-12-03 07:34Z | Supply Chain Dive (Center?)
+  The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.
+  https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/
+[NEW] ATSG wins contract for air freight charter service to Latin America
+  2026-12-03 22:43Z | FreightWaves (Center?)
+  Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America. The post ATSG wins contra
+  https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america
+[NEW] US chemical makers rank low on 2026 ChemSec performance report
+  2026-12-02 11:45Z | Manufacturing Dive (Center?)
+  Minnesota-based Ecolab once again scored the highest for its plans to phase out PFAS use by the end of 2026. Solstice Advanced Materials mad
+  https://www.manufacturingdive.com/news/chemsec-2026-score-3m-dupont-chemours-dow-ecolab-exxon-chevron-solstice/876036/
+[NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
+  2026-12-02 10:48Z | Supply Chain Dive (Center?)
+  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
+  https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/
+- [N] ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles | Supply Chain Dive +1 | 12-02 | https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/
+- [N] Why Trucking Capacity Is Breaking Right Now | FreightWaves | 12-03 | https://www.freightwaves.com/news/why-trucking-capacity-is-breaking-right-now
+- [N] Why Freight Spot Rates Will Drop 30% by 2027 | FreightWaves | 12-03 | https://www.freightwaves.com/news/why-freight-spot-rates-will-drop-30-by-2027
+- [N] US Steel challenges Pennsylvania county’s $2.4M emissions fine | Manufacturing Dive | 12-03 | https://www.manufacturingdive.com/news/us-steel-appeals-2m-emissions-fine-allegheny-county-pennsylvania/876275/
+- [N] J&J invests $850M to expand manufacturing in California, Puerto Rico | Manufacturing Dive | 12-03 | https://www.manufacturingdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876251/
+- [N] Old Dominion Freight Line adds specialized time-sensitive freight service | Trucking Dive | 12-03 | https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/
+- [N] JB Hunt fine-tunes freight billing with AI tool | Trucking Dive | 12-02 | https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/
+- [N] PMI expands in November for 11th consecutive month | Trucking Dive | 12-02 | https://www.truckingdive.com/news/pmi-expands-november-consecutive-month/876047/
+
+## business (18)
+[NEW] Could more store associates solve Dollar General’s FTC woes?
+  2026-12-03 12:01Z | Retail Dive (Center?)
+  The retailer wouldn’t comment directly on the lawsuit, which alleged pricing discrepancies, but defended its existing labor investments.
+  https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/
+[NEW] How Transamerica scales AI
+  2026-12-03 07:00Z | CIO Dive (Center?)
+  The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters said.
+  https://www.ciodive.com/news/transamerica-scales-ai-central-platform/876183/
+[NEW] Cybersecurity experts urge calm as government encryption warnings spark confusion
+  2026-12-03 15:28Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
+  There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the
+  https://www.ciodive.com/news/cybersecurity-experts-urge-calm-as-government-encryption-warnings-spark-con/876294/
+  https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/
+[NEW] Democrats lament crumbling bipartisanship of EEOC at Zandi hearing
+  2026-12-03 16:03Z | HR Dive (Center?)
+  Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.
+  https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/
+- [N] 10 distinctly human skills are needed for working with AI, Resume Now finds | HR Dive | 12-03 | https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/
+- [N] Bill that would codify ‘direct and immediate’ joint employment standard passes the House | HR Dive | 12-03 | https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/
+- [N] Cracker Barrel’s guest satisfaction metrics approach all-time highs | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/cracker-barrels-guest-satisfaction-metrics-approach-all-time-highs/876258/
+- [N] Destination XL joins Meta’s Muse as shoppers shift to AI | Retail Dive | 12-03 | https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/
+- [N] Destination XL is confident in its strategy. It just needs shoppers to come through its doors | Retail Dive | 12-03 | https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263/
+- [N] Sociable: Snapchat expands AI-powered bot assistance to all advertisers | Marketing Dive | 12-03 | https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/
+- [N] Sally Beauty teams with Uber for value-focused holiday campaign | Marketing Dive | 12-03 | https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/
+- [N] AI agents obscure advertisers’ view into customer journey data: report | Marketing Dive | 12-03 | https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/
+- [N] UK to enact ransomware payments ban for public sector and critical infrastructure | Cybersecurity Dive | 12-03 | https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/
+- [N] Foxconn confirms cyberattack following threat actor breach claim | Cybersecurity Dive | 12-03 | https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/
+- [N] Companies let AI decide without oversight in place | CIO Dive | 12-03 | https://www.ciodive.com/news/AI-making-decisions-without-oversight/876217/
+- [N] Doherty, Rose Group acquire 31 Qdoba restaurants | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/qdoba-doherty-rose-mid-atlantic-franchising-deal/876207/
+- [N] Grubhub to pay $9.5M to Chicago restaurants | Restaurant Dive | 12-03 | https://www.restaurantdive.com/news/grubhub-chicago-17-million-dollar-settlement/876218/
+- [N] Attackers use AI to target Linux systems at key firms | Cybersecurity Dive | 12-02 | https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/
+
+## agriculture (3)
+[NEW] Farmers Choice Grows Its North Dakota Footprint
+  2026-12-03 01:28Z | Red River Farm Network (Not rated)
+  Farmers Choice celebrated the opening of its new location in Rugby, North Dakota, with a ribbon cutting ceremony Wednesday. Farmers[more] Th
+  https://www.rrfn.com/2026/12/02/farmers-choice-grows-its-north-dakota-footprint/
+[NEW] Actual HFR Payments Likely Below $8 Billion Limit
+  2026-12-02 14:26Z | Red River Farm Network (Not rated)
+  Farm CPA Paul Neiffer estimates USDA’s Harvest Fuel Relief Program will likely pay out $4 billion to $5 billion, well[more] The post Actual 
+  https://www.rrfn.com/2026/12/02/actual-hfr-payments-likely-below-8-billion-limit/
+[NEW] High Fertilizer Costs Could Shift Acreage
+  2026-12-03 01:32Z | Red River Farm Network (Not rated)
+  Farmers Choice Lead Agronomist Jen Posey-Williams says tighter margins and high fertilizer costs could influence planting decisions. “I’m lo
+  https://www.rrfn.com/2026/12/02/high-fertilizer-costs-could-shift-acreage/
