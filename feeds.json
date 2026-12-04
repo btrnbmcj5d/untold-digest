@@ -1,0 +1,1162 @@
+{
+ "max_age_hours_default": 48,
+ "per_section_cap": 20,
+ "per_outlet_cap": 3,
+ "keywords": {
+  "reader": [
+   "precast",
+   "hollow core",
+   "double tee",
+   "prestress",
+   "fargo",
+   "moorhead",
+   "west fargo",
+   "north dakota",
+   "minnesota",
+   "red river",
+   "lcms",
+   "lutheran",
+   "religious liberty",
+   "rootstock",
+   "fire blight",
+   "apple",
+   "graft",
+   "accelerator",
+   "cern",
+   "fermilab",
+   "poetry"
+  ],
+  "concrete": [
+   "precast",
+   "cement",
+   "concrete",
+   "steel",
+   "diesel",
+   "data center",
+   "diversion",
+   "buy clean",
+   "calcined"
+  ],
+  "agriculture": [
+   "soybean",
+   "corn",
+   "wheat",
+   "durum",
+   "sugar",
+   "fertilizer",
+   "usda",
+   "north dakota",
+   "minnesota",
+   "red river"
+  ],
+  "science": [
+   "accelerator",
+   "collider",
+   "lhc",
+   "cern",
+   "fermilab",
+   "neutrino",
+   "quantum",
+   "physics",
+   "arxiv",
+   "laser"
+  ],
+  "economics": [
+   "inflation",
+   "jobs",
+   "gdp",
+   "fed",
+   "tariff",
+   "rates",
+   "nber",
+   "productivity"
+  ],
+  "government": [
+   "north dakota",
+   "minnesota",
+   "legislature",
+   "supreme court",
+   "tax",
+   "medicaid",
+   "snap",
+   "regulation",
+   "fargo"
+  ],
+  "faith": [
+   "lutheran",
+   "lcms",
+   "church",
+   "religious liberty",
+   "christian",
+   "pastor",
+   "ten commandments"
+  ],
+  "defense": [
+   "pentagon",
+   "army",
+   "air force",
+   "navy",
+   "drone",
+   "munitions",
+   "hegseth",
+   "ndaa",
+   "grand forks"
+  ],
+  "local": [
+   "fargo",
+   "moorhead",
+   "west fargo",
+   "cass county",
+   "clay county",
+   "ndsu",
+   "concordia",
+   "data center",
+   "school",
+   "diversion",
+   "wahpeton"
+  ],
+  "poetry": [
+   "poetry",
+   "poem",
+   "poet",
+   "submission",
+   "magazine",
+   "prize"
+  ],
+  "deepdives": [
+   "history",
+   "science",
+   "physics",
+   "faith",
+   "apple",
+   "concrete",
+   "essay"
+  ],
+  "atom": [
+   "accelerator",
+   "beam",
+   "collider",
+   "lhc",
+   "cyclotron",
+   "plasma",
+   "linac",
+   "cern",
+   "fermilab",
+   "laser"
+  ],
+  "business": [
+   "small business",
+   "consulting",
+   "startup",
+   "cost",
+   "pricing",
+   "tariff",
+   "inflation",
+   "margin",
+   "project controls",
+   "earnings"
+  ],
+  "supplychain": [
+   "supply chain",
+   "freight",
+   "shipping",
+   "tariff",
+   "cement",
+   "steel",
+   "rebar",
+   "trucking",
+   "port",
+   "lead time",
+   "manufacturing",
+   "precast"
+  ],
+  "chemistry": [
+   "polymer",
+   "cement chemistry",
+   "carbonation",
+   "organic",
+   "catalysis",
+   "corrosion"
+  ],
+  "law": [
+   "supreme court",
+   "lutheran",
+   "religious liberty",
+   "contract",
+   "construction law",
+   "small business",
+   "lien",
+   "antitrust"
+  ],
+  "math": [
+   "proof",
+   "topology",
+   "number theory",
+   "prime",
+   "lean",
+   "formalization"
+  ],
+  "crypto": [
+   "post-quantum",
+   "lattice",
+   "NIST",
+   "zero-knowledge",
+   "signature"
+  ],
+  "latin": [
+   "latin",
+   "latina",
+   "latinitas",
+   "roma",
+   "caesar",
+   "virgil",
+   "horace",
+   "ovid",
+   "cicero",
+   "vulgate",
+   "nuntii",
+   "classics",
+   "classical"
+  ]
+ },
+ "feeds": [
+  {
+   "name": "The Hill",
+   "section": "news",
+   "rating": "Center",
+   "url": "https://thehill.com/news/feed/"
+  },
+  {
+   "name": "NPR",
+   "section": "news",
+   "rating": "Center",
+   "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+   "name": "Christian Science Monitor",
+   "section": "news",
+   "rating": "Center",
+   "url": "https://rss.csmonitor.com/feeds/all"
+  },
+  {
+   "name": "Washington Examiner",
+   "section": "news",
+   "rating": "Right",
+   "url": "https://www.washingtonexaminer.com/feed"
+  },
+  {
+   "name": "The Dispatch",
+   "section": "news",
+   "rating": "Lean Right",
+   "url": "https://thedispatch.com/feed/"
+  },
+  {
+   "name": "Reason",
+   "section": "government",
+   "rating": "Lean Right?",
+   "url": "https://reason.com/feed/"
+  },
+  {
+   "name": "Stateline",
+   "section": "government",
+   "rating": "Not rated",
+   "url": "https://stateline.org/feed/"
+  },
+  {
+   "name": "North Dakota Monitor",
+   "section": "government",
+   "rating": "Not rated",
+   "url": "https://northdakotamonitor.com/feed/"
+  },
+  {
+   "name": "Minnesota Reformer",
+   "section": "government",
+   "rating": "Lean Left?",
+   "url": "https://minnesotareformer.com/feed/"
+  },
+  {
+   "name": "SCOTUSblog",
+   "section": "government",
+   "rating": "Not rated",
+   "url": "https://www.scotusblog.com/feed/"
+  },
+  {
+   "name": "Federal Reserve press releases",
+   "section": "economics",
+   "rating": "Not rated",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+   "name": "NBER new working papers",
+   "section": "economics",
+   "rating": "Not rated",
+   "max_age_hours": 720,
+   "url": "https://back.nber.org/rss/new.xml"
+  },
+  {
+   "name": "Liberty Street Economics",
+   "section": "economics",
+   "rating": "Not rated",
+   "max_age_hours": 336,
+   "url": "https://libertystreeteconomics.newyorkfed.org/feed/"
+  },
+  {
+   "name": "Defense One",
+   "section": "defense",
+   "rating": "Not rated",
+   "url": "https://www.defenseone.com/rss/all/"
+  },
+  {
+   "name": "Breaking Defense",
+   "section": "defense",
+   "rating": "Not rated",
+   "url": "https://breakingdefense.com/feed/"
+  },
+  {
+   "name": "War on the Rocks",
+   "section": "defense",
+   "rating": "Not rated",
+   "url": "https://warontherocks.com/feed/"
+  },
+  {
+   "name": "Fermilab news",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 336,
+   "url": "https://news.fnal.gov/feed/"
+  },
+  {
+   "name": "Quanta Magazine",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://www.quantamagazine.org/feed/"
+  },
+  {
+   "name": "Physics (APS)",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://feeds.aps.org/rss/recent/physics.xml"
+  },
+  {
+   "name": "IEEE Spectrum",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://spectrum.ieee.org/feeds/feed.rss"
+  },
+  {
+   "name": "Hackaday",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://hackaday.com/blog/feed/"
+  },
+  {
+   "name": "Knowable Magazine",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 336,
+   "url": "https://knowablemagazine.org/rss"
+  },
+  {
+   "name": "CERN Courier",
+   "section": "science",
+   "rating": "Not rated",
+   "max_age_hours": 720,
+   "url": "https://cerncourier.com/feed/"
+  },
+  {
+   "name": "Construction Dive",
+   "section": "concrete",
+   "rating": "Not rated",
+   "url": "https://www.constructiondive.com/feeds/news/"
+  },
+  {
+   "name": "Global Cement",
+   "section": "concrete",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://www.globalcement.com/news/rss",
+   "off": true,
+   "note": "fetch failed Dec 3; retry from GitHub"
+  },
+  {
+   "name": "Red River Farm Network",
+   "section": "agriculture",
+   "rating": "Not rated",
+   "max_age_hours": 96,
+   "url": "https://www.rrfn.com/feed/"
+  },
+  {
+   "name": "KFF Health News",
+   "section": "health",
+   "rating": "Not rated",
+   "url": "https://kffhealthnews.org/feed/"
+  },
+  {
+   "name": "LCMS Reporter",
+   "section": "faith",
+   "rating": "Not rated",
+   "max_age_hours": 168,
+   "url": "https://reporter.lcms.org/feed/"
+  },
+  {
+   "name": "PBS NewsHour",
+   "section": "news",
+   "rating": "Center?",
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+  },
+  {
+   "name": "CBS News",
+   "section": "news",
+   "rating": "Lean Left?",
+   "url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+   "name": "Fox News",
+   "section": "news",
+   "rating": "Lean Right?",
+   "url": "https://moxie.foxnews.com/google-publisher/latest.xml"
+  },
+  {
+   "name": "Breitbart",
+   "section": "news",
+   "rating": "Right?",
+   "url": "https://feeds.feedburner.com/breitbart"
+  },
+  {
+   "name": "The Daily Beast",
+   "section": "news",
+   "rating": "Left?",
+   "url": "https://feeds.thedailybeast.com/rss/articles"
+  },
+  {
+   "name": "Tangle",
+   "section": "news",
+   "rating": "Center?",
+   "url": "https://www.readtangle.com/archive/rss/",
+   "max_age_hours": 96
+  },
+  {
+   "name": "KFGO (Fargo)",
+   "section": "local",
+   "rating": "Not rated",
+   "url": "https://kfgo.com/feed/"
+  },
+  {
+   "name": "Tax Foundation",
+   "section": "economics",
+   "rating": "Not rated",
+   "url": "https://taxfoundation.org/feed/",
+   "max_age_hours": 168
+  },
+  {
+   "name": "USDA releases",
+   "section": "agriculture",
+   "rating": "Not rated",
+   "url": "https://www.usda.gov/rss/latest-releases.xml",
+   "max_age_hours": 96
+  },
+  {
+   "name": "Federal Register: cement",
+   "section": "concrete",
+   "rating": "Not rated",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions[term]=cement",
+   "max_age_hours": 336
+  },
+  {
+   "name": "Lutheran Witness",
+   "section": "faith",
+   "rating": "Not rated",
+   "url": "https://witness.lcms.org/feed/",
+   "max_age_hours": 168
+  },
+  {
+   "name": "Literary Hub",
+   "section": "poetry",
+   "rating": "Not rated",
+   "url": "https://lithub.com/feed/",
+   "max_age_hours": 168
+  },
+  {
+   "name": "Aeon",
+   "section": "deepdives",
+   "rating": "Not rated",
+   "url": "https://aeon.co/feed.rss",
+   "max_age_hours": 168
+  },
+  {
+   "name": "Noema",
+   "section": "deepdives",
+   "rating": "Not rated",
+   "url": "https://www.noemamag.com/feed/",
+   "max_age_hours": 168
+  },
+  {
+   "name": "arXiv physics.acc-ph",
+   "section": "atom",
+   "rating": "Not rated",
+   "url": "https://rss.arxiv.org/rss/physics.acc-ph",
+   "max_age_hours": 168,
+   "note": "empty on weekends and between daily updates"
+  },
+  {
+   "name": "arXiv hep-ex",
+   "section": "atom",
+   "rating": "Not rated",
+   "url": "https://rss.arxiv.org/rss/hep-ex",
+   "max_age_hours": 168,
+   "note": "empty on weekends and between daily updates"
+  },
+  {
+   "name": "Retail Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.retaildive.com/feeds/news/"
+  },
+  {
+   "name": "CFO Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.cfodivedive.com/feeds/news/"
+  },
+  {
+   "name": "Banking Dive",
+   "section": "economics",
+   "rating": "Center?",
+   "url": "https://www.bankingdive.com/feeds/news/"
+  },
+  {
+   "name": "Payments Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.paymentsdivedive.com/feeds/news/"
+  },
+  {
+   "name": "Supply Chain Dive",
+   "section": "supplychain",
+   "rating": "Center?",
+   "url": "https://www.supplychaindive.com/feeds/news/"
+  },
+  {
+   "name": "Marketing Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.marketingdive.com/feeds/news/"
+  },
+  {
+   "name": "Restaurant Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.restaurantdive.com/feeds/news/"
+  },
+  {
+   "name": "CIO Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.ciodive.com/feeds/news/"
+  },
+  {
+   "name": "Cybersecurity Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.cybersecuritydive.com/feeds/news/"
+  },
+  {
+   "name": "HR Dive",
+   "section": "business",
+   "rating": "Center?",
+   "url": "https://www.hrdive.com/feeds/news/"
+  },
+  {
+   "name": "Utility Dive",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.utilitydive.com/feeds/news/"
+  },
+  {
+   "name": "Manufacturing Dive",
+   "section": "supplychain",
+   "rating": "Center?",
+   "url": "https://www.manufacturingdive.com/feeds/news/"
+  },
+  {
+   "name": "Facilities Dive",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.facilitiesdive.com/feeds/news/"
+  },
+  {
+   "name": "Multifamily Dive",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.multifamilydive.com/feeds/news/"
+  },
+  {
+   "name": "Smart Cities Dive",
+   "section": "local",
+   "rating": "Center?",
+   "url": "https://www.smartcitiesdive.com/feeds/news/"
+  },
+  {
+   "name": "Trucking Dive",
+   "section": "supplychain",
+   "rating": "Center?",
+   "url": "https://www.truckingdive.com/feeds/news/"
+  },
+  {
+   "name": "K-12 Dive",
+   "section": "local",
+   "rating": "Center?",
+   "url": "https://www.k12dive.com/feeds/news/"
+  },
+  {
+   "name": "Higher Ed Dive",
+   "section": "local",
+   "rating": "Center?",
+   "url": "https://www.highereddivedive.com/feeds/news/"
+  },
+  {
+   "name": "Healthcare Dive",
+   "section": "health",
+   "rating": "Center?",
+   "url": "https://www.healthcaredive.com/feeds/news/"
+  },
+  {
+   "name": "FreightWaves",
+   "section": "supplychain",
+   "rating": "Center?",
+   "url": "https://www.freightwaves.com/news/feed"
+  },
+  {
+   "name": "Physics World",
+   "section": "science",
+   "rating": "Center?",
+   "url": "https://physicsworld.com/feed/"
+  },
+  {
+   "name": "Symmetry Magazine",
+   "section": "atom",
+   "rating": "Center?",
+   "url": "https://www.symmetrymagazine.org/feed",
+   "max_age_hours": 336
+  },
+  {
+   "name": "CERN News",
+   "section": "atom",
+   "rating": "Center?",
+   "url": "https://home.cern/api/news/news/feed.rss",
+   "max_age_hours": 336
+  },
+  {
+   "name": "Phys.org Physics",
+   "section": "science",
+   "rating": "Center?",
+   "url": "https://phys.org/rss-feed/physics-news/"
+  },
+  {
+   "name": "Nature News",
+   "section": "science",
+   "rating": "Center?",
+   "url": "https://www.nature.com/nature.rss"
+  },
+  {
+   "name": "Physical Review Letters",
+   "section": "atom",
+   "rating": "Center?",
+   "url": "https://feeds.aps.org/rss/recent/prl.xml",
+   "max_age_hours": 168,
+   "note": "valid but malformed XML; recovery parser handles it"
+  },
+  {
+   "name": "Defense News",
+   "section": "defense",
+   "rating": "Center?",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "name": "Politico Politics",
+   "section": "government",
+   "rating": "Lean Left?",
+   "url": "https://rss.politico.com/politics-news.xml"
+  },
+  {
+   "name": "Christianity Today",
+   "section": "faith",
+   "rating": "Center?",
+   "url": "https://www.christianitytoday.com/feed/"
+  },
+  {
+   "name": "First Things",
+   "section": "faith",
+   "rating": "Lean Right?",
+   "url": "https://www.firstthings.com/feed"
+  },
+  {
+   "name": "Poetry Foundation",
+   "section": "poetry",
+   "rating": "Center?",
+   "url": "https://www.poetryfoundation.org/feed",
+   "max_age_hours": 336
+  },
+  {
+   "name": "Poets & Writers",
+   "section": "poetry",
+   "rating": "Center?",
+   "url": "https://www.pw.org/rss.xml",
+   "max_age_hours": 336,
+   "note": "deadlines and contests; unverified URL"
+  },
+  {
+   "name": "Sub Club (new calls)",
+   "section": "poetry",
+   "rating": "Center?",
+   "url": "https://subclub.substack.com/feed",
+   "max_age_hours": 336,
+   "note": "weekly lists of newly opened submission calls and deadlines; found via Chill Subs search"
+  },
+  {
+   "name": "Chill Subs blog",
+   "section": "poetry",
+   "rating": "Center?",
+   "url": "https://www.chillsubs.com/blog/rss.xml",
+   "max_age_hours": 720,
+   "note": "unverified; Chill Subs has no confirmed feed, so page-watch chillsubs.com/blog and magazine pages"
+  },
+  {
+   "name": "SciPost Physics",
+   "section": "atom",
+   "rating": "Center?",
+   "url": "https://scipost.org/atom/publications/physics",
+   "max_age_hours": 336
+  },
+  {
+   "name": "C&EN",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://cen.acs.org/content/cen/rss/latest.rss",
+   "max_age_hours": 72
+  },
+  {
+   "name": "Nature Chemistry",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://www.nature.com/nchem.rss",
+   "max_age_hours": 336
+  },
+  {
+   "name": "RSC Chemistry World",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://www.chemistryworld.com/rss",
+   "max_age_hours": 96
+  },
+  {
+   "name": "Education in Chemistry",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://edu.rsc.org/rss",
+   "max_age_hours": 336
+  },
+  {
+   "name": "ACS Publications (JACS)",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
+   "max_age_hours": 336
+  },
+  {
+   "name": "ACS Organic Chemistry Division",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://www.organicdivision.org/feed/",
+   "max_age_hours": 720
+  },
+  {
+   "name": "Cell Press (Chem)",
+   "section": "chemistry",
+   "rating": "Center?",
+   "url": "https://www.cell.com/chem/current.rss",
+   "max_age_hours": 336
+  },
+  {
+   "name": "ABA Journal",
+   "section": "law",
+   "rating": "Center?",
+   "url": "https://www.abajournal.com/feed"
+  },
+  {
+   "name": "Above the Law",
+   "section": "law",
+   "rating": "Lean Left?",
+   "url": "https://abovethelaw.com/feed/"
+  },
+  {
+   "name": "Law.com",
+   "section": "law",
+   "rating": "Center?",
+   "url": "https://www.law.com/rss/"
+  },
+  {
+   "name": "JURIST",
+   "section": "law",
+   "rating": "Center?",
+   "url": "https://www.jurist.org/feed/"
+  },
+  {
+   "name": "LAWS.com",
+   "section": "law",
+   "rating": "Center?",
+   "url": "https://constitution.laws.com/feed"
+  },
+  {
+   "name": "MN Legislature news",
+   "section": "law",
+   "rating": "Center?",
+   "url": "https://www.leg.mn.gov/rss/news",
+   "max_age_hours": 168,
+   "note": "unverified"
+  },
+  {
+   "name": "Midwest Builders Exchange",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.midwestbx.com/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Associated Construction Publications",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.acppubs.com/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Midwest Contractor",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.midwestcontractor.com/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "BidClerk",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.bidclerk.com/rss",
+   "max_age_hours": 336,
+   "note": "page-watch likely needed unverified URL"
+  },
+  {
+   "name": "Dodge Construction Network",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.construction.com/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "PlanHub blog",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://planhub.com/resources/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "MnDOT news",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.dot.state.mn.us/news/rss.xml",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "NDDOT news",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.dot.nd.gov/rss/news.xml",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "SDDOT news",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://dot.sd.gov/rss.xml",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Fargo-Moorhead Builders Exchange",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.fmbx.org/feed/",
+   "max_age_hours": 336,
+   "note": "page-watch for bid lists unverified URL"
+  },
+  {
+   "name": "Sioux Falls Builders Exchange",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.sfbx.org/feed/",
+   "max_age_hours": 336,
+   "note": "page-watch for bid lists unverified URL"
+  },
+  {
+   "name": "Plains Builders Exchange",
+   "section": "concrete",
+   "rating": "Center?",
+   "url": "https://www.plainsbx.com/feed/",
+   "max_age_hours": 336,
+   "note": "page-watch for bid lists unverified URL"
+  },
+  {
+   "name": "Quanta (math)",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://www.quantamagazine.org/mathematics/feed/",
+   "max_age_hours": 168
+  },
+  {
+   "name": "AMS blogs",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://blogs.ams.org/feed/",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "The Aperiodical",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://aperiodical.com/feed/",
+   "max_age_hours": 336
+  },
+  {
+   "name": "MAA",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://maa.org/feed",
+   "max_age_hours": 336,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Math N Programming",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://jeremykun.com/index.xml",
+   "max_age_hours": 1440
+  },
+  {
+   "name": "Terence Tao",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://terrytao.wordpress.com/feed/",
+   "max_age_hours": 720
+  },
+  {
+   "name": "Math with Bad Drawings",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://mathwithbaddrawings.com/feed/",
+   "max_age_hours": 720
+  },
+  {
+   "name": "Wolfram Writings",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://writings.stephenwolfram.com/feed/",
+   "max_age_hours": 720
+  },
+  {
+   "name": "Xena Project",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://xenaproject.wordpress.com/feed/",
+   "max_age_hours": 1440
+  },
+  {
+   "name": "ProofWiki recent changes",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://proofwiki.org/w/index.php?title=Special:RecentChanges&feed=atom",
+   "max_age_hours": 72
+  },
+  {
+   "name": "Math Doubts",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://www.mathdoubts.com/feed/",
+   "max_age_hours": 1440,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Hexagon Math",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://hexagonmath.com/feed/",
+   "max_age_hours": 1440,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Proofs and Prompts",
+   "section": "math",
+   "rating": "Center?",
+   "url": "https://proofsandprompts.substack.com/feed",
+   "max_age_hours": 720,
+   "note": "unverified URL"
+  },
+  {
+   "name": "IACR ePrint",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://eprint.iacr.org/rss/rss.xml",
+   "max_age_hours": 72
+  },
+  {
+   "name": "IACR News",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://iacr.org/news/rss",
+   "max_age_hours": 168
+  },
+  {
+   "name": "Cryptographic Engineering (Green)",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://blog.cryptographyengineering.com/feed/",
+   "max_age_hours": 1440
+  },
+  {
+   "name": "Trail of Bits",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://blog.trailofbits.com/feed/",
+   "max_age_hours": 336
+  },
+  {
+   "name": "Schneier on Security",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://www.schneier.com/feed/atom/",
+   "max_age_hours": 96
+  },
+  {
+   "name": "NIST Cryptography",
+   "section": "crypto",
+   "rating": "Center?",
+   "url": "https://www.nist.gov/news-events/news/rss.xml",
+   "max_age_hours": 336
+  },
+  {
+   "name": "Transparent Language Latin",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://blogs.transparent.com/latin/feed/",
+   "max_age_hours": 720,
+   "note": "Latin word of the day; unverified URL"
+  },
+  {
+   "name": "Rogue Classicism (Nuntii Latini Graecique)",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://rogueclassicism.com/feed/",
+   "max_age_hours": 72,
+   "note": "daily classics and Latin news; unverified URL"
+  },
+  {
+   "name": "Latinitium",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://www.latinitium.com/blog?format=rss",
+   "max_age_hours": 720,
+   "note": "unverified URL"
+  },
+  {
+   "name": "Ephemeris (Latin news)",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://ephemeris.alcuinus.net/",
+   "max_age_hours": 720,
+   "note": "no feed address known; needs page-watch",
+   "off": true
+  },
+  {
+   "name": "Learn Latin with Fexingo",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "",
+   "max_age_hours": 720,
+   "note": "no feed address found",
+   "off": true
+  },
+  {
+   "name": "Scriptorium Academicum Latinum",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "",
+   "max_age_hours": 720,
+   "note": "no feed address found",
+   "off": true
+  },
+  {
+   "name": "NovaRoma Latin resources",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://www.novaroma.org/",
+   "max_age_hours": 720,
+   "note": "no feed address known; page-watch",
+   "off": true
+  },
+  {
+   "name": "Nuntii Latini (Yle)",
+   "section": "latin",
+   "rating": "Center?",
+   "url": "https://yle.fi/",
+   "max_age_hours": 720,
+   "note": "Yle ended the broadcast in 2019; archive only",
+   "off": true
+  }
+ ],
+ "per_feed_take": 8,
+ "summary_chars": 140,
+ "top_n": 25,
+ "summary_items": 4,
+ "files": {
+  "front": [
+   "news",
+   "government",
+   "economics",
+   "defense",
+   "law"
+  ],
+  "science": [
+   "science",
+   "atom",
+   "chemistry",
+   "math",
+   "crypto"
+  ],
+  "work": [
+   "concrete",
+   "supplychain",
+   "business",
+   "agriculture"
+  ],
+  "faithlocal": [
+   "faith",
+   "local",
+   "health"
+  ],
+  "letters": [
+   "poetry",
+   "deepdives",
+   "latin"
+  ]
+ }
+}

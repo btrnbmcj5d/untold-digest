@@ -1,0 +1,13 @@
+Rules to add to the newspaper task's instructions (not yet applied; replace <DIGEST> with your digest address):
+
+1. Digest first: before searching, fetch <DIGEST>/index.txt, then the section file for each desk (hand each desk only its own file). Use search only for what the files do not cover (Orchard, Poetry, most Faith, local bid notices). Open the original page of every item before using a fact.
+2. 14-day link log: keep archive/urls.json (every source URL used, with date). Do not reuse a URL from the last 14 editions unless a dated new development exists; then start the deck with "New since <date>:". Treat [SEEN SINCE] digest items the same way.
+3. Freshness: news in Science, Atom Smasher and Concrete must be under 30 days old; older material only as a labeled "Background" explainer.
+4. Consistent ratings: give each outlet the same AllSides rating every day (use the digest's ratings; "Not rated" only when unrated), and include at least two right-leaning and two left-leaning outlets across the news sections outside Blindspots.
+5. Usage tally: end every run with one line: "searches N, fetches N, failed N, digest items used N".
+
+6. LATIN COLUMN (daily, "Lingua Latina / Latin Column", facing columns: Latin left, English right).
+ - Content, in order: (a) Word of the day: the Latin word, principal parts or forms, English meaning, one short example sentence in Latin with English facing it. Take the word from the digest's latin.txt (Transparent Language) or pick one linked to the day's news; do not copy that site's wording, write original gloss and example. (b) One short passage, 2 to 4 lines, from a public-domain Latin text (Vulgate, Virgil, Horace, Ovid, Cicero, Augustine, Aquinas), Latin left, English right. Prefer a line that ties to the day's front-page theme, the Lutheran church year, apples, or physics. (c) One headline of the day in Latin with English, if Rogue Classicism or another Latin news item is in the digest.
+ - The English is Claude's own translation and the column says so in a small note; name the source work and book/line reference for any quoted passage; never invent a citation. If unsure of a line number, give the work and book only.
+ - Layout: same two-column table style in the page, PDF and Word; keep macrons off unless the source has them. Length: about 120 words total per side.
+ - Weekly (Sunday): a short "word study" of the week's words with a quiz of three questions, answers inverted at the bottom.
