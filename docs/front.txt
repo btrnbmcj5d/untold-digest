@@ -1,129 +1,134 @@
-Untold digest file: front. Built 2026-12-04 10:26Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-05 10:15Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Republicans Are Only Beginning to Grapple with Trump’s Nvidia Problem
-  2026-12-04 06:01Z | The Dispatch (Lean Right)
-  The growing divide between congressional Republicans and Trump over how Jensen Huang compromised national security.
-  https://thedispatch.com/article/jensen-huang-nvidia-congressional-hearings-gop-reaction/
-[NEW] Democrats hit 260 House seats after Minnesota flip
-  2026-12-04 03:33Z | Washington Examiner (Right)
-  Democrats have secured 260 seats in the next Congress, flipping their latest seat in Minnesota’s 1st Congressional District, where Democrat 
-  https://www.washingtonexaminer.com/news/campaigns/congressional/4822763/democrats-260-house-seats-minnesota-flip/
-[NEW] Sixteen Minnesota ICE protest cases once touted by Pam Bondi end with no convictions, records show
-  2026-12-04 02:29Z | Washington Examiner (Right)
-  All 16 federal prosecutions against Minnesota protesters whose arrests former Attorney General Pam Bondi publicized in January have ended wi
-  https://www.washingtonexaminer.com/news/justice/4822468/16-minnesota-ice-protest-cases-no-convictions-pam-bondi-records/
-[NEW] Democrat Jake Johnson flips Minnesota House seat in major upset
-  2026-12-03 21:16Z | CBS News (Lean Left?)
-  Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican R
-  https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/
-- [N] Democrat flips Finstad's Minnesota House seat | The Hill | 12-04 | https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/
-- [N] AI’s breakthroughs are raising alarms about encryption. Here’s why. | Christian Science Monitor | 12-03 | https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security?icid=rss
-- [N] 3 takeaways from Nvidia CEO Jensen Huang's Senate testimony | PBS NewsHour +1 | 12-03 | https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony
-- [N] These 2026 cookbooks share a common ingredient: Joy | Christian Science Monitor | 12-04 | https://www.csmonitor.com/Arts-Culture/Books/2026/1204/cookbooks-joy-food-common-ingredient?icid=rss
-- [N] Explosive report sparks online uproar over data showing true cost of immigrant household welfare | Fox News | 12-04 | https://www.foxnews.com/politics/explosive-report-sparks-online-uproar-over-data-showing-true-cost-immigrant-household-welfare
-- [N] Helping parents build stable homes also helps them in another huge way | Fox News | 12-04 | https://www.foxnews.com/opinion/helping-parents-build-stable-homes-helps-another-huge-way
-- [N] I was at USAID and saw the horrible abuses. Congress has a simple fix | Fox News | 12-04 | https://www.foxnews.com/opinion/usaid-horrible-abuses-congress-simple-fix
-- [N] What has an AI company done now?! The quiz has the answer | NPR | 12-04 | https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz
-- [N] AI agents can save you money — but this is what you have to give up | NPR | 12-04 | https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping
-- [N] They left Iraq for a better life. They died on the front lines of Russia's war | NPR | 12-04 | https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries
-- [N] DC’s wise rejection of online casinos | Washington Examiner | 12-04 | https://www.washingtonexaminer.com/opinion/editorials/4821781/washington-wise-rejection-online-casinos/
-- [N] Lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes | The Hill | 12-04 | https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/
-- [N] The Nvidia Scandal Splinters the GOP | The Dispatch | 12-04 | https://thedispatch.com/podcast/dispatch-podcast/the-nvidia-scandal-splinters-the-gop/
-- [N] Judge extends block on arch, siding with veterans and Kennedy family | CBS News | 12-04 | https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/
-- [N] Tariffs Are Back. The Arguments for Them Are Still Bad. | The Dispatch | 12-04 | https://thedispatch.com/article/trump-tariffs-trade-representative-greer-costs-americans/
-- [N] DHS Chief Says 5,188 Migrant Truckers Taken off the Road | Breitbart | 12-04 | https://www.breitbart.com/politics/2026/12/03/dhs-chief-says-5188-migrant-truckers-taken-off-the-road/
+[NEW] Trump Names U.N. Ambassador Mike Waltz White House Press Secretary
+  2026-12-05 05:18Z | Breitbart (Right?); CBS News (Lean Left?); The Hill (Center); Fox News (Lean Right?)
+  President Donald Trump announced Friday night that U.S. Ambassador to the United Nations Mike Waltz will become White House press secretary 
+  https://www.breitbart.com/politics/2026/12/04/trump-names-u-n-ambassador-mike-waltz-white-house-press-secretary/
+  https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/
+  https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/
+  https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role
+[NEW] Trump renames Southern California forest, mountain after John Wayne
+  2026-12-05 00:40Z | CBS News (Lean Left?); The Hill (Center)
+  President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove t
+  https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/
+  https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/
+[NEW] Iran doubles down on demands to end war, reopen Strait of Hormuz
+  2026-12-05 05:04Z | CBS News (Lean Left?)
+  Iran says it will give "no exceptions" and "no discounts" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli str
+  https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/
+[NEW] What an expert in good neighboring wishes you'd do for the folks next door
+  2026-12-05 05:02Z | NPR (Center)
+  David Burton started a program to help people become better neighbors. His hot take? We don't need more "good" neighbors. We need engaged on
+  https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door
+- [N] Has Dutch blackface character Zwarte Piet worn out his seasonal welcome? | Christian Science Monitor | 12-05 | https://www.csmonitor.com/World/Europe/2026/1205/netherlands-zwarte-piet-black-pete-sinterklaas-racism-blackface?icid=rss
+- [N] For some patients, psychedelic treatment brings new troubles | NPR | 12-05 | https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects
+- [N] 'This is an emergency.' Cities brace for Medicaid cuts with disaster plans | NPR | 12-05 | https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command
+- [N] One winner from BAAJA passage: Telecom industry | Washington Examiner | 12-05 | https://www.washingtonexaminer.com/policy/finance-and-economy/4823761/one-winner-baaja-passage-telecom-industry/
+- [N] Rubio is right to back Poland on Russian missiles | Washington Examiner | 12-05 | https://www.washingtonexaminer.com/opinion/editorials/4820547/rubio-right-back-poland-russia-missiles/
+- [N] At least 5 reportedly killed, dozens held hostage in Pakistan mining camp | CBS News | 12-05 | https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/
+- [N] Vance, the Hillbilly Obama | Ruminant | The Dispatch | 12-05 | https://thedispatch.com/podcast/remnant/vance-the-hillbilly-obama-ruminant/
+- [N] When a Power Company Bought Cheshire, Ohio | The Dispatch | 12-05 | https://thedispatch.com/article/cheshire-ohio-power-plant-community/
+- [N] Freud Was Wrong About Sex, But Right About the Soul | The Dispatch | 12-05 | https://thedispatch.com/article/freud-psychoanalysis-soul-solms/
+- [N] Utah keeps undefeated season alive with jaw-dropping comeback win in Big 12 championship game | Fox News | 12-05 | https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-jaw-dropping-comeback-win-big-12-championship-game
+- [N] Trump taps Mike Waltz as next press secretary after exile at United Nations following ‘Signalgate’ | Washington Examiner | 12-05 | https://www.washingtonexaminer.com/news/white-house/4824134/trump-mike-waltz-white-house-press-secretary-united-nations/
+- [N] Trump grants posthumous pardon to Billie Holiday | The Hill | 12-05 | https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/
+- [N] RFK Jr. on Measles: 'It Happened Because of the Mismanagement of COVID' | Breitbart | 12-05 | https://www.breitbart.com/politics/2026/12/04/rfk-jr-on-measles-it-happened-because-of-the-mismanagement-of-covid/
+- [N] Trump hints at new administration role for UN Ambassador Mike Waltz | The Hill | 12-05 | https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/
+- [N] Trump on Immigration: Maybe We Can Make a Deal With Dems 'Toward the Middle' | Breitbart | 12-05 | https://www.breitbart.com/clips/2026/12/04/trump-on-immigration-maybe-we-can-make-a-deal-with-dems-toward-the-middle/
+- [N] Brock Purdy does not travel with 49ers as wife is expecting their second child: reports | Fox News | 12-04 | https://www.foxnews.com/outkick-sports/brock-purdy-not-travel-49ers-wife-expecting-second-child-reports
 
 ## government (18)
-[NEW] North Dakota governor outlines plan to trim budget gap, boost property tax break
-  2026-12-03 18:15Z | North Dakota Monitor (Not rated)
-  North Dakota Gov. Kelly Armstrong on Thursday proposed an essentially flat $20.38 billion state budget for the next two years in his efforts
-  https://northdakotamonitor.com/2026/12/03/north-dakota-governor-outlines-plan-to-trim-budget-gap-boost-property-tax-break/
-[NEW] North Dakota Legislature recruits staff for 2027 session
-  2026-12-03 11:00Z | North Dakota Monitor (Not rated)
-  The North Dakota Legislature is looking to hire about a dozen procedural and technology clerks ahead of the 2027 legislative session beginni
-  https://northdakotamonitor.com/2026/12/03/north-dakota-legislature-recruits-staff-for-2027-session/
-[NEW] U.S. Rep. Jake Johnson wins recount, headed to Congress from Minnesota’s 1st District
-  2026-12-04 02:48Z | Minnesota Reformer (Lean Left?)
-  U.S. Rep.-elect Jake Johnson is the projected winner of Minnesota’s 1st Congressional District after a recount, confirming his victory over 
-  https://minnesotareformer.com/2026/12/03/u-s-rep-jake-johnson-wins-recount-headed-to-congress-from-minnesotas-1st-district/
-[NEW] Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory
-  2026-12-03 20:06Z | Politico Politics (Lean Left?)
-  Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.
-  https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813
-- [N] Minnesota Democrats to assume majority in 2027 with improved budget outlook | Minnesota Reformer | 12-03 | https://minnesotareformer.com/2026/12/03/minnesota-democrats-to-assume-majority-in-2027-with-improved-budget-outlook/
-- [N] Feds move to define ultra-processed foods, with eye toward regulation | North Dakota Monitor +1 | 12-03 | https://northdakotamonitor.com/2026/12/03/repub/feds-move-to-define-ultra-processed-foods-with-eye-toward-regulation/
-- [N] Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations | Reason | 12-03 | https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/
-- [N] Fort Hood shooter asks Supreme Court to put his execution on hold | SCOTUSblog | 12-03 | https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
-- [N] Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment | SCOTUSblog | 12-02 | https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/
-- [N] Trump signs measure to speed federal environmental reviews | Minnesota Reformer +1 | 12-03 | https://minnesotareformer.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/
-- [N] Some communities try adding telehealth to residents’ water bills | Stateline | 12-04 | https://stateline.org/2026/12/04/some-communities-try-adding-telehealth-to-residents-water-bills/
-- [N] The nation’s cartoonists on the week in politics | Politico Politics | 12-04 | https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390
-- [N] Brickbat: Are You Now or Have You Ever Been…? | Reason | 12-04 | https://reason.com/2026/12/04/brickbat-are-you-now-or-have-you-ever-been-2/
-- [N] Open Thread | Reason | 12-04 | https://reason.com/volokh/2026/12/04/open-thread-408/
-- [N] Gavin Newsom wants ‘speed limits’ on AI. Can California set them? | Politico Politics | 12-04 | https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560
-- [N] Court declines to block enforcement of school vaccine requirement | SCOTUSblog | 12-03 | https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/
-- [N] Pregnant women in rural areas face higher rate of death from related complications, new data says | Stateline | 12-03 | https://stateline.org/2026/12/03/pregnant-women-in-rural-areas-face-higher-rate-of-death-from-related-complications-new-data-says/
-- [N] Forest Service names new chief after unexpected departure | Stateline | 12-03 | https://stateline.org/2026/12/03/forest-service-names-new-chief-after-unexpected-departure/
+[NEW] Military Gallery will likely need millions more from state to prevent work stoppage, official says
+  2026-12-04 23:19Z | North Dakota Monitor (Not rated)
+  The North Dakota Military Gallery could require another taxpayer-funded bailout from the Legislature as the project’s fundraising woes conti
+  https://northdakotamonitor.com/2026/12/04/military-gallery-will-likely-need-millions-more-from-state-to-prevent-work-stoppage-official-says/
+[NEW] North Dakota advocacy groups to host legislative training for community members
+  2026-12-04 11:00Z | North Dakota Monitor (Not rated)
+  The League of Women Voters of North Dakota will host an online advocacy training session ahead of the 2027 legislative session with the hope
+  https://northdakotamonitor.com/2026/12/04/north-dakota-advocacy-groups-to-host-legislative-training-for-community-members/
+[NEW] Congressional Democrats inspect Appleton immigrant detention center
+  2026-12-04 22:45Z | Minnesota Reformer (Lean Left?)
+  Three congressional Democrats toured the Appleton immigrant detention center Friday, just weeks before newly empowered Democrats are expecte
+  https://minnesotareformer.com/2026/12/04/congressional-democrats-inspect-appleton-immigrant-detention-center/
+[NEW] Supreme Court agrees to hear case on procedural requirements in criminal appeals
+  2026-12-04 21:19Z | SCOTUSblog (Not rated)
+  
+  https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/
+- [N] US Supreme Court gears up to hear third-country removal arguments | Minnesota Reformer | 12-04 | https://minnesotareformer.com/2026/12/04/repub/us-supreme-court-gears-up-to-hear-third-country-removal-arguments/
+- [N] US Supreme Court to weigh last-minute purges of suspected noncitizen voters | North Dakota Monitor | 12-04 | https://northdakotamonitor.com/2026/12/04/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
+- [N] AG Ellison’s office calls Xcel’s ‘rate freeze’ an ‘accounting gimmick’ | Minnesota Reformer | 12-04 | https://minnesotareformer.com/2026/12/04/xcel-rolls-out-a-rate-freeze-ag-ellisons-office-calls-it-an-accounting-gimmick/
+- [N] Open Thread | Reason | 12-05 | https://reason.com/volokh/2026/12/05/open-thread-409/
+- [N] New Jersey Town Wants To Seize Couple's Home To Make Parking for Vacant Buildings | Reason | 12-04 | https://reason.com/2026/12/04/new-jersey-town-wants-to-seize-couples-home-to-make-parking-for-vacant-buildings/
+- [N] America Lost 6,000 Jobs in November. Why Is Unemployment Falling? | Reason | 12-04 | https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/
+- [N] Trump’s DOJ drops pre-midterms subpoenas of election officials in California | Stateline | 12-04 | https://stateline.org/2026/12/04/repub/trumps-doj-drops-pre-midterms-subpoenas-of-election-officials-in-california/
+- [N] Justices to hear challenge to Trump administration’s deportation of immigrants to third-party countries | SCOTUSblog | 12-04 | https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/
+- [N] New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026 | Politico Politics | 12-04 | https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796
+- [N] Amid rising hunger, Trump changes could push millions more off federal food aid | Stateline | 12-04 | https://stateline.org/2026/12/04/amid-rising-hunger-trump-changes-could-push-millions-more-off-federal-food-aid/
+- [N] Justices to consider voting requirements in Arizona | SCOTUSblog | 12-04 | https://www.scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/
+- [N] Inside the leadership turmoil at a top LGBTQ+ political group | Politico Politics | 12-04 | https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892
+- [N] Huang’s shadow falls on Vance | Politico Politics | 12-04 | https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134
+- [S] Some communities try adding telehealth to residents’ water bills | Stateline | 12-04 | https://stateline.org/2026/12/04/some-communities-try-adding-telehealth-to-residents-water-bills/
 
-## economics (8)
-[NEW] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
-  2026-12-03 09:00Z | Tax Foundation (Not rated)
-  In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
-  https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/
-[NEW] Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline
-  2026-12-01 18:53Z | Tax Foundation (Not rated)
-  Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and
-  https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/
-[NEW] Warren wants OCC, FDIC, Fed to answer for Indiana bank failure
-  2026-12-03 12:17Z | Banking Dive (Center?)
-  The senator wrote the three regulators asking how workforce reductions and tailored supervision may have contributed to the collapse. She al
-  https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303/
-[NEW] Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027
-  2026-12-01 21:30Z | Tax Foundation (Not rated)
-  The new tariffs are estimated to cost US households an additional $130 in 2027, bringing the combined cost of US tariff policy to an average
-  https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/
-- [N] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
-- [N] USAA pursues physical expansion | Banking Dive | 12-03 | https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/
-- [N] BCB Bancorp to exit cannabis business | Banking Dive | 12-03 | https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248/
-- [N] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
+## economics (9)
+[NEW] Federal Reserve Board announces approval of application by First Bancorp
+  2026-12-04 21:30Z | Federal Reserve press releases (Not rated)
+  Federal Reserve Board announces approval of application by First Bancorp
+  https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
+[NEW] Trade groups to drop Fed stress-test lawsuit
+  2026-12-04 12:25Z | Banking Dive (Center?)
+  Increased transparency and public input the central bank has instilled in the stress-test process should boost “accuracy and allow more thou
+  https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/
+[NEW] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds
+  2026-12-04 17:03Z | Tax Foundation (Not rated)
+  New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expecte
+  https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
+[NEW] The EU’s Multiannual Financial Frameworks Negotiations: Five Own Resource Questions Answered
+  2026-12-04 17:30Z | Tax Foundation (Not rated)
+  Ahead of the European Council’s December summit on the EU’s Multiannual Financial Framework 2028-2034, we answer some essential questions to
+  https://taxfoundation.org/blog/eu-budget-digital-services-tax-questions/
+- [N] Citi promotes 277 to managing director | Banking Dive | 12-04 | https://www.bankingdive.com/news/citi-promotes-277-to-managing-director/876448/
+- [N] Restoring the 2021 Child Tax Credit Expansion Could Cost Hundreds of Billions | Tax Foundation | 12-04 | https://taxfoundation.org/blog/child-tax-credit-expansion-cost/
+- [N] TD shifts into growth mode | Banking Dive | 12-04 | https://www.bankingdive.com/news/td-us-branch-expansion-ai-chief-europe-executive-aml-chun/876432/
+- [S] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
+- [S] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
 ## defense (12)
-[NEW] The Missing Evidence Behind Hegseth’s War College Reforms
-  2026-12-04 08:30Z | War on the Rocks (Not rated)
-  A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into w
-  https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/
-[NEW] Nvidia CEO says he never reported affair that raised Chinese spying concerns
-  2026-12-03 17:06Z | Defense One (Not rated)
-  Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman’s close access to him hadn’t raised alarms. He claimed officials 
-  https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/
-[NEW] Army CTO urges industry teamwork to increase interoperability for modeling and simulation products
-  2026-12-03 21:21Z | Breaking Defense (Not rated)
-  “Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate t
-  https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/
-[NEW] US Army looks to transform commercial bulldozers for combat
-  2026-12-03 20:40Z | Defense News (Center?)
-  The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.
-  https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/
-- [N] Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges | Breaking Defense | 12-03 | https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/
-- [N] US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says | Defense News | 12-03 | https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/
-- [N] Pentagon turns cybersecurity focus to weapons systems, operational technology | Defense News | 12-03 | https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/
-- [N] NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says | Breaking Defense | 12-03 | https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/
-- [N] Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously. | War on the Rocks | 12-03 | https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/
-- [N] Money, Machines, and Malice: The AI Race Against Ourselves | War on the Rocks | 12-03 | https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/
-- [N] Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more | Defense One | 12-03 | https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/
-- [N] China’s recent space test adds to orbital weapon drumbeat | Defense One | 12-02 | https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/
+[NEW] US Army to prioritize plug-and-play features in spending on new weapons
+  2026-12-04 19:10Z | Defense News (Center?)
+  The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost dro
+  https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/
+[NEW] US F-16 goes down near Iran, pilot rescued by drone boat
+  2026-12-04 23:58Z | Defense News (Center?)
+  The aircraft was reportedly taking part in a mission near the contested waterway when it went down.
+  https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/
+[NEW] China tested a space-based interceptor: Report
+  2026-12-04 20:06Z | Breaking Defense (Not rated)
+  A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.
+  https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/
+[NEW] DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems
+  2026-12-04 16:42Z | Breaking Defense (Not rated)
+  The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake,
+  https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/
+- [N] China to display wide array of weapons at air show | Defense News | 12-04 | https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/
+- [N] Trump uses Reagan forum speech to defend foreign policy record | Breaking Defense | 12-05 | https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/
+- [N] DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems | Defense One | 12-04 | https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/
+- [N] Bridges, Blockades, and (Political) Banishment | War on the Rocks | 12-04 | https://warontherocks.com/bridges-blockades-and-political-banishment/
+- [N] FBI cyber chief urges firms to prep for quantum-resistant encryption | Defense One | 12-04 | https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/
+- [S] The Missing Evidence Behind Hegseth’s War College Reforms | War on the Rocks | 12-04 | https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/
+- [S] Nvidia CEO says he never reported affair that raised Chinese spying concerns | Defense One | 12-03 | https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/
+- [S] Money, Machines, and Malice: The AI Race Against Ourselves | War on the Rocks | 12-03 | https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/
 
 ## law (3)
-[NEW] Tech’s Messiest Client Just Called A Century-Old Biglaw Firm
-  2026-12-04 00:00Z | Above the Law (Lean Left?)
-  Guess which firm drew the chipmaker’s spy-and-smuggling crisis. The post Tech’s Messiest Client Just Called A Century-Old Biglaw Firm appear
-  https://abovethelaw.com/2026/12/techs-messiest-client-just-called-a-century-old-biglaw-firm/
-[NEW] Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment
-  2026-12-03 21:44Z | Above the Law (Lean Left?)
-  The firm says clients still need lawyers’ judgment, even as AI reshapes how legal work gets done. The post Simpson Thacher’s AI Plan Comes W
-  https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/
-[NEW] Big-Time Bonus Cash And A Potential Merger On The Rocks — See Also
-  2026-12-04 00:32Z | Above the Law (Lean Left?)
-  Will Cahill Merge With DLA Piper? It’s complicated. Cahill Could Be Going Out With A Bang : The firm is beating Cravath on special bonuses a
-  https://abovethelaw.com/2026/12/big-time-bonus-cash-and-a-potential-merger-on-the-rocks-see-also/
+[NEW] California Attorney General Pulls The Plug On Death Penalty Defense
+  2026-12-04 22:00Z | Above the Law (Lean Left?)
+  This position could mean prosecutors can no longer seek the death penalty if the state Supreme Court agrees. The post California Attorney Ge
+  https://abovethelaw.com/2026/12/california-attorney-general-pulls-the-plug-on-death-penalty-defense/
+[NEW] Someone At This Major Law Firm Took Over The Firm’s Instagram And Chose Violence — See Also
+  2026-12-05 00:32Z | Above the Law (Lean Left?)
+  'Forget You Have A Family And Work 20 Hours A Day' -- Law Firm's Most Honest Recruiting Post Gets Deleted: Someone with an axe to grind got 
+  https://abovethelaw.com/2026/12/someone-at-this-major-law-firm-took-over-the-firms-instagram-and-chose-violence-see-also/
+[NEW] Stat(s) Of The Week: In The Line Of Fire
+  2026-12-05 00:02Z | Above the Law (Lean Left?)
+  Second Amendment case pits popularity against dangerousness. The post Stat(s) Of The Week: In The Line Of Fire appeared first on Above the L
+  https://abovethelaw.com/2026/12/stats-of-the-week-in-the-line-of-fire/

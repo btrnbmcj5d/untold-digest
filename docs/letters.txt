@@ -1,58 +1,49 @@
-Untold digest file: letters. Built 2026-12-04 10:26Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-05 10:15Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (6)
-[NEW] A BIG HUGE LIST of Magazines to Submit to Before 2026 ends!
-  2026-12-01 18:35Z | Sub Club (new calls) (Center?)
-  250+ mags with a December deadline + a few more closing on New Year’s Day
-  https://subclub.substack.com/p/a-big-huge-list-of-magazines-to-submit
-[NEW] 10 Magazines You Gotta Submit To Right Now (and SOON)!
-  2026-11-30 15:24Z | Sub Club (new calls) (Center?)
-  Vote for us in Writers Digest if you think we’re the best newsletter ever for writers (you do riiight!?)! + 238 More Opportunities Recently 
-  https://subclub.substack.com/p/10-magazines-you-gotta-submit-to-342
-[NEW] Get Paid to Write! → up to $500/piece + 18 Jobs Paying Up to $215k/yr
-  2026-11-27 17:52Z | Sub Club (new calls) (Center?)
-  Roles with GQ, Poets & Writers Magazine, Substack, InStyle, High Country News, & more | Jobs for Writers 11.27.2026
-  https://subclub.substack.com/p/get-paid-to-write-up-to-500piece
-[NEW] Matthew Salesses on the Universality of Non-Universality
+## poetry (3)
+[NEW] Lit Hub Daily: December 4, 2026
+  2026-12-04 11:30Z | Literary Hub (Not rated)
+  “I don’t know if I have ever been to a country where the relationship between the moral quality of public life and the mood of private life 
+  https://lithub.com/lit-hub-daily-december-4-2026/
+[NEW] What Should You Read Next? Here Are the Best Reviewed Books of the Week
+  2026-12-04 08:34Z | Literary Hub (Not rated)
+  Colm Tóibín’s The Bridge, Jenny Uglow’s A Year With Gilbert White, and Olga Tokarczuk’s Primeval and Other Times all feature among the best 
+  https://lithub.com/what-should-you-read-next-here-are-the-best-reviewed-books-of-the-week-18/
+[SEEN SINCE 2026-12-04] Matthew Salesses on the Universality of Non-Universality
   2026-12-04 09:00Z | Literary Hub (Not rated)
   This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. 1. My memoir, To Grieve Is to Carry Another Time, began as a seri
   https://lithub.com/matthew-salesses-on-the-universality-of-non-universality/
-- [N] 10 Scenes (Sadly) Missing from the New Pride and Prejudice Adaptation | Literary Hub | 12-04 | https://lithub.com/10-scenes-sadly-missing-from-the-new-pride-and-prejudice-adaptation/
-- [N] How To Write a Book About Your Best Friend | Literary Hub | 12-04 | https://lithub.com/how-to-write-a-book-about-your-best-friend/
 
 ## deepdives (6)
-[NEW] A people’s history of cement
+[NEW] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel
+  2026-12-04 16:50Z | Noema (Not rated)
+  The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA .
+  https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
+[NEW] When I vanished
+  2026-12-04 11:00Z | Aeon (Not rated)
+  A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb 
+  https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
+[SEEN SINCE 2026-12-04] A people’s history of cement
   2026-12-03 11:01Z | Aeon (Not rated)
   Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
   https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
-[NEW] Intellectual Debt After Generative AI
+[SEEN SINCE 2026-12-04] Intellectual Debt After Generative AI
   2026-12-03 14:19Z | Noema (Not rated)
   The post Intellectual Debt After Generative AI appeared first on NOEMA .
   https://www.noemamag.com/intellectual-debt-after-generative-ai
-[NEW] Should women be kings?
-  2026-12-03 11:00Z | Aeon (Not rated)
-  The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H 
-  https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well
-[NEW] A Wikipedia Of Alternative Facts?
-  2026-12-02 17:15Z | Noema (Not rated)
-  The post A Wikipedia Of Alternative Facts? appeared first on NOEMA .
-  https://www.noemamag.com/a-wikipedia-of-alternative-facts
-- [N] Gold man | Aeon | 12-02 | https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india
-- [N] The Road To Modernity Leads West From China | Noema | 11-30 | https://www.noemamag.com/the-road-to-modernity-leads-west-from-china
+- [S] Should women be kings? | Aeon | 12-03 | https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well
+- [S] A Wikipedia Of Alternative Facts? | Noema | 12-02 | https://www.noemamag.com/a-wikipedia-of-alternative-facts
 
-## latin (3)
-[NEW] RC Bulletin ~ December 3, 2026
-  2026-12-03 16:33Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Monumental Hellenistic tomb investigated in Romania 2,500-Year-Old City Possibly Besieged by Alexander the Great Discovered in
+## latin (2)
+[NEW] RC Bulletin ~ December 4, 2026
+  2026-12-04 17:16Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Bonhams withdraws ancient Greek object from London auction after looting claims | UK news | The Guardian The Search for Homer’
+  https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
   https://rogueclassicism.com/2026/12/03/rc-bulletin-december-3-2026/
   https://rogueclassicism.com/2026/12/02/rc-bulletin-december-2-2026/
-  https://rogueclassicism.com/2026/12/01/rc-bulletin-december-1-2026/
-[NEW] This Day in Ancient History: ante diem iii nonas decembres
-  2026-12-03 14:38Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Possible date for rites in honour of the bona dea: essentially private rituals for Roman women only held in the house of a consul or praetor
+[NEW] This Day in Ancient History: pridie nonas decembres
+  2026-12-04 14:40Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  ca. 235 — martyrdom of Barbara
+  https://rogueclassicism.com/2026/12/04/this-day-in-ancient-history-pridie-nonas-decembres-5/
   https://rogueclassicism.com/2026/12/03/this-day-in-ancient-history-ante-diem-iii-nonas-decembres-4/
   https://rogueclassicism.com/2026/12/02/this-day-in-ancient-history-iv-nonas-decembres-5/
-[NEW] This Day in Ancient History ~ kalendas decembres
-  2026-12-01 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  rites in honour of Neptune (connected with an altar rededication or a temple dedication?) rites in honour of Pietas near the Circus Flaminiu
-  https://rogueclassicism.com/2026/12/01/this-day-in-ancient-history-kalendas-decembres-6/

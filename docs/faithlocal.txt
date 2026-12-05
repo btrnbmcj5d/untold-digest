@@ -1,70 +1,72 @@
-Untold digest file: faithlocal. Built 2026-12-04 10:26Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-05 10:15Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (9)
-[NEW] The Church Is Where Christians Belong
-  2026-12-02 15:31Z | Lutheran Witness (Not rated)
-  Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
-  https://witness.lcms.org/2026/the-church-is-where-christians-belong/
-[NEW] Lutheran Witness: December 2026
-  2026-12-01 14:34Z | Lutheran Witness (Not rated)
-  The December issue of The Lutheran Witness offers a closer look at the Gospel according to Matthew.
-  https://witness.lcms.org/2026/lutheran-witness-december-2026/
-[NEW] ACNA Archbishop Guilty of Violating Vows, Not Guilty of Sexual Misconduct
-  2026-12-03 15:12Z | Christianity Today (Center?)
-  The Archbishop of the Anglican Church in North America, Steve Wood, has been found guilty of breaking his ordination vows, according to a ve
-  https://www.christianitytoday.com/2026/12/acna-archbishop-steve-wood-guilty-not-guilty-trial-sexual-immorality/
-[NEW] Ben Shapiro’s Confession Is a Flawed Step Forward
-  2026-12-04 06:00Z | First Things (Lean Right?)
-  Amid the evergreen “Can conservatives make art?” discourse, it’s an understatement to say that conservative commentary outfit The Daily Wire
-  https://firstthings.com/ben-shapiros-confession-is-a-flawed-step-forward/
-- [N] What’s Really Drawing Gen-Z Men to Catholicism? | First Things | 12-04 | https://firstthings.com/whats-really-drawing-gen-z-men-to-catholicism/
-- [N] Jesus ‘Fills Full’ God’s Promises: The Gospel According to Matthew | Lutheran Witness | 12-03 | https://witness.lcms.org/2026/jesus-fills-full-gods-promises-the-gospel-according-to-matthew/
-- [N] Enid Wurtman’s Book of Life | First Things | 12-03 | https://firstthings.com/enid-wurtmans-book-of-life/
-- [N] Why Do We Crave Liturgy? A Q&A with Trevin Wax | Christianity Today | 12-02 | https://www.christianitytoday.com/2026/12/why-we-crave-liturgy-q-and-a-trevin-wax/
-- [N] Student Pro-Lifers Try to Change Hearts the Old-Fashioned Way | Christianity Today | 12-02 | https://www.christianitytoday.com/2026/12/student-pro-life-abortion-politics-dobbs-college-activism/
+## faith (11)
+[NEW] Ethiopian Christians Grapple with Persistent Attacks and Displacement
+  2026-12-04 11:00Z | Christianity Today (Center?)
+  In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sle
+  https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/
+[NEW] Campus clips: CUI celebrates 50 years
+  2026-12-04 18:52Z | LCMS Reporter (Not rated)
+  Updates from LCMS schools, campus ministries, universities and seminaries.
+  https://reporter.lcms.org/2026/campus-clips-cui-celebrates-50-years/
+[NEW] Incorporating Saints Observations into a Christian Life
+  2026-12-04 15:16Z | Lutheran Witness (Not rated)
+  We remember Matthew, Nicholas, Ambrose, Lucia, Katharina and other Christian saints because God was faithful to them.
+  https://witness.lcms.org/2026/incorporating-saints-observations-into-a-christian-life/
+[NEW] The Death of the Author(s)
+  2026-12-05 09:00Z | First Things (Lean Right?)
+  The editors discuss Warren Buffett’s legacy, Pope Francis’s diary, and the future of writing after AI. The conversation is embedded below. F
+  https://firstthings.com/the-death-of-the-authors/
+- [N] Webinar offers glimpse into missionary life | LCMS Reporter | 12-04 | https://reporter.lcms.org/2026/webinar-offers-glimpse-into-missionary-life/
+- [N] 10 Questions to Deepen Your Quiet Time | Christianity Today | 12-04 | https://www.christianitytoday.com/2026/12/10-questions-to-deepen-your-quiet-time/
+- [N] It’s The Most Wonderful Time of the Year—for New Music | Christianity Today | 12-04 | https://www.christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi/
+- [S] The Church Is Where Christians Belong | Lutheran Witness | 12-02 | https://witness.lcms.org/2026/the-church-is-where-christians-belong/
+- [S] Lutheran Witness: December 2026 | Lutheran Witness | 12-01 | https://witness.lcms.org/2026/lutheran-witness-december-2026/
+- [S] Ben Shapiro’s Confession Is a Flawed Step Forward | First Things | 12-04 | https://firstthings.com/ben-shapiros-confession-is-a-flawed-step-forward/
+- [S] What’s Really Drawing Gen-Z Men to Catholicism? | First Things | 12-04 | https://firstthings.com/whats-really-drawing-gen-z-men-to-catholicism/
 
 ## local (12)
-[NEW] Boston Public Schools to close 3 schools in 2028
-  2026-12-04 05:00Z | K-12 Dive (Center?)
-  The Massachusetts district aims to close two more schools by 2030 as enrollment dropped nearly 20% between 2017-18 and 2026-27.
-  https://www.k12dive.com/news/boston-public-schools-to-close-3-schools-in-2028/876364/
-[NEW] Schools can salvage learning opportunities from food waste, World Wildlife Fund says
-  2026-12-03 05:00Z | K-12 Dive (Center?)
-  The more than 530,000 tons of annual food waste in K-12 are ripe for hands-on STEM lessons in everything from composting projects to distric
-  https://www.k12dive.com/news/schools-can-salvage-learning-opportunities-from-food-waste-world-wildlife/876213/
-[NEW] AR-15 use in school shootings takes stage in Supreme Court arguments
-  2026-12-02 16:04Z | K-12 Dive (Center?)
-  Justices weighed the constitutionality of state and local bans, examining the damage such weapons can cause and law enforcement response to 
-  https://www.k12dive.com/news/ar-15-use-in-school-shootings-takes-stage-in-supreme-court-arguments/876215/
-[NEW] Game Preview: No. 8/9 NoDak, No. 7 Denver to clash in top-10 showdown
-  2026-12-04 09:49Z | KFGO (Fargo) (Not rated)
-  No. 8/9 North Dakota (10-4-1) at No. 7 Denver (10-4-2) Denver, Colo. (Magness Arena) UND leads 161-139-16 Puck Drop: 8:00 p.m. Radio: AM 790
-  https://kfgo.com/2026/12/04/game-preview-no-8-9-nodak-no-7-denver-to-clash-in-top-10-showdown/
-- [N] Sweeping BAAJA permitting bill passes US House | Smart Cities Dive | 12-02 | https://www.smartcitiesdive.com/news/baaja-permitting-bill-passes-us-house/876153/
-- [N] Shrinking of Education Department research arm puts mission at risk, GAO says | Higher Ed Dive +1 | 12-02 | https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/
-- [N] OECD raises its growth forecasts for the UK economy | KFGO (Fargo) | 12-04 | https://kfgo.com/2026/12/04/oecd-raises-its-growth-forecasts-for-the-uk-economy/
-- [N] Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief’s downfall, sources say | KFGO (Fargo) | 12-04 | https://kfgo.com/2026/12/04/exclusive-chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say/
-- [N] University of Arkansas System board green-lights merger plans with National Park College | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/
-- [N] Nvidia partners with colleges, universities to develop training courses | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876356/
-- [N] Bike-sharing is back: US rides grew by 800K in 2026 | Smart Cities Dive | 12-03 | https://www.smartcitiesdive.com/news/bureau-transportation-statistics-bike-share-data/875920/
-- [N] Landfill eruption exposes cracks in Los Angeles County emergency response | Smart Cities Dive | 12-03 | https://www.smartcitiesdive.com/news/waste-connections-chiquita-canyon-landfill-eruption-public-health-response/876203/
+[NEW] North Dakota High School Basketball Scores
+  2026-12-05 08:45Z | KFGO (Fargo) (Not rated)
+  North Dakota High School Basketball Scores (from Friday night December 5, 2026) Boys Dickinson 99, West Fargo 61 Grand Forks Central 62, Min
+  https://kfgo.com/2026/12/05/1112140/
+[NEW] What would USDA’s proposed school meal standards cost?
+  2026-12-04 17:00Z | K-12 Dive (Center?)
+  The Trump administration wants to require more protein and limit highly processed foods in schools, but critics point to a multi-billion dol
+  https://www.k12dive.com/news/what-would-usdas-proposed-school-meal-standards-cost/876499/
+[NEW] Vikings’ Cousins still seeking stronger connection with Jefferson, Hockenson as Addison nears return
+  2026-12-05 08:46Z | KFGO (Fargo) (Not rated)
+  By DAVE CAMPBELL EAGAN, Minn. - The Minnesota Vikings had just retaken possession in the fourth quarter after an interception in a tied game
+  https://kfgo.com/2026/12/05/vikings-cousins-still-seeking-stronger-connection-with-jefferson-hockenson-as-addison-nears-return/
+[NEW] Education Department rescinded 118 guidance documents for districts
+  2026-12-04 16:23Z | K-12 Dive (Center?)
+  The agency said the move, which annuls several inclusivity initiatives, will curb federal overreach. One expert said it will cause confusion
+  https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/
+- [N] Four killed by Russian attacks on Ukraine, Zelenskiy says | KFGO (Fargo) | 12-05 | https://kfgo.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/
+- [N] Education Department rescinds 118 guidance documents | Higher Ed Dive | 12-04 | https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/
+- [N] Maryland completes first of 23 pedestrian safety corridors | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/maryland-pedestrian-safety-corridors/876414/
+- [N] GovAI launches 3 AI agents for local government clerical tasks | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/govai-launches-3-ai-agents-for-local-government-clerical-tasks/876428/
+- [N] Landfills and wastewater facilities have new PFAS requirements on the horizon | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/landfills-and-wastewater-facilities-have-new-pfas-requirements-on-the-horiz/876393/
+- [S] Boston Public Schools to close 3 schools in 2028 | K-12 Dive | 12-04 | https://www.k12dive.com/news/boston-public-schools-to-close-3-schools-in-2028/876364/
+- [S] University of Arkansas System board green-lights merger plans with National Park College | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/
+- [S] Fitch, Moody’s issue gloomy forecasts for higher ed in 2027 | Higher Ed Dive | 12-03 | https://www.highereddive.com/news/fitch-moodys-issue-gloomy-forecasts-for-higher-ed-in-2027/876349/
 
 ## health (6)
-[NEW] A Billionaire and a Senator Propose Ideas To Fix US Healthcare
-  2026-12-04 10:00Z | KFF Health News (Not rated)
-  Many Americans feel that the U.S. healthcare system is broken. How to fix it? KFF Health News chief Washington correspondent Julie Rovner ap
-  https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/
-[NEW] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract
-  2026-12-04 10:00Z | KFF Health News (Not rated)
-  The GOP’s One Big Beautiful Bill Act represents a big business opportunity for companies looking to cash in on lucrative government contract
-  https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/
-[NEW] Google deepens clinical AI push with new open model for developers
-  2026-12-03 13:04Z | Healthcare Dive (Center?)
-  Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers bui
-  https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/
-[NEW] Period, pregnancy tracker Flo Health pushes into telehealth with Elektra acquisition
-  2026-12-03 11:42Z | Healthcare Dive (Center?)
-  An acquisition and new partnership will allow the women’s health tracking app to give users access to menopause care and female-focused prim
-  https://www.healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/
-- [N] UnitedHealthcare pledges fewer coverage changes, faster doctor payments in 2027 | Healthcare Dive | 12-03 | https://www.healthcaredive.com/news/unitedhealthcare-limits-coverage-changes-speeds-payment-noel-pledge/876187/
-- [N] Listen to the Latest ‘KFF Health News Minute’ | KFF Health News | 12-03 | https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/
+[NEW] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment
+  2026-12-05 10:00Z | KFF Health News (Not rated)
+  KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their ap
+  https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/
+[NEW] Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds
+  2026-12-04 14:28Z | Healthcare Dive (Center?)
+  Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summe
+  https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/
+[NEW] OpenEvidence rolls out free EHR integration for US hospitals
+  2026-12-04 11:26Z | Healthcare Dive (Center?)
+  OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly
+  https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/
+[NEW] Sutter Health eyes deal to add two-hospital Southern California system
+  2026-12-04 11:12Z | Healthcare Dive (Center?)
+  The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in S
+  https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/
+- [S] A Billionaire and a Senator Propose Ideas To Fix US Healthcare | KFF Health News | 12-04 | https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/
+- [S] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract | KFF Health News | 12-04 | https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/
