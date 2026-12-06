@@ -1,32 +1,38 @@
-Untold digest file: letters. Built 2026-12-05 10:15Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-06 10:13Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (3)
-[NEW] Lit Hub Daily: December 4, 2026
-  2026-12-04 11:30Z | Literary Hub (Not rated)
-  “I don’t know if I have ever been to a country where the relationship between the moral quality of public life and the mood of private life 
-  https://lithub.com/lit-hub-daily-december-4-2026/
-[NEW] What Should You Read Next? Here Are the Best Reviewed Books of the Week
-  2026-12-04 08:34Z | Literary Hub (Not rated)
-  Colm Tóibín’s The Bridge, Jenny Uglow’s A Year With Gilbert White, and Olga Tokarczuk’s Primeval and Other Times all feature among the best 
-  https://lithub.com/what-should-you-read-next-here-are-the-best-reviewed-books-of-the-week-18/
-[SEEN SINCE 2026-12-04] Matthew Salesses on the Universality of Non-Universality
-  2026-12-04 09:00Z | Literary Hub (Not rated)
-  This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. 1. My memoir, To Grieve Is to Carry Another Time, began as a seri
-  https://lithub.com/matthew-salesses-on-the-universality-of-non-universality/
+## poetry (6)
+[NEW] Lit Hub Weekly: November 30 – December 4, 2026
+  2026-12-05 11:30Z | Literary Hub (Not rated)
+  Here are the 135 best covers of 2026, as chosen by 49 of our favorite book cover designers. | Lit Hub Design What Zora Neale Hurston would h
+  https://lithub.com/lit-hub-weekly-november-30-december-4-2026/
+[NEW] Get Paid to Write! → 17 Pitch Calls Paying Up to $700/piece + 13 Jobs Paying Up to $240k/yr
+  2026-12-04 19:22Z | Sub Club (new calls) (Center?)
+  Work with Deadline, Hachette Book Group, Substack, Colgate University, & more | Jobs for Writers 12.4.26
+  https://subclub.substack.com/p/get-paid-to-write-17-pitch-calls
+[SEEN SINCE 2026-12-04] A BIG HUGE LIST of Magazines to Submit to Before 2026 ends!
+  2026-12-01 18:35Z | Sub Club (new calls) (Center?)
+  250+ mags with a December deadline + a few more closing on New Year’s Day
+  https://subclub.substack.com/p/a-big-huge-list-of-magazines-to-submit
+[SEEN SINCE 2026-12-04] 10 Magazines You Gotta Submit To Right Now (and SOON)!
+  2026-11-30 15:24Z | Sub Club (new calls) (Center?)
+  Vote for us in Writers Digest if you think we’re the best newsletter ever for writers (you do riiight!?)! + 238 More Opportunities Recently 
+  https://subclub.substack.com/p/10-magazines-you-gotta-submit-to-342
+- [S] Lit Hub Daily: December 4, 2026 | Literary Hub | 12-04 | https://lithub.com/lit-hub-daily-december-4-2026/
+- [S] Matthew Salesses on the Universality of Non-Universality | Literary Hub | 12-04 | https://lithub.com/matthew-salesses-on-the-universality-of-non-universality/
 
 ## deepdives (6)
-[NEW] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel
-  2026-12-04 16:50Z | Noema (Not rated)
-  The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA .
-  https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
-[NEW] When I vanished
-  2026-12-04 11:00Z | Aeon (Not rated)
-  A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb 
-  https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
 [SEEN SINCE 2026-12-04] A people’s history of cement
   2026-12-03 11:01Z | Aeon (Not rated)
   Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
   https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
+[SEEN SINCE 2026-12-05] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel
+  2026-12-04 16:50Z | Noema (Not rated)
+  The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA .
+  https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
+[SEEN SINCE 2026-12-05] When I vanished
+  2026-12-04 11:00Z | Aeon (Not rated)
+  A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb 
+  https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
 [SEEN SINCE 2026-12-04] Intellectual Debt After Generative AI
   2026-12-03 14:19Z | Noema (Not rated)
   The post Intellectual Debt After Generative AI appeared first on NOEMA .
@@ -35,15 +41,13 @@ Untold digest file: letters. Built 2026-12-05 10:15Z. Sections: poetry, deepdive
 - [S] A Wikipedia Of Alternative Facts? | Noema | 12-02 | https://www.noemamag.com/a-wikipedia-of-alternative-facts
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 4, 2026
-  2026-12-04 17:16Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+[SEEN SINCE 2026-12-05] RC Bulletin ~ December 4, 2026
+  2026-12-04 17:16Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … Bonhams withdraws ancient Greek object from London auction after looting claims | UK news | The Guardian The Search for Homer’
   https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
   https://rogueclassicism.com/2026/12/03/rc-bulletin-december-3-2026/
-  https://rogueclassicism.com/2026/12/02/rc-bulletin-december-2-2026/
-[NEW] This Day in Ancient History: pridie nonas decembres
-  2026-12-04 14:40Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+[SEEN SINCE 2026-12-05] This Day in Ancient History: pridie nonas decembres
+  2026-12-04 14:40Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   ca. 235 — martyrdom of Barbara
   https://rogueclassicism.com/2026/12/04/this-day-in-ancient-history-pridie-nonas-decembres-5/
   https://rogueclassicism.com/2026/12/03/this-day-in-ancient-history-ante-diem-iii-nonas-decembres-4/
-  https://rogueclassicism.com/2026/12/02/this-day-in-ancient-history-iv-nonas-decembres-5/

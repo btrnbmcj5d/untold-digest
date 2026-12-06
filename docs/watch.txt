@@ -1,9 +1,9 @@
-Pages watched for changes (2026-12-05 10:16Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
+Pages watched for changes (2026-12-06 10:13Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
 
-[CHANGED] NewPages calls for submissions (poetry) https://www.newpages.com/classifieds/calls-for-submissions/
+[CHANGED] Sub Club archive (poetry) https://subclub.substack.com/archive
 [same] Dirt Freckles submissions (poetry) https://dirtfreckleslitmag.wixsite.com/dirt-freckles-1/submissions
+[same] NewPages calls for submissions (poetry) https://www.newpages.com/classifieds/calls-for-submissions/
 [same] Chill Subs blog (poetry) https://www.chillsubs.com/blog
-[UNREACHABLE] Sub Club archive (poetry) https://subclub.substack.com/archive
 [same] AGNI submit (poetry) https://agnionline.bu.edu/submit/
 [UNREACHABLE] New England Review submit (poetry) https://www.nereview.com/submit/
 [UNREACHABLE] Georgia Review submissions (poetry) https://thegeorgiareview.com/submissions/

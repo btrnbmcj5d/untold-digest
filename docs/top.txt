@@ -1,126 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(local) [NEW] North Dakota High School Basketball Scores
-  2026-12-05 08:45Z | KFGO (Fargo) (Not rated)
-  North Dakota High School Basketball Scores (from Friday night December 5, 2026) Boys Dickinson 99, West Fargo 61 Grand Forks Central 62, Min
-  https://kfgo.com/2026/12/05/1112140/
+(agriculture) [NEW] MN Corn Matters
+  2026-12-05 13:56Z | Red River Farm Network (Not rated)
+  In this edition of Minnesota Corn Matters, University of Minnesota Extension, Liz Stahl promotes the Strategic Farming Let’s Talk Crops[more
+  https://www.rrfn.com/2026/12/05/mn-corn-matters-207/
 
-(faith) [NEW] Ethiopian Christians Grapple with Persistent Attacks and Displacement
-  2026-12-04 11:00Z | Christianity Today (Center?)
-  In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sle
-  https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/
+(government) [NEW] North Dakota National Guard soldiers to deploy overseas
+  2026-12-05 21:51Z | North Dakota Monitor (Not rated)
+  Family and friends of the North Dakota National Guard’s 816th Military Police Company gathered for an emotional farewell Saturday before the
+  https://northdakotamonitor.com/2026/12/05/north-dakota-national-guard-soldiers-to-deploy-overseas/
 
-(government) [NEW] Military Gallery will likely need millions more from state to prevent work stoppage, official says
-  2026-12-04 23:19Z | North Dakota Monitor (Not rated)
-  The North Dakota Military Gallery could require another taxpayer-funded bailout from the Legislature as the project’s fundraising woes conti
-  https://northdakotamonitor.com/2026/12/04/military-gallery-will-likely-need-millions-more-from-state-to-prevent-work-stoppage-official-says/
+(agriculture) [NEW] MFU Minute
+  2026-12-05 14:00Z | Red River Farm Network (Not rated)
+  In the MFU Minute, Minnesota Farmers Union Special Products Coordinator Dave Endicott offers an update on the MFU Processing Facility.[more]
+  https://www.rrfn.com/2026/12/05/mfu-minute-200/
 
-(government) [NEW] North Dakota advocacy groups to host legislative training for community members
-  2026-12-04 11:00Z | North Dakota Monitor (Not rated)
-  The League of Women Voters of North Dakota will host an online advocacy training session ahead of the 2027 legislative session with the hope
-  https://northdakotamonitor.com/2026/12/04/north-dakota-advocacy-groups-to-host-legislative-training-for-community-members/
+(agriculture) [NEW] SD Corn Comments
+  2026-12-05 13:58Z | Red River Farm Network (Not rated)
+  In South Dakota Corn Comments, South Dakota Corn Executive Director DaNita Murray talks about benefits of year-round E15. Listen to[more] Th
+  https://www.rrfn.com/2026/12/05/sd-corn-comments-345/
 
-(supplychain) [NEW] Feds want to redefine freight brokers as cargo theft losses hit $725 million
-  2026-12-04 15:02Z | FreightWaves (Center?)
-  A new federal report to Congress recommends changes to freight brokerage regulations, expanded criminal enforcement and nationwide identity 
-  https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million
+(science) [NEW] Freaking Metal Bending Lasers
+  2026-12-06 09:00Z | Hackaday (Not rated)
+  For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But wha
+  https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/
 
-(science) [NEW] A Review on carbon-based quantum dots in diesel engine applications
-  2026-12-04 15:12Z | Physics World (Center?)
-  Interview with Dr Jong Boon Ooi from Monash University Malaysia about their recent Review article The post A Review on carbon-based quantum 
-  https://physicsworld.com/a/a-review-on-carbon-based-quantum-dots-in-diesel-engine-applications/
+(government) [NEW] Today in Supreme Court History: December 5, 1933
+  2026-12-05 12:00Z | Reason (Lean Right?)
+  12/5/1933: The 21st Amendment is ratified. The post Today in Supreme Court History: December 5, 1933 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/
 
-(defense) [NEW] US Army to prioritize plug-and-play features in spending on new weapons
-  2026-12-04 19:10Z | Defense News (Center?)
-  The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost dro
-  https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/
+(government) [NEW] Virginia Democrats Want To Undo 2 Major Labor Laws. Taxpayers and Workers Could Pay the Price.
+  2026-12-05 12:00Z | Reason (Lean Right?)
+  The state's collective bargaining ban for government employees has saved a lot of money, while its right-to-work law fuels stronger labor ma
+  https://reason.com/2026/12/05/virginia-democrats-want-to-undo-2-major-labor-laws-taxpayers-and-workers-could-pay-the-price/
 
-(supplychain) [NEW] Old Dominion Freight Line makes Q4 gains in yield
-  2026-12-04 15:31Z | Trucking Dive (Center?)
-  LTL revenue per hundredweight, excluding a fuel surcharge, rose 5.6% compared to the same quarter-to-date period a year ago, the carrier rep
-  https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/
+(defense) [NEW] What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding
+  2026-12-06 05:27Z | Breaking Defense (Not rated)
+  Breaking Defense’s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete
+  https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/
 
-(agriculture) [NEW] Beet Payments Under Pressure
-  2026-12-04 14:03Z | Red River Farm Network (Not rated)
-  Low sugar prices and a disappointing sugarbeet crop are delivering a one-two punch to Red River Valley growers. American Crystal[more] The p
-  https://www.rrfn.com/2026/12/04/beet-payments-under-pressure/
+(defense) [NEW] Hegseth calls $1.5T ask an ‘absolute requirement’
+  2026-12-05 22:25Z | Breaking Defense (Not rated)
+  “Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not re
+  https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/
 
-(local) [NEW] What would USDA’s proposed school meal standards cost?
-  2026-12-04 17:00Z | K-12 Dive (Center?)
-  The Trump administration wants to require more protein and limit highly processed foods in schools, but critics point to a multi-billion dol
-  https://www.k12dive.com/news/what-would-usdas-proposed-school-meal-standards-cost/876499/
+(defense) [NEW] Laser focused: Caudle urges Pentagon-wide directed energy strategy
+  2026-12-05 21:18Z | Breaking Defense (Not rated)
+  Caudle has long advocated for integrating laser weapons on ships more quickly.
+  https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/
 
-(science) [NEW] Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials
-  2026-12-04 17:00Z | Phys.org Physics (Center?)
-  Ultrashort, intense pulses of extreme-ultraviolet light could enable exceptionally precise, direct machining of material surfaces. A team of
-  https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html
+(defense) [NEW] Nidal Hasan executed by firing squad at Fort Hood
+  2026-12-06 04:39Z | Defense News (Center?); Breitbart (Right?)
+  Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was ex
+  https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/
+  https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/
 
-(science) [NEW] Midpoint amplifier could overcome a key barrier to long-distance quantum communication
-  2026-12-04 14:00Z | Phys.org Physics (Center?)
-  Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the bigge
-  https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html
+(news) [NEW] Report: Omar Ex-Husband's Assisted Living Firm Collects $2.7M in Medicaid – No Working Phone
+  2026-12-05 23:21Z | Breitbart (Right?)
+  A Minneapolis assisted living company whose listed manager is the former husband of Rep. Ilhan Omar (D-MN) has collected more than $2.7 mill
+  https://www.breitbart.com/politics/2026/12/05/report-omar-ex-husbands-assisted-living-firm-collects-2-7m-in-medicaid-no-working/
 
-(science) [NEW] Magnetic dopants help hot electrons go the distance in quantum dot solids
-  2026-12-04 13:40Z | Phys.org Physics (Center?)
-  Scientists at Los Alamos National Laboratory have demonstrated a new way to move energetic "hot" electrons over remarkably long distances th
-  https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html
+(supplychain) [NEW] Spot and rejection rate separation suggests shipper strategy shift
+  2026-12-06 01:30Z | FreightWaves (Center?)
+  Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot a
+  https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift
 
-(faith) [NEW] Campus clips: CUI celebrates 50 years
-  2026-12-04 18:52Z | LCMS Reporter (Not rated)
-  Updates from LCMS schools, campus ministries, universities and seminaries.
-  https://reporter.lcms.org/2026/campus-clips-cui-celebrates-50-years/
+(math) [NEW] More posts, letters, talks, petitions, resources
+  2026-12-05 23:00Z | Terence Tao (Center?)
+  Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Asses
+  https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 
-(faith) [NEW] Incorporating Saints Observations into a Christian Life
-  2026-12-04 15:16Z | Lutheran Witness (Not rated)
-  We remember Matthew, Nicholas, Ambrose, Lucia, Katharina and other Christian saints because God was faithful to them.
-  https://witness.lcms.org/2026/incorporating-saints-observations-into-a-christian-life/
+(news) [NEW] American Culture Quiz: Test yourself on midnight munchies and tipping traditions
+  2026-12-06 05:00Z | Fox News (Lean Right?)
+  The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of midnight mu
+  https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions
 
-(government) [NEW] Congressional Democrats inspect Appleton immigrant detention center
-  2026-12-04 22:45Z | Minnesota Reformer (Lean Left?)
-  Three congressional Democrats toured the Appleton immigrant detention center Friday, just weeks before newly empowered Democrats are expecte
-  https://minnesotareformer.com/2026/12/04/congressional-democrats-inspect-appleton-immigrant-detention-center/
+(news) [NEW] Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury
+  2026-12-06 05:00Z | Fox News (Lean Right?)
+  Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backl
+  https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury
 
-(government) [NEW] Supreme Court agrees to hear case on procedural requirements in criminal appeals
-  2026-12-04 21:19Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/
+(news) [NEW] I taught her to fly. Then, she left.
+  2026-12-06 05:00Z | Christian Science Monitor (Center)
+  A daughter grows up. She thrives. Her mother wonders what happens now.
+  https://www.csmonitor.com/The-Home-Forum/2026/1206/mother-daughter-thrive?icid=rss
 
-(government) [NEW] US Supreme Court gears up to hear third-country removal arguments
-  2026-12-04 20:33Z | Minnesota Reformer (Lean Left?)
-  WASHINGTON — The U.S. Supreme Court will hear a case Dec. 9 challenging the Trump administration’s policy of removing noncitizens to countri
-  https://minnesotareformer.com/2026/12/04/repub/us-supreme-court-gears-up-to-hear-third-country-removal-arguments/
+(news) [NEW] Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance
+  2026-12-06 05:00Z | NPR (Center)
+  Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and t
+  https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds
 
-(government) [NEW] US Supreme Court to weigh last-minute purges of suspected noncitizen voters
-  2026-12-04 18:09Z | North Dakota Monitor (Not rated)
-  The U.S. Supreme Court will soon decide whether states can conduct sweeping purges of alleged noncitizen voters just before elections, a key
-  https://northdakotamonitor.com/2026/12/04/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
+(news) [NEW] You can now trade stocks almost around the clock, 5 days a week. Not many are happy
+  2026-12-06 05:00Z | NPR (Center)
+  It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implicat
+  https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it
 
-(government) [NEW] AG Ellison’s office calls Xcel’s ‘rate freeze’ an ‘accounting gimmick’
-  2026-12-04 12:00Z | Minnesota Reformer (Lean Left?)
-  Minnesota’s biggest for-profit electric utility told regulators in October that it wanted to keep base rates flat for two years. Xcel Energy
-  https://minnesotareformer.com/2026/12/04/xcel-rolls-out-a-rate-freeze-ag-ellisons-office-calls-it-an-accounting-gimmick/
+(news) [NEW] What the AR-15 argument tells us about the Supreme Court
+  2026-12-06 10:00Z | Washington Examiner (Right)
+  The nine justices of the Supreme Court appeared divided along predictable ideological lines during this week’s oral arguments on the constit
+  https://www.washingtonexaminer.com/opinion/editorials/4823007/ar-15-argument-supreme-court/
 
-(defense) [NEW] US F-16 goes down near Iran, pilot rescued by drone boat
-  2026-12-04 23:58Z | Defense News (Center?)
-  The aircraft was reportedly taking part in a mission near the contested waterway when it went down.
-  https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/
+(news) [NEW] The two words inscribed on the Washington Monument America needs to remember
+  2026-12-06 10:00Z | Washington Examiner (Right)
+  At the very top of the Washington Monument, overlooking our nation’s capital, are two Latin words most Americans will never see: Laus Deo. O
+  https://www.washingtonexaminer.com/op-eds/4823599/america-christian-heritage-laus-deo/
 
-(supplychain) [NEW] ATA warns PRO Act threatens trucking’s independent contractor model
-  2026-12-04 19:03Z | FreightWaves (Center?)
-  The American Trucking Associations is pushing back against proposed federal labor reforms that would tighten independent contractor classifi
-  https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model
+(news) [NEW] Fairfax County has a violent crime problem despite Democrats’ claims
+  2026-12-06 10:00Z | Washington Examiner (Right)
+  Virginia Democrats have been insisting that Fairfax County, a sanctuary jurisdiction President Donald Trump is vowing to “clean up,” remains
+  https://www.washingtonexaminer.com/news/crime/4823991/fairfax-county-violent-crime-problem-democrats/
 
-(supplychain) [NEW] Manufacturing industry added 13K jobs in November
-  2026-12-04 12:30Z | Manufacturing Dive (Center?)
-  The computer and electronic components sector saw strong job growth once again, with 3,300 employees. Meanwhile, the furniture and related p
-  https://www.manufacturingdive.com/news/bls-manufacturing-employment-situation-november-jolts-october-2026/876348/
+(news) [NEW] Fire breaks out in Chinese traffic tunnel, killing 26
+  2026-12-06 04:20Z | NPR (Center)
+  Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a lo
+  https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26
 
-(supplychain) [NEW] Truck transportation jobs again more than year ago, may stick this time
-  2026-12-04 15:52Z | FreightWaves (Center?)
-  Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison w
-  https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time
+(news) [NEW] Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’
+  2026-12-06 04:00Z | Fox News (Lean Right?)
+  Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the Ameri
+  https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud
 
-(supplychain) [NEW] Shippers aim to scale transport provider networks in 2027
-  2026-12-04 10:51Z | Supply Chain Dive (Center?)
-  Shippers are betting on optionality to mitigate disruption amid an unpredictable market.
-  https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/
+(news) [NEW] Who pulled the trigger in North Carolina firefighter's shooting death?
+  2026-12-06 02:05Z | CBS News (Lean Left?)
+  MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own
+  https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/
