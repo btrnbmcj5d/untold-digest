@@ -1,10 +1,10 @@
-Untold digest file: faithlocal. Built 2026-12-06 10:13Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-07 10:39Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (9)
-[SEEN SINCE 2026-12-05] Ethiopian Christians Grapple with Persistent Attacks and Displacement
-  2026-12-04 11:00Z | Christianity Today (Center?)
-  In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sle
-  https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/
+## faith (6)
+[NEW] We Wouldn’t Call Our Son a Girl. The State Took Him.
+  2026-12-07 06:00Z | First Things (Lean Right?)
+  Imagine the government separated you from your child because you wouldn’t support his gender transition—and there was nothing you could do t
+  https://firstthings.com/we-wouldnt-call-our-son-a-girl-the-state-took-him/
 [SEEN SINCE 2026-12-04] The Church Is Where Christians Belong
   2026-12-02 15:31Z | Lutheran Witness (Not rated)
   Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
@@ -18,47 +18,42 @@ Untold digest file: faithlocal. Built 2026-12-06 10:13Z. Sections: faith, local,
   Updates from LCMS schools, campus ministries, universities and seminaries.
   https://reporter.lcms.org/2026/campus-clips-cui-celebrates-50-years/
 - [S] Incorporating Saints Observations into a Christian Life | Lutheran Witness | 12-04 | https://witness.lcms.org/2026/incorporating-saints-observations-into-a-christian-life/
-- [S] The Death of the Author(s) | First Things | 12-05 | https://firstthings.com/the-death-of-the-authors/
 - [S] Webinar offers glimpse into missionary life | LCMS Reporter | 12-04 | https://reporter.lcms.org/2026/webinar-offers-glimpse-into-missionary-life/
-- [S] 10 Questions to Deepen Your Quiet Time | Christianity Today | 12-04 | https://www.christianitytoday.com/2026/12/10-questions-to-deepen-your-quiet-time/
-- [S] It’s The Most Wonderful Time of the Year—for New Music | Christianity Today | 12-04 | https://www.christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi/
 
-## local (8)
-[NEW] Top 25 roundup: Late free throws lift No. 15 St. John’s over No. 6 Arizona
-  2026-12-06 09:19Z | KFGO (Fargo) (Not rated)
-  By Field Level Media Dec 06 (Field Level Media) - Keyshawn Hall hit a pair of free throws with three seconds remaining to cap a 20-point per
-  https://kfgo.com/2026/12/06/top-25-roundup-late-free-throws-lift-no-15-st-johns-over-no-6-arizona/
-[NEW] Lebanon’s Aoun urges de-escalation after days of protests by Hezbollah supporters
-  2026-12-06 09:11Z | KFGO (Fargo) (Not rated)
-  Dec 6 (Reuters) - Lebanese President Joseph Aoun on Sunday called for a de-escalation after days of protests by Hezbollah supporters, in whi
-  https://kfgo.com/2026/12/06/lebanons-aoun-urges-de-escalation-after-days-of-protests-by-hezbollah-supporters/
-[NEW] NHL roundup: Alex Ovechkin, Caps post 10 goals, rout Flames
-  2026-12-06 09:09Z | KFGO (Fargo) (Not rated)
-  By Field Level Media Dec 06 (Field Level Media) - Rookie Cole Hutson collected a career-high four assists and Alex Ovechkin scored a goal an
-  https://kfgo.com/2026/12/06/nhl-roundup-alex-ovechkin-caps-post-10-goals-rout-flames/
-[SEEN SINCE 2026-12-05] What would USDA’s proposed school meal standards cost?
-  2026-12-04 17:00Z | K-12 Dive (Center?)
-  The Trump administration wants to require more protein and limit highly processed foods in schools, but critics point to a multi-billion dol
-  https://www.k12dive.com/news/what-would-usdas-proposed-school-meal-standards-cost/876499/
-- [S] Education Department rescinds 118 guidance documents | Higher Ed Dive +1 | 12-04 | https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/
-- [S] Maryland completes first of 23 pedestrian safety corridors | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/maryland-pedestrian-safety-corridors/876414/
-- [S] GovAI launches 3 AI agents for local government clerical tasks | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/govai-launches-3-ai-agents-for-local-government-clerical-tasks/876428/
-- [S] Landfills and wastewater facilities have new PFAS requirements on the horizon | Smart Cities Dive | 12-04 | https://www.smartcitiesdive.com/news/landfills-and-wastewater-facilities-have-new-pfas-requirements-on-the-horiz/876393/
+## local (10)
+[NEW] 5 questions every school district should ask about AI use
+  2026-12-07 05:00Z | K-12 Dive (Center?)
+  Five questions to help district leaders guide safe, effective AI use for students and teachers.
+  https://www.k12dive.com/spons/5-questions-every-school-district-should-ask-about-ai-use/875925/
+[NEW] Week In Review: Districts’ scrutiny of Google, AI grows
+  2026-12-07 05:00Z | K-12 Dive (Center?)
+  We’re rounding up last week’s news, from Supreme Court oral arguments to Boston school closures.
+  https://www.k12dive.com/news/week-in-review-december-7-2026/876497/
+[NEW] Rain turns 1,000 Gaza displacement camps into disaster areas
+  2026-12-07 10:06Z | KFGO (Fargo) (Not rated)
+  By Nidal al-Mughrabi CAIRO, Dec 7 (Reuters) - Torrential rain and strong winds have flooded or damaged more than 100,000 tents sheltering di
+  https://kfgo.com/2026/12/07/rain-turns-1000-gaza-displacement-camps-into-disaster-areas/
+[NEW] AI data startup Datology raises $100 million at $1 billion valuation
+  2026-12-07 10:05Z | KFGO (Fargo) (Not rated)
+  By Akash Sriram and Krystal Hu Dec 7 (Reuters) - DatologyAI, a startup that curates data for training AI models, has raised $100 million at 
+  https://kfgo.com/2026/12/07/ai-data-startup-datology-raises-100-million-at-1-billion-valuation/
+- [N] Two years after Assad’s fall, Syrians rebuild largely on their own | KFGO (Fargo) | 12-07 | https://kfgo.com/2026/12/07/two-years-after-assads-fall-syrians-rebuild-largely-on-their-own/
+- [N] Connected Without Limits: Road-testing Rugged Tech in the Arizona desert | Smart Cities Dive | 12-07 | https://www.smartcitiesdive.com/spons/connected-without-limits-road-testing-rugged-tech-in-the-arizona-desert/876226/
+- [N] Is your procurement process holding your CTE programs back? | K-12 Dive | 12-07 | https://www.k12dive.com/spons/is-your-procurement-process-holding-your-cte-programs-back/875953/
+- [N] Academic integrity in online learning: The advantage is in the data | Higher Ed Dive | 12-07 | https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/
+- [N] Week in review: HUD investigates 28 colleges over housing | Higher Ed Dive | 12-07 | https://www.highereddive.com/news/week-in-review-hud-investigates-28-colleges-over-housing/876504/
+- [N] UW-Madison, Purdue, Louisiana Tech to install new presidents | Higher Ed Dive | 12-07 | https://www.highereddive.com/news/uw-madison-purdue-louisiana-tech-to-install-new-presidents/876450/
 
-## health (4)
-[SEEN SINCE 2026-12-05] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment
-  2026-12-05 10:00Z | KFF Health News (Not rated)
-  KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their ap
-  https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/
-[SEEN SINCE 2026-12-05] Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds
-  2026-12-04 14:28Z | Healthcare Dive (Center?)
-  Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summe
-  https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/
-[SEEN SINCE 2026-12-05] OpenEvidence rolls out free EHR integration for US hospitals
-  2026-12-04 11:26Z | Healthcare Dive (Center?)
-  OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly
-  https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/
-[SEEN SINCE 2026-12-05] Sutter Health eyes deal to add two-hospital Southern California system
-  2026-12-04 11:12Z | Healthcare Dive (Center?)
-  The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in S
-  https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/
+## health (3)
+[NEW] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid
+  2026-12-07 10:00Z | KFF Health News (Not rated)
+  Nearly every state that has tried to get employers to take more responsibility for low-income workers’ healthcare has failed. With budget de
+  https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/
+[NEW] Why connected payments are healthcare’s next efficiency opportunity
+  2026-12-07 05:00Z | Healthcare Dive (Center?)
+  For healthcare organizations, modernizing financial operations is about more than moving away from paper checks.
+  https://www.healthcaredive.com/spons/why-connected-payments-are-healthcares-next-efficiency-opportunity/875583/
+[NEW] Healthcare’s emerging tech-enabled model can elevate human connection
+  2026-12-07 05:00Z | Healthcare Dive (Center?)
+  Mounting pressures are creating an opportunity to fundamentally rethink how care is delivered.
+  https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/

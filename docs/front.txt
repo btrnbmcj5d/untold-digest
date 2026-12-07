@@ -1,71 +1,71 @@
-Untold digest file: front. Built 2026-12-06 10:13Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-07 10:39Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Report: Omar Ex-Husband's Assisted Living Firm Collects $2.7M in Medicaid – No Working Phone
-  2026-12-05 23:21Z | Breitbart (Right?)
-  A Minneapolis assisted living company whose listed manager is the former husband of Rep. Ilhan Omar (D-MN) has collected more than $2.7 mill
-  https://www.breitbart.com/politics/2026/12/05/report-omar-ex-husbands-assisted-living-firm-collects-2-7m-in-medicaid-no-working/
-[NEW] American Culture Quiz: Test yourself on midnight munchies and tipping traditions
-  2026-12-06 05:00Z | Fox News (Lean Right?)
-  The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of midnight mu
-  https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions
-[NEW] Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury
-  2026-12-06 05:00Z | Fox News (Lean Right?)
-  Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backl
-  https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury
-[NEW] I taught her to fly. Then, she left.
-  2026-12-06 05:00Z | Christian Science Monitor (Center)
-  A daughter grows up. She thrives. Her mother wonders what happens now.
-  https://www.csmonitor.com/The-Home-Forum/2026/1206/mother-daughter-thrive?icid=rss
-- [N] Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance | NPR | 12-06 | https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds
-- [N] You can now trade stocks almost around the clock, 5 days a week. Not many are happy | NPR | 12-06 | https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it
-- [N] What the AR-15 argument tells us about the Supreme Court | Washington Examiner | 12-06 | https://www.washingtonexaminer.com/opinion/editorials/4823007/ar-15-argument-supreme-court/
-- [N] The two words inscribed on the Washington Monument America needs to remember | Washington Examiner | 12-06 | https://www.washingtonexaminer.com/op-eds/4823599/america-christian-heritage-laus-deo/
-- [N] Fairfax County has a violent crime problem despite Democrats’ claims | Washington Examiner | 12-06 | https://www.washingtonexaminer.com/news/crime/4823991/fairfax-county-violent-crime-problem-democrats/
-- [N] Fire breaks out in Chinese traffic tunnel, killing 26 | NPR | 12-06 | https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26
-- [N] Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’ | Fox News | 12-06 | https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud
-- [N] Who pulled the trigger in North Carolina firefighter's shooting death? | CBS News | 12-06 | https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/
-- [N] "48 Hours" show schedule | CBS News | 12-06 | https://www.cbsnews.com/48-hours/episode-schedule/
-- [N] A Utah family's decades-long search for answers in teen's disappearance | CBS News | 12-06 | https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/
-- [N] Democratic governors pick Hobbs to lead their campaign arm | The Hill | 12-06 | https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/
-- [N] Miami's Mario Cristobal Explains Baffling Fake FG Decision After ACC Championship Game Loss | Breitbart | 12-06 | https://www.breitbart.com/sports/2026/12/05/miamis-mario-cristobal-explains-baffling-fake-fg-decision-after-acc-championship-game-loss/
-- [N] Massachusetts Town Approves Snitch Hotline for Speech that Breaks No Law | Breitbart | 12-06 | https://www.breitbart.com/local/2026/12/05/concord-massachusetts-bias-hate-reporting-system-first-amendment/
-- [N] In Defense of Transgender Rights | Tangle | 12-06 | https://www.readtangle.com/otherposts/in-defense-of-transgender-rights/
-- [N] Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle' | The Hill | 12-06 | https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/
-- [N] US military investigating if friendly fire downed F-16 near Iran | The Hill | 12-06 | https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/
+[NEW] Israeli opposition leader says he has formed a new government
+  2026-12-06 22:26Z | CBS News (Lean Left?); PBS NewsHour (Center?)
+  The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.
+  https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/
+  https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval
+[NEW] Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis
+  2026-12-06 13:34Z | PBS NewsHour (Center?); NPR (Center)
+  The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-own
+  https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis
+  https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis
+[NEW] A public radio station had to say 'Gulf of America.' Its leader quit
+  2026-12-07 05:01Z | NPR (Center)
+  Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its sou
+  https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm
+[NEW] Sleepless nights and disrupted lives: California town relaxes mosque restrictions despite neighbors' pleas
+  2026-12-07 05:00Z | Fox News (Lean Right?)
+  The Los Gatos Town Council voted 4-1 to extend prayer hours at the West Valley Muslim Association mosque during Ramadan, despite resident no
+  https://www.foxnews.com/politics/sleepless-nights-disrupted-lives-california-town-relaxes-mosque-restrictions-despite-neighbors-pleas
+- [N] Schumer eyes reshaping Washington with move Republicans refused to take on the filibuster | Fox News | 12-07 | https://www.foxnews.com/politics/schumer-eyes-reshaping-washington-move-republicans-refused-filibuster
+- [N] 85 years after Pearl Harbor, remember how a Jewish sailor gave his life for his country | Fox News | 12-07 | https://www.foxnews.com/opinion/85-years-after-pearl-harbor-remember-jewish-sailor-gave-life-country
+- [N] Our World: The week of Dec. 7, 2026 | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/2026/1207/cop31-turkey-paraguay-rwanda-migrants?icid=rss
+- [N] Reporters on the Job: From Plymouth, Mass. to Naqoura, Lebanon | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/2026/1207/reporters-on-the-job-1207?icid=rss
+- [N] European nations plan to deport migrants to Rwanda. How did that go last time? | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/Africa/2026/1207/Rwanda-Europe-immigration-plan-history?icid=rss
+- [N] More states push for businesses to pay "fair share" of Medicaid | CBS News | 12-07 | https://www.cbsnews.com/news/medicaid-california-businesses-fair-share/
+- [N] A California lawmaker wants to stop AI from being used to write the state's laws | NPR | 12-07 | https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
+- [N] Inside the playbook of aggressive skincare stores, according to former employees | NPR | 12-07 | https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees
+- [N] Democrats have no mandate for the national popular vote compact | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/opinion/editorials/4823639/democrats-no-mandate-national-popular-vote-compact/
+- [N] Parental rights face critical test at the Supreme Court with Washington runaway law | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/news/supreme-court/4822334/parental-rights-supreme-court-test-washington-runaway-law/
+- [N] Search for MH370 resumes more than 12 years after disappearance | CBS News | 12-07 | https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/
+- [N] Epistemology and ‘Foreign Affairs’ | Interview: David Bahnsen | The Dispatch | 12-07 | https://thedispatch.com/podcast/remnant/epistemology-and-foreign-affairs-interview-david-bahnsen/
+- [N] The Deficit-Exploding Fantasy of Medicare for All | The Dispatch | 12-07 | https://thedispatch.com/article/congress-democrats-medicare-for-all-costs-deficits/
+- [N] Jensen Huang’s Alternate Reality | The Dispatch | 12-07 | https://thedispatch.com/article/jensen-huangs-testimony-corporate-governance-nvidia/
+- [N] From JD Vance, a preview of 2028 | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/daily-memo/4824584/from-jd-vance-a-preview-of-2028/
+- [N] Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts' | The Hill | 12-07 | https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/
 
-## government (17)
-[NEW] North Dakota National Guard soldiers to deploy overseas
-  2026-12-05 21:51Z | North Dakota Monitor (Not rated)
-  Family and friends of the North Dakota National Guard’s 816th Military Police Company gathered for an emotional farewell Saturday before the
-  https://northdakotamonitor.com/2026/12/05/north-dakota-national-guard-soldiers-to-deploy-overseas/
-[NEW] Today in Supreme Court History: December 5, 1933
-  2026-12-05 12:00Z | Reason (Lean Right?)
-  12/5/1933: The 21st Amendment is ratified. The post Today in Supreme Court History: December 5, 1933 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/
-[NEW] Virginia Democrats Want To Undo 2 Major Labor Laws. Taxpayers and Workers Could Pay the Price.
-  2026-12-05 12:00Z | Reason (Lean Right?)
-  The state's collective bargaining ban for government employees has saved a lot of money, while its right-to-work law fuels stronger labor ma
-  https://reason.com/2026/12/05/virginia-democrats-want-to-undo-2-major-labor-laws-taxpayers-and-workers-could-pay-the-price/
-[NEW] Open Thread
-  2026-12-06 08:00Z | Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/06/open-thread-410/
-- [N] The midterms are over and Democrats still don’t know who their leader is | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946
-- [N] State GOP chairs facing calls for removal nationwide | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212
-- [N] In a historic first, US population could shrink this year | North Dakota Monitor | 12-05 | https://northdakotamonitor.com/2026/12/05/repub/in-a-historic-first-us-population-could-shrink-this-year/
-- [S] Military Gallery will likely need millions more from state to prevent work stoppage, official says | North Dakota Monitor | 12-04 | https://northdakotamonitor.com/2026/12/04/military-gallery-will-likely-need-millions-more-from-state-to-prevent-work-stoppage-official-says/
+## government (11)
+[NEW] US Supreme Court to weigh last-minute purges of suspected noncitizen voters
+  2026-12-07 10:00Z | Stateline (Not rated)
+  The U.S. Supreme Court will soon decide whether states can conduct sweeping purges of alleged noncitizen voters just before elections, a key
+  https://stateline.org/2026/12/07/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
+[NEW] Judge Wilkinson Gets Closer To Actually Defending This Supreme Court But Still Misses The Mark
+  2026-12-06 22:02Z | Reason (Lean Right?)
+  Wilkinson rightly observes that a larger Court will create some procedural complexities, but only hints at why no reform is actually necessa
+  https://reason.com/volokh/2026/12/06/judge-wilkinson-gets-closer-to-actually-defending-this-supreme-court-but-still-misses-the-mark/
+[NEW] Today in Supreme Court History: December 6, 1865
+  2026-12-06 12:00Z | Reason (Lean Right?)
+  12/6/1865: The 13th Amendment is ratified. The post Today in Supreme Court History: December 6, 1865 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/06/today-in-supreme-court-history-december-6-1865-8/
+[NEW] If Justice Barrett Wants To "Regulate The Heck" Out of AR-15s, She Should "Grant The Heck" Out Of Other Cert Petitions
+  2026-12-07 03:32Z | Reason (Lean Right?)
+  The Court should just cut to the chase and grant pending cases concerning large-capacity magazines for this term.
+  https://reason.com/volokh/2026/12/06/if-justice-barret-wants-to-regulate-the-heck-out-of-ar-15s-she-should-grant-the-heck-out-of-other-cert-petitions/
+- [N] ‘This is where I pass the baton’: Chuck Schumer to retire from US Senate in 2028 | North Dakota Monitor +1 | 12-07 | https://northdakotamonitor.com/2026/12/06/repub/this-is-where-i-pass-the-baton-chuck-schumer-to-retire-from-us-senate-in-2028/
+- [N] ‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge | Politico Politics | 12-06 | https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068
+- [S] North Dakota National Guard soldiers to deploy overseas | North Dakota Monitor | 12-05 | https://northdakotamonitor.com/2026/12/05/north-dakota-national-guard-soldiers-to-deploy-overseas/
 - [S] Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold | SCOTUSblog | 12-05 | https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
-- [S] Congressional Democrats inspect Appleton immigrant detention center | Minnesota Reformer | 12-04 | https://minnesotareformer.com/2026/12/04/congressional-democrats-inspect-appleton-immigrant-detention-center/
-- [S] Supreme Court agrees to hear case on procedural requirements in criminal appeals | SCOTUSblog | 12-04 | https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/
-- [S] US Supreme Court gears up to hear third-country removal arguments | Minnesota Reformer | 12-04 | https://minnesotareformer.com/2026/12/04/repub/us-supreme-court-gears-up-to-hear-third-country-removal-arguments/
-- [S] AG Ellison’s office calls Xcel’s ‘rate freeze’ an ‘accounting gimmick’ | Minnesota Reformer | 12-04 | https://minnesotareformer.com/2026/12/04/xcel-rolls-out-a-rate-freeze-ag-ellisons-office-calls-it-an-accounting-gimmick/
-- [S] Trump’s DOJ drops pre-midterms subpoenas of election officials in California | Stateline | 12-04 | https://stateline.org/2026/12/04/repub/trumps-doj-drops-pre-midterms-subpoenas-of-election-officials-in-california/
-- [S] Justices to hear challenge to Trump administration’s deportation of immigrants to third-party countries | SCOTUSblog | 12-04 | https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/
-- [S] New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026 | Politico Politics | 12-04 | https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796
-- [S] Amid rising hunger, Trump changes could push millions more off federal food aid | Stateline | 12-04 | https://stateline.org/2026/12/04/amid-rising-hunger-trump-changes-could-push-millions-more-off-federal-food-aid/
+- [S] The midterms are over and Democrats still don’t know who their leader is | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946
+- [S] State GOP chairs facing calls for removal nationwide | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212
+- [S] In a historic first, US population could shrink this year | North Dakota Monitor | 12-05 | https://northdakotamonitor.com/2026/12/05/repub/in-a-historic-first-us-population-could-shrink-this-year/
 
-## economics (9)
+## economics (6)
+[NEW] The cost of running a retail bank branch network
+  2026-12-07 05:00Z | Banking Dive (Center?)
+  JLL benchmarked 4,713 U.S. retail bank branches to separate the costs a market sets from the costs a portfolio team can still influence.
+  https://www.bankingdive.com/spons/the-cost-of-running-a-retail-bank-branch-network/876489/
 [SEEN SINCE 2026-12-04] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
   2026-12-03 09:00Z | Tax Foundation (Not rated)
   In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
@@ -74,54 +74,36 @@ Untold digest file: front. Built 2026-12-06 10:13Z. Sections: news, government, 
   2026-12-01 18:53Z | Tax Foundation (Not rated)
   Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and
   https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/
-[SEEN SINCE 2026-12-05] Federal Reserve Board announces approval of application by First Bancorp
-  2026-12-04 21:30Z | Federal Reserve press releases (Not rated)
-  Federal Reserve Board announces approval of application by First Bancorp
-  https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
-[SEEN SINCE 2026-12-05] Trade groups to drop Fed stress-test lawsuit
-  2026-12-04 12:25Z | Banking Dive (Center?)
-  Increased transparency and public input the central bank has instilled in the stress-test process should boost “accuracy and allow more thou
-  https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/
-- [S] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds | Tax Foundation | 12-04 | https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
+[SEEN SINCE 2026-12-05] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds
+  2026-12-04 17:03Z | Tax Foundation (Not rated)
+  New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expecte
+  https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
 - [S] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
-- [S] Citi promotes 277 to managing director | Banking Dive | 12-04 | https://www.bankingdive.com/news/citi-promotes-277-to-managing-director/876448/
-- [S] TD shifts into growth mode | Banking Dive | 12-04 | https://www.bankingdive.com/news/td-us-branch-expansion-ai-chief-europe-executive-aml-chun/876432/
 - [S] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
-## defense (9)
-[NEW] What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding
+## defense (7)
+[NEW] The Promise and Peril of Underwater Autonomy
+  2026-12-07 09:00Z | War on the Rocks (Not rated)
+  As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the
+  https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/
+[NEW] How Iran Adapts to an Increasingly Hostile Iraq
+  2026-12-07 08:30Z | War on the Rocks (Not rated)
+  Iran’s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the bo
+  https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/
+[NEW] Global arms-industry revenue climbs to record in 2025, SIPRI reports
+  2026-12-06 23:01Z | Defense News (Center?)
+  The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% fr
+  https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/
+[SEEN SINCE 2026-12-06] What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding
   2026-12-06 05:27Z | Breaking Defense (Not rated)
   Breaking Defense’s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete
   https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/
-[NEW] Hegseth calls $1.5T ask an ‘absolute requirement’
-  2026-12-05 22:25Z | Breaking Defense (Not rated)
-  “Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not re
-  https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/
-[NEW] Laser focused: Caudle urges Pentagon-wide directed energy strategy
-  2026-12-05 21:18Z | Breaking Defense (Not rated)
-  Caudle has long advocated for integrating laser weapons on ships more quickly.
-  https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/
-[NEW] Nidal Hasan executed by firing squad at Fort Hood
-  2026-12-06 04:39Z | Defense News (Center?); Breitbart (Right?)
-  Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was ex
-  https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/
-  https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/
-- [S] US Army to prioritize plug-and-play features in spending on new weapons | Defense News | 12-04 | https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/
-- [S] US F-16 goes down near Iran, pilot rescued by drone boat | Defense News | 12-04 | https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/
-- [S] DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems | Defense One | 12-04 | https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/
-- [S] Bridges, Blockades, and (Political) Banishment | War on the Rocks | 12-04 | https://warontherocks.com/bridges-blockades-and-political-banishment/
-- [S] FBI cyber chief urges firms to prep for quantum-resistant encryption | Defense One | 12-04 | https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/
+- [S] Hegseth calls $1.5T ask an ‘absolute requirement’ | Breaking Defense | 12-05 | https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/
+- [S] Laser focused: Caudle urges Pentagon-wide directed energy strategy | Breaking Defense | 12-05 | https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/
+- [S] Nidal Hasan executed by firing squad at Fort Hood | Defense News | 12-06 | https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/
 
-## law (3)
-[SEEN SINCE 2026-12-05] California Attorney General Pulls The Plug On Death Penalty Defense
-  2026-12-04 22:00Z | Above the Law (Lean Left?)
-  This position could mean prosecutors can no longer seek the death penalty if the state Supreme Court agrees. The post California Attorney Ge
-  https://abovethelaw.com/2026/12/california-attorney-general-pulls-the-plug-on-death-penalty-defense/
-[SEEN SINCE 2026-12-05] Someone At This Major Law Firm Took Over The Firm’s Instagram And Chose Violence — See Also
-  2026-12-05 00:32Z | Above the Law (Lean Left?)
-  'Forget You Have A Family And Work 20 Hours A Day' -- Law Firm's Most Honest Recruiting Post Gets Deleted: Someone with an axe to grind got 
-  https://abovethelaw.com/2026/12/someone-at-this-major-law-firm-took-over-the-firms-instagram-and-chose-violence-see-also/
-[SEEN SINCE 2026-12-05] Stat(s) Of The Week: In The Line Of Fire
-  2026-12-05 00:02Z | Above the Law (Lean Left?)
-  Second Amendment case pits popularity against dangerousness. The post Stat(s) Of The Week: In The Line Of Fire appeared first on Above the L
-  https://abovethelaw.com/2026/12/stats-of-the-week-in-the-line-of-fire/
+## law (1)
+[NEW] Putting Together A Team — See Generally
+  2026-12-06 23:52Z | Above the Law (Lean Left?)
+  Foley Hoag Casts Ocean's 14: Amal Clooney is joining Foley Hoag as a New York partner to co-chair a new Global Disputes practice with former
+  https://abovethelaw.com/2026/12/putting-together-a-team-see-generally/

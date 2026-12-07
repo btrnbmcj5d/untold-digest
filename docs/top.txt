@@ -1,127 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] MN Corn Matters
-  2026-12-05 13:56Z | Red River Farm Network (Not rated)
-  In this edition of Minnesota Corn Matters, University of Minnesota Extension, Liz Stahl promotes the Strategic Farming Let’s Talk Crops[more
-  https://www.rrfn.com/2026/12/05/mn-corn-matters-207/
+(poetry) [NEW] The Prodigal in Autumn: Encounters With the Poetry of Derek Walcott
+  2026-12-07 08:50Z | Literary Hub (Not rated)
+  Derek, you hate quotation but love provocation. Or, put accurately, you love when quotation does mischief. So, to be mischievous and provoke
+  https://lithub.com/the-prodigal-in-autumn-encounters-with-the-poetry-of-derek-walcott/
 
-(government) [NEW] North Dakota National Guard soldiers to deploy overseas
-  2026-12-05 21:51Z | North Dakota Monitor (Not rated)
-  Family and friends of the North Dakota National Guard’s 816th Military Police Company gathered for an emotional farewell Saturday before the
-  https://northdakotamonitor.com/2026/12/05/north-dakota-national-guard-soldiers-to-deploy-overseas/
+(science) [NEW] Physicists 'squeeze' the largest object yet into a near-quantum state
+  2026-12-07 05:00Z | Phys.org Physics (Center?)
+  How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a 
+  https://phys.org/news/2026-12-physicists-largest-quantum-state.html
 
-(agriculture) [NEW] MFU Minute
-  2026-12-05 14:00Z | Red River Farm Network (Not rated)
-  In the MFU Minute, Minnesota Farmers Union Special Products Coordinator Dave Endicott offers an update on the MFU Processing Facility.[more]
-  https://www.rrfn.com/2026/12/05/mfu-minute-200/
+(atom) [NEW] Measurement Principles
+  2026-12-07 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.07570v1 Announce Type: new Abstract: Beam diagnostics and instrumentation are essential components of all types of accelerators. 
+  https://arxiv.org/abs/2612.07570
 
-(agriculture) [NEW] SD Corn Comments
-  2026-12-05 13:58Z | Red River Farm Network (Not rated)
-  In South Dakota Corn Comments, South Dakota Corn Executive Director DaNita Murray talks about benefits of year-round E15. Listen to[more] Th
-  https://www.rrfn.com/2026/12/05/sd-corn-comments-345/
+(agriculture) [NEW] Beet Stock Values
+  2026-12-06 16:47Z | Red River Farm Network (Not rated)
+  According to Acres & Shares broker, Jayson Menke, last week 742 American Crystal Sugar Company beet shares were brokered at[more] The post B
+  https://www.rrfn.com/2026/12/06/beet-stock-values-102/
 
-(science) [NEW] Freaking Metal Bending Lasers
-  2026-12-06 09:00Z | Hackaday (Not rated)
-  For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But wha
-  https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/
+(local) [NEW] 5 questions every school district should ask about AI use
+  2026-12-07 05:00Z | K-12 Dive (Center?)
+  Five questions to help district leaders guide safe, effective AI use for students and teachers.
+  https://www.k12dive.com/spons/5-questions-every-school-district-should-ask-about-ai-use/875925/
 
-(government) [NEW] Today in Supreme Court History: December 5, 1933
-  2026-12-05 12:00Z | Reason (Lean Right?)
-  12/5/1933: The 21st Amendment is ratified. The post Today in Supreme Court History: December 5, 1933 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/
+(government) [NEW] US Supreme Court to weigh last-minute purges of suspected noncitizen voters
+  2026-12-07 10:00Z | Stateline (Not rated)
+  The U.S. Supreme Court will soon decide whether states can conduct sweeping purges of alleged noncitizen voters just before elections, a key
+  https://stateline.org/2026/12/07/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
 
-(government) [NEW] Virginia Democrats Want To Undo 2 Major Labor Laws. Taxpayers and Workers Could Pay the Price.
-  2026-12-05 12:00Z | Reason (Lean Right?)
-  The state's collective bargaining ban for government employees has saved a lot of money, while its right-to-work law fuels stronger labor ma
-  https://reason.com/2026/12/05/virginia-democrats-want-to-undo-2-major-labor-laws-taxpayers-and-workers-could-pay-the-price/
+(government) [NEW] Judge Wilkinson Gets Closer To Actually Defending This Supreme Court But Still Misses The Mark
+  2026-12-06 22:02Z | Reason (Lean Right?)
+  Wilkinson rightly observes that a larger Court will create some procedural complexities, but only hints at why no reform is actually necessa
+  https://reason.com/volokh/2026/12/06/judge-wilkinson-gets-closer-to-actually-defending-this-supreme-court-but-still-misses-the-mark/
 
-(defense) [NEW] What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding
-  2026-12-06 05:27Z | Breaking Defense (Not rated)
-  Breaking Defense’s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete
-  https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/
+(government) [NEW] Today in Supreme Court History: December 6, 1865
+  2026-12-06 12:00Z | Reason (Lean Right?)
+  12/6/1865: The 13th Amendment is ratified. The post Today in Supreme Court History: December 6, 1865 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/06/today-in-supreme-court-history-december-6-1865-8/
 
-(defense) [NEW] Hegseth calls $1.5T ask an ‘absolute requirement’
-  2026-12-05 22:25Z | Breaking Defense (Not rated)
-  “Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not re
-  https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/
+(business) [NEW] What your AI invoice doesn’t show you
+  2026-12-07 05:00Z | CFO Dive (Center?)
+  Tokens are often a fraction of what AI costs. Missing the rest puts your margins, forecasts, and balance sheet at risk.
+  https://www.cfodive.com/spons/what-your-ai-invoice-doesnt-show-you/876028/
 
-(defense) [NEW] Laser focused: Caudle urges Pentagon-wide directed energy strategy
-  2026-12-05 21:18Z | Breaking Defense (Not rated)
-  Caudle has long advocated for integrating laser weapons on ships more quickly.
-  https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/
+(supplychain) [NEW] 4 manufacturing shifts that will define operational performance in 2027
+  2026-12-07 05:00Z | Manufacturing Dive (Center?)
+  Four shifts will push manufacturers to prove technology’s value on the plant floor.
+  https://www.manufacturingdive.com/spons/4-manufacturing-shifts-that-will-define-operational-performance-in-2027/876327/
 
-(defense) [NEW] Nidal Hasan executed by firing squad at Fort Hood
-  2026-12-06 04:39Z | Defense News (Center?); Breitbart (Right?)
-  Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was ex
-  https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/
-  https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/
+(supplychain) [NEW] Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways
+  2026-12-06 12:00Z | FreightWaves (Center?)
+  Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The
+  https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways
 
-(news) [NEW] Report: Omar Ex-Husband's Assisted Living Firm Collects $2.7M in Medicaid – No Working Phone
-  2026-12-05 23:21Z | Breitbart (Right?)
-  A Minneapolis assisted living company whose listed manager is the former husband of Rep. Ilhan Omar (D-MN) has collected more than $2.7 mill
-  https://www.breitbart.com/politics/2026/12/05/report-omar-ex-husbands-assisted-living-firm-collects-2-7m-in-medicaid-no-working/
+(atom) [NEW] Neutron irradiation and annealing of diodes from 8-inch p-type silicon wafers mimicking the HL-LHC fluence and annealing timeline
+  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.07037v1 Announce Type: new Abstract: High-energy physics experiments typically design and qualify their detector components by st
+  https://arxiv.org/abs/2612.07037
 
-(supplychain) [NEW] Spot and rejection rate separation suggests shipper strategy shift
-  2026-12-06 01:30Z | FreightWaves (Center?)
-  Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot a
-  https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift
+(atom) [NEW] Unleashing NA62's full physics potential: status and prospects
+  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.07213v1 Announce Type: new Abstract: The NA62 experiment at CERN collected a large sample of in-flight $K^+$ decays during Run 1 
+  https://arxiv.org/abs/2612.07213
 
-(math) [NEW] More posts, letters, talks, petitions, resources
-  2026-12-05 23:00Z | Terence Tao (Center?)
-  Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Asses
-  https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
+(atom) [NEW] Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\sqrt{s}$ = 13 TeV at the LHC
+  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.07579v1 Announce Type: new Abstract: In this Letter, the first measurement of normalized net-proton cumulants up to the sixth ord
+  https://arxiv.org/abs/2612.07579
 
-(news) [NEW] American Culture Quiz: Test yourself on midnight munchies and tipping traditions
-  2026-12-06 05:00Z | Fox News (Lean Right?)
-  The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of midnight mu
-  https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions
+(agriculture) [NEW] Farm Bill Breakthrough?
+  2026-12-07 01:23Z | Red River Farm Network (Not rated)
+  With an impasse over nutrition assistance apparently resolved, the farm bill has a path forward. Politico reports congressional negotiators 
+  https://www.rrfn.com/2026/12/06/farm-bill-breakthrough/
 
-(news) [NEW] Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury
-  2026-12-06 05:00Z | Fox News (Lean Right?)
-  Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backl
-  https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury
+(agriculture) [NEW] Clark Passes
+  2026-12-06 15:34Z | Red River Farm Network (Not rated)
+  Funeral services will be held Friday for Sandra Clark in Bottineau. Before retiring, Clark, 74, was director of member services[more] The po
+  https://www.rrfn.com/2026/12/06/clark-passes/
 
-(news) [NEW] I taught her to fly. Then, she left.
-  2026-12-06 05:00Z | Christian Science Monitor (Center)
-  A daughter grows up. She thrives. Her mother wonders what happens now.
-  https://www.csmonitor.com/The-Home-Forum/2026/1206/mother-daughter-thrive?icid=rss
+(crypto) [NEW] Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys
+  2026-12-07 01:00Z | IACR News (Center?)
+  ePrint Report: Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys MARIA LESLIE, Ratna Dutta Thresho
+  https://iacr.org/news/item/30856
 
-(news) [NEW] Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance
-  2026-12-06 05:00Z | NPR (Center)
-  Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and t
-  https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds
+(latin) [NEW] RC Bulletin ~ December 6, 2026
+  2026-12-06 18:23Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Roman builder’s footprint found at Alpheton villa in Suffolk, England | Archaeology News Online Magazine Archaeologists examin
+  https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
+  https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
 
-(news) [NEW] You can now trade stocks almost around the clock, 5 days a week. Not many are happy
-  2026-12-06 05:00Z | NPR (Center)
-  It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implicat
-  https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it
+(local) [NEW] Week In Review: Districts’ scrutiny of Google, AI grows
+  2026-12-07 05:00Z | K-12 Dive (Center?)
+  We’re rounding up last week’s news, from Supreme Court oral arguments to Boston school closures.
+  https://www.k12dive.com/news/week-in-review-december-7-2026/876497/
 
-(news) [NEW] What the AR-15 argument tells us about the Supreme Court
-  2026-12-06 10:00Z | Washington Examiner (Right)
-  The nine justices of the Supreme Court appeared divided along predictable ideological lines during this week’s oral arguments on the constit
-  https://www.washingtonexaminer.com/opinion/editorials/4823007/ar-15-argument-supreme-court/
+(government) [NEW] If Justice Barrett Wants To "Regulate The Heck" Out of AR-15s, She Should "Grant The Heck" Out Of Other Cert Petitions
+  2026-12-07 03:32Z | Reason (Lean Right?)
+  The Court should just cut to the chase and grant pending cases concerning large-capacity magazines for this term.
+  https://reason.com/volokh/2026/12/06/if-justice-barret-wants-to-regulate-the-heck-out-of-ar-15s-she-should-grant-the-heck-out-of-other-cert-petitions/
 
-(news) [NEW] The two words inscribed on the Washington Monument America needs to remember
-  2026-12-06 10:00Z | Washington Examiner (Right)
-  At the very top of the Washington Monument, overlooking our nation’s capital, are two Latin words most Americans will never see: Laus Deo. O
-  https://www.washingtonexaminer.com/op-eds/4823599/america-christian-heritage-laus-deo/
+(science) [NEW] A Review on cobalt-free positrodes for protonic ceramic cells
+  2026-12-07 08:52Z | Physics World (Center?)
+  Interview with Dr Freddy A Vargas-Mena from University of Concepción about their recent Review article The post A Review on cobalt-free posi
+  https://physicsworld.com/a/a-review-on-cobalt-free-positrodes-for-protonic-ceramic-cells/
 
-(news) [NEW] Fairfax County has a violent crime problem despite Democrats’ claims
-  2026-12-06 10:00Z | Washington Examiner (Right)
-  Virginia Democrats have been insisting that Fairfax County, a sanctuary jurisdiction President Donald Trump is vowing to “clean up,” remains
-  https://www.washingtonexaminer.com/news/crime/4823991/fairfax-county-violent-crime-problem-democrats/
+(science) [NEW] Galileo – the musical: meet the creators of the new Broadway show
+  2026-12-06 10:30Z | Physics World (Center?)
+  Robert P Crease talks to the creators of a new Broadway musical about Galileo The post <em>Galileo</em> – the musical: meet the creators of 
+  https://physicsworld.com/a/galileo-the-musical-meet-the-creators-of-the-new-broadway-show/
 
-(news) [NEW] Fire breaks out in Chinese traffic tunnel, killing 26
-  2026-12-06 04:20Z | NPR (Center)
-  Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a lo
-  https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26
+(defense) [NEW] The Promise and Peril of Underwater Autonomy
+  2026-12-07 09:00Z | War on the Rocks (Not rated)
+  As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the
+  https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/
 
-(news) [NEW] Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’
-  2026-12-06 04:00Z | Fox News (Lean Right?)
-  Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the Ameri
-  https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud
+(poetry) [NEW] Carolyn Dinshaw and Garth Greenwell on Queer Theory and Queer Fiction
+  2026-12-07 08:15Z | Literary Hub (Not rated)
+  Bringing together novelists and poets with literary theorists and literary historians, Creative Writing and Critical Thought is a series of 
+  https://lithub.com/carolyn-dinshaw-and-garth-greenwell-on-queer-theory-and-queer-fiction/
 
-(news) [NEW] Who pulled the trigger in North Carolina firefighter's shooting death?
-  2026-12-06 02:05Z | CBS News (Lean Left?)
-  MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own
-  https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/
+(atom) [NEW] Separating model error from measurement error in storage ring diagnostics before themachine is built
+  2026-12-07 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.06830v1 Announce Type: new Abstract: A next-generation electron storage ring runs at high current, small bunch size and strong no
+  https://arxiv.org/abs/2612.06830
