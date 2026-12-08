@@ -1,127 +1,126 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(poetry) [NEW] The Prodigal in Autumn: Encounters With the Poetry of Derek Walcott
-  2026-12-07 08:50Z | Literary Hub (Not rated)
-  Derek, you hate quotation but love provocation. Or, put accurately, you love when quotation does mischief. So, to be mischievous and provoke
-  https://lithub.com/the-prodigal-in-autumn-encounters-with-the-poetry-of-derek-walcott/
+(local) [NEW] North Dakota High “AA” School Basketball Polls
+  2026-12-08 09:24Z | KFGO (Fargo) (Not rated)
+  Boys basketball Polls Dec 7, 2026 Division AA 1, Bismarck (9 first-place votes), 1-0, 65; 2, Bismarck Century (5), 0-0, 59; 3, West Fargo Ho
+  https://kfgo.com/2026/12/08/north-dakota-high-school-basketball-polls/
 
-(science) [NEW] Physicists 'squeeze' the largest object yet into a near-quantum state
-  2026-12-07 05:00Z | Phys.org Physics (Center?)
-  How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a 
-  https://phys.org/news/2026-12-physicists-largest-quantum-state.html
+(science) [NEW] Fermilab-led research takes the noise out of quantum networking
+  2026-12-07 14:44Z | Fermilab news (Not rated)
+  Fermilab scientists led research on sending pairs of entangled photons alongside conventional internet traffic more than 30 miles through fi
+  https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/
 
-(atom) [NEW] Measurement Principles
-  2026-12-07 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.07570v1 Announce Type: new Abstract: Beam diagnostics and instrumentation are essential components of all types of accelerators. 
-  https://arxiv.org/abs/2612.07570
+(atom) [NEW] Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.08395v1 Announce Type: new Abstract: Machine learning surrogates for accelerator beams can be useful for beam optimization, virtu
+  https://arxiv.org/abs/2612.08395
 
-(agriculture) [NEW] Beet Stock Values
-  2026-12-06 16:47Z | Red River Farm Network (Not rated)
-  According to Acres & Shares broker, Jayson Menke, last week 742 American Crystal Sugar Company beet shares were brokered at[more] The post B
-  https://www.rrfn.com/2026/12/06/beet-stock-values-102/
+(atom) [NEW] $\mu$CATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.08521v1 Announce Type: new Abstract: To address some of the technical challenges behind building a future 10-TeV-scale muon colli
+  https://arxiv.org/abs/2612.08521
 
-(local) [NEW] 5 questions every school district should ask about AI use
-  2026-12-07 05:00Z | K-12 Dive (Center?)
-  Five questions to help district leaders guide safe, effective AI use for students and teachers.
-  https://www.k12dive.com/spons/5-questions-every-school-district-should-ask-about-ai-use/875925/
+(atom) [NEW] Beam intensity and quality predictions for laser-accelerated ions after capture and transport
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2605.09574v2 Announce Type: replace Abstract: Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens o
+  https://arxiv.org/abs/2605.09574
 
-(government) [NEW] US Supreme Court to weigh last-minute purges of suspected noncitizen voters
-  2026-12-07 10:00Z | Stateline (Not rated)
-  The U.S. Supreme Court will soon decide whether states can conduct sweeping purges of alleged noncitizen voters just before elections, a key
-  https://stateline.org/2026/12/07/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
+(government) [NEW] Fargo lawmaker in intensive care after surgery complications
+  2026-12-07 22:57Z | North Dakota Monitor (Not rated)
+  A Fargo legislator is hospitalized in intensive care after complications developed from a surgery. Rep. Jared Hendrix underwent spinal surge
+  https://northdakotamonitor.com/2026/12/07/fargo-lawmaker-in-intensive-care-after-surgery-complications/
 
-(government) [NEW] Judge Wilkinson Gets Closer To Actually Defending This Supreme Court But Still Misses The Mark
-  2026-12-06 22:02Z | Reason (Lean Right?)
-  Wilkinson rightly observes that a larger Court will create some procedural complexities, but only hints at why no reform is actually necessa
-  https://reason.com/volokh/2026/12/06/judge-wilkinson-gets-closer-to-actually-defending-this-supreme-court-but-still-misses-the-mark/
+(government) [NEW] Minnesota could be 4th state to allow Uber and Lyft drivers to unionize
+  2026-12-07 21:35Z | Minnesota Reformer (Lean Left?)
+  Two years after securing some of the highest minimum pay rates in the country, Uber and Lyft drivers returned to the Minnesota Capitol Monda
+  https://minnesotareformer.com/2026/12/07/minnesota-could-be-4th-state-to-allow-uber-and-lyft-drivers-to-unionize/
 
-(government) [NEW] Today in Supreme Court History: December 6, 1865
-  2026-12-06 12:00Z | Reason (Lean Right?)
-  12/6/1865: The 13th Amendment is ratified. The post Today in Supreme Court History: December 6, 1865 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/06/today-in-supreme-court-history-december-6-1865-8/
+(government) [NEW] Commentary: In small town North Dakota, Head Start needs Congress to step up
+  2026-12-07 11:00Z | North Dakota Monitor (Not rated)
+  In small towns across North Dakota, we look out for our neighbors. We know the families who live down the road, the teachers who care for ou
+  https://northdakotamonitor.com/2026/12/07/in-small-town-north-dakota-head-start-needs-congress-to-step-up/
 
-(business) [NEW] What your AI invoice doesn’t show you
-  2026-12-07 05:00Z | CFO Dive (Center?)
-  Tokens are often a fraction of what AI costs. Missing the rest puts your margins, forecasts, and balance sheet at risk.
-  https://www.cfodive.com/spons/what-your-ai-invoice-doesnt-show-you/876028/
+(defense) [NEW] British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier
+  2026-12-07 17:19Z | Defense News (Center?)
+  The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it
+  https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/
 
-(supplychain) [NEW] 4 manufacturing shifts that will define operational performance in 2027
-  2026-12-07 05:00Z | Manufacturing Dive (Center?)
-  Four shifts will push manufacturers to prove technology’s value on the plant floor.
-  https://www.manufacturingdive.com/spons/4-manufacturing-shifts-that-will-define-operational-performance-in-2027/876327/
+(faith) [NEW] After Colorado flooding, Lutherans care for neighbors
+  2026-12-07 21:00Z | LCMS Reporter (Not rated)
+  More than 6,300 people were forced to evacuate their homes during a series of storms that moved through southwestern Colorado in late Octobe
+  https://reporter.lcms.org/2026/colorado-flooding-lutherans-care/
 
-(supplychain) [NEW] Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways
-  2026-12-06 12:00Z | FreightWaves (Center?)
-  Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The
-  https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways
+(faith) [NEW] A Major Financial Blessing for Lutheran Schools
+  2026-12-07 14:27Z | Lutheran Witness (Not rated)
+  With the Federal Scholarship Tax Credit (FSTC), a donor may give up to $1,700 for student scholarships at any K-12 school, including parochi
+  https://witness.lcms.org/2026/a-major-financial-blessing-for-lutheran-schools/
 
-(atom) [NEW] Neutron irradiation and annealing of diodes from 8-inch p-type silicon wafers mimicking the HL-LHC fluence and annealing timeline
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07037v1 Announce Type: new Abstract: High-energy physics experiments typically design and qualify their detector components by st
-  https://arxiv.org/abs/2612.07037
+(agriculture) [NEW] 100 Years for NDFU
+  2026-12-07 15:24Z | Red River Farm Network (Not rated)
+  The North Dakota Farmers Union are hosting its 100th annual convention Friday and Saturday in Bismarck. In this Facebook post,[more] The pos
+  https://www.rrfn.com/2026/12/07/100-years-for-ndfu/
 
-(atom) [NEW] Unleashing NA62's full physics potential: status and prospects
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07213v1 Announce Type: new Abstract: The NA62 experiment at CERN collected a large sample of in-flight $K^+$ decays during Run 1 
-  https://arxiv.org/abs/2612.07213
+(agriculture) [NEW] A Good Year for Sunflowers
+  2026-12-07 14:39Z | Red River Farm Network (Not rated)
+  Despite dry conditions during the 2026 growing season, Sharon, North Dakota farmer Ben Vig was pleasantly surprised by the performance[more]
+  https://www.rrfn.com/2026/12/07/a-good-year-for-sunflowers/
 
-(atom) [NEW] Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\sqrt{s}$ = 13 TeV at the LHC
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07579v1 Announce Type: new Abstract: In this Letter, the first measurement of normalized net-proton cumulants up to the sixth ord
-  https://arxiv.org/abs/2612.07579
+(science) [NEW] Making the Quantum World Accessible: Quantum Tunneling Explained
+  2026-12-07 10:00Z | Physics (APS) (Not rated)
+  Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak into a circuit you can hold your
+  http://link.aps.org/doi/10.1103/Physics.19.169
 
-(agriculture) [NEW] Farm Bill Breakthrough?
-  2026-12-07 01:23Z | Red River Farm Network (Not rated)
-  With an impasse over nutrition assistance apparently resolved, the farm bill has a path forward. Politico reports congressional negotiators 
-  https://www.rrfn.com/2026/12/06/farm-bill-breakthrough/
+(government) [NEW] Utility regulators are looking at energy affordability — and everyone has ideas
+  2026-12-07 13:00Z | Minnesota Reformer (Lean Left?)
+  After a midterm election season dominated by cost-of-living concerns, Minnesota utility regulators are readying an energy-affordability to-d
+  https://minnesotareformer.com/2026/12/07/utility-regulators-are-looking-at-energy-affordability-and-everyone-has-ideas/
 
-(agriculture) [NEW] Clark Passes
-  2026-12-06 15:34Z | Red River Farm Network (Not rated)
-  Funeral services will be held Friday for Sandra Clark in Bottineau. Before retiring, Clark, 74, was director of member services[more] The po
-  https://www.rrfn.com/2026/12/06/clark-passes/
+(defense) [NEW] Refining layered drone defense: commanders discuss how to ‘stop the swarm’
+  2026-12-07 15:46Z | Defense News (Center?)
+  Army commanders from a range of disciplines talk through how to best defend from drone swarms in this highlighted panel from AUSA 2026.
+  https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/
 
-(crypto) [NEW] Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys
-  2026-12-07 01:00Z | IACR News (Center?)
-  ePrint Report: Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys MARIA LESLIE, Ratna Dutta Thresho
-  https://iacr.org/news/item/30856
+(defense) [NEW] US Army officials want unique ‘data backbone’ to power NATO eastern defense
+  2026-12-07 13:06Z | Defense News (Center?)
+  With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say 
+  https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/
 
-(latin) [NEW] RC Bulletin ~ December 6, 2026
-  2026-12-06 18:23Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Roman builder’s footprint found at Alpheton villa in Suffolk, England | Archaeology News Online Magazine Archaeologists examin
-  https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
-  https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
+(supplychain) [NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
+  2026-12-07 10:15Z | Trucking Dive (Center?)
+  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
+  https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/
 
-(local) [NEW] Week In Review: Districts’ scrutiny of Google, AI grows
-  2026-12-07 05:00Z | K-12 Dive (Center?)
-  We’re rounding up last week’s news, from Supreme Court oral arguments to Boston school closures.
-  https://www.k12dive.com/news/week-in-review-december-7-2026/876497/
+(supplychain) [NEW] Earlier Lunar New Year could squeeze supply chains in Q1
+  2026-12-07 09:29Z | Supply Chain Dive (Center?)
+  A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supp
+  https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/
 
-(government) [NEW] If Justice Barrett Wants To "Regulate The Heck" Out of AR-15s, She Should "Grant The Heck" Out Of Other Cert Petitions
-  2026-12-07 03:32Z | Reason (Lean Right?)
-  The Court should just cut to the chase and grant pending cases concerning large-capacity magazines for this term.
-  https://reason.com/volokh/2026/12/06/if-justice-barret-wants-to-regulate-the-heck-out-of-ar-15s-she-should-grant-the-heck-out-of-other-cert-petitions/
+(news) [NEW] DHS says suspect in killing of Minnesota police chief in U.S. illegally
+  2026-12-07 23:45Z | CBS News (Lean Left?)
+  The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neig
+  https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/
 
-(science) [NEW] A Review on cobalt-free positrodes for protonic ceramic cells
-  2026-12-07 08:52Z | Physics World (Center?)
-  Interview with Dr Freddy A Vargas-Mena from University of Concepción about their recent Review article The post A Review on cobalt-free posi
-  https://physicsworld.com/a/a-review-on-cobalt-free-positrodes-for-protonic-ceramic-cells/
+(business) [NEW] Apple maneuvers in wallet lawsuit
+  2026-12-07 10:39Z | Payments Dive (Center?)
+  The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s di
+  https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/
 
-(science) [NEW] Galileo – the musical: meet the creators of the new Broadway show
-  2026-12-06 10:30Z | Physics World (Center?)
-  Robert P Crease talks to the creators of a new Broadway musical about Galileo The post <em>Galileo</em> – the musical: meet the creators of 
-  https://physicsworld.com/a/galileo-the-musical-meet-the-creators-of-the-new-broadway-show/
+(science) [NEW] Inside a Trojan Power Strip
+  2026-12-08 06:00Z | Hackaday (Not rated)
+  Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the ba
+  https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/
 
-(defense) [NEW] The Promise and Peril of Underwater Autonomy
-  2026-12-07 09:00Z | War on the Rocks (Not rated)
-  As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the
-  https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/
+(government) [NEW] Sen. Hoeven says more aid for farmers being discussed
+  2026-12-07 22:46Z | North Dakota Monitor (Not rated)
+  North Dakota Sen. John Hoeven said a farm financial aid package could take shape to go along with a farm bill that Congress could pass by th
+  https://northdakotamonitor.com/2026/12/07/sen-hoeven-says-more-aid-for-farmers-being-discussed/
 
-(poetry) [NEW] Carolyn Dinshaw and Garth Greenwell on Queer Theory and Queer Fiction
-  2026-12-07 08:15Z | Literary Hub (Not rated)
-  Bringing together novelists and poets with literary theorists and literary historians, Creative Writing and Critical Thought is a series of 
-  https://lithub.com/carolyn-dinshaw-and-garth-greenwell-on-queer-theory-and-queer-fiction/
+(government) [NEW] Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker
+  2026-12-07 17:09Z | SCOTUSblog (Not rated)
+  
+  https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/
 
-(atom) [NEW] Separating model error from measurement error in storage ring diagnostics before themachine is built
-  2026-12-07 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.06830v1 Announce Type: new Abstract: A next-generation electron storage ring runs at high current, small bunch size and strong no
-  https://arxiv.org/abs/2612.06830
+(defense) [NEW] Pentagon is developing baseline AI training for personnel
+  2026-12-07 17:23Z | Defense One (Not rated)
+  The Defense Intelligence Training and Education Board is working on some "very basic" requirements, a top training official said.
+  https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/

@@ -1,109 +1,124 @@
-Untold digest file: front. Built 2026-12-07 10:39Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-08 10:26Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Israeli opposition leader says he has formed a new government
-  2026-12-06 22:26Z | CBS News (Lean Left?); PBS NewsHour (Center?)
-  The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.
-  https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/
-  https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval
-[NEW] Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis
-  2026-12-06 13:34Z | PBS NewsHour (Center?); NPR (Center)
-  The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-own
-  https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis
-  https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis
-[NEW] A public radio station had to say 'Gulf of America.' Its leader quit
-  2026-12-07 05:01Z | NPR (Center)
-  Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its sou
-  https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm
-[NEW] Sleepless nights and disrupted lives: California town relaxes mosque restrictions despite neighbors' pleas
-  2026-12-07 05:00Z | Fox News (Lean Right?)
-  The Los Gatos Town Council voted 4-1 to extend prayer hours at the West Valley Muslim Association mosque during Ramadan, despite resident no
-  https://www.foxnews.com/politics/sleepless-nights-disrupted-lives-california-town-relaxes-mosque-restrictions-despite-neighbors-pleas
-- [N] Schumer eyes reshaping Washington with move Republicans refused to take on the filibuster | Fox News | 12-07 | https://www.foxnews.com/politics/schumer-eyes-reshaping-washington-move-republicans-refused-filibuster
-- [N] 85 years after Pearl Harbor, remember how a Jewish sailor gave his life for his country | Fox News | 12-07 | https://www.foxnews.com/opinion/85-years-after-pearl-harbor-remember-jewish-sailor-gave-life-country
-- [N] Our World: The week of Dec. 7, 2026 | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/2026/1207/cop31-turkey-paraguay-rwanda-migrants?icid=rss
-- [N] Reporters on the Job: From Plymouth, Mass. to Naqoura, Lebanon | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/2026/1207/reporters-on-the-job-1207?icid=rss
-- [N] European nations plan to deport migrants to Rwanda. How did that go last time? | Christian Science Monitor | 12-07 | https://www.csmonitor.com/World/Africa/2026/1207/Rwanda-Europe-immigration-plan-history?icid=rss
-- [N] More states push for businesses to pay "fair share" of Medicaid | CBS News | 12-07 | https://www.cbsnews.com/news/medicaid-california-businesses-fair-share/
-- [N] A California lawmaker wants to stop AI from being used to write the state's laws | NPR | 12-07 | https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban
-- [N] Inside the playbook of aggressive skincare stores, according to former employees | NPR | 12-07 | https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees
-- [N] Democrats have no mandate for the national popular vote compact | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/opinion/editorials/4823639/democrats-no-mandate-national-popular-vote-compact/
-- [N] Parental rights face critical test at the Supreme Court with Washington runaway law | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/news/supreme-court/4822334/parental-rights-supreme-court-test-washington-runaway-law/
-- [N] Search for MH370 resumes more than 12 years after disappearance | CBS News | 12-07 | https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/
-- [N] Epistemology and ‘Foreign Affairs’ | Interview: David Bahnsen | The Dispatch | 12-07 | https://thedispatch.com/podcast/remnant/epistemology-and-foreign-affairs-interview-david-bahnsen/
-- [N] The Deficit-Exploding Fantasy of Medicare for All | The Dispatch | 12-07 | https://thedispatch.com/article/congress-democrats-medicare-for-all-costs-deficits/
-- [N] Jensen Huang’s Alternate Reality | The Dispatch | 12-07 | https://thedispatch.com/article/jensen-huangs-testimony-corporate-governance-nvidia/
-- [N] From JD Vance, a preview of 2028 | Washington Examiner | 12-07 | https://www.washingtonexaminer.com/daily-memo/4824584/from-jd-vance-a-preview-of-2028/
-- [N] Hugging Face CEO calls Jensen Huang scandal 'trial by headlines, not really based on facts' | The Hill | 12-07 | https://thehill.com/policy/technology/6262733-hugging-face-ceo-jensen-huang-scandal/
+[NEW] DHS says suspect in killing of Minnesota police chief in U.S. illegally
+  2026-12-07 23:45Z | CBS News (Lean Left?)
+  The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neig
+  https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/
+[NEW] Federal judge halts Trump release of additional unredacted USAID files
+  2026-12-08 04:05Z | Washington Examiner (Right)
+  A federal judge has temporarily blocked the Trump administration from releasing additional internal records from the now-defunct U.S. Agency
+  https://www.washingtonexaminer.com/news/justice/4825997/judge-halts-trump-release-additional-usaid-files/
+[NEW] Rising quantum threat poses a danger to everything from banking to national security
+  2026-12-08 05:00Z | Fox News (Lean Right?)
+  Like Alan Turing cracking Nazi Germany's Enigma in World War II, today's race pits US tech against China's quantum push to break America's e
+  https://www.foxnews.com/opinion/rising-quantum-threat-poses-danger-banking-national-security
+[NEW] Schumer is retiring. Will he work with Trump or surrender to the far Left?
+  2026-12-08 05:00Z | Fox News (Lean Right?)
+  Chuck Schumer's retirement news leaves him two years to defend the filibuster, the Electoral College and Israel, or bow to his party's radic
+  https://www.foxnews.com/opinion/schumer-retiring-work-trump-surrender-far-left
+- [N] For Trump and his circle, apparent conflicts of interest escalate | Christian Science Monitor | 12-08 | https://www.csmonitor.com/USA/Politics/2026/1208/trump-nvidia-stock-profit?icid=rss
+- [N] Black performers take a bow in book about Broadway’s racial past | Christian Science Monitor | 12-08 | https://www.csmonitor.com/Arts-Culture/Books/2026/1208/broadway-in-black-and-white-john-mauceri-john-mcwhorter?icid=rss
+- [N] ACA sign-ups expected to decline again with enrollment hurdles | CBS News | 12-08 | https://www.cbsnews.com/news/aca-open-enrollment-expected-decline-anti-fraud-hurdles/
+- [N] Inside one company's plans to mass-produce nuclear power | NPR | 12-08 | https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump
+- [N] A Supreme Court case tests the limits of a state's power over voter registration | NPR | 12-08 | https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican
+- [N] Economists say U.S. population loss threatens prosperity. Why is the White House celebrating? | NPR | 12-08 | https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline
+- [N] AOC may not have to decide between the Senate or the White House in 2028 | Washington Examiner | 12-08 | https://www.washingtonexaminer.com/news/campaigns/presidential/4825749/aoc-senate-white-house-2028/
+- [N] Soros foundation had access to sensitive government information through USAID: Biden-era emails | Washington Examiner | 12-08 | https://www.washingtonexaminer.com/policy/foreign-policy/4825705/soros-foundation-sensitive-government-information-usaid/
+- [N] Democrat shutdown chaos is coming — troops will be left without a paycheck | Fox News | 12-08 | https://www.foxnews.com/opinion/democrat-shutdown-chaos-coming-troops-left-without-paycheck
+- [N] Can Corporations Be Pardoned? | The Dispatch | 12-08 | https://thedispatch.com/podcast/advisoryopinions/can-corporations-be-pardoned/
+- [N] How NVIDIA Chips Landed In China | The Dispatch | 12-08 | https://thedispatch.com/podcast/dispatch-podcast/how-nvidia-chips-landed-in-china/
+- [N] J.D. Vance’s Tan Suit | The Dispatch | 12-08 | https://thedispatch.com/article/vance-obama-samford-speech/
+- [N] Trump calls Liang Jie Cai's killer an 'animal' who should 'pay a much bigger price' | The Hill | 12-08 | https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/
+- [N] Trump attends first Kennedy Center Honors held at different venue | The Hill | 12-08 | https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/
+- [N] Trump Says Tehran Is ‘Very Much at the End of the Road’ — ‘We Don’t Need to Deal with Iran Anymore’ | Breitbart | 12-08 | https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/
+- [N] Nvidia general counsel says he felt 'not good' after learning of Huang affair | The Hill | 12-08 | https://thehill.com/homenews/house/6264883-nvidia-counsel-huang-affair-testimony/
 
-## government (11)
-[NEW] US Supreme Court to weigh last-minute purges of suspected noncitizen voters
-  2026-12-07 10:00Z | Stateline (Not rated)
-  The U.S. Supreme Court will soon decide whether states can conduct sweeping purges of alleged noncitizen voters just before elections, a key
-  https://stateline.org/2026/12/07/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
-[NEW] Judge Wilkinson Gets Closer To Actually Defending This Supreme Court But Still Misses The Mark
-  2026-12-06 22:02Z | Reason (Lean Right?)
-  Wilkinson rightly observes that a larger Court will create some procedural complexities, but only hints at why no reform is actually necessa
-  https://reason.com/volokh/2026/12/06/judge-wilkinson-gets-closer-to-actually-defending-this-supreme-court-but-still-misses-the-mark/
-[NEW] Today in Supreme Court History: December 6, 1865
-  2026-12-06 12:00Z | Reason (Lean Right?)
-  12/6/1865: The 13th Amendment is ratified. The post Today in Supreme Court History: December 6, 1865 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/06/today-in-supreme-court-history-december-6-1865-8/
-[NEW] If Justice Barrett Wants To "Regulate The Heck" Out of AR-15s, She Should "Grant The Heck" Out Of Other Cert Petitions
-  2026-12-07 03:32Z | Reason (Lean Right?)
-  The Court should just cut to the chase and grant pending cases concerning large-capacity magazines for this term.
-  https://reason.com/volokh/2026/12/06/if-justice-barret-wants-to-regulate-the-heck-out-of-ar-15s-she-should-grant-the-heck-out-of-other-cert-petitions/
-- [N] ‘This is where I pass the baton’: Chuck Schumer to retire from US Senate in 2028 | North Dakota Monitor +1 | 12-07 | https://northdakotamonitor.com/2026/12/06/repub/this-is-where-i-pass-the-baton-chuck-schumer-to-retire-from-us-senate-in-2028/
-- [N] ‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge | Politico Politics | 12-06 | https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068
-- [S] North Dakota National Guard soldiers to deploy overseas | North Dakota Monitor | 12-05 | https://northdakotamonitor.com/2026/12/05/north-dakota-national-guard-soldiers-to-deploy-overseas/
-- [S] Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold | SCOTUSblog | 12-05 | https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
-- [S] The midterms are over and Democrats still don’t know who their leader is | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946
-- [S] State GOP chairs facing calls for removal nationwide | Politico Politics | 12-05 | https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212
-- [S] In a historic first, US population could shrink this year | North Dakota Monitor | 12-05 | https://northdakotamonitor.com/2026/12/05/repub/in-a-historic-first-us-population-could-shrink-this-year/
+## government (15)
+[NEW] Fargo lawmaker in intensive care after surgery complications
+  2026-12-07 22:57Z | North Dakota Monitor (Not rated)
+  A Fargo legislator is hospitalized in intensive care after complications developed from a surgery. Rep. Jared Hendrix underwent spinal surge
+  https://northdakotamonitor.com/2026/12/07/fargo-lawmaker-in-intensive-care-after-surgery-complications/
+[NEW] Minnesota could be 4th state to allow Uber and Lyft drivers to unionize
+  2026-12-07 21:35Z | Minnesota Reformer (Lean Left?)
+  Two years after securing some of the highest minimum pay rates in the country, Uber and Lyft drivers returned to the Minnesota Capitol Monda
+  https://minnesotareformer.com/2026/12/07/minnesota-could-be-4th-state-to-allow-uber-and-lyft-drivers-to-unionize/
+[NEW] Commentary: In small town North Dakota, Head Start needs Congress to step up
+  2026-12-07 11:00Z | North Dakota Monitor (Not rated)
+  In small towns across North Dakota, we look out for our neighbors. We know the families who live down the road, the teachers who care for ou
+  https://northdakotamonitor.com/2026/12/07/in-small-town-north-dakota-head-start-needs-congress-to-step-up/
+[NEW] Utility regulators are looking at energy affordability — and everyone has ideas
+  2026-12-07 13:00Z | Minnesota Reformer (Lean Left?)
+  After a midterm election season dominated by cost-of-living concerns, Minnesota utility regulators are readying an energy-affordability to-d
+  https://minnesotareformer.com/2026/12/07/utility-regulators-are-looking-at-energy-affordability-and-everyone-has-ideas/
+- [N] Sen. Hoeven says more aid for farmers being discussed | North Dakota Monitor | 12-07 | https://northdakotamonitor.com/2026/12/07/sen-hoeven-says-more-aid-for-farmers-being-discussed/
+- [N] Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker | SCOTUSblog | 12-07 | https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/
+- [N] Farm bill deal would delay increased state cost-share for nutrition assistance | Minnesota Reformer +2 | 12-07 | https://minnesotareformer.com/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/
+- [N] Brickbat: Crushing Wait | Reason | 12-08 | https://reason.com/2026/12/08/brickbat-crushing-wait/
+- [N] Open Thread | Reason | 12-08 | https://reason.com/volokh/2026/12/08/open-thread-412/
+- [N] Incoming Texas AG Nathan Johnson Selects Sotomayor and KBJ/RBG Clerks As SG And Deputy SG | Reason | 12-08 | https://reason.com/volokh/2026/12/07/incoming-texas-ag-nathan-johnson-selects-sotomayor-and-kbj-rbg-clerks-as-sg-and-deputy-sg/
+- [N] Court to hear argument on whether man’s religious-rights case can go forward | SCOTUSblog | 12-07 | https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/
+- [N] SCOTUSblog Forums: In conversation with the ACLU | SCOTUSblog | 12-07 | https://www.scotusblog.com/2026/12/scotusblog-forums-in-conversation-with-the-aclu/
+- [N] Progressives are waiting on AOC | Politico Politics | 12-07 | https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070
+- [S] US Supreme Court to weigh last-minute purges of suspected noncitizen voters | Stateline | 12-07 | https://stateline.org/2026/12/07/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/
+- [S] ‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge | Politico Politics | 12-06 | https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068
 
-## economics (6)
-[NEW] The cost of running a retail bank branch network
-  2026-12-07 05:00Z | Banking Dive (Center?)
-  JLL benchmarked 4,713 U.S. retail bank branches to separate the costs a market sets from the costs a portfolio team can still influence.
-  https://www.bankingdive.com/spons/the-cost-of-running-a-retail-bank-branch-network/876489/
-[SEEN SINCE 2026-12-04] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026
-  2026-12-03 09:00Z | Tax Foundation (Not rated)
-  In some states, combined federal, state, and local top marginal individual income tax rates exceed 50 percent.
-  https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/
-[SEEN SINCE 2026-12-04] Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline
-  2026-12-01 18:53Z | Tax Foundation (Not rated)
-  Relative to CBO’s most recent projections published in February 2026, actual FY 2026 results through the end of September show inflation and
-  https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/
-[SEEN SINCE 2026-12-05] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds
-  2026-12-04 17:03Z | Tax Foundation (Not rated)
-  New research finds that imports covered by the IEEPA tariffs declined less, and producer prices rose less, than what would have been expecte
-  https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
+## economics (7)
+[NEW] Americans Are Moving to States with Lower Taxes and Sound Tax Structures
+  2026-12-07 22:38Z | Tax Foundation (Not rated)
+  Millions of Americans, along with significant amounts of income and economic activity, are moving from high-tax states to those with more co
+  https://taxfoundation.org/data/all/state/states-people-are-moving-to/
+[NEW] Synapse victims seek $9.95M from partner banks
+  2026-12-07 12:15Z | Banking Dive (Center?)
+  The proposed settlement, to be funded by Evolve Bank & Trust and its parent company, is unopposed by defendants.
+  https://www.bankingdive.com/news/synapse-victims-seek-995m-from-partner-banks/876578/
+[NEW] Unbanked households dip to 4.1%, FDIC finds
+  2026-12-07 12:14Z | Banking Dive (Center?)
+  Use of fintech apps and prepaid cards has increased, the agency noted in its biennial survey. But the previously used “underbanked” category
+  https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/
+[NEW] Bank of America targets treasury teams’ time crunch
+  2026-12-07 11:31Z | Banking Dive (Center?)
+  The bank’s CashPro platform included account hierarchies among a handful of new tools meant to simplify digital banking administrative tasks
+  https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/
+- [S] Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026 | Tax Foundation | 12-03 | https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/
+- [S] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds | Tax Foundation | 12-04 | https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
 - [S] As Corporate Bond Markets Grow, Is Bank Lending Shrinking? | Liberty Street Economics | 11-24 | https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
-- [S] What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics? | Liberty Street Economics | 11-23 | https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
 
-## defense (7)
-[NEW] The Promise and Peril of Underwater Autonomy
-  2026-12-07 09:00Z | War on the Rocks (Not rated)
-  As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the
-  https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/
-[NEW] How Iran Adapts to an Increasingly Hostile Iraq
-  2026-12-07 08:30Z | War on the Rocks (Not rated)
-  Iran’s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the bo
-  https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/
-[NEW] Global arms-industry revenue climbs to record in 2025, SIPRI reports
-  2026-12-06 23:01Z | Defense News (Center?)
-  The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% fr
-  https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/
-[SEEN SINCE 2026-12-06] What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding
-  2026-12-06 05:27Z | Breaking Defense (Not rated)
-  Breaking Defense’s Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete
-  https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/
-- [S] Hegseth calls $1.5T ask an ‘absolute requirement’ | Breaking Defense | 12-05 | https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/
-- [S] Laser focused: Caudle urges Pentagon-wide directed energy strategy | Breaking Defense | 12-05 | https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/
-- [S] Nidal Hasan executed by firing squad at Fort Hood | Defense News | 12-06 | https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/
+## defense (11)
+[NEW] British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier
+  2026-12-07 17:19Z | Defense News (Center?)
+  The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it
+  https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/
+[NEW] Refining layered drone defense: commanders discuss how to ‘stop the swarm’
+  2026-12-07 15:46Z | Defense News (Center?)
+  Army commanders from a range of disciplines talk through how to best defend from drone swarms in this highlighted panel from AUSA 2026.
+  https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/
+[NEW] US Army officials want unique ‘data backbone’ to power NATO eastern defense
+  2026-12-07 13:06Z | Defense News (Center?)
+  With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say 
+  https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/
+[NEW] Pentagon is developing baseline AI training for personnel
+  2026-12-07 17:23Z | Defense One (Not rated)
+  The Defense Intelligence Training and Education Board is working on some "very basic" requirements, a top training official said.
+  https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/
+- [N] Army’s Panama jungle school trains soldiers to operate in South America and beyond | Defense One | 12-07 | https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/
+- [N] The Arsenal of Democracy Needs the Credit Market | War on the Rocks | 12-08 | https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/
+- [N] Beyond humanoids: China’s military robotics ambitions | Breaking Defense | 12-07 | https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/
+- [N] As the space arms race speeds up, UN talks on preventing war in the heavens stall | Breaking Defense | 12-07 | https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/
+- [N] The Two Zelenskys, Part II | War on the Rocks | 12-07 | https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/
+- [N] New Swedish cabinet sticking to Ukraine support, own military expansion: Official | Breaking Defense | 12-07 | https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/
+- [S] The Promise and Peril of Underwater Autonomy | War on the Rocks | 12-07 | https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/
 
-## law (1)
-[NEW] Putting Together A Team — See Generally
-  2026-12-06 23:52Z | Above the Law (Lean Left?)
-  Foley Hoag Casts Ocean's 14: Amal Clooney is joining Foley Hoag as a New York partner to co-chair a new Global Disputes practice with former
-  https://abovethelaw.com/2026/12/putting-together-a-team-see-generally/
+## law (3)
+[NEW] The First Pearl Harbor Investigator Came Straight From The Supreme Court
+  2026-12-08 00:15Z | Above the Law (Lean Left?)
+  Then, three years later, he dissented on the internment Dec. 7 set in motion. The post The First Pearl Harbor Investigator Came Straight Fro
+  https://abovethelaw.com/2026/12/the-first-pearl-harbor-investigator-came-straight-from-the-supreme-court/
+[NEW] Bar Exam Scandal To End Up Costing Lawyers Their Licenses — See Also
+  2026-12-08 00:42Z | Above the Law (Lean Left?)
+  Lowering The Bar : Arkansas looks to suspend dozens of lawyers incorrectly given passing bar grades, despite no evidence that they've been a
+  https://abovethelaw.com/2026/12/bar-exam-scandal-to-end-up-costing-lawyers-their-licenses-see-also/
+[NEW] What Chaos Theory Can Teach General Counsel
+  2026-12-07 23:33Z | Above the Law (Lean Left?)
+  Pair pattern recognition with the ability to respond when the pattern stops holding. The post What Chaos Theory Can Teach General Counsel ap
+  https://abovethelaw.com/2026/12/what-chaos-theory-can-teach-general-counsel/

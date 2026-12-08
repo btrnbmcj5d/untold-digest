@@ -1,89 +1,104 @@
-Untold digest file: work. Built 2026-12-07 10:39Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-08 10:26Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (12)
-[NEW] Construction projects move fast. Your cash and your spend need to keep up.
-  2026-12-07 05:00Z | Construction Dive (Not rated)
-  Better-connected workflows can reduce manual reconciliation, improve financial visibility and help companies monitor project budgets.
-  https://www.constructiondive.com/spons/construction-projects-move-fast-your-cash-and-your-spend-need-to-keep-up/875818/
-[NEW] What does it mean to be BIM-capable today?
-  2026-12-07 05:00Z | Construction Dive (Not rated)
-  Having BIM software and an in-house team is one thing. Being ready for every project's needs is another.
-  https://www.constructiondive.com/spons/what-does-it-mean-to-be-bim-capable-today/875709/
-[NEW] Speed to plan: how utilities can accelerate planning without losing confidence in the results
-  2026-12-07 05:00Z | Utility Dive (Center?)
-  Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate
-  https://www.utilitydive.com/spons/speed-to-plan-how-utilities-can-accelerate-planning-without-losing-confide/875950/
-[NEW] For DERMS to succeed, plan for how it fails
-  2026-12-07 05:00Z | Utility Dive (Center?)
-  Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.
-  https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809/
-- [N] Improving resilience, lowering risks: how Energy-as-a-Service meets multiple facility needs | Facilities Dive | 12-07 | https://www.facilitiesdive.com/spons/improving-resilience-lowering-risks-how-energy-as-a-service-meets-multipl/875948/
-- [N] A storm response plan starts before the forecast | Facilities Dive | 12-07 | https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/
-- [N] Closing the resident expectation gap fuels business success | Multifamily Dive | 12-07 | https://www.multifamilydive.com/spons/closing-the-resident-expectation-gap-fuels-business-success/875833/
-- [N] How 2026 policy decisions are shaping modular multifamily development in 2027 | Multifamily Dive | 12-07 | https://www.multifamilydive.com/spons/how-2026-policy-decisions-are-shaping-modular-multifamily-development-in-20/875812/
-- [N] [Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today | Utility Dive | 12-06 | https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/
+## concrete (15)
+[NEW] Data centers fueled a building boom. Now it’s a fight for capital.
+  2026-12-07 10:31Z | Construction Dive (Not rated)
+  Data center developers are borrowing mountains of cash to finance projects, limiting manufacturers’ access to capital.
+  https://www.constructiondive.com/news/data-centers-fueled-building-boom-now-a-fight-for-capital/876481/
+[NEW] Faith-based housing development momentum is building in cities, study says
+  2026-12-07 14:47Z | Multifamily Dive (Center?); Smart Cities Dive (Center?)
+  “Some churches are responding to their loss of congregants with projects that add housing on land they own,” an Urban Institute report says.
+  https://www.multifamilydive.com/news/faith-based-housing-development-momentum/876587/
+  https://www.smartcitiesdive.com/news/faith-based-housing-development-urban-institute-ivory-innovations/876567/
+[NEW] Barton Malow JV tops out $1.2B South Carolina hospital
+  2026-12-07 16:53Z | Construction Dive (Not rated)
+  The 823,000-square-foot Roper Hospital in North Charleston will include 320 patient beds and a pair of four-story medical office buildings.
+  https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/
+[NEW] The new permitting bill is a big step in the right direction. It’s not a cure-all.
+  2026-12-07 16:13Z | Construction Dive (Not rated)
+  The Bipartisan American Affordability and Jobs Act helps streamline permitting, but the EPA could do more to help materials facility develop
+  https://www.constructiondive.com/news/new-permitting-bill-big-win-epa-needs-more-materials-construction/876588/
+- [N] Three Pillars Capital launches distressed fund | Multifamily Dive | 12-07 | https://www.multifamilydive.com/news/three-pillars-distressed-apartment-fund/876594/
+- [N] New analyses, fuller process led court to OK Kennedy Center closure | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/new-analyses-fuller-process-led-court-to-ok-kennedy-center-closure/876511/
+- [N] Expanding biotechs lead life science market demand, JLL says | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/expanding-biotechs-lead-life-science-market-demand-jll-says/876573/
+- [N] Texas has a plan to commercialize advanced nuclear | Utility Dive | 12-07 | https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/
+- [N] PPL utilities disclose 19% cost increase for Kentucky gas-fired power project | Utility Dive | 12-07 | https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/
+- [N] Dodge Momentum Index Rebounds 7% in November | Dodge Construction Network | 12-07 | https://www.construction.com/dodge-momentum-index-rebounds-7-in-november/
+- [N] U.S. energy utilities in crosshairs of Iran-linked hackers | Utility Dive | 12-07 | https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/
+- [N] Iran-linked hackers renew targeting of water, energy facilities | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-facilities/876549/
 - [S] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors | Federal Register: cement +1 | 12-03 | https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
+- [S] Closing the resident expectation gap fuels business success | Multifamily Dive | 12-07 | https://www.multifamilydive.com/spons/closing-the-resident-expectation-gap-fuels-business-success/875833/
 - [S] Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard | Federal Register: cement | 11-27 | https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide
-- [S] Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference | Federal Register: cement | 11-24 | https://www.federalregister.gov/documents/2026/11/24/2026-23859/oil-and-gas-and-sulfur-operations-in-the-outer-continental-shelf-documents-incorporated-by-reference
 
-## supplychain (5)
-[NEW] 4 manufacturing shifts that will define operational performance in 2027
-  2026-12-07 05:00Z | Manufacturing Dive (Center?)
-  Four shifts will push manufacturers to prove technology’s value on the plant floor.
-  https://www.manufacturingdive.com/spons/4-manufacturing-shifts-that-will-define-operational-performance-in-2027/876327/
-[NEW] Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways
-  2026-12-06 12:00Z | FreightWaves (Center?)
-  Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The
-  https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways
-[NEW] How goods-to-person automation helps distributors increase throughput without adding space
-  2026-12-07 05:00Z | Supply Chain Dive (Center?)
-  How distributors are boosting throughput, ergonomics and labor efficiency in existing facilities.
-  https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/
-[SEEN SINCE 2026-12-06] Spot and rejection rate separation suggests shipper strategy shift
-  2026-12-06 01:30Z | FreightWaves (Center?)
-  Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot a
-  https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift
-- [S] Samsara adds autonomous trucks to its safety and ELD tools | FreightWaves | 12-05 | https://www.freightwaves.com/news/samsara-autonomous-trucks-eld
+## supplychain (11)
+[NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
+  2026-12-07 10:15Z | Trucking Dive (Center?)
+  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
+  https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/
+[NEW] Earlier Lunar New Year could squeeze supply chains in Q1
+  2026-12-07 09:29Z | Supply Chain Dive (Center?)
+  A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supp
+  https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/
+[NEW] Bluecore floating nuclear plant for port power nears testing and NRC regulatory review
+  2026-12-07 22:22Z | FreightWaves (Center?)
+  Bluecore Energy says its Nautilus floating nuclear plant has reached new regulatory, classification and testing milestones. The post Bluecor
+  https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review
+[NEW] Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts
+  2026-12-07 22:06Z | FreightWaves (Center?)
+  Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post 
+  https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts
+- [N] Cheaper Ocean Freight Is Coming in 2027. Shippers Aren’t Counting on It | FreightWaves | 12-07 | https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it
+- [N] Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup | Manufacturing Dive | 12-07 | https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/
+- [N] Trimac names VP of sales | Trucking Dive | 12-07 | https://www.truckingdive.com/news/trimac-names-vp-of-sales/876463/
+- [N] Mars inks California solar deal to cut supply chain emissions | Supply Chain Dive | 12-07 | https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/
+- [N] USPS projects more package shipping revenue in FY27, but a bigger net loss | Supply Chain Dive | 12-07 | https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/
+- [N] Food distributor Foster files for bankruptcy, says Chipotle owes $83M | Trucking Dive | 12-07 | https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/
+- [N] Archer Aviation owns Boeing’s former entities, cuts over 400 workers | Manufacturing Dive | 12-07 | https://www.manufacturingdive.com/news/boeing-archer-aviation-evtol-wisk-insitu-skygrid-emirates-workforce/876474/
 
-## business (15)
-[NEW] What your AI invoice doesn’t show you
-  2026-12-07 05:00Z | CFO Dive (Center?)
-  Tokens are often a fraction of what AI costs. Missing the rest puts your margins, forecasts, and balance sheet at risk.
-  https://www.cfodive.com/spons/what-your-ai-invoice-doesnt-show-you/876028/
-[NEW] The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground
-  2026-12-07 05:00Z | Retail Dive (Center?)
-  Four property types are ready for EV chargers now. Utility capacity is where to start.
-  https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159/
-[NEW] Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027
-  2026-12-07 05:00Z | Retail Dive (Center?)
-  Memflation, AI and the end of BYOD: the 5 mobility trends reshaping device strategy in 2027.
-  https://www.retaildive.com/spons/memflation-ai-and-the-slow-death-of-byod-5-mobility-trends-for-2027/875810/
-[NEW] Why retail is positioned to win the flexible credential opportunity
-  2026-12-07 05:00Z | Retail Dive (Center?)
-  Shoppers juggle debit, credit and BNPL. Here’s why retail is poised to win with one flexible card.
-  https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465/
-- [N] Tax regulations are changing fast: what banks must do to keep pace | CFO Dive | 12-07 | https://www.cfodive.com/spons/tax-regulations-are-changing-fast-what-banks-must-do-to-keep-pace/875830/
-- [N] Payments were just the beginning. Here’s what comes next for platforms. | Payments Dive | 12-07 | https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/
-- [N] The 67% signal: Why card issuers should act on flexible credentials | Payments Dive | 12-07 | https://www.paymentsdive.com/spons/the-67-signal-why-card-issuers-should-act-on-flexible-credentials-2/876470/
-- [N] How global brands can balance scale and local relevance in 2027 | Marketing Dive | 12-07 | https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/
-- [N] AI agents don’t clock out. Enterprise data architectures need to catch up. | CIO Dive | 12-07 | https://www.ciodive.com/spons/ai-agents-dont-clock-out-enterprise-data-architectures-need-to-catch-up/875811/
-- [N] Building in AI data sovereignty before agents go rogue | CIO Dive | 12-07 | https://www.ciodive.com/spons/building-in-ai-data-sovereignty-before-agents-go-rogue/875710/
-- [N] The hidden identity risks that traditional security tools miss in the agentic enterprise | CIO Dive | 12-07 | https://www.ciodive.com/spons/the-hidden-identity-risks-that-traditional-security-tools-miss-in-the-agent/875582/
-- [N] 3 ways to rearchitect identity for the agentic era | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213/
-- [N] Rearchitecting the security data layer: “Feeding the AI machine” | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044/
-- [N] Don’t wait until January: build your 2027 workforce strategy now | HR Dive | 12-07 | https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/
-- [N] More than half of companies would train rather than hire for AI skills. Their employees have already started. | HR Dive | 12-07 | https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/
+## business (20)
+[NEW] Apple maneuvers in wallet lawsuit
+  2026-12-07 10:39Z | Payments Dive (Center?)
+  The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s di
+  https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/
+[NEW] AI token spending to rise 49% in 2027: IBM
+  2026-12-07 15:20Z | CFO Dive (Center?)
+  “The question for leaders will be whether rising spend is translating into outcomes worth the cost,” IBM's Neil Dhar said.
+  https://www.cfodive.com/news/ai-token-spending-rise-49percent-2027-ibm/876607/
+[NEW] CFOs must manage AI agents like employees: Bain & Company
+  2026-12-07 15:02Z | CFO Dive (Center?)
+  AI agents should have dedicated owners and budgets to help tamper down costs, Bain & Company’s Michael Heric said.
+  https://www.cfodive.com/news/cfos-manage-ai-agents-employees-bain-company-cost-roi-survey/876604/
+[NEW] Consumer spending beyond the holidays
+  2026-12-07 09:00Z | Retail Dive (Center?)
+  In 2027, retailers can expect more middle-income households to tighten their belts, as the cost of living rises without much economic moment
+  https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/
+- [N] The next finance stack will be built, not bought | CFO Dive | 12-08 | https://www.cfodive.com/spons/the-next-finance-stack-will-be-built-not-bought/876510/
+- [N] Email won’t tell you when it breaks. But your missed targets will. | Marketing Dive | 12-07 | https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/
+- [N] Companies see industry-specific AI as a 2027 must-have | CIO Dive | 12-07 | https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/
+- [N] Accenture terminates its Americas CEO over relationship with employee | HR Dive | 12-07 | https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/
+- [N] EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules | HR Dive | 12-07 | https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/
+- [N] EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias | HR Dive | 12-07 | https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/
+- [N] Black Friday and Cyber Monday apparel spending driven by deep discounts | Retail Dive | 12-07 | https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/
+- [N] All Children’s Place stores to close despite $31M bid | Retail Dive | 12-07 | https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/
+- [N] Mastercard clutches Cap One cards | Payments Dive | 12-07 | https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/
+- [N] AI encryption research spurs government-industry clash over potential restrictions | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/
+- [N] Ad growth for 2026 gets an upgrade, but resilience will be tested | Marketing Dive | 12-07 | https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/
+- [N] Thanksgiving Day boosts casual dining traffic | Restaurant Dive | 12-07 | https://www.restaurantdive.com/news/thanksgiving-casual-dining-traffic-placerai/876296/
+- [N] Advertisers undervalued creator media by $50B in 2026: Comscore | Marketing Dive | 12-07 | https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/
+- [N] Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/
+- [N] U.S. Bank names new chief information and tech officer | CIO Dive | 12-07 | https://www.ciodive.com/news/us-bank-new-chief-information-tech-officer/876532/
+- [N] How Walmart is taking a bigger bite out of consumers’ meal spending | Restaurant Dive | 12-07 | https://www.restaurantdive.com/news/how-walmart-is-taking-a-bigger-bite-out-of-consumers-meal-spending/876269/
 
 ## agriculture (3)
-[NEW] Beet Stock Values
-  2026-12-06 16:47Z | Red River Farm Network (Not rated)
-  According to Acres & Shares broker, Jayson Menke, last week 742 American Crystal Sugar Company beet shares were brokered at[more] The post B
-  https://www.rrfn.com/2026/12/06/beet-stock-values-102/
-[NEW] Farm Bill Breakthrough?
-  2026-12-07 01:23Z | Red River Farm Network (Not rated)
-  With an impasse over nutrition assistance apparently resolved, the farm bill has a path forward. Politico reports congressional negotiators 
-  https://www.rrfn.com/2026/12/06/farm-bill-breakthrough/
-[NEW] Clark Passes
-  2026-12-06 15:34Z | Red River Farm Network (Not rated)
-  Funeral services will be held Friday for Sandra Clark in Bottineau. Before retiring, Clark, 74, was director of member services[more] The po
-  https://www.rrfn.com/2026/12/06/clark-passes/
+[NEW] 100 Years for NDFU
+  2026-12-07 15:24Z | Red River Farm Network (Not rated)
+  The North Dakota Farmers Union are hosting its 100th annual convention Friday and Saturday in Bismarck. In this Facebook post,[more] The pos
+  https://www.rrfn.com/2026/12/07/100-years-for-ndfu/
+[NEW] A Good Year for Sunflowers
+  2026-12-07 14:39Z | Red River Farm Network (Not rated)
+  Despite dry conditions during the 2026 growing season, Sharon, North Dakota farmer Ben Vig was pleasantly surprised by the performance[more]
+  https://www.rrfn.com/2026/12/07/a-good-year-for-sunflowers/
+[NEW] CHS Board Members Elected
+  2026-12-07 15:27Z | Red River Farm Network (Not rated)
+  Two new board members were elected during the CHS annual meeting; Nate Schulte of Iowa and Jason Scrupps of Washington.[more] The post CHS B
+  https://www.rrfn.com/2026/12/07/chs-board-members-elected/

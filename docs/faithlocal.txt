@@ -1,59 +1,72 @@
-Untold digest file: faithlocal. Built 2026-12-07 10:39Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-08 10:26Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (6)
-[NEW] We Wouldn’t Call Our Son a Girl. The State Took Him.
-  2026-12-07 06:00Z | First Things (Lean Right?)
-  Imagine the government separated you from your child because you wouldn’t support his gender transition—and there was nothing you could do t
-  https://firstthings.com/we-wouldnt-call-our-son-a-girl-the-state-took-him/
-[SEEN SINCE 2026-12-04] The Church Is Where Christians Belong
-  2026-12-02 15:31Z | Lutheran Witness (Not rated)
-  Wherever there is enough of Christ’s Word to create simple faith in Jesus, there are Christians. The church is where Christians belong.
-  https://witness.lcms.org/2026/the-church-is-where-christians-belong/
-[SEEN SINCE 2026-12-04] Lutheran Witness: December 2026
-  2026-12-01 14:34Z | Lutheran Witness (Not rated)
-  The December issue of The Lutheran Witness offers a closer look at the Gospel according to Matthew.
-  https://witness.lcms.org/2026/lutheran-witness-december-2026/
-[SEEN SINCE 2026-12-05] Campus clips: CUI celebrates 50 years
-  2026-12-04 18:52Z | LCMS Reporter (Not rated)
-  Updates from LCMS schools, campus ministries, universities and seminaries.
-  https://reporter.lcms.org/2026/campus-clips-cui-celebrates-50-years/
-- [S] Incorporating Saints Observations into a Christian Life | Lutheran Witness | 12-04 | https://witness.lcms.org/2026/incorporating-saints-observations-into-a-christian-life/
+## faith (11)
+[NEW] After Colorado flooding, Lutherans care for neighbors
+  2026-12-07 21:00Z | LCMS Reporter (Not rated)
+  More than 6,300 people were forced to evacuate their homes during a series of storms that moved through southwestern Colorado in late Octobe
+  https://reporter.lcms.org/2026/colorado-flooding-lutherans-care/
+[NEW] A Major Financial Blessing for Lutheran Schools
+  2026-12-07 14:27Z | Lutheran Witness (Not rated)
+  With the Federal Scholarship Tax Credit (FSTC), a donor may give up to $1,700 for student scholarships at any K-12 school, including parochi
+  https://witness.lcms.org/2026/a-major-financial-blessing-for-lutheran-schools/
+[NEW] Netflix Can Only Ruin Pride and Prejudice So Much
+  2026-12-08 06:00Z | First Things (Lean Right?)
+  In Pride and Prejudice Jane Austen constructed a story so shipshape that even when subjected to the howling winds of poor casting, awful wig
+  https://firstthings.com/netflix-can-only-ruin-pride-and-prejudice-so-much/
+[NEW] The Case for Ditching Your Smartphone
+  2026-12-08 06:00Z | First Things (Lean Right?)
+  You Don’t Need a Smartphone: A Practical Guide to Downgrading Your Phone and Upgrading Your Lifeby august lammvintage, 224 pages, $21 Is thi
+  https://firstthings.com/the-case-for-ditching-your-smartphone/
+- [N] A Distorted First Amendment | First Things | 12-07 | https://firstthings.com/a-distorted-first-amendment/
+- [N] Review: ‘Fjord’ | Christianity Today | 12-07 | https://www.christianitytoday.com/2026/12/fjord-movie-review/
+- [N] An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages | Christianity Today | 12-07 | https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/
+- [S] The Church Is Where Christians Belong | Lutheran Witness | 12-02 | https://witness.lcms.org/2026/the-church-is-where-christians-belong/
+- [S] Lutheran Witness: December 2026 | Lutheran Witness | 12-01 | https://witness.lcms.org/2026/lutheran-witness-december-2026/
+- [S] Campus clips: CUI celebrates 50 years | LCMS Reporter | 12-04 | https://reporter.lcms.org/2026/campus-clips-cui-celebrates-50-years/
 - [S] Webinar offers glimpse into missionary life | LCMS Reporter | 12-04 | https://reporter.lcms.org/2026/webinar-offers-glimpse-into-missionary-life/
 
-## local (10)
-[NEW] 5 questions every school district should ask about AI use
-  2026-12-07 05:00Z | K-12 Dive (Center?)
-  Five questions to help district leaders guide safe, effective AI use for students and teachers.
-  https://www.k12dive.com/spons/5-questions-every-school-district-should-ask-about-ai-use/875925/
-[NEW] Week In Review: Districts’ scrutiny of Google, AI grows
-  2026-12-07 05:00Z | K-12 Dive (Center?)
-  We’re rounding up last week’s news, from Supreme Court oral arguments to Boston school closures.
-  https://www.k12dive.com/news/week-in-review-december-7-2026/876497/
-[NEW] Rain turns 1,000 Gaza displacement camps into disaster areas
-  2026-12-07 10:06Z | KFGO (Fargo) (Not rated)
-  By Nidal al-Mughrabi CAIRO, Dec 7 (Reuters) - Torrential rain and strong winds have flooded or damaged more than 100,000 tents sheltering di
-  https://kfgo.com/2026/12/07/rain-turns-1000-gaza-displacement-camps-into-disaster-areas/
-[NEW] AI data startup Datology raises $100 million at $1 billion valuation
-  2026-12-07 10:05Z | KFGO (Fargo) (Not rated)
-  By Akash Sriram and Krystal Hu Dec 7 (Reuters) - DatologyAI, a startup that curates data for training AI models, has raised $100 million at 
-  https://kfgo.com/2026/12/07/ai-data-startup-datology-raises-100-million-at-1-billion-valuation/
-- [N] Two years after Assad’s fall, Syrians rebuild largely on their own | KFGO (Fargo) | 12-07 | https://kfgo.com/2026/12/07/two-years-after-assads-fall-syrians-rebuild-largely-on-their-own/
-- [N] Connected Without Limits: Road-testing Rugged Tech in the Arizona desert | Smart Cities Dive | 12-07 | https://www.smartcitiesdive.com/spons/connected-without-limits-road-testing-rugged-tech-in-the-arizona-desert/876226/
-- [N] Is your procurement process holding your CTE programs back? | K-12 Dive | 12-07 | https://www.k12dive.com/spons/is-your-procurement-process-holding-your-cte-programs-back/875953/
-- [N] Academic integrity in online learning: The advantage is in the data | Higher Ed Dive | 12-07 | https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/
-- [N] Week in review: HUD investigates 28 colleges over housing | Higher Ed Dive | 12-07 | https://www.highereddive.com/news/week-in-review-hud-investigates-28-colleges-over-housing/876504/
-- [N] UW-Madison, Purdue, Louisiana Tech to install new presidents | Higher Ed Dive | 12-07 | https://www.highereddive.com/news/uw-madison-purdue-louisiana-tech-to-install-new-presidents/876450/
+## local (12)
+[NEW] North Dakota High “AA” School Basketball Polls
+  2026-12-08 09:24Z | KFGO (Fargo) (Not rated)
+  Boys basketball Polls Dec 7, 2026 Division AA 1, Bismarck (9 first-place votes), 1-0, 65; 2, Bismarck Century (5), 0-0, 59; 3, West Fargo Ho
+  https://kfgo.com/2026/12/08/north-dakota-high-school-basketball-polls/
+[NEW] Washington trans student athlete policy blocked
+  2026-12-07 16:42Z | K-12 Dive (Center?)
+  A federal judge issued a temporary injunction against a requirement for girls to prove their biological sex before competing in school sport
+  https://www.k12dive.com/news/washington-trans-student-athlete-policy-blocked/876622/
+[NEW] Gov. Beshear slams University of Kentucky tech policy draft to ban political activity
+  2026-12-07 16:26Z | Higher Ed Dive (Center?)
+  The draft policy would ban “political activity of any types” on university Wi-Fi and technology, drawing free speech and academic freedom co
+  https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/
+[NEW] German corporate insolvencies hit highest since 2012
+  2026-12-08 10:09Z | KFGO (Fargo) (Not rated)
+  BERLIN, Dec 8 (Reuters) - German corporate insolvencies rose 9% in 2026 to their highest level since 2012, credit agency Creditreform said o
+  https://kfgo.com/2026/12/08/german-corporate-insolvencies-hit-highest-since-2012/
+- [N] Campus maintenance and safety factor into enrollment decisions, survey finds | Higher Ed Dive | 12-08 | https://www.highereddive.com/news/campus-maintenance-and-safety-factor-into-enrollment-decisions-survey-find/876621/
+- [N] Ethiopian runner Gesese dies at 20; husband named as suspect | KFGO (Fargo) | 12-08 | https://kfgo.com/2026/12/08/ethiopian-runner-gesese-dies-at-20-husband-named-as-suspect/
+- [N] Tackling teacher shortages with ‘1,000 different solutions’ | K-12 Dive | 12-07 | https://www.k12dive.com/news/tackling-teacher-shortages-with-1000-different-solutions/876390/
+- [N] Brightline Florida files reorganization plan | Smart Cities Dive | 12-07 | https://www.smartcitiesdive.com/news/brightline-florida-sets-path-to-exit-bankruptcy/876527/
+- [N] Congress proposes $1.5B for water cybersecurity | Smart Cities Dive | 12-07 | https://www.smartcitiesdive.com/news/congress-proposes-15b-for-water-cybersecurity/876564/
+- [S] 5 questions every school district should ask about AI use | K-12 Dive | 12-07 | https://www.k12dive.com/spons/5-questions-every-school-district-should-ask-about-ai-use/875925/
+- [S] Connected Without Limits: Road-testing Rugged Tech in the Arizona desert | Smart Cities Dive | 12-07 | https://www.smartcitiesdive.com/spons/connected-without-limits-road-testing-rugged-tech-in-the-arizona-desert/876226/
+- [S] Academic integrity in online learning: The advantage is in the data | Higher Ed Dive | 12-07 | https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/
 
-## health (3)
-[NEW] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid
-  2026-12-07 10:00Z | KFF Health News (Not rated)
-  Nearly every state that has tried to get employers to take more responsibility for low-income workers’ healthcare has failed. With budget de
-  https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/
-[NEW] Why connected payments are healthcare’s next efficiency opportunity
-  2026-12-07 05:00Z | Healthcare Dive (Center?)
-  For healthcare organizations, modernizing financial operations is about more than moving away from paper checks.
-  https://www.healthcaredive.com/spons/why-connected-payments-are-healthcares-next-efficiency-opportunity/875583/
-[NEW] Healthcare’s emerging tech-enabled model can elevate human connection
-  2026-12-07 05:00Z | Healthcare Dive (Center?)
-  Mounting pressures are creating an opportunity to fundamentally rethink how care is delivered.
-  https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/
+## health (6)
+[NEW] Getting Health Advice From Influencers? Here’s How You Know Who To Trust
+  2026-12-08 10:00Z | KFF Health News (Not rated)
+  Health and wellness content is everywhere these days. How do you know what advice is worth following? The HealthQ team has tips for doing an
+  https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/
+[NEW] What The Democratic Turn in Texas Means for Abortion Access
+  2026-12-08 10:00Z | KFF Health News (Not rated)
+  Democrats in Texas won races for governor, attorney general, and the U.S. Senate. Without control of the state Senate, they likely won’t be 
+  https://kffhealthnews.org/elections/texas-abortion-midterms-democratic-sweep-hinojosa-johnson-legislature/
+[NEW] Healthcare job growth slows amid sluggish economy
+  2026-12-07 10:56Z | Healthcare Dive (Center?)
+  Though healthcare remains a bright spot in an otherwise flat employment market, the sector added about half the number of jobs in November t
+  https://www.healthcaredive.com/news/healthcare-job-growth-slows-amid-sluggish-economy/876559/
+[NEW] Hospitals lose bid to stop HHS’ 340B rebate model launch
+  2026-12-07 10:44Z | Healthcare Dive (Center?)
+  A federal judge said the 340B rebate model can launch on Jan. 1, as hospitals are unlikely to win their case to stop it. The AHA plans to ap
+  https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/
+- [N] States are writing their own playbook as federal health AI rules remain murky | Healthcare Dive | 12-07 | https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/
+- [S] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid | KFF Health News | 12-07 | https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/

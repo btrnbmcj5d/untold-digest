@@ -1,63 +1,71 @@
-Untold digest file: science. Built 2026-12-07 10:39Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-08 10:26Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Physicists 'squeeze' the largest object yet into a near-quantum state
-  2026-12-07 05:00Z | Phys.org Physics (Center?)
-  How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a 
-  https://phys.org/news/2026-12-physicists-largest-quantum-state.html
-[NEW] A Review on cobalt-free positrodes for protonic ceramic cells
-  2026-12-07 08:52Z | Physics World (Center?)
-  Interview with Dr Freddy A Vargas-Mena from University of Concepción about their recent Review article The post A Review on cobalt-free posi
-  https://physicsworld.com/a/a-review-on-cobalt-free-positrodes-for-protonic-ceramic-cells/
-[NEW] Galileo – the musical: meet the creators of the new Broadway show
-  2026-12-06 10:30Z | Physics World (Center?)
-  Robert P Crease talks to the creators of a new Broadway musical about Galileo The post <em>Galileo</em> – the musical: meet the creators of 
-  https://physicsworld.com/a/galileo-the-musical-meet-the-creators-of-the-new-broadway-show/
-[NEW] SDR Software Running On A Microcontroller
-  2026-12-07 06:00Z | Hackaday (Not rated)
-  As microcontrollers start to blur the distinction between an embedded processor and an application processor, it’s inevitable that over time
-  https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/
-- [N] Making Thermal Optics from Sulfur in the Home Lab | Hackaday | 12-07 | https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/
-- [N] Hackaday Links: December 6, 2026 | Hackaday | 12-07 | https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/
-- [N] Will vibe-coded software help your research? | Nature News | 12-07 | https://www.nature.com/articles/d41586-026-03814-5
-- [N] Cancer vaccines: how to achieve access for all | Nature News | 12-07 | https://www.nature.com/articles/d41586-026-03966-4
+[NEW] Fermilab-led research takes the noise out of quantum networking
+  2026-12-07 14:44Z | Fermilab news (Not rated)
+  Fermilab scientists led research on sending pairs of entangled photons alongside conventional internet traffic more than 30 miles through fi
+  https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/
+[NEW] Making the Quantum World Accessible: Quantum Tunneling Explained
+  2026-12-07 10:00Z | Physics (APS) (Not rated)
+  Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak into a circuit you can hold your
+  http://link.aps.org/doi/10.1103/Physics.19.169
+[NEW] Inside a Trojan Power Strip
+  2026-12-08 06:00Z | Hackaday (Not rated)
+  Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the ba
+  https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/
+[NEW] Magnetars in Milliseconds
+  2026-12-07 10:00Z | Physics (APS) (Not rated)
+  Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly str
+  http://link.aps.org/doi/10.1103/Physics.19.167
+- [N] Team builds ultrafast 'stopwatch' for particle detectors | Phys.org Physics +1 | 12-07 | https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html
+- [N] New catalyst could make hydrogen fuel cells more powerful and affordable | Phys.org Physics | 12-08 | https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html
+- [N] Drone Tracks Scents With Silk Moth Antenna Detector | Hackaday | 12-08 | https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/
+- [N] Single Atom Nuclear Magnetic Resonance With a Local Probe | Hackaday | 12-08 | https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/
+- [N] Unraveling the iridescence of peacock feathers: How genetics influence nanostructures | Phys.org Physics | 12-07 | https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html
+- [N] Meet the Winners of the IEEE GenAI for Good Challenge | IEEE Spectrum | 12-07 | https://spectrum.ieee.org/2026-ieee-genai-for-good
+- [N] What Can We Learn From the Absurdity of Boltzmann Brains? | Quanta Magazine | 12-07 | https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/
+- [N] A new trick up your sleeve: a wearable touchscreen | Physics World | 12-07 | https://physicsworld.com/a/a-new-trick-up-your-sleeve-a-wearable-touchscreen/
+- [N] Versatile antibody defangs two types of snake-venom toxins | Nature News | 12-07 | https://www.nature.com/articles/d41586-026-03901-7
+- [N] Nature ’s 10: Ten people who helped to shape science in 2026 | Nature News | 12-07 | https://www.nature.com/articles/d41586-026-03739-z
+- [N] Amoebas as big as cauliflowers and bright night skies: Books in brief | Nature News | 12-07 | https://www.nature.com/articles/d41586-026-04002-1
 - [S] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction | Fermilab news | 11-30 | https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
 - [S] The accelerator gap in cancer therapy | CERN Courier | 11-13 | https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
 - [S] Fermilab scientist Steve Nahn named 2026 APS Fellow | Fermilab news | 11-24 | https://news.fnal.gov/2026/11/fermilab-scientist-steve-nahn-named-2026-aps-fellow/
-- [S] Fermilab-led team builds ultrafast ‘stopwatch’ for particle detectors | Fermilab news | 11-24 | https://news.fnal.gov/2026/11/fermilab-led-team-builds-ultrafast-stopwatch-for-particle-detectors/
 - [S] Ukraine’s place in particle physics | CERN Courier | 11-13 | https://cerncourier.com/a/ukraines-place-in-particle-physics/
 - [S] Francis Halzen wins the Nobel Prize | CERN Courier | 11-13 | https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
-- [S] Keeping Time with Correlated Quantum Ticks | Physics (APS) | 12-02 | http://link.aps.org/doi/10.1103/Physics.19.164
-- [S] X Rays Expose Entanglement | Physics (APS) | 12-03 | http://link.aps.org/doi/10.1103/Physics.19.s156
-- [S] Blood Spectrum Captures New Information | Physics (APS) | 12-04 | http://link.aps.org/doi/10.1103/Physics.19.168
-- [S] Glenn Zorpette: The Editor Who Went to See for Himself | IEEE Spectrum | 12-01 | https://spectrum.ieee.org/glenn-zorpette-retires
-- [S] With a Counterexample, Mathematicians Show That It’s an Unfair World | Quanta Magazine +1 | 12-02 | https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
-- [S] The Ups and Downs of Robot Sounds | IEEE Spectrum | 12-05 | https://spectrum.ieee.org/robot-sounds
 
 ## atom (9)
-[NEW] Measurement Principles
-  2026-12-07 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.07570v1 Announce Type: new Abstract: Beam diagnostics and instrumentation are essential components of all types of accelerators. 
-  https://arxiv.org/abs/2612.07570
-[NEW] Neutron irradiation and annealing of diodes from 8-inch p-type silicon wafers mimicking the HL-LHC fluence and annealing timeline
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07037v1 Announce Type: new Abstract: High-energy physics experiments typically design and qualify their detector components by st
-  https://arxiv.org/abs/2612.07037
-[NEW] Unleashing NA62's full physics potential: status and prospects
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07213v1 Announce Type: new Abstract: The NA62 experiment at CERN collected a large sample of in-flight $K^+$ decays during Run 1 
-  https://arxiv.org/abs/2612.07213
-[NEW] Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\sqrt{s}$ = 13 TeV at the LHC
-  2026-12-07 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.07579v1 Announce Type: new Abstract: In this Letter, the first measurement of normalized net-proton cumulants up to the sixth ord
-  https://arxiv.org/abs/2612.07579
-- [N] Separating model error from measurement error in storage ring diagnostics before themachine is built | arXiv physics.acc-ph | 12-07 | https://arxiv.org/abs/2612.06830
-- [N] Impedance bunch lengthening and microwave instability simulations in the SRF "SKIF" storage ring vacuum chamber | arXiv physics.acc-ph | 12-07 | https://arxiv.org/abs/2612.07377
+[NEW] Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.08395v1 Announce Type: new Abstract: Machine learning surrogates for accelerator beams can be useful for beam optimization, virtu
+  https://arxiv.org/abs/2612.08395
+[NEW] $\mu$CATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.08521v1 Announce Type: new Abstract: To address some of the technical challenges behind building a future 10-TeV-scale muon colli
+  https://arxiv.org/abs/2612.08521
+[NEW] Beam intensity and quality predictions for laser-accelerated ions after capture and transport
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2605.09574v2 Announce Type: replace Abstract: Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens o
+  https://arxiv.org/abs/2605.09574
+[NEW] Observation of new singly charmed baryon states in $\overline{B}{}^0 \to D^0 p \overline{p}$ decays
+  2026-12-08 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.08220v1 Announce Type: new Abstract: An amplitude analysis of the $\overline{B}{}^0 \to D^0 p \overline{p}$ decay is performed fo
+  https://arxiv.org/abs/2612.08220
+- [N] Measurement of the antiproton yields from $190\,\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment | arXiv hep-ex | 12-08 | https://arxiv.org/abs/2612.10020
+- [N] A new approach to photomultiplier tube calibration using Fourier analysis | arXiv hep-ex | 12-08 | https://arxiv.org/abs/2612.08672
 - [S] Quantum Energetic Advantage before Computational Advantage in Boson Sampling | Physical Review Letters | 12-04 | http://link.aps.org/doi/10.1103/8jyg-m72v
 - [S] Bootstrapping the Froissart Bound at Finite Energy | Physical Review Letters | 12-04 | http://link.aps.org/doi/10.1103/8dqf-qpd6
 - [S] Sound Propagation in Striped Supersolid Gases at Zero Temperature | Physical Review Letters | 12-04 | http://link.aps.org/doi/10.1103/w2f2-syng
 
 ## chemistry (6)
+[NEW] Discovery of electrophilic degraders that exploit S N Ar chemistry
+  2026-12-07 00:00Z | Nature Chemistry (Center?)
+  Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02278-4 Integrating targeted covalent inhibition and targeted p
+  https://www.nature.com/articles/s41557-026-02278-4
+[NEW] Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres
+  2026-12-07 00:00Z | Nature Chemistry (Center?)
+  Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02279-3 Trimolecular enzymatic reactions, especially those form
+  https://www.nature.com/articles/s41557-026-02279-3
 [SEEN SINCE 2026-12-04] The power of O vacancies in electrocatalysis
   2026-11-26 00:00Z | Nature Chemistry (Center?)
   Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to che
@@ -66,26 +74,14 @@ Untold digest file: science. Built 2026-12-07 10:39Z. Sections: science, atom, c
   2026-11-17 15:54Z | ACS Organic Chemistry Division (Center?)
   The results for the Division of Organic Chemistry 2026 Elections are in: Chair-Elect: John Wood Treasurer (2028-31): Joe Ward (Michigan) Cou
   https://www.organicdivision.org/blog/news/division-of-organic-chemistry-2026-elections/
-[SEEN SINCE 2026-12-04] Virtual Textbook of Organic Chemistry
-  2026-11-07 20:31Z | ACS Organic Chemistry Division (Center?)
-  The Virtual Textbook of Organic Chemistry’s new home is within the DOC! This resource was developed and curated over 2 decades by Professor 
-  https://www.organicdivision.org/blog/news/virtual-textbook-of-organic-chemistry/
-[SEEN SINCE 2026-12-04] Sustainable organofluorine challenges require teamwork
-  2026-11-30 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide 
-  https://www.nature.com/articles/s41557-026-02319-y
 - [S] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16 | ACS Organic Chemistry Division | 11-25 | https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
-- [S] Molar-mass- and sequence-defined vinyl macromolecules via iterative photoredox decarboxylative addition of α-substituted acrylates | Nature Chemistry | 11-25 | https://www.nature.com/articles/s41557-026-02303-6
+- [S] Nominations for the 2027 TAOC Awards-Due Feb 2, 2027 | ACS Organic Chemistry Division | 11-23 | https://www.organicdivision.org/blog/news/nominations-for-the-2027-taoc-awards-due-feb-2-2027/
 
 ## math (15)
-[NEW] Circuitboard Quilts
-  2026-12-06 22:16Z | Math N Programming (Center?)
-  In the Portland art museum, the artist Wally Dion has a piece that is a quilt made of old circuitboards. It’s quite beautiful to see in pers
-  https://www.jeremykun.com/shortform/2026-12-06-2216/
-[NEW] Going Underground
-  2026-12-06 11:45Z | The Aperiodical (Center?)
-  This short story is an excerpt from Perspective, a fiction project written by Simon Hubbert and Colin Beveridge. Robert didn’t come into the
-  https://aperiodical.com/2026/12/going-underground/
+[NEW] Superdominoes: a MathsJam talk
+  2026-12-07 11:09Z | The Aperiodical (Center?)
+  The core activity at the MathsJam weekend is a series of 5-minute talks on recreational mathematics topics. I gave a talk at the 2026 MathsJ
+  https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/
 [SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
@@ -94,10 +90,14 @@ Untold digest file: science. Built 2026-12-07 10:39Z. Sections: science, atom, c
   2026-11-30 23:57Z | Terence Tao (Center?)
   [This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format
   https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/
-- [S] G.R.H. Polymath | Terence Tao | 11-25 | https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
+[SEEN SINCE 2026-12-04] G.R.H. Polymath
+  2026-11-25 05:29Z | Terence Tao (Center?)
+  [This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containin
+  https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
 - [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 - [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
-- [S] Double Maths First Thing: Issue 75 | The Aperiodical +1 | 12-02 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/
+- [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
+- [S] Going Underground | The Aperiodical | 12-06 | https://aperiodical.com/2026/12/going-underground/
 - [S] Aperiodical News Roundup – November 2026 | The Aperiodical | 12-05 | https://aperiodical.com/2026/12/aperiodical-news-roundup-november-2026/
 - [S] Risk-Taking Grading: Giving Credit for the Right Kind of Wrong | MAA | 12-03 | https://maa.org/math-values/risk-taking-grading-giving-credit-for-the-right-kind-of-wrong/
 - [S] When Did Humans Acquire the Capacity for Mathematical Thinking? | MAA | 12-01 | https://maa.org/math-values/when-did-humans-acquire-the-capacity-for-mathematical-thinking/
@@ -107,24 +107,24 @@ Untold digest file: science. Built 2026-12-07 10:39Z. Sections: science, atom, c
 - [S] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
 
 ## crypto (9)
-[NEW] Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys
-  2026-12-07 01:00Z | IACR News (Center?)
-  ePrint Report: Accountable Threshold Signatures with Proactive Refresh featuring Constant Size Public Keys MARIA LESLIE, Ratna Dutta Thresho
-  https://iacr.org/news/item/30856
-[NEW] Circuit-Based Structure-Aware Private Set Intersection
-  2026-12-07 01:12Z | IACR News (Center?)
-  ePrint Report: Circuit-Based Structure-Aware Private Set Intersection Xin Kang Structure-Aware Private Set Intersection (SA-PSI) is a varian
-  https://iacr.org/news/item/30862
-[NEW] Multiparty Distributed Point Functions with $o(\sqrt{N})$ Keys from Black-Box Groups
-  2026-12-07 01:12Z | IACR News (Center?)
-  ePrint Report: Multiparty Distributed Point Functions with $o(\sqrt{N})$ Keys from Black-Box Groups Guy Zyskind A distributed point function
-  https://iacr.org/news/item/30861
-[SEEN SINCE 2026-12-04] NSA Urging Rapid Transition to Post-Quantum Cryptography
-  2026-12-03 12:25Z | Schneier on Security (Center?)
-  The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”
-  https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
-- [S] UK Forced to Admit it Served Apple with a Secret Decryption Order | Schneier on Security | 12-03 | https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
+[NEW] ZKSCOPE: Detecting Private Input Leakage in Zero-Knowledge Circuits
+  2026-12-08 01:00Z | IACR News (Center?)
+  ePrint Report: ZKSCOPE: Detecting Private Input Leakage in Zero-Knowledge Circuits Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo
+  https://iacr.org/news/item/30868
+[NEW] Combining Securely Is Hard: Understanding Security Risks in Hybrid Post-Quantum KEM Implementations
+  2026-12-08 00:36Z | IACR News (Center?)
+  ePrint Report: Combining Securely Is Hard: Understanding Security Risks in Hybrid Post-Quantum KEM Implementations Yue Li, Lei Wang, Kaixuan
+  https://iacr.org/news/item/30867
+[NEW] LACUNA: Constraint-Guided Fuzzing for zkVM Soundness Bugs
+  2026-12-08 01:12Z | IACR News (Center?)
+  ePrint Report: LACUNA: Constraint-Guided Fuzzing for zkVM Soundness Bugs Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao Zero-
+  https://iacr.org/news/item/30869
+[NEW] Privacy Violations in LLMs
+  2026-12-07 12:03Z | Schneier on Security (Center?)
+  Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then 
+  https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
 - [S] Answering your questions about Anthropic's lattice cryptography results | Trail of Bits | 12-01 | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
 - [S] Friday Squid Blogging: Giant Squid in Newfoundland | Schneier on Security | 12-04 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
+- [S] Detecting Police Cars Using Wi-Fi and Bluetooth | Schneier on Security | 12-04 | https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
 - [S] NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones | NIST Cryptography | 12-02 | https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger
 - [S] New website: estimating human cryptanalytic work | Cryptographic Engineering (Green) | 10-11 | https://blog.cryptographyengineering.com/2026/10/11/new-website-estimating-human-cryptanalytic-work/

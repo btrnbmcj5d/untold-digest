@@ -1,28 +1,47 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] ‘This is where I pass the baton’: Chuck Schumer to retire from US Senate in 2028
-  2026-12-07 03:32Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  U.S. Senate Democratic Leader Chuck Schumer will not seek reelection in 2028, he said Sunday, setting up a leadership scramble following the
-  https://northdakotamonitor.com/2026/12/06/repub/this-is-where-i-pass-the-baton-chuck-schumer-to-retire-from-us-senate-in-2028/
-  https://minnesotareformer.com/2026/12/06/repub/this-is-where-i-pass-the-baton-chuck-schumer-to-retire-from-us-senate-in-2028/
+[NEW] Farm bill deal would delay increased state cost-share for nutrition assistance
+  2026-12-07 18:41Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
+  WASHINGTON — Congressional leaders of both parties have agreed to a two-year pause on an upcoming transfer of costs for the nation’s major n
+  https://minnesotareformer.com/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/
+  https://stateline.org/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/
+  https://northdakotamonitor.com/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/
 
-[NEW] Israeli opposition leader says he has formed a new government
-  2026-12-06 22:26Z | CBS News (Lean Left?); PBS NewsHour (Center?)
-  The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.
-  https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/
-  https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval
+[NEW] Kaon physics at a next-generation XFEL facility
+  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated); arXiv hep-ex (Not rated)
+  arXiv:2612.09769v1 Announce Type: cross Abstract: High intensity, ultrashort pulses of X-rays create a range of new possibilities in physics
+  https://arxiv.org/abs/2612.09769
+  https://arxiv.org/abs/2612.09769
 
-[NEW] Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis
-  2026-12-06 13:34Z | PBS NewsHour (Center?); NPR (Center)
-  The strike on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-own
-  https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis
-  https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis
+[NEW] Team builds ultrafast 'stopwatch' for particle detectors
+  2026-12-07 20:40Z | Phys.org Physics (Center?); Fermilab news (Not rated)
+  Knowing the when and where of subatomic particle interactions inside a detector is essential for physicists to understand exactly what happe
+  https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html
+  https://news.fnal.gov/2026/11/fermilab-led-team-builds-ultrafast-stopwatch-for-particle-detectors/
 
-[NEW] RC Bulletin ~ December 6, 2026
-  2026-12-06 18:23Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Roman builder’s footprint found at Alpheton villa in Suffolk, England | Archaeology News Online Magazine Archaeologists examin
+[NEW] Study finds fentanyl deaths fell broadly in supply shortage
+  2026-12-08 01:21Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
+  A new Stanford University report released Dec. 4 shows that U.S. drug overdose declines happened in two phases, with very different effects 
+  https://minnesotareformer.com/2026/12/07/repub/study-finds-fentanyl-deaths-fell-broadly-in-supply-shortage/
+  https://stateline.org/2026/12/07/study-finds-fentanyl-deaths-fell-broadly-in-supply-shortage/
+
+[NEW] Deadline approaching, funding stopgap may include fight over hemp products
+  2026-12-07 21:43Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  WASHINGTON — The U.S. Senate scrapped a planned procedural vote Monday on stopgap funding legislation amid a push from business leaders who 
+  https://northdakotamonitor.com/2026/12/07/repub/deadline-approaching-funding-stopgap-may-include-fight-over-hemp-products/
+  https://minnesotareformer.com/2026/12/07/repub/deadline-approaching-funding-stopgap-may-include-fight-over-hemp-products/
+
+[NEW] Faith-based housing development momentum is building in cities, study says
+  2026-12-07 14:47Z | Multifamily Dive (Center?); Smart Cities Dive (Center?)
+  “Some churches are responding to their loss of congregants with projects that add housing on land they own,” an Urban Institute report says.
+  https://www.multifamilydive.com/news/faith-based-housing-development-momentum/876587/
+  https://www.smartcitiesdive.com/news/faith-based-housing-development-urban-institute-ivory-innovations/876567/
+
+[NEW] RC Bulletin ~ December 7, 2026
+  2026-12-07 16:58Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Mathematics of Predators and Prey Used to Explain How Alexander the Great Won His Wars Biblical Archaeology Society – Jerusale
+  https://rogueclassicism.com/2026/12/07/rc-bulletin-december-7-2026/
   https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
-  https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
 
 [SEEN SINCE 2026-12-04] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors
   2026-12-03 05:00Z | Federal Register: cement (Not rated); Federal Register: cement (Not rated)
@@ -35,9 +54,3 @@ Stories covered by more than one outlet today (ratings are AllSides where known;
   A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathemat
   https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
   https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
-
-[SEEN SINCE 2026-12-04] Double Maths First Thing: Issue 75
-  2026-12-02 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
-  Double Maths First Thing will say this ohmly once Hello! My name is Colin and I am a mathematician on a mission to spread the joy of doing m
-  https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/
-  https://aperiodical.com/2026/11/double-maths-first-thing-issue-74/

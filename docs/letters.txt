@@ -1,20 +1,28 @@
-Untold digest file: letters. Built 2026-12-07 10:39Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-08 10:26Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] The Prodigal in Autumn: Encounters With the Poetry of Derek Walcott
-  2026-12-07 08:50Z | Literary Hub (Not rated)
-  Derek, you hate quotation but love provocation. Or, put accurately, you love when quotation does mischief. So, to be mischievous and provoke
-  https://lithub.com/the-prodigal-in-autumn-encounters-with-the-poetry-of-derek-walcott/
-[NEW] Carolyn Dinshaw and Garth Greenwell on Queer Theory and Queer Fiction
-  2026-12-07 08:15Z | Literary Hub (Not rated)
-  Bringing together novelists and poets with literary theorists and literary historians, Creative Writing and Critical Thought is a series of 
-  https://lithub.com/carolyn-dinshaw-and-garth-greenwell-on-queer-theory-and-queer-fiction/
-[NEW] 100 Notable Small Press Books of 2026
-  2026-12-07 09:00Z | Literary Hub (Not rated)
-  The end of the year goes hand-in-hand with a few things: holiday decorations, crisp weather, and reading lists. Accordingly, at the end of 2
-  https://lithub.com/100-notable-small-press-books-of-2026/
+[NEW] Whose Language? On Literary Prizes in the Age of AI
+  2026-12-08 09:00Z | Literary Hub (Not rated)
+  Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of li
+  https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/
+[NEW] Ellena Savage on Writing a Polyphonic Narrative Inspired by Classic Literature
+  2026-12-08 08:20Z | Literary Hub (Not rated)
+  Australian writer Ellena Savage’s first book was the genre-blending essay collection Blueberries: Essays Concerning Understanding, which dre
+  https://lithub.com/ellena-savage-on-writing-a-polyphonic-narrative-inspired-by-classic-literature/
+[NEW] The Last Ever Meeting of The Derrida Translation Workshop
+  2026-12-08 08:55Z | Literary Hub (Not rated)
+  Deconstruction doesn’t care much for endings. Jacques Derrida’s core insight was that difference precedes identity, but difference is not it
+  https://lithub.com/the-last-ever-meeting-of-the-derrida-translation-workshop/
 
 ## deepdives (6)
+[NEW] The roots weaver
+  2026-12-07 11:01Z | Aeon (Not rated)
+  Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch 
+  https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving
+[NEW] Permission to belong
+  2026-12-07 11:00Z | Aeon (Not rated)
+  From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan R
+  https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative
 [SEEN SINCE 2026-12-04] A people’s history of cement
   2026-12-03 11:01Z | Aeon (Not rated)
   Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
@@ -23,24 +31,16 @@ Untold digest file: letters. Built 2026-12-07 10:39Z. Sections: poetry, deepdive
   2026-12-04 16:50Z | Noema (Not rated)
   The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA .
   https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
-[SEEN SINCE 2026-12-05] When I vanished
-  2026-12-04 11:00Z | Aeon (Not rated)
-  A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb 
-  https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind
-[SEEN SINCE 2026-12-04] Intellectual Debt After Generative AI
-  2026-12-03 14:19Z | Noema (Not rated)
-  The post Intellectual Debt After Generative AI appeared first on NOEMA .
-  https://www.noemamag.com/intellectual-debt-after-generative-ai
-- [S] Should women be kings? | Aeon | 12-03 | https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well
+- [S] Intellectual Debt After Generative AI | Noema | 12-03 | https://www.noemamag.com/intellectual-debt-after-generative-ai
 - [S] A Wikipedia Of Alternative Facts? | Noema | 12-02 | https://www.noemamag.com/a-wikipedia-of-alternative-facts
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 6, 2026
-  2026-12-06 18:23Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Roman builder’s footprint found at Alpheton villa in Suffolk, England | Archaeology News Online Magazine Archaeologists examin
+[NEW] This Day in Ancient History: ante diem vii idus decembres
+  2026-12-07 14:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  424 B.C. — accession of Darius II (according to one reckoning) 424 B.C. — battle of Amphipolis (according to one reckoning) 424 B.C. — battl
+  https://rogueclassicism.com/2026/12/07/this-day-in-ancient-history-ante-diem-vii-idus-decembres-5/
+[NEW] RC Bulletin ~ December 7, 2026
+  2026-12-07 16:58Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Mathematics of Predators and Prey Used to Explain How Alexander the Great Won His Wars Biblical Archaeology Society – Jerusale
+  https://rogueclassicism.com/2026/12/07/rc-bulletin-december-7-2026/
   https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
-  https://rogueclassicism.com/2026/12/04/rc-bulletin-december-4-2026/
-[SEEN SINCE 2026-12-05] This Day in Ancient History: pridie nonas decembres
-  2026-12-04 14:40Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  ca. 235 — martyrdom of Barbara
-  https://rogueclassicism.com/2026/12/04/this-day-in-ancient-history-pridie-nonas-decembres-5/
