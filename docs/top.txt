@@ -1,126 +1,128 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(local) [NEW] North Dakota High “AA” School Basketball Polls
-  2026-12-08 09:24Z | KFGO (Fargo) (Not rated)
-  Boys basketball Polls Dec 7, 2026 Division AA 1, Bismarck (9 first-place votes), 1-0, 65; 2, Bismarck Century (5), 0-0, 59; 3, West Fargo Ho
-  https://kfgo.com/2026/12/08/north-dakota-high-school-basketball-polls/
+(poetry) [NEW] What I Learned About Writing By Falling Asleep To Poetry
+  2026-12-09 08:40Z | Literary Hub (Not rated)
+  Some poets put you to sleep. I mean this as a compliment. James Merrill’s voice is a powerful sedative. Audre Lorde and Anne Sexton could lu
+  https://lithub.com/what-i-learned-about-writing-by-falling-asleep-to-poetry/
 
-(science) [NEW] Fermilab-led research takes the noise out of quantum networking
-  2026-12-07 14:44Z | Fermilab news (Not rated)
-  Fermilab scientists led research on sending pairs of entangled photons alongside conventional internet traffic more than 30 miles through fi
-  https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/
+(atom) [NEW] A vapor source for on-axis external injection of an electron bunch in the AWAKE accelerator
+  2026-12-09 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.13384v1 Announce Type: new Abstract: Plasma wakefield accelerators have demonstrated the ability to accelerate charged particles 
+  https://arxiv.org/abs/2612.13384
 
-(atom) [NEW] Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II
-  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.08395v1 Announce Type: new Abstract: Machine learning surrogates for accelerator beams can be useful for beam optimization, virtu
-  https://arxiv.org/abs/2612.08395
+(atom) [NEW] A Scattered-Field Formulation for Coupled Geometric Wakefield and Space Charge Field Simulations in Particle Accelerators
+  2026-12-09 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2603.11731v2 Announce Type: replace-cross Abstract: We propose a self-consistent simulation model for particle beams in accelerators, 
+  https://arxiv.org/abs/2603.11731
 
-(atom) [NEW] $\mu$CATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges
-  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.08521v1 Announce Type: new Abstract: To address some of the technical challenges behind building a future 10-TeV-scale muon colli
-  https://arxiv.org/abs/2612.08521
+(agriculture) [NEW] RRVSGA Officer Team Elected
+  2026-12-09 01:35Z | Red River Farm Network (Not rated)
+  Darren Hoyme from Kindred, North Dakota has been reelected as president of the Red River Valley Sugarbeet Growers Association. The[more] The
+  https://www.rrfn.com/2026/12/08/rrvsga-officer-team-elected/
 
-(atom) [NEW] Beam intensity and quality predictions for laser-accelerated ions after capture and transport
-  2026-12-08 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2605.09574v2 Announce Type: replace Abstract: Laser-plasma acceleration produces ultrashort, high-brightness ion beams reaching tens o
-  https://arxiv.org/abs/2605.09574
+(defense) [NEW] Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet
+  2026-12-09 11:00Z | Breaking Defense (Not rated)
+  “Experiences from the war in Ukraine show how technology is being used in new ways. I saw this myself when I was in Ukraine last week – and 
+  https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/
 
-(government) [NEW] Fargo lawmaker in intensive care after surgery complications
-  2026-12-07 22:57Z | North Dakota Monitor (Not rated)
-  A Fargo legislator is hospitalized in intensive care after complications developed from a surgery. Rep. Jared Hendrix underwent spinal surge
-  https://northdakotamonitor.com/2026/12/07/fargo-lawmaker-in-intensive-care-after-surgery-complications/
+(faith) [NEW] Fighting Crime in Kenya with Christian Radio
+  2026-12-08 11:00Z | Christianity Today (Center?)
+  At a weekly church prayer meeting in western Kenya’s Kakamega County, a young mother named Evelyne comes to seek prayers for her sick baby. 
+  https://www.christianitytoday.com/2026/12/fighting-crime-in-kenya-with-christian-radio/
 
-(government) [NEW] Minnesota could be 4th state to allow Uber and Lyft drivers to unionize
-  2026-12-07 21:35Z | Minnesota Reformer (Lean Left?)
-  Two years after securing some of the highest minimum pay rates in the country, Uber and Lyft drivers returned to the Minnesota Capitol Monda
-  https://minnesotareformer.com/2026/12/07/minnesota-could-be-4th-state-to-allow-uber-and-lyft-drivers-to-unionize/
+(government) [NEW] California Wants To Tax Businesses for Employing Medicaid Recipients
+  2026-12-08 20:07Z | Reason (Lean Right?)
+  Lawmakers say the proposal would make corporations pay their “fair share,” but low-income workers could ultimately bear the cost through low
+  https://reason.com/2026/12/08/california-wants-to-tax-businesses-for-employing-medicaid-recipients/
 
-(government) [NEW] Commentary: In small town North Dakota, Head Start needs Congress to step up
-  2026-12-07 11:00Z | North Dakota Monitor (Not rated)
-  In small towns across North Dakota, we look out for our neighbors. We know the families who live down the road, the teachers who care for ou
-  https://northdakotamonitor.com/2026/12/07/in-small-town-north-dakota-head-start-needs-congress-to-step-up/
+(government) [NEW] North Dakota judicial nominee Axt advances to full US Senate vote
+  2026-12-08 17:21Z | North Dakota Monitor (Not rated)
+  The U.S. Senate Judiciary Committee voted Tuesday to advance the judicial nomination of North Dakota’s top appeals attorney to the full Sena
+  https://northdakotamonitor.com/2026/12/08/north-dakota-judicial-nominee-axt-advances-to-full-us-senate-vote/
 
-(defense) [NEW] British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier
-  2026-12-07 17:19Z | Defense News (Center?)
-  The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it
-  https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/
+(government) [NEW] Commentary: Minnesota must take on nitrate pollution, or we’ll become like Iowa
+  2026-12-08 12:00Z | Minnesota Reformer (Lean Left?)
+  I’ve lived in the Pineland Sands region since 1995. I’m a plumber by trade, so when R.D. Offutt Farms began clearing the jack pine forests n
+  https://minnesotareformer.com/2026/12/08/minnesota-must-take-on-nitrate-pollution-or-well-become-like-iowa/
 
-(faith) [NEW] After Colorado flooding, Lutherans care for neighbors
-  2026-12-07 21:00Z | LCMS Reporter (Not rated)
-  More than 6,300 people were forced to evacuate their homes during a series of storms that moved through southwestern Colorado in late Octobe
-  https://reporter.lcms.org/2026/colorado-flooding-lutherans-care/
+(science) [NEW] Improved measurement of rare kaon decay at CERN
+  2026-12-08 17:40Z | Phys.org Physics (Center?)
+  Kaons are particles made of a quark and an antiquark. They belong to a family called mesons and are produced in high-energy collisions, such
+  https://phys.org/news/2026-12-rare-kaon-decay-cern.html
 
-(faith) [NEW] A Major Financial Blessing for Lutheran Schools
-  2026-12-07 14:27Z | Lutheran Witness (Not rated)
-  With the Federal Scholarship Tax Credit (FSTC), a donor may give up to $1,700 for student scholarships at any K-12 school, including parochi
-  https://witness.lcms.org/2026/a-major-financial-blessing-for-lutheran-schools/
+(atom) [NEW] Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities
+  2026-12-09 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.12438v1 Announce Type: new Abstract: Autonomous AI agents built on large language models have begun to carry out scientific work,
+  https://arxiv.org/abs/2612.12438
 
-(agriculture) [NEW] 100 Years for NDFU
-  2026-12-07 15:24Z | Red River Farm Network (Not rated)
-  The North Dakota Farmers Union are hosting its 100th annual convention Friday and Saturday in Bismarck. In this Facebook post,[more] The pos
-  https://www.rrfn.com/2026/12/07/100-years-for-ndfu/
+(agriculture) [NEW] Legislative Turnover Offers Opportunity for Ag
+  2026-12-09 00:50Z | Red River Farm Network (Not rated)
+  More than one-quarter of the Minnesota Legislature will be made up of new faces when the legislative session begins in[more] The post Legisl
+  https://www.rrfn.com/2026/12/08/legislative-turnover-offers-opportunity-for-ag/
 
-(agriculture) [NEW] A Good Year for Sunflowers
-  2026-12-07 14:39Z | Red River Farm Network (Not rated)
-  Despite dry conditions during the 2026 growing season, Sharon, North Dakota farmer Ben Vig was pleasantly surprised by the performance[more]
-  https://www.rrfn.com/2026/12/07/a-good-year-for-sunflowers/
+(business) [NEW] AI cost management startup Crystil raises $6M
+  2026-12-08 08:01Z | CFO Dive (Center?)
+  The funding will be used in part to help the company expand its go-to-market team and build out capabilities for tracking AI usage.
+  https://www.cfodive.com/news/ai-cost-management-startup-crystil-raises-6m/876647/
 
-(science) [NEW] Making the Quantum World Accessible: Quantum Tunneling Explained
-  2026-12-07 10:00Z | Physics (APS) (Not rated)
-  Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak into a circuit you can hold your
-  http://link.aps.org/doi/10.1103/Physics.19.169
+(government) [NEW] Key US Supreme Court justices seem sympathetic to GOP arguments in voting case
+  2026-12-08 22:58Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?); Stateline (Not rated)
+  The U.S. Supreme Court’s conservative justices on Tuesday appeared open to siding with the Republican Party in a major voting rights case th
+  https://northdakotamonitor.com/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
+  https://minnesotareformer.com/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
+  https://stateline.org/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
 
-(government) [NEW] Utility regulators are looking at energy affordability — and everyone has ideas
-  2026-12-07 13:00Z | Minnesota Reformer (Lean Left?)
-  After a midterm election season dominated by cost-of-living concerns, Minnesota utility regulators are readying an energy-affordability to-d
-  https://minnesotareformer.com/2026/12/07/utility-regulators-are-looking-at-energy-affordability-and-everyone-has-ideas/
+(agriculture) [NEW] NCGA: Congress Needs to Finish the Job
+  2026-12-09 00:44Z | Red River Farm Network (Not rated)
+  The National Corn Growers Association is urging Congress to pass the bipartisan farm bill agreement before the end of the[more] The post NCG
+  https://www.rrfn.com/2026/12/08/ncga-congress-needs-to-finish-the-job/
 
-(defense) [NEW] Refining layered drone defense: commanders discuss how to ‘stop the swarm’
-  2026-12-07 15:46Z | Defense News (Center?)
-  Army commanders from a range of disciplines talk through how to best defend from drone swarms in this highlighted panel from AUSA 2026.
-  https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/
+(supplychain) [NEW] Port Watchmen, Driverless Trucks, and the Economics of Labor Supply
+  2026-12-08 18:39Z | FreightWaves (Center?)
+  In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los An
+  https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply
 
-(defense) [NEW] US Army officials want unique ‘data backbone’ to power NATO eastern defense
-  2026-12-07 13:06Z | Defense News (Center?)
-  With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say 
-  https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/
+(supplychain) [NEW] 5 trends shaping today’s restaurant supply chains
+  2026-12-08 10:00Z | Supply Chain Dive (Center?)
+  As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration
+  https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/
 
-(supplychain) [NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
-  2026-12-07 10:15Z | Trucking Dive (Center?)
-  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
-  https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/
+(supplychain) [NEW] FedEx to scale freighter capacity amid MD-11 phase out
+  2026-12-08 07:06Z | Supply Chain Dive (Center?)
+  The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered thro
+  https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/
 
-(supplychain) [NEW] Earlier Lunar New Year could squeeze supply chains in Q1
-  2026-12-07 09:29Z | Supply Chain Dive (Center?)
-  A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supp
-  https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/
+(defense) [NEW] US Air Force confirms space weapons testing amid China’s own acceleration
+  2026-12-08 22:29Z | Defense News (Center?)
+  Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the l
+  https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/
 
-(news) [NEW] DHS says suspect in killing of Minnesota police chief in U.S. illegally
-  2026-12-07 23:45Z | CBS News (Lean Left?)
-  The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neig
-  https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/
+(defense) [NEW] Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal
+  2026-12-08 19:45Z | War on the Rocks (Not rated)
+  In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin Ame
+  https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/
 
-(business) [NEW] Apple maneuvers in wallet lawsuit
-  2026-12-07 10:39Z | Payments Dive (Center?)
-  The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s di
-  https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/
+(defense) [NEW] Germany restores Army air defense unit 14 years after disbanding the branch
+  2026-12-08 12:34Z | Defense News (Center?)
+  Germany reestablished its dedicated Army air defense branch this week, some 14 years after disbanding such a formation following the expecta
+  https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/
 
-(science) [NEW] Inside a Trojan Power Strip
-  2026-12-08 06:00Z | Hackaday (Not rated)
-  Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the ba
-  https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/
+(faith) [NEW] The Joyous Sublimity of Frederic Church
+  2026-12-09 06:00Z | First Things (Lean Right?)
+  In “The American Sublime,” Wallace Stevens wryly considers the challenge to native artists and intellectuals posed by the vast, oppressive n
+  https://firstthings.com/the-joyous-sublimity-of-frederic-church/
 
-(government) [NEW] Sen. Hoeven says more aid for farmers being discussed
-  2026-12-07 22:46Z | North Dakota Monitor (Not rated)
-  North Dakota Sen. John Hoeven said a farm financial aid package could take shape to go along with a farm bill that Congress could pass by th
-  https://northdakotamonitor.com/2026/12/07/sen-hoeven-says-more-aid-for-farmers-being-discussed/
+(government) [NEW] Mamdani's Tax the Rich Rally Misses the Point
+  2026-12-09 00:21Z | Reason (Lean Right?)
+  The mayor's rally treats higher taxes as a cure-all, but New York's top earners already pay a huge share, and the city has $130 billion to w
+  https://reason.com/video/2026/12/08/mamdanis-tax-the-rich-rally-misses-the-point/
 
-(government) [NEW] Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illinois House speaker
-  2026-12-07 17:09Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/
+(government) [NEW] New Farm Bill Proposal Trades SNAP Reform for More Farm Subsidies
+  2026-12-08 21:55Z | Reason (Lean Right?)
+  The proposed farm bill would delay requirements for states to share food stamp costs by two years.
+  https://reason.com/2026/12/08/new-farm-bill-proposal-trades-snap-reform-for-more-farm-subsidies/
 
-(defense) [NEW] Pentagon is developing baseline AI training for personnel
-  2026-12-07 17:23Z | Defense One (Not rated)
-  The Defense Intelligence Training and Education Board is working on some "very basic" requirements, a top training official said.
-  https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/
+(local) [NEW] 3 positive outcomes from school closures
+  2026-12-09 05:00Z | K-12 Dive (Center?)
+  Closing schools can be emotionally and logistically difficult, but doing so can also open up opportunities to improve and innovate, ExcelinE
+  https://www.k12dive.com/news/3-positive-outcomes-from-school-closures/876507/

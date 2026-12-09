@@ -1,104 +1,106 @@
-Untold digest file: work. Built 2026-12-08 10:26Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-09 11:04Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (15)
-[NEW] Data centers fueled a building boom. Now it’s a fight for capital.
-  2026-12-07 10:31Z | Construction Dive (Not rated)
-  Data center developers are borrowing mountains of cash to finance projects, limiting manufacturers’ access to capital.
-  https://www.constructiondive.com/news/data-centers-fueled-building-boom-now-a-fight-for-capital/876481/
-[NEW] Faith-based housing development momentum is building in cities, study says
-  2026-12-07 14:47Z | Multifamily Dive (Center?); Smart Cities Dive (Center?)
-  “Some churches are responding to their loss of congregants with projects that add housing on land they own,” an Urban Institute report says.
-  https://www.multifamilydive.com/news/faith-based-housing-development-momentum/876587/
-  https://www.smartcitiesdive.com/news/faith-based-housing-development-urban-institute-ivory-innovations/876567/
-[NEW] Barton Malow JV tops out $1.2B South Carolina hospital
-  2026-12-07 16:53Z | Construction Dive (Not rated)
-  The 823,000-square-foot Roper Hospital in North Charleston will include 320 patient beds and a pair of four-story medical office buildings.
-  https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/
-[NEW] The new permitting bill is a big step in the right direction. It’s not a cure-all.
-  2026-12-07 16:13Z | Construction Dive (Not rated)
-  The Bipartisan American Affordability and Jobs Act helps streamline permitting, but the EPA could do more to help materials facility develop
-  https://www.constructiondive.com/news/new-permitting-bill-big-win-epa-needs-more-materials-construction/876588/
-- [N] Three Pillars Capital launches distressed fund | Multifamily Dive | 12-07 | https://www.multifamilydive.com/news/three-pillars-distressed-apartment-fund/876594/
-- [N] New analyses, fuller process led court to OK Kennedy Center closure | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/new-analyses-fuller-process-led-court-to-ok-kennedy-center-closure/876511/
-- [N] Expanding biotechs lead life science market demand, JLL says | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/expanding-biotechs-lead-life-science-market-demand-jll-says/876573/
-- [N] Texas has a plan to commercialize advanced nuclear | Utility Dive | 12-07 | https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/
-- [N] PPL utilities disclose 19% cost increase for Kentucky gas-fired power project | Utility Dive | 12-07 | https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/
-- [N] Dodge Momentum Index Rebounds 7% in November | Dodge Construction Network | 12-07 | https://www.construction.com/dodge-momentum-index-rebounds-7-in-november/
-- [N] U.S. energy utilities in crosshairs of Iran-linked hackers | Utility Dive | 12-07 | https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/
-- [N] Iran-linked hackers renew targeting of water, energy facilities | Facilities Dive | 12-07 | https://www.facilitiesdive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-facilities/876549/
+## concrete (16)
+[NEW] Construction planning picked up in November off healthcare, education
+  2026-12-08 15:00Z | Construction Dive (Not rated)
+  A slight month-over-month drop in data center plans put a minor blemish on the latest Dodge Momentum Index reading.
+  https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/
+[NEW] FlatironDragados, Herzog JV starts work on $2.7B Maryland Amtrak bridge
+  2026-12-08 09:48Z | Construction Dive (Not rated)
+  The Susquehanna River Bridge replacement will feature two tracks just west of the existing span.
+  https://www.constructiondive.com/news/flatirondragados-herzog-jv-starts-work-maryland-amtrak-bridge/876664/
+[NEW] Congress proposes $1.5B for water cybersecurity
+  2026-12-08 10:45Z | Facilities Dive (Center?); Smart Cities Dive (Center?)
+  The Water Cyber Shield Act would establish federal security standards and provide $600 million per year through 2032 to help local water fac
+  https://www.facilitiesdive.com/news/congress-proposes-15b-for-water-cybersecurity/876625/
+  https://www.smartcitiesdive.com/news/congress-proposes-15b-for-water-cybersecurity/876564/
+[NEW] Federal Sector Equal Employment Opportunity
+  2026-12-09 05:00Z | Federal Register: cement (Not rated)
+  The Equal Employment Opportunity Commission (EEOC or Commission) revises 29 CFR part 1614, governing equal employment opportunity complaints
+  https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity
+- [N] Hensel Phelps tops out $1.5B Tampa airport terminal | Construction Dive | 12-08 | https://www.constructiondive.com/news/hensel-phelps-tops-out-tampa-airport-terminal/876750/
+- [N] Multifamily rents dipped in November with seasonal slowdown: Yardi | Multifamily Dive | 12-08 | https://www.multifamilydive.com/news/multifamily-rents-november-seasonal-slowdown-yardi/876734/
+- [N] Why Carmel Partners sees an opportunity to buy in the current volatility | Multifamily Dive | 12-08 | https://www.multifamilydive.com/news/carmel-partners-multifamily-fund-apartment-investing/876724/
+- [N] TXU Energy taps Enphase for battery-based retail choice plan | Utility Dive | 12-08 | https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/
+- [N] 40+ organizations partner with IWBI to improve IAQ testing | Facilities Dive | 12-08 | https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/
+- [N] Enhanced geothermal: too risky to finance, too important not to | Utility Dive | 12-08 | https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/
+- [N] Video surveillance evolving into broader data strategy role: survey | Facilities Dive | 12-08 | https://www.facilitiesdive.com/news/video-surveillance-evolving-into-broader-data-strategy-role-survey/876679/
+- [N] DC Circuit rejects DOE bid to overturn Campbell coal plant decision | Utility Dive | 12-08 | https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/
 - [S] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors | Federal Register: cement +1 | 12-03 | https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
-- [S] Closing the resident expectation gap fuels business success | Multifamily Dive | 12-07 | https://www.multifamilydive.com/spons/closing-the-resident-expectation-gap-fuels-business-success/875833/
+- [S] Faith-based housing development momentum is building in cities, study says | Multifamily Dive +1 | 12-07 | https://www.multifamilydive.com/news/faith-based-housing-development-momentum/876587/
+- [S] Dodge Momentum Index Rebounds 7% in November | Dodge Construction Network | 12-07 | https://www.construction.com/dodge-momentum-index-rebounds-7-in-november/
 - [S] Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard | Federal Register: cement | 11-27 | https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide
 
-## supplychain (11)
-[NEW] Dollar Tree feels weight of tighter trucking market, fuel costs
-  2026-12-07 10:15Z | Trucking Dive (Center?)
-  The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.
-  https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/
-[NEW] Earlier Lunar New Year could squeeze supply chains in Q1
-  2026-12-07 09:29Z | Supply Chain Dive (Center?)
-  A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supp
-  https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/
-[NEW] Bluecore floating nuclear plant for port power nears testing and NRC regulatory review
-  2026-12-07 22:22Z | FreightWaves (Center?)
-  Bluecore Energy says its Nautilus floating nuclear plant has reached new regulatory, classification and testing milestones. The post Bluecor
-  https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review
-[NEW] Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts
-  2026-12-07 22:06Z | FreightWaves (Center?)
-  Uber Freight alerted EFL Global after the first theft. What the forwarder agreed to before the next two pickups mattered in court. The post 
-  https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts
-- [N] Cheaper Ocean Freight Is Coming in 2027. Shippers Aren’t Counting on It | FreightWaves | 12-07 | https://www.freightwaves.com/news/cheaper-ocean-freight-is-coming-in-2027-shippers-arent-counting-on-it
-- [N] Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup | Manufacturing Dive | 12-07 | https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/
-- [N] Trimac names VP of sales | Trucking Dive | 12-07 | https://www.truckingdive.com/news/trimac-names-vp-of-sales/876463/
-- [N] Mars inks California solar deal to cut supply chain emissions | Supply Chain Dive | 12-07 | https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/
-- [N] USPS projects more package shipping revenue in FY27, but a bigger net loss | Supply Chain Dive | 12-07 | https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/
-- [N] Food distributor Foster files for bankruptcy, says Chipotle owes $83M | Trucking Dive | 12-07 | https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/
-- [N] Archer Aviation owns Boeing’s former entities, cuts over 400 workers | Manufacturing Dive | 12-07 | https://www.manufacturingdive.com/news/boeing-archer-aviation-evtol-wisk-insitu-skygrid-emirates-workforce/876474/
+## supplychain (12)
+[NEW] Port Watchmen, Driverless Trucks, and the Economics of Labor Supply
+  2026-12-08 18:39Z | FreightWaves (Center?)
+  In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los An
+  https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply
+[NEW] 5 trends shaping today’s restaurant supply chains
+  2026-12-08 10:00Z | Supply Chain Dive (Center?)
+  As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration
+  https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/
+[NEW] FedEx to scale freighter capacity amid MD-11 phase out
+  2026-12-08 07:06Z | Supply Chain Dive (Center?)
+  The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered thro
+  https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/
+[NEW] NMFTA evaluates potential mixed-freight rule update
+  2026-12-08 10:14Z | Supply Chain Dive (Center?)
+  The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.
+  https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/
+- [N] Air cargo executive de Bruijn resurfaces at ATSG | FreightWaves | 12-08 | https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg
+- [N] Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers | FreightWaves | 12-08 | https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers
+- [N] Blue Origin raises over $10B in first external funding round | Manufacturing Dive | 12-08 | https://www.manufacturingdive.com/news/blue-origin-10b-funding-jeff-bezos-manufacturing-terawave-project-sunrise/876626/
+- [N] Manufacturers’ Q4 outlook improves, but cost pressures remain: NAM | Manufacturing Dive | 12-08 | https://www.manufacturingdive.com/news/manufacturers-q4-outlook-rises-cost-pressures-nam-tariffs/876605/
+- [N] Fixing Motus glitches a focus for new Mid-West Truckers Association CEO | Trucking Dive | 12-08 | https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/
+- [S] Dollar Tree feels weight of tighter trucking market, fuel costs | Trucking Dive | 12-07 | https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/
+- [S] Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup | Manufacturing Dive | 12-07 | https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/
+- [S] Trimac names VP of sales | Trucking Dive | 12-07 | https://www.truckingdive.com/news/trimac-names-vp-of-sales/876463/
 
 ## business (20)
-[NEW] Apple maneuvers in wallet lawsuit
-  2026-12-07 10:39Z | Payments Dive (Center?)
-  The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s di
-  https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/
-[NEW] AI token spending to rise 49% in 2027: IBM
-  2026-12-07 15:20Z | CFO Dive (Center?)
-  “The question for leaders will be whether rising spend is translating into outcomes worth the cost,” IBM's Neil Dhar said.
-  https://www.cfodive.com/news/ai-token-spending-rise-49percent-2027-ibm/876607/
-[NEW] CFOs must manage AI agents like employees: Bain & Company
-  2026-12-07 15:02Z | CFO Dive (Center?)
-  AI agents should have dedicated owners and budgets to help tamper down costs, Bain & Company’s Michael Heric said.
-  https://www.cfodive.com/news/cfos-manage-ai-agents-employees-bain-company-cost-roi-survey/876604/
-[NEW] Consumer spending beyond the holidays
-  2026-12-07 09:00Z | Retail Dive (Center?)
-  In 2027, retailers can expect more middle-income households to tighten their belts, as the cost of living rises without much economic moment
-  https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/
-- [N] The next finance stack will be built, not bought | CFO Dive | 12-08 | https://www.cfodive.com/spons/the-next-finance-stack-will-be-built-not-bought/876510/
-- [N] Email won’t tell you when it breaks. But your missed targets will. | Marketing Dive | 12-07 | https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/
-- [N] Companies see industry-specific AI as a 2027 must-have | CIO Dive | 12-07 | https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/
-- [N] Accenture terminates its Americas CEO over relationship with employee | HR Dive | 12-07 | https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/
-- [N] EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules | HR Dive | 12-07 | https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/
-- [N] EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias | HR Dive | 12-07 | https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/
-- [N] Black Friday and Cyber Monday apparel spending driven by deep discounts | Retail Dive | 12-07 | https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/
-- [N] All Children’s Place stores to close despite $31M bid | Retail Dive | 12-07 | https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/
-- [N] Mastercard clutches Cap One cards | Payments Dive | 12-07 | https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/
-- [N] AI encryption research spurs government-industry clash over potential restrictions | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/
-- [N] Ad growth for 2026 gets an upgrade, but resilience will be tested | Marketing Dive | 12-07 | https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/
-- [N] Thanksgiving Day boosts casual dining traffic | Restaurant Dive | 12-07 | https://www.restaurantdive.com/news/thanksgiving-casual-dining-traffic-placerai/876296/
-- [N] Advertisers undervalued creator media by $50B in 2026: Comscore | Marketing Dive | 12-07 | https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/
-- [N] Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters | Cybersecurity Dive | 12-07 | https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/
-- [N] U.S. Bank names new chief information and tech officer | CIO Dive | 12-07 | https://www.ciodive.com/news/us-bank-new-chief-information-tech-officer/876532/
-- [N] How Walmart is taking a bigger bite out of consumers’ meal spending | Restaurant Dive | 12-07 | https://www.restaurantdive.com/news/how-walmart-is-taking-a-bigger-bite-out-of-consumers-meal-spending/876269/
+[NEW] AI cost management startup Crystil raises $6M
+  2026-12-08 08:01Z | CFO Dive (Center?)
+  The funding will be used in part to help the company expand its go-to-market team and build out capabilities for tracking AI usage.
+  https://www.cfodive.com/news/ai-cost-management-startup-crystil-raises-6m/876647/
+[NEW] Small business optimism slumps to two-year low amid labor shortages
+  2026-12-08 15:49Z | CFO Dive (Center?)
+  Business owners face trouble finding workers as immigration restrictions, baby-boomer retirements and other factors shrink the workforce.
+  https://www.cfodive.com/news/small-business-optimism-slumps-two-year-low-labor-shortages-economy-unployment-hiring/876741/
+[NEW] Famous Footwear to close 50 stores by the end of the year
+  2026-12-08 12:11Z | Retail Dive (Center?)
+  Parent company Caleres has been working with an external partner to improve the brand’s financial performance, executives said on an earning
+  https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/
+[NEW] Burger Lounge files for bankruptcy
+  2026-12-08 09:24Z | Restaurant Dive (Center?)
+  The 25-unit California burger chain said rising labor costs, alongside beef and occupancy expenses and stiff competition, led to profitabili
+  https://www.restaurantdive.com/news/burger-lounge-california-chapter-11-bankruptcy/876592/
+- [N] Shoppers have kept debt in check. Will the holidays break that? | Retail Dive | 12-08 | https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/
+- [N] Holiday BNPL use expands loan juggling | Payments Dive | 12-08 | https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/
+- [N] Taco Bell’s CMO on turning customer obsessions into marketing gold | Marketing Dive +1 | 12-08 | https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/
+- [N] Labcorp settles EEOC findings it denied ADA requests for intermittent leave | HR Dive | 12-08 | https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/
+- [N] DOL finalizes 401(k) rule clearing the way for cryptocurrency, private equity investments | HR Dive | 12-08 | https://www.hrdive.com/news/dol-finalizes-401k-rule-clearing-the-way-for-cryptocurrency-private-equi/876719/
+- [N] Lululemon plots footwear exit as revenue plummets 9% | Retail Dive | 12-08 | https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/
+- [N] Coinbase is ‘racing’ to harden systems against cyber attacks, CFO says | CFO Dive | 12-08 | https://www.cfodive.com/news/coinbase-is-racing--harden-systems-against-cyber-attacks-cfo-says-AI/876756/
+- [N] Colocation revenues boom, driven by hyperscaler demand | CIO Dive | 12-08 | https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/
+- [N] Freddy’s hires Sonic vet as COO | Restaurant Dive | 12-08 | https://www.restaurantdive.com/news/reddys-frozen-custard-hires-nicki-robinson-coo/876657/
+- [N] EEOC votes to end EEO-1, other demographic reporting | HR Dive | 12-08 | https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/
+- [N] White House pushes regulators to boost voluntary cybersecurity information sharing | Cybersecurity Dive | 12-08 | https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/
+- [N] Fiserv speeds up Walmart payments | Payments Dive | 12-08 | https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/
+- [N] Expedia helps ‘Emily in Paris’ tour Europe in whimsical new ads | Marketing Dive | 12-08 | https://www.marketingdive.com/news/expedia-helps-emily-in-paris-tour-europe-in-whimsical-new-ads/876656/
+- [N] Ahold Delhaize USA’s top AI executive departs | CIO Dive | 12-08 | https://www.ciodive.com/news/ahold-delhaize-usa-chief-AI-data-officer-departs/876671/
+- [N] How to trust AI agent payments | Payments Dive | 12-08 | https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/
+- [N] Paris Baguette could reach 500 units in 2027 | Restaurant Dive | 12-08 | https://www.restaurantdive.com/news/paris-baguette-could-reach-500-units-in-2027/876529/
 
 ## agriculture (3)
-[NEW] 100 Years for NDFU
-  2026-12-07 15:24Z | Red River Farm Network (Not rated)
-  The North Dakota Farmers Union are hosting its 100th annual convention Friday and Saturday in Bismarck. In this Facebook post,[more] The pos
-  https://www.rrfn.com/2026/12/07/100-years-for-ndfu/
-[NEW] A Good Year for Sunflowers
-  2026-12-07 14:39Z | Red River Farm Network (Not rated)
-  Despite dry conditions during the 2026 growing season, Sharon, North Dakota farmer Ben Vig was pleasantly surprised by the performance[more]
-  https://www.rrfn.com/2026/12/07/a-good-year-for-sunflowers/
-[NEW] CHS Board Members Elected
-  2026-12-07 15:27Z | Red River Farm Network (Not rated)
-  Two new board members were elected during the CHS annual meeting; Nate Schulte of Iowa and Jason Scrupps of Washington.[more] The post CHS B
-  https://www.rrfn.com/2026/12/07/chs-board-members-elected/
+[NEW] RRVSGA Officer Team Elected
+  2026-12-09 01:35Z | Red River Farm Network (Not rated)
+  Darren Hoyme from Kindred, North Dakota has been reelected as president of the Red River Valley Sugarbeet Growers Association. The[more] The
+  https://www.rrfn.com/2026/12/08/rrvsga-officer-team-elected/
+[NEW] Legislative Turnover Offers Opportunity for Ag
+  2026-12-09 00:50Z | Red River Farm Network (Not rated)
+  More than one-quarter of the Minnesota Legislature will be made up of new faces when the legislative session begins in[more] The post Legisl
+  https://www.rrfn.com/2026/12/08/legislative-turnover-offers-opportunity-for-ag/
+[NEW] NCGA: Congress Needs to Finish the Job
+  2026-12-09 00:44Z | Red River Farm Network (Not rated)
+  The National Corn Growers Association is urging Congress to pass the bipartisan farm bill agreement before the end of the[more] The post NCG
+  https://www.rrfn.com/2026/12/08/ncga-congress-needs-to-finish-the-job/

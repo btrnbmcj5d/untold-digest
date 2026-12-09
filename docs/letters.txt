@@ -1,46 +1,48 @@
-Untold digest file: letters. Built 2026-12-08 10:26Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-09 11:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] Whose Language? On Literary Prizes in the Age of AI
-  2026-12-08 09:00Z | Literary Hub (Not rated)
-  Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of li
-  https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/
-[NEW] Ellena Savage on Writing a Polyphonic Narrative Inspired by Classic Literature
-  2026-12-08 08:20Z | Literary Hub (Not rated)
-  Australian writer Ellena Savage’s first book was the genre-blending essay collection Blueberries: Essays Concerning Understanding, which dre
-  https://lithub.com/ellena-savage-on-writing-a-polyphonic-narrative-inspired-by-classic-literature/
-[NEW] The Last Ever Meeting of The Derrida Translation Workshop
-  2026-12-08 08:55Z | Literary Hub (Not rated)
-  Deconstruction doesn’t care much for endings. Jacques Derrida’s core insight was that difference precedes identity, but difference is not it
-  https://lithub.com/the-last-ever-meeting-of-the-derrida-translation-workshop/
+[NEW] What I Learned About Writing By Falling Asleep To Poetry
+  2026-12-09 08:40Z | Literary Hub (Not rated)
+  Some poets put you to sleep. I mean this as a compliment. James Merrill’s voice is a powerful sedative. Audre Lorde and Anne Sexton could lu
+  https://lithub.com/what-i-learned-about-writing-by-falling-asleep-to-poetry/
+[NEW] Do You Know Ancient Rome’s Filthiest Poem?
+  2026-12-09 08:55Z | Literary Hub (Not rated)
+  “Carmen 16 probably offers more of an impediment to the translator than any other poem in the corpus.” – T.N. Winter It’s been called the ha
+  https://lithub.com/do-you-know-ancient-romes-filthiest-poem/
+[NEW] Lit Hub Daily: December 8, 2026
+  2026-12-08 11:30Z | Literary Hub (Not rated)
+  Why in the age of AI, we must strive to be “gracious readers with a honed sense of discernment who, having spent sufficient time with human-
+  https://lithub.com/lit-hub-daily-december-8-2026/
 
 ## deepdives (6)
-[NEW] The roots weaver
-  2026-12-07 11:01Z | Aeon (Not rated)
-  Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch 
-  https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving
-[NEW] Permission to belong
-  2026-12-07 11:00Z | Aeon (Not rated)
-  From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan R
-  https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative
+[NEW] The whole of capitalism
+  2026-12-08 11:00Z | Aeon (Not rated)
+  The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert 
+  https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
+[NEW] The mystery of ‘Green Arabia’
+  2026-12-09 11:01Z | Aeon (Not rated)
+  This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch
+  https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration
+[NEW] Noema’s Top 10 Reads Of 2026
+  2026-12-08 17:31Z | Noema (Not rated)
+  The post Noema’s Top 10 Reads Of 2026 appeared first on NOEMA .
+  https://www.noemamag.com/noemas-top-10-reads-of-2026
 [SEEN SINCE 2026-12-04] A people’s history of cement
   2026-12-03 11:01Z | Aeon (Not rated)
   Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
   https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
-[SEEN SINCE 2026-12-05] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel
-  2026-12-04 16:50Z | Noema (Not rated)
-  The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA .
-  https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
+- [S] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel | Noema | 12-04 | https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
 - [S] Intellectual Debt After Generative AI | Noema | 12-03 | https://www.noemamag.com/intellectual-debt-after-generative-ai
-- [S] A Wikipedia Of Alternative Facts? | Noema | 12-02 | https://www.noemamag.com/a-wikipedia-of-alternative-facts
 
 ## latin (2)
-[NEW] This Day in Ancient History: ante diem vii idus decembres
-  2026-12-07 14:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  424 B.C. — accession of Darius II (according to one reckoning) 424 B.C. — battle of Amphipolis (according to one reckoning) 424 B.C. — battl
-  https://rogueclassicism.com/2026/12/07/this-day-in-ancient-history-ante-diem-vii-idus-decembres-5/
-[NEW] RC Bulletin ~ December 7, 2026
-  2026-12-07 16:58Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Mathematics of Predators and Prey Used to Explain How Alexander the Great Won His Wars Biblical Archaeology Society – Jerusale
+[NEW] RC Bulletin ~ December 8, 2026
+  2026-12-08 16:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania | Live Science
+  https://rogueclassicism.com/2026/12/08/rc-bulletin-december-8-2026/
   https://rogueclassicism.com/2026/12/07/rc-bulletin-december-7-2026/
   https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
+[NEW] This Day in Ancient History: ante diem vi idus decembres
+  2026-12-08 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Rites in honour of Tiberinus and Gaia — not a lot is known about these rites; Tiberinus had a temple on the Tiber island and presided over t
+  https://rogueclassicism.com/2026/12/08/this-day-in-ancient-history-ante-diem-vi-idus-decembres-4/
+  https://rogueclassicism.com/2026/12/07/this-day-in-ancient-history-ante-diem-vii-idus-decembres-5/
