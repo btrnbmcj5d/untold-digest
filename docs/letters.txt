@@ -1,48 +1,50 @@
-Untold digest file: letters. Built 2026-12-09 11:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-10 10:59Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] What I Learned About Writing By Falling Asleep To Poetry
-  2026-12-09 08:40Z | Literary Hub (Not rated)
-  Some poets put you to sleep. I mean this as a compliment. James Merrill’s voice is a powerful sedative. Audre Lorde and Anne Sexton could lu
-  https://lithub.com/what-i-learned-about-writing-by-falling-asleep-to-poetry/
-[NEW] Do You Know Ancient Rome’s Filthiest Poem?
-  2026-12-09 08:55Z | Literary Hub (Not rated)
-  “Carmen 16 probably offers more of an impediment to the translator than any other poem in the corpus.” – T.N. Winter It’s been called the ha
-  https://lithub.com/do-you-know-ancient-romes-filthiest-poem/
-[NEW] Lit Hub Daily: December 8, 2026
-  2026-12-08 11:30Z | Literary Hub (Not rated)
-  Why in the age of AI, we must strive to be “gracious readers with a honed sense of discernment who, having spent sufficient time with human-
-  https://lithub.com/lit-hub-daily-december-8-2026/
+[NEW] The Independent Press Top 40 Bestsellers: Fiction
+  2026-12-10 08:07Z | Literary Hub (Not rated); Literary Hub (Not rated)
+  Here are this week’s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, gene
+  https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/
+  https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/
+[NEW] Nine Essential Books for Understanding How to Build a Better Democracy
+  2026-12-10 09:00Z | Literary Hub (Not rated)
+  Over the last two years, Americans have experienced the excesses of MAGA governance at the hands of the Trump administration, and its allies
+  https://lithub.com/nine-essential-books-for-understanding-how-to-build-a-better-democracy/
+[NEW] The Italians Who Revolutionized the Food Scene of 1960s London
+  2026-12-10 08:50Z | Literary Hub (Not rated)
+  As the sixties arrived, London started to change. The uncompromisingly squalid, rackety, decidedly monochrome life of fifties London—which h
+  https://lithub.com/the-italians-who-revolutionized-the-food-scene-of-1960s-london/
 
 ## deepdives (6)
-[NEW] The whole of capitalism
-  2026-12-08 11:00Z | Aeon (Not rated)
-  The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert 
-  https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
-[NEW] The mystery of ‘Green Arabia’
-  2026-12-09 11:01Z | Aeon (Not rated)
-  This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch
-  https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration
-[NEW] Noema’s Top 10 Reads Of 2026
-  2026-12-08 17:31Z | Noema (Not rated)
-  The post Noema’s Top 10 Reads Of 2026 appeared first on NOEMA .
-  https://www.noemamag.com/noemas-top-10-reads-of-2026
 [SEEN SINCE 2026-12-04] A people’s history of cement
   2026-12-03 11:01Z | Aeon (Not rated)
   Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
   https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
+[SEEN SINCE 2026-12-09] The whole of capitalism
+  2026-12-08 11:00Z | Aeon (Not rated)
+  The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert 
+  https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
+[SEEN SINCE 2026-12-09] The mystery of ‘Green Arabia’
+  2026-12-09 11:01Z | Aeon (Not rated)
+  This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch
+  https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration
+[SEEN SINCE 2026-12-09] Noema’s Top 10 Reads Of 2026
+  2026-12-08 17:31Z | Noema (Not rated)
+  The post Noema’s Top 10 Reads Of 2026 appeared first on NOEMA .
+  https://www.noemamag.com/noemas-top-10-reads-of-2026
 - [S] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel | Noema | 12-04 | https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
 - [S] Intellectual Debt After Generative AI | Noema | 12-03 | https://www.noemamag.com/intellectual-debt-after-generative-ai
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 8, 2026
-  2026-12-08 16:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania | Live Science
+[NEW] RC Bulletin ~ December 9, 2026
+  2026-12-09 17:18Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Rare lead weight bearing menorah symbol unearthed at ancient Sussiya | The Jerusalem Post Ancient oil lamp, menorah-stamped we
+  https://rogueclassicism.com/2026/12/09/rc-bulletin-december-9-2026/
   https://rogueclassicism.com/2026/12/08/rc-bulletin-december-8-2026/
   https://rogueclassicism.com/2026/12/07/rc-bulletin-december-7-2026/
-  https://rogueclassicism.com/2026/12/06/rc-bulletin-december-6-2026/
-[NEW] This Day in Ancient History: ante diem vi idus decembres
-  2026-12-08 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Rites in honour of Tiberinus and Gaia — not a lot is known about these rites; Tiberinus had a temple on the Tiber island and presided over t
+[NEW] This Day in Ancient History: ante diem v idus decembres
+  2026-12-09 14:41Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  297 A.D. — martyrs of Samosata 303 A.D. — martyrdom of Leocadia 1667 — birth of William Whiston (translator of Josephus, although better kno
+  https://rogueclassicism.com/2026/12/09/this-day-in-ancient-history-ante-diem-v-idus-decembres-5/
   https://rogueclassicism.com/2026/12/08/this-day-in-ancient-history-ante-diem-vi-idus-decembres-4/
   https://rogueclassicism.com/2026/12/07/this-day-in-ancient-history-ante-diem-vii-idus-decembres-5/

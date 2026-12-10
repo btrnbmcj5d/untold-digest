@@ -1,130 +1,131 @@
-Untold digest file: front. Built 2026-12-09 11:04Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-10 10:59Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure
-  2026-12-09 06:00Z | Fox News (Lean Right?)
-  An Iran expert warns the Islamic Republic is ramping up repression ahead of the first anniversary of anti-regime protests as Trump's pressur
-  https://www.foxnews.com/world/exclusive-irans-secret-power-brokers-face-ticking-clock-uprising-threat-looms-trump-pressure
-[NEW] MICHAEL RUIZ: Congresswoman demands federal probe into chef's subway death, family seeks change in the system
-  2026-12-09 06:00Z | Fox News (Lean Right?)
-  Rep. Nicole Malliotakis calls for a federal investigation into the murder of Brooklyn chef Jie Cai Liang, as the 12-year-old suspect faces o
-  https://www.foxnews.com/us/michael-ruiz-congresswoman-demands-federal-probe-chef-subway-death-family-seeks-change-system
-[NEW] Bars facing plummeting alcohol sales resurface flashy cocktails to win back today's drinkers
-  2026-12-09 06:00Z | Fox News (Lean Right?)
-  With some cocktails now $18, experts say beer is an underrated mixology ingredient, helping bars cut costs as only 54% of Americans report d
-  https://www.foxnews.com/food-drink/bars-facing-plummeting-alcohol-sales-resurface-flashy-cocktails-win-back-todays-drinkers
-[NEW] First round of December Social Security payments goes out today
-  2026-12-09 11:00Z | Washington Examiner (Right)
-  The first round of December Social Security payments for retirees, now capped at $5,181, will be issued today. When will payments arrive? Re
-  https://www.washingtonexaminer.com/policy/finance-and-economy/4806762/first-round-december-2026-social-security-payment-today/
-- [N] Why Wednesday’s interest rate hike is likely to be the last for 12 months | Washington Examiner | 12-09 | https://www.washingtonexaminer.com/op-eds/4826639/why-december-interest-rate-hike-likely-last-12-months/
-- [N] We spend more on interest than defense — and Congress isn’t even counting it | Washington Examiner | 12-09 | https://www.washingtonexaminer.com/op-eds/4827014/national-debt-interest-congress-cbo-scores/
-- [N] Russia targeting U.K. banks could impact Americans, experts warn | CBS News | 12-09 | https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/
-- [N] Congress scrambles for a funding deal with shutdown days away | Christian Science Monitor | 12-09 | https://www.csmonitor.com/USA/Politics/2026/1209/government-shutdown-funding-congress?icid=rss
-- [N] National Film Registry adds "The Avengers," "9 to 5" and more | CBS News | 12-09 | https://www.cbsnews.com/news/national-film-registry-2026-movies-list/
-- [N] Are you shopping for ACA health insurance? Tell us about your experience | NPR | 12-09 | https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27
-- [N] As prices for new drugs soar, patients face tough choices | NPR | 12-09 | https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices
-- [N] 'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy | NPR | 12-09 | https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation
-- [N] Drones and the Quality of Quantity | Interview: Travis Metz | The Dispatch | 12-09 | https://thedispatch.com/podcast/remnant/drones-and-the-quality-of-quantity-interview-travis-metz/
-- [N] Vietnam unveils plans for Trump Tower after new tariffs announced | CBS News | 12-09 | https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/
-- [N] The Right’s New Push to Discredit the Ghost of USAID | The Dispatch | 12-09 | https://thedispatch.com/article/usaid-files-mike-benz-conspiracy-theories-disinformation/
-- [N] When J.D. Vance Tells You Who He Is, Believe Him | The Dispatch | 12-09 | https://thedispatch.com/article/vance-republican-barack-obama/
-- [N] Bad Bunny Accuses Trump of 'Turning U.S. into a F**king Comedy Show' | Breitbart | 12-09 | https://www.breitbart.com/entertainment/2026/12/08/bad-bunny-accuses-trump-of-turning-u-s-into-a-fking-comedy-show/
-- [N] Senate unveils text of bill to avert shutdown | The Hill | 12-09 | https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/
-- [N] State Department responding to cyberattack on unclassified system | The Hill | 12-09 | https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/
-- [N] Biden Judge Rules TSA Transgender Patdown Ban Violates Civil Rights Act | Breitbart | 12-09 | https://www.breitbart.com/law-and-order/2026/12/08/biden-judge-rules-tsa-transgender-patdown-ban-violates-civil-rights-act/
+[NEW] House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump
+  2026-12-10 00:45Z | The Hill (Center)
+  The House on Wednesday passed a bill that would tweak a major new bipartisan permitting law in an attempt to mitigate tribal concerns. The p
+  https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/
+[NEW] This California city already had a soda tax. Voters just agreed to double it
+  2026-12-10 05:00Z | NPR (Center)
+  Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing
+  https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it
+[NEW] Vance backs Gruters amid fight to remain RNC chair
+  2026-12-10 01:02Z | The Hill (Center); Politico Politics (Lean Left?)
+  Vice President Vance on Wednesday said he backs Republican National Committee (RNC) Chair Joe Gruters, who faces a challenge ahead of the le
+  https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/
+  https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573
+[NEW] HUGH HEWITT: JD Vance is fighting for young voters before AOC locks them down
+  2026-12-10 05:00Z | Fox News (Lean Right?)
+  Vice President Vance's Samford speech pitches young voters on home prices and school screens, leaving fans of Milton Friedman and Thomas Sow
+  https://www.foxnews.com/opinion/hugh-hewitt-jd-vance-fighting-young-voters-before-aoc-locks-them-down
+- [N] I escaped communism in East Germany. We can’t ignore the danger we face here in America | Fox News | 12-10 | https://www.foxnews.com/opinion/escaped-communism-east-germany-cant-ignore-danger-face-america
+- [N] Jacky Liang’s murder raises uncomfortable questions about public safety | Fox News | 12-10 | https://www.foxnews.com/opinion/jacky-liang-murder-raises-uncomfortable-questions-public-safety
+- [N] Luigi Mangione returns to court in bid to toss New York State murder charges | Washington Examiner | 12-10 | https://www.washingtonexaminer.com/news/justice/4828927/luigi-mangione-court-return-state-murder-charges/
+- [N] Who elected teachers unions to write the rules for AI in schools? | Washington Examiner | 12-10 | https://www.washingtonexaminer.com/opinion/editorials/4828186/teachers-unions-write-rules-ai-schools/
+- [N] Trump gets second shot at SAVE America Act through the Supreme Court | Washington Examiner | 12-10 | https://www.washingtonexaminer.com/news/supreme-court/4826711/trump-second-shot-save-america-act-supreme-court/
+- [N] Morning news brief | NPR | 12-10 | https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief
+- [N] Rep. Raskin accuses Patel of cover-up after FBI data hacked | CBS News | 12-10 | https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/
+- [N] What to know about Israel's new government | NPR | 12-10 | https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
+- [N] Suspected AI cyberattacks hit multiple state unemployment websites | CBS News | 12-10 | https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+- [N] The First SCOTUS Decision of the Term | The Dispatch | 12-10 | https://thedispatch.com/podcast/advisoryopinions/the-first-scotus-decision-of-the-term/
+- [N] Women Are Not a Threat to Civilization | The Dispatch | 12-10 | https://thedispatch.com/article/helen-andrews-joe-rogan-great-feminization/
+- [N] The Democratic Debate Over Ending the Filibuster Has Already Begun | The Dispatch | 12-10 | https://thedispatch.com/article/senate-democrats-filibuster-debate/
+- [N] House passes bill to avoid shutdown as broader Senate deal stalls | CBS News | 12-10 | https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/
+- [N] Trump rejects calls to take troops out of Iran conflict | The Hill | 12-10 | https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/
+- [N] Exclusive–Bessent Offers Stat-Filled Breakdown Detailing Energy Price Recovery Americans Can Expect | Breitbart | 12-10 | https://www.breitbart.com/politics/2026/12/09/exclusive-bessent-offers-stat-filled-breakdown-detailing-energy-price-recovery-americans-can-expect/
+- [N] House Passes Stock Buying Ban Covering the President and Supreme Court | Breitbart | 12-10 | https://www.breitbart.com/politics/2026/12/09/house-passes-stock-buying-ban-covering-the-president-and-supreme-court/
 
 ## government (18)
-[NEW] California Wants To Tax Businesses for Employing Medicaid Recipients
-  2026-12-08 20:07Z | Reason (Lean Right?)
-  Lawmakers say the proposal would make corporations pay their “fair share,” but low-income workers could ultimately bear the cost through low
-  https://reason.com/2026/12/08/california-wants-to-tax-businesses-for-employing-medicaid-recipients/
-[NEW] North Dakota judicial nominee Axt advances to full US Senate vote
-  2026-12-08 17:21Z | North Dakota Monitor (Not rated)
-  The U.S. Senate Judiciary Committee voted Tuesday to advance the judicial nomination of North Dakota’s top appeals attorney to the full Sena
-  https://northdakotamonitor.com/2026/12/08/north-dakota-judicial-nominee-axt-advances-to-full-us-senate-vote/
-[NEW] Commentary: Minnesota must take on nitrate pollution, or we’ll become like Iowa
-  2026-12-08 12:00Z | Minnesota Reformer (Lean Left?)
-  I’ve lived in the Pineland Sands region since 1995. I’m a plumber by trade, so when R.D. Offutt Farms began clearing the jack pine forests n
-  https://minnesotareformer.com/2026/12/08/minnesota-must-take-on-nitrate-pollution-or-well-become-like-iowa/
-[NEW] Key US Supreme Court justices seem sympathetic to GOP arguments in voting case
-  2026-12-08 22:58Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?); Stateline (Not rated)
-  The U.S. Supreme Court’s conservative justices on Tuesday appeared open to siding with the Republican Party in a major voting rights case th
-  https://northdakotamonitor.com/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
-  https://minnesotareformer.com/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
-  https://stateline.org/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
-- [N] Mamdani's Tax the Rich Rally Misses the Point | Reason | 12-09 | https://reason.com/video/2026/12/08/mamdanis-tax-the-rich-rally-misses-the-point/
-- [N] New Farm Bill Proposal Trades SNAP Reform for More Farm Subsidies | Reason | 12-08 | https://reason.com/2026/12/08/new-farm-bill-proposal-trades-snap-reform-for-more-farm-subsidies/
-- [N] Federal ban on potent 7-OH, other kratom derivatives takes effect nationwide | Stateline | 12-08 | https://stateline.org/2026/12/08/federal-ban-on-potent-7-oh-other-kratom-derivatives-takes-effect-nationwide/
-- [N] Immigration orders to leave the country hit a record spike at 95% | Minnesota Reformer +1 | 12-09 | https://minnesotareformer.com/2026/12/08/repub/immigration-orders-to-leave-the-country-hit-a-record-spike-at-95/
-- [N] Teachers union warns Dem governors of ‘Trojan horse’ voucher program | North Dakota Monitor +1 | 12-08 | https://northdakotamonitor.com/2026/12/08/repub/teachers-union-warns-dem-governors-of-trojan-horse-voucher-program/
-- [N] Why Zelenskyy doesn’t think Trump wants Ukraine to win | Politico Politics | 12-09 | https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490
-- [N] Democrats detail sweeping abortion-rights bill planned for new Congress | Stateline | 12-09 | https://stateline.org/2026/12/08/democrats-detail-sweeping-abortion-rights-bill-planned-for-new-congress/
-- [N] Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed | SCOTUSblog | 12-09 | https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/
-- [N] Klobuchar says goodbye to the U.S. Senate as she prepares for governor’s office | Minnesota Reformer | 12-08 | https://minnesotareformer.com/2026/12/08/klobuchar-says-goodbye-to-the-u-s-senate-as-she-prepares-for-governors-office/
-- [N] AOC’s Senate bid has the progressive left scrambling | Politico Politics | 12-08 | https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440
-- [N] What to know about a looming federal ban on hemp products | Stateline | 12-08 | https://stateline.org/2026/12/08/what-to-know-about-a-looming-federal-ban-on-hemp-products/
-- [N] ‘I think she cruises’: AOC starts to clear the New York Senate field | Politico Politics | 12-08 | https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479
-- [N] Justice Thomas delivers for you: USPS v. Konan | SCOTUSblog | 12-08 | https://www.scotusblog.com/2026/12/justice-thomas-delivers-for-you-usps-v-konan/
-- [N] The Roberts court’s treatment of precedent | SCOTUSblog | 12-08 | https://www.scotusblog.com/2026/12/the-roberts-courts-treatment-of-precedent/
+[NEW] Republican Sen.-elect Braxton Seifert will be Minnesota’s youngest legislator at 22
+  2026-12-09 12:00Z | Minnesota Reformer (Lean Left?)
+  Republican Sen.-elect Braxton Seifert is used to being the youngest in the room — he was the state’s youngest auctioneer at 18 and the state
+  https://minnesotareformer.com/2026/12/09/republican-sen-elect-braxton-seifert-will-be-minnesotas-youngest-legislator-at-22/
+[NEW] New North Dakota House rule to withhold pay for unexcused lawmaker absences
+  2026-12-09 11:00Z | North Dakota Monitor (Not rated)
+  The North Dakota House of Representatives will begin withholding lawmakers’ daily pay if they have more than three unexcused absences during
+  https://northdakotamonitor.com/2026/12/09/new-north-dakota-house-rule-to-withhold-pay-for-unexcused-lawmaker-absences/
+[NEW] High court appears skeptical of Trump’s rapid deportations to third countries
+  2026-12-09 23:06Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  WASHINGTON — Most U.S. Supreme Court justices seemed concerned Wednesday about the Trump administration’s 24-hour notice to immigrants set t
+  https://northdakotamonitor.com/2026/12/09/repub/high-court-appears-skeptical-of-trumps-rapid-deportations-to-third-countries/
+  https://minnesotareformer.com/2026/12/09/repub/high-court-appears-skeptical-of-trumps-rapid-deportations-to-third-countries/
+[NEW] State Medicaid spending expected to grow even as enrollment declines, survey finds
+  2026-12-10 10:00Z | Stateline (Not rated)
+  State Medicaid agencies say they expect to spend more on the program next year even as enrollment declines and budget pressures mount, with 
+  https://stateline.org/2026/12/10/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
+- [N] Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries | SCOTUSblog | 12-09 | https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/
+- [N] Key US Supreme Court justices seem sympathetic to GOP arguments in voting case | Stateline | 12-08 | https://stateline.org/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
+- [N] Key US senators preparing ‘Medicare for All’ action next year | Minnesota Reformer | 12-09 | https://minnesotareformer.com/2026/12/09/repub/key-us-senators-preparing-medicare-for-all-action-next-year/
+- [N] What to know about a looming federal ban on hemp products | North Dakota Monitor +1 | 12-09 | https://northdakotamonitor.com/2026/12/09/repub/what-to-know-about-a-looming-federal-ban-on-hemp-products/
+- [N] US House passes short-term funding bill, but shutdown nears amid Senate delay | Minnesota Reformer +1 | 12-09 | https://minnesotareformer.com/2026/12/09/repub/us-house-passes-short-term-funding-bill-but-shutdown-nears-amid-senate-delay/
+- [N] Democratic advisers to 2028 hopefuls meet Labour officials in London | Politico Politics | 12-10 | https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405
+- [N] Dems descend on Downing Street | Politico Politics | 12-10 | https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167
+- [N] Republicans say ‘no amnesty.’ We asked them what that means. | Politico Politics | 12-10 | https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863
+- [N] Brickbat: Caught on Camera | Reason | 12-10 | https://reason.com/2026/12/10/brickbat-caught-on-camera-2/
+- [N] Open Thread | Reason | 12-10 | https://reason.com/volokh/2026/12/10/open-thread-414/
+- [N] Second Amendment Roundup: "The gun pulverizes whatever it hits." | Reason | 12-10 | https://reason.com/volokh/2026/12/09/second-amendment-roundup-the-gun-pulverizes-whatever-it-hits/
+- [N] Justices allow suit over data sharing based on decades-old video privacy law to proceed | SCOTUSblog | 12-09 | https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/
+- [N] As Trump’s EEOC nominee nears vote, some advocates worry about future of pregnant workers law | Stateline | 12-09 | https://stateline.org/2026/12/09/guidelines-around-pregnant-workers-law-could-soon-change-with-review-new-eeoc-nominee/
+- [N] Sixteen relists a-waiting | SCOTUSblog | 12-09 | https://www.scotusblog.com/2026/12/sixteen-relists-a-waiting/
 
-## economics (6)
-[NEW] Mastercard clutches Capital One cards
-  2026-12-07 11:49Z | Banking Dive (Center?); Payments Dive (Center?)
-  The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover
-  https://www.bankingdive.com/news/mastercard-capital-one-credit-cards-discover/876643/
-  https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/
-[NEW] Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index
-  2026-12-08 17:12Z | Tax Foundation (Not rated)
-  How much does a state's tax code matter when a business decides where to expand or a family decides where to move? More than total tax colle
-  https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/
-[NEW] Ex-House speaker Paul Ryan joins JPMorgan’s board
-  2026-12-08 11:59Z | Banking Dive (Center?)
-  JPMorgan appointed the onetime candidate for U.S. vice president to the bank’s risk committee.
-  https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/
-[NEW] NYDFS seeks more info on AI use in finance
-  2026-12-08 11:49Z | Banking Dive (Center?)
-  The regulator is asking banks, fintechs and AI developers to detail how agents are trained, how they decide to take action, and how to preve
-  https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/
-- [N] Guiding Principles for Endless Tax Reform Options | Tax Foundation | 12-08 | https://taxfoundation.org/blog/tax-reform-options-guide-principles-trade-offs/
-- [N] Finland’s Personal and Corporate Tax Reform Approach Turns Towards Economic Growth | Tax Foundation | 12-08 | https://taxfoundation.org/blog/finland-personal-corporate-tax-reform/
+## economics (8)
+[NEW] Federal Reserve issues FOMC statement
+  2026-12-09 19:00Z | Federal Reserve press releases (Not rated)
+  Federal Reserve issues FOMC statement
+  https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+[NEW] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+  2026-12-09 19:00Z | Federal Reserve press releases (Not rated)
+  Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+  https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
+[NEW] Waters warns regulators to ‘prioritize’ AI issues in finance
+  2026-12-09 13:41Z | Banking Dive (Center?)
+  Citing recent disruptions at banks, the long-serving lawmaker wants agencies to “refocus” and identify emerging threats when the Financial S
+  https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/
+[NEW] A bank exec who’s also a classical musician
+  2026-12-09 12:21Z | Banking Dive (Center?)
+  Mark Salatino spent 15 years playing trombone professionally. Now, he keeps two teams working in sync at U.S. Bank.
+  https://www.bankingdive.com/news/a-bank-exec-whos-also-a-classical-musician/876845/
+- [N] Truist aims to exit $7.5B insurance finance business | Banking Dive | 12-09 | https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/
+- [N] Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform | Tax Foundation | 12-09 | https://taxfoundation.org/blog/california-epr-program-reform/
+- [S] IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds | Tax Foundation | 12-04 | https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/
+- [S] Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index | Tax Foundation | 12-08 | https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/
 
 ## defense (12)
-[NEW] Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet
-  2026-12-09 11:00Z | Breaking Defense (Not rated)
-  “Experiences from the war in Ukraine show how technology is being used in new ways. I saw this myself when I was in Ukraine last week – and 
-  https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/
-[NEW] US Air Force confirms space weapons testing amid China’s own acceleration
-  2026-12-08 22:29Z | Defense News (Center?)
-  Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the l
-  https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/
-[NEW] Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal
-  2026-12-08 19:45Z | War on the Rocks (Not rated)
-  In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin Ame
-  https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/
-[NEW] Germany restores Army air defense unit 14 years after disbanding the branch
-  2026-12-08 12:34Z | Defense News (Center?)
-  Germany reestablished its dedicated Army air defense branch this week, some 14 years after disbanding such a formation following the expecta
-  https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/
-- [N] Rethinking European Collective Defense, Without Relying as Much on America | War on the Rocks | 12-09 | https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/
-- [N] Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26 | Defense News | 12-08 | https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/
-- [N] DoD acquisition reforms hindered by internal resistance, external limits: GAO | Breaking Defense | 12-08 | https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/
-- [N] How Lockheed is approaching the growing missile and missile defense market | Breaking Defense | 12-09 | https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market/
-- [N] Top Space Force officer invokes Chinese space weapon test in budget plea to Congress | Defense One | 12-09 | https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/
-- [N] State Department probes hack of unclassified global payment system | Defense One | 12-08 | https://www.defenseone.com/threats/2026/12/state-dept-probes-hack-unclassified-diplomat-payment-system/417632/
-- [S] Pentagon is developing baseline AI training for personnel | Defense One | 12-07 | https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/
-- [S] The Arsenal of Democracy Needs the Credit Market | War on the Rocks | 12-08 | https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/
+[NEW] US Air Force needs multiple large combat drone designs for different missions, general says
+  2026-12-09 20:26Z | Defense News (Center?)
+  The general overseeing Air Force weapons testing defended the service's recent decision to launch a new fighter drone acquisition effort to 
+  https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/
+[NEW] US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress
+  2026-12-09 17:42Z | Defense News (Center?)
+  Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exp
+  https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/
+[NEW] House, Senate lawmakers propose restricting T-7 training over pressing concerns
+  2026-12-09 21:47Z | Breaking Defense (Not rated)
+  Breaking Defense reported in June that the Air Force’s forthcoming training jet faces a series of challenges.
+  https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns/
+[NEW] How the Pentagon Opened Its Doors to Commercial Technology
+  2026-12-10 09:00Z | War on the Rocks (Not rated)
+  This exclusive Cogs of War interview is with Victor Deal, who developed the Pentagon’s commercial solutions opening approach as its first ac
+  https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/
+- [N] Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more | Defense One | 12-10 | https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/
+- [N] Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips | Defense One | 12-10 | https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/
+- [N] As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official | Breaking Defense | 12-09 | https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/
+- [N] Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down | Defense News | 12-09 | https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/
+- [N] Army to test aerial jammer at Fort Bragg this spring | Breaking Defense | 12-09 | https://breakingdefense.com/2026/12/army-to-test-aerial-jammer-at-fort-bragg-this-spring/
+- [N] Congress is putting Iran war and counter-cartel oversight, and more, into law | Defense One | 12-09 | https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/
+- [N] The 2026 War on the Rocks Holiday Reading List | War on the Rocks | 12-10 | https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list/
+- [N] What Surprised Us in 2026 | War on the Rocks | 12-09 | https://warontherocks.com/what-surprised-us-in-2026/
 
 ## law (3)
-[NEW] Good News, Monopolists: The DOJ’s Antitrust Lawyers Have Been Reassigned To Immigration Cases — See Also
-  2026-12-09 00:15Z | Above the Law (Lean Left?)
-  Biglaw's Fancy Awards Gala Gets A Visit From The Paul, Weiss Chicken: Congress is coming in January, though, and it has subpoenas. Goodbye, 
-  https://abovethelaw.com/2026/12/good-news-monopolists-the-dojs-antitrust-lawyers-have-been-reassigned-to-immigration-cases-see-also/
-[NEW] DOJ Reassigns Nearly All Its Antitrust Lawyers To Immigration Cases. ‘Insulting’ Is One Word For It.
-  2026-12-08 21:04Z | Above the Law (Lean Left?)
-  Nearly every antitrust lawyer at Main Justice is now on immigration duty. Corporate America thanks you for your service. The post DOJ Reassi
-  https://abovethelaw.com/2026/12/doj-reassigns-nearly-all-its-antitrust-lawyers-to-immigration-cases-insulting-is-one-word-for-it/
-[NEW] The Wall Street Law Firm That Sent Its Name Partner To The White House
-  2026-12-08 23:31Z | Above the Law (Lean Left?)
-  It was a future president's 'relaunching pad.' The post The Wall Street Law Firm That Sent Its Name Partner To The White House appeared firs
-  https://abovethelaw.com/2026/12/the-wall-street-law-firm-that-sent-its-name-partner-to-the-white-house/
+[NEW] Kirkland Debuts A Public Interest Fellowship, And The Timing Is Very Convenient — See Also
+  2026-12-10 00:03Z | Above the Law (Lean Left?)
+  Kirkland Says Its New Public Interest Fellowship Is 'Not Connected In Any Way' To Its Trump Deal: Congress is very interested in Kirkland ju
+  https://abovethelaw.com/2026/12/kirkland-debuts-a-public-interest-fellowship-and-the-timing-is-very-convenient-see-also/
+[NEW] ‘Irreconcilable Differences’ Killed This Prominent New York Firm
+  2026-12-09 23:33Z | Above the Law (Lean Left?)
+  The firm imploded over personalities, not money. The post ‘Irreconcilable Differences’ Killed This Prominent New York Firm appeared first on
+  https://abovethelaw.com/2026/12/irreconcilable-differences-killed-this-prominent-new-york-firm/
+[NEW] The Psychology Of Closing Business: What Lawyers Can Learn From The Beatles
+  2026-12-09 23:04Z | Above the Law (Lean Left?)
+  Rewatching the Beatles documentary, 'Get Back,’ reinforced that understanding human behavior may be one of the most underrated business deve
+  https://abovethelaw.com/2026/12/the-psychology-of-closing-business-what-lawyers-can-learn-from-the-beatles/
