@@ -1,50 +1,49 @@
-Untold digest file: letters. Built 2026-12-10 10:59Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-11 10:58Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] The Independent Press Top 40 Bestsellers: Fiction
-  2026-12-10 08:07Z | Literary Hub (Not rated); Literary Hub (Not rated)
-  Here are this week’s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, gene
-  https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/
-  https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/
-[NEW] Nine Essential Books for Understanding How to Build a Better Democracy
-  2026-12-10 09:00Z | Literary Hub (Not rated)
-  Over the last two years, Americans have experienced the excesses of MAGA governance at the hands of the Trump administration, and its allies
-  https://lithub.com/nine-essential-books-for-understanding-how-to-build-a-better-democracy/
-[NEW] The Italians Who Revolutionized the Food Scene of 1960s London
-  2026-12-10 08:50Z | Literary Hub (Not rated)
-  As the sixties arrived, London started to change. The uncompromisingly squalid, rackety, decidedly monochrome life of fifties London—which h
-  https://lithub.com/the-italians-who-revolutionized-the-food-scene-of-1960s-london/
+[NEW] I Love My Broken, Inefficient Writing System
+  2026-12-11 09:00Z | Literary Hub (Not rated)
+  This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. Like all writers, I have a fondness for my broken, inefficient sy
+  https://lithub.com/i-love-my-broken-inefficient-writing-system/
+[NEW] Part Book, Part Puzzle: Six Great Works of Ergodic Literature
+  2026-12-11 08:55Z | Literary Hub (Not rated)
+  Typically, when someone begins to read a book, they start on the first page and then continue in linear order until they reach the end. Ther
+  https://lithub.com/part-book-part-puzzle-six-great-works-of-ergodic-literature/
+[NEW] The Weird and Wonderful Victorian Comedy of Jerome K. Jerome
+  2026-12-11 08:50Z | Literary Hub (Not rated)
+  People seldom imagine the Victorian era as a heyday of comic writing. Instead we commonly picture bearded patriarchs and their stiffly unsmi
+  https://lithub.com/the-weird-and-wonderful-victorian-comedy-of-jerome-k-jerome/
 
 ## deepdives (6)
-[SEEN SINCE 2026-12-04] A people’s history of cement
-  2026-12-03 11:01Z | Aeon (Not rated)
-  Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Wa
-  https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
+[NEW] Noema’s Top Artwork Of 2026
+  2026-12-10 18:41Z | Noema (Not rated)
+  The post Noema’s Top Artwork Of 2026 appeared first on NOEMA .
+  https://www.noemamag.com/noemas-top-artwork-of-2026
+[NEW] Ani
+  2026-12-10 11:01Z | Aeon (Not rated)
+  To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Wa
+  https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one
+[NEW] Our vital systems
+  2026-12-10 11:00Z | Aeon (Not rated)
+  The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorel
+  https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have
 [SEEN SINCE 2026-12-09] The whole of capitalism
   2026-12-08 11:00Z | Aeon (Not rated)
   The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert 
   https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
-[SEEN SINCE 2026-12-09] The mystery of ‘Green Arabia’
-  2026-12-09 11:01Z | Aeon (Not rated)
-  This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch
-  https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration
-[SEEN SINCE 2026-12-09] Noema’s Top 10 Reads Of 2026
-  2026-12-08 17:31Z | Noema (Not rated)
-  The post Noema’s Top 10 Reads Of 2026 appeared first on NOEMA .
-  https://www.noemamag.com/noemas-top-10-reads-of-2026
+- [S] Noema’s Top 10 Reads Of 2026 | Noema | 12-08 | https://www.noemamag.com/noemas-top-10-reads-of-2026
 - [S] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel | Noema | 12-04 | https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
-- [S] Intellectual Debt After Generative AI | Noema | 12-03 | https://www.noemamag.com/intellectual-debt-after-generative-ai
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 9, 2026
-  2026-12-09 17:18Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Rare lead weight bearing menorah symbol unearthed at ancient Sussiya | The Jerusalem Post Ancient oil lamp, menorah-stamped we
+[NEW] RC Bulletin ~ December 10, 2026
+  2026-12-10 17:18Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Radar Scans Help Rescue a Sinking Roman Mosaic in Sicily – GreekReporter.com Inscriptions From Ancient Greek Miletus Reveal a 
+  https://rogueclassicism.com/2026/12/10/rc-bulletin-december-10-2026/
   https://rogueclassicism.com/2026/12/09/rc-bulletin-december-9-2026/
   https://rogueclassicism.com/2026/12/08/rc-bulletin-december-8-2026/
-  https://rogueclassicism.com/2026/12/07/rc-bulletin-december-7-2026/
-[NEW] This Day in Ancient History: ante diem v idus decembres
-  2026-12-09 14:41Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  297 A.D. — martyrs of Samosata 303 A.D. — martyrdom of Leocadia 1667 — birth of William Whiston (translator of Josephus, although better kno
+[NEW] This Day in Ancient History: ante diem iv idus decembres
+  2026-12-10 14:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
+  https://rogueclassicism.com/2026/12/10/this-day-in-ancient-history-ante-diem-iv-idus-decembres-4/
   https://rogueclassicism.com/2026/12/09/this-day-in-ancient-history-ante-diem-v-idus-decembres-5/
   https://rogueclassicism.com/2026/12/08/this-day-in-ancient-history-ante-diem-vi-idus-decembres-4/
-  https://rogueclassicism.com/2026/12/07/this-day-in-ancient-history-ante-diem-vii-idus-decembres-5/

@@ -1,92 +1,92 @@
-Feed status, 2026-12-10 10:59Z
-OK     The Hill  15 of 15 fresh; newest 2026-12-10 03:50Z
-OK     NPR  10 of 10 fresh; newest 2026-12-10 05:00Z
-OK     Christian Science Monitor  10 of 10 fresh; newest 2026-12-09 18:32Z
-OK     Washington Examiner  10 of 10 fresh; newest 2026-12-10 10:00Z
-OK     The Dispatch  10 of 10 fresh; newest 2026-12-10 08:00Z
-OK     Reason  40 of 48 fresh; newest 2026-12-10 09:00Z
-OK     Stateline  12 of 100 fresh; newest 2026-12-10 10:00Z
-OK     North Dakota Monitor  13 of 100 fresh; newest 2026-12-09 23:06Z
-OK     Minnesota Reformer  17 of 100 fresh; newest 2026-12-09 22:55Z
-OK     SCOTUSblog  10 of 25 fresh; newest 2026-12-09 23:40Z
-OK     Federal Reserve press releases  2 of 20 fresh; newest 2026-12-09 19:00Z
+Feed status, 2026-12-11 10:58Z
+OK     The Hill  15 of 15 fresh; newest 2026-12-11 03:59Z
+OK     NPR  10 of 10 fresh; newest 2026-12-11 05:01Z
+OK     Christian Science Monitor  10 of 10 fresh; newest 2026-12-11 05:00Z
+OK     Washington Examiner  10 of 10 fresh; newest 2026-12-11 10:52Z
+OK     The Dispatch  10 of 10 fresh; newest 2026-12-11 08:00Z
+OK     Reason  48 of 48 fresh; newest 2026-12-11 09:00Z
+OK     Stateline  5 of 100 fresh; newest 2026-12-10 21:29Z
+OK     North Dakota Monitor  15 of 100 fresh; newest 2026-12-10 23:02Z
+OK     Minnesota Reformer  15 of 100 fresh; newest 2026-12-11 03:42Z
+OK     SCOTUSblog  11 of 25 fresh; newest 2026-12-10 23:13Z
+OK     Federal Reserve press releases  3 of 20 fresh; newest 2026-12-10 16:45Z
 FAIL   NBER new working papers  <urlopen error timed out>
 STALE  Liberty Street Economics  newest 2026-11-24
-OK     Defense One  7 of 23 fresh; newest 2026-12-10 00:54Z
-OK     Breaking Defense  15 of 15 fresh; newest 2026-12-09 21:47Z
-OK     War on the Rocks  5 of 100 fresh; newest 2026-12-10 09:00Z
-OK     Fermilab news  4 of 10 fresh; newest 2026-12-09 18:05Z
+OK     Defense One  11 of 23 fresh; newest 2026-12-10 20:00Z
+OK     Breaking Defense  15 of 15 fresh; newest 2026-12-10 21:26Z
+OK     War on the Rocks  5 of 100 fresh; newest 2026-12-11 08:30Z
+OK     Fermilab news  6 of 10 fresh; newest 2026-12-10 22:06Z
 OK     Quanta Magazine  3 of 5 fresh; newest 2026-12-09 17:05Z
-OK     Physics (APS)  6 of 100 fresh; newest 2026-12-09 10:00Z
-OK     IEEE Spectrum  6 of 30 fresh; newest 2026-12-09 19:00Z
-OK     Hackaday  7 of 7 fresh; newest 2026-12-10 09:00Z
+OK     Physics (APS)  7 of 100 fresh; newest 2026-12-10 10:00Z
+OK     IEEE Spectrum  5 of 30 fresh; newest 2026-12-09 19:00Z
+OK     Hackaday  7 of 7 fresh; newest 2026-12-11 09:00Z
 OK     Knowable Magazine  5 of 20 fresh; newest 2026-12-09 00:00Z
 OK     CERN Courier  28 of 160 fresh; newest 2026-11-13 13:28Z
-OK     Construction Dive  7 of 10 fresh; newest 2026-12-09 14:26Z
+OK     Construction Dive  5 of 10 fresh; newest 2026-12-10 10:00Z
 OFF    Global Cement  
-OK     Red River Farm Network  10 of 10 fresh; newest 2026-12-09 20:38Z
-OK     KFF Health News  4 of 10 fresh; newest 2026-12-10 10:00Z
-OK     LCMS Reporter  3 of 80 fresh; newest 2026-12-07 21:00Z
-OK     PBS NewsHour  20 of 20 fresh; newest 2026-12-09 18:55Z
-OK     CBS News  30 of 30 fresh; newest 2026-12-10 04:45Z
-OK     Fox News  25 of 25 fresh; newest 2026-12-10 05:00Z
-OK     Breitbart  48 of 50 fresh; newest 2026-12-10 03:43Z
+OK     Red River Farm Network  10 of 10 fresh; newest 2026-12-11 02:44Z
+OK     KFF Health News  3 of 10 fresh; newest 2026-12-11 10:00Z
+OK     LCMS Reporter  5 of 80 fresh; newest 2026-12-10 22:04Z
+OK     PBS NewsHour  20 of 20 fresh; newest 2026-12-10 19:47Z
+OK     CBS News  29 of 30 fresh; newest 2026-12-11 05:49Z
+OK     Fox News  25 of 25 fresh; newest 2026-12-11 05:43Z
+OK     Breitbart  50 of 50 fresh; newest 2026-12-11 05:03Z
 FAIL   The Daily Beast  <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi
-OK     Tangle  9 of 15 fresh; newest 2026-12-09 16:50Z
-OK     KFGO (Fargo)  10 of 10 fresh; newest 2026-12-10 10:50Z
-OK     Tax Foundation  10 of 20 fresh; newest 2026-12-09 11:00Z
+OK     Tangle  8 of 15 fresh; newest 2026-12-10 16:50Z
+OK     KFGO (Fargo)  10 of 10 fresh; newest 2026-12-11 10:51Z
+OK     Tax Foundation  9 of 20 fresh; newest 2026-12-09 11:00Z
 FAIL   USDA releases  HTTP Error 403: Forbidden
-OK     Federal Register: cement  4 of 7 fresh; newest 2026-12-09 05:00Z
-OK     Lutheran Witness  4 of 80 fresh; newest 2026-12-08 15:13Z
-OK     Literary Hub  10 of 10 fresh; newest 2026-12-10 09:00Z
-OK     Aeon  7 of 20 fresh; newest 2026-12-09 11:01Z
-OK     Noema  3 of 10 fresh; newest 2026-12-08 17:31Z
-OK     arXiv physics.acc-ph  4 of 4 fresh; newest 2026-12-10 00:00Z
-OK     arXiv hep-ex  41 of 41 fresh; newest 2026-12-10 00:00Z
-OK     Retail Dive  10 of 10 fresh; newest 2026-12-09 12:29Z
-OK     CFO Dive  9 of 10 fresh; newest 2026-12-09 16:00Z
-OK     Banking Dive  7 of 10 fresh; newest 2026-12-09 13:41Z
-OK     Payments Dive  5 of 10 fresh; newest 2026-12-09 09:36Z
-OK     Supply Chain Dive  10 of 10 fresh; newest 2026-12-09 12:19Z
-OK     Marketing Dive  6 of 10 fresh; newest 2026-12-09 14:40Z
-OK     Restaurant Dive  9 of 10 fresh; newest 2026-12-09 16:15Z
-OK     CIO Dive  7 of 10 fresh; newest 2026-12-09 16:00Z
-OK     Cybersecurity Dive  5 of 10 fresh; newest 2026-12-09 17:40Z
-OK     HR Dive  7 of 10 fresh; newest 2026-12-09 14:02Z
-OK     Utility Dive  9 of 10 fresh; newest 2026-12-09 12:38Z
-OK     Manufacturing Dive  5 of 10 fresh; newest 2026-12-09 12:03Z
-OK     Facilities Dive  6 of 10 fresh; newest 2026-12-09 12:08Z
-OK     Multifamily Dive  3 of 10 fresh; newest 2026-12-09 13:11Z
-OK     Smart Cities Dive  5 of 10 fresh; newest 2026-12-09 10:57Z
-OK     Trucking Dive  4 of 10 fresh; newest 2026-12-09 17:01Z
-OK     K-12 Dive  7 of 10 fresh; newest 2026-12-10 05:00Z
-OK     Higher Ed Dive  5 of 10 fresh; newest 2026-12-10 05:00Z
-OK     Healthcare Dive  10 of 10 fresh; newest 2026-12-09 14:18Z
-OK     FreightWaves  35 of 56 fresh; newest 2026-12-09 23:41Z
-OK     Physics World  6 of 160 fresh; newest 2026-12-10 09:49Z
+OK     Federal Register: cement  4 of 8 fresh; newest 2026-12-11 05:00Z
+OK     Lutheran Witness  3 of 80 fresh; newest 2026-12-08 15:13Z
+OK     Literary Hub  10 of 10 fresh; newest 2026-12-11 09:00Z
+OK     Aeon  7 of 20 fresh; newest 2026-12-10 11:01Z
+OK     Noema  3 of 10 fresh; newest 2026-12-10 18:41Z
+OK     arXiv physics.acc-ph  9 of 9 fresh; newest 2026-12-11 00:00Z
+OK     arXiv hep-ex  35 of 35 fresh; newest 2026-12-11 00:00Z
+OK     Retail Dive  10 of 10 fresh; newest 2026-12-10 13:03Z
+OK     CFO Dive  9 of 10 fresh; newest 2026-12-10 17:08Z
+OK     Banking Dive  6 of 10 fresh; newest 2026-12-10 12:28Z
+OK     Payments Dive  4 of 10 fresh; newest 2026-12-10 11:21Z
+OK     Supply Chain Dive  10 of 10 fresh; newest 2026-12-10 16:30Z
+OK     Marketing Dive  6 of 10 fresh; newest 2026-12-10 13:13Z
+OK     Restaurant Dive  6 of 10 fresh; newest 2026-12-10 10:52Z
+OK     CIO Dive  6 of 10 fresh; newest 2026-12-10 16:22Z
+OK     Cybersecurity Dive  5 of 10 fresh; newest 2026-12-10 13:42Z
+OK     HR Dive  8 of 10 fresh; newest 2026-12-10 16:38Z
+OK     Utility Dive  7 of 10 fresh; newest 2026-12-10 12:00Z
+OK     Manufacturing Dive  7 of 10 fresh; newest 2026-12-10 12:08Z
+OK     Facilities Dive  6 of 10 fresh; newest 2026-12-10 12:01Z
+OK     Multifamily Dive  4 of 10 fresh; newest 2026-12-10 16:41Z
+OK     Smart Cities Dive  6 of 10 fresh; newest 2026-12-10 10:55Z
+OK     Trucking Dive  5 of 10 fresh; newest 2026-12-10 10:13Z
+OK     K-12 Dive  7 of 10 fresh; newest 2026-12-11 05:00Z
+OK     Higher Ed Dive  5 of 10 fresh; newest 2026-12-10 18:18Z
+OK     Healthcare Dive  9 of 10 fresh; newest 2026-12-10 11:37Z
+OK     FreightWaves  35 of 56 fresh; newest 2026-12-10 22:32Z
+OK     Physics World  8 of 160 fresh; newest 2026-12-11 09:00Z
 FAIL   Symmetry Magazine  HTTP Error 403: Forbidden
 FAIL   CERN News  HTTP Error 404: Not Found
-OK     Phys.org Physics  30 of 30 fresh; newest 2026-12-09 22:40Z
-OK     Nature News  47 of 75 fresh; newest 2026-12-10 00:00Z
-OK     Physical Review Letters  49 of 100 fresh; newest 2026-12-08 10:00Z
-OK     Defense News  10 of 10 fresh; newest 2026-12-09 22:15Z
-OK     Politico Politics  9 of 30 fresh; newest 2026-12-10 05:55Z
-OK     Christianity Today  6 of 10 fresh; newest 2026-12-09 16:51Z
-OK     First Things  5 of 15 fresh; newest 2026-12-10 10:00Z
+OK     Phys.org Physics  30 of 30 fresh; newest 2026-12-11 05:00Z
+OK     Nature News  12 of 75 fresh; newest 2026-12-10 00:00Z
+OK     Physical Review Letters  47 of 100 fresh; newest 2026-12-10 10:00Z
+OK     Defense News  10 of 10 fresh; newest 2026-12-11 10:22Z
+OK     Politico Politics  8 of 30 fresh; newest 2026-12-11 05:45Z
+OK     Christianity Today  8 of 10 fresh; newest 2026-12-10 15:45Z
+OK     First Things  15 of 15 fresh; newest 2026-12-11 06:00Z
 FAIL   Poetry Foundation  HTTP Error 404: Not Found
 FAIL   Poets & Writers  HTTP Error 404: Not Found
 FAIL   Sub Club (new calls)  HTTP Error 403: Forbidden
 FAIL   Chill Subs blog  HTTP Error 404: Not Found
 FAIL   SciPost Physics  HTTP Error 404: Not Found
 FAIL   C&EN  HTTP Error 404: Not Found
-OK     Nature Chemistry  7 of 8 fresh; newest 2026-12-08 00:00Z
+OK     Nature Chemistry  8 of 8 fresh; newest 2026-12-11 00:00Z
 FAIL   RSC Chemistry World  not well-formed (invalid token): line 16, column 102
 FAIL   Education in Chemistry  HTTP Error 404: Not Found
 FAIL   ACS Publications (JACS)  HTTP Error 403: Forbidden
 OK     ACS Organic Chemistry Division  4 of 50 fresh; newest 2026-11-25 19:10Z
-STALE  Cell Press (Chem)  newest 2026-11-12
+OK     Cell Press (Chem)  8 of 23 fresh; newest 2026-12-10 00:00Z
 FAIL   ABA Journal  HTTP Error 403: Forbidden
-OK     Above the Law  30 of 30 fresh; newest 2026-12-10 00:03Z
+OK     Above the Law  30 of 30 fresh; newest 2026-12-10 23:44Z
 FAIL   Law.com  HTTP Error 403: Forbidden
 EMPTY  JURIST  
 FAIL   LAWS.com  HTTP Error 429: Too Many Requests
@@ -98,16 +98,16 @@ STALE  BidClerk  newest 2023-12-05
 OK     Dodge Construction Network  1 of 10 fresh; newest 2026-12-07 14:12Z
 EMPTY  PlanHub blog  
 FAIL   MnDOT news  HTTP Error 404: Not Found
-FAIL   NDDOT news  HTTP Error 404: Not Found
+FAIL   NDDOT news  HTTP Error 403: Forbidden
 FAIL   SDDOT news  HTTP Error 404: Not Found
 FAIL   Fargo-Moorhead Builders Exchange  HTTP Error 404: Not Found
-FAIL   Sioux Falls Builders Exchange  <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of 
+FAIL   Sioux Falls Builders Exchange  <urlopen error [Errno 104] Connection reset by peer>
 FAIL   Plains Builders Exchange  <urlopen error [Errno -2] Name or service not known>
 OK     Quanta (math)  1 of 5 fresh; newest 2026-12-09 17:05Z
 FAIL   AMS blogs  undefined entity: line 26, column 0
-OK     The Aperiodical  10 of 10 fresh; newest 2026-12-09 14:08Z
-OK     MAA  4 of 10 fresh; newest 2026-12-08 14:00Z
-OK     Math N Programming  8 of 334 fresh; newest 2026-12-06 22:16Z
+OK     The Aperiodical  9 of 10 fresh; newest 2026-12-09 14:08Z
+OK     MAA  5 of 10 fresh; newest 2026-12-10 14:00Z
+OK     Math N Programming  7 of 334 fresh; newest 2026-12-06 22:16Z
 OK     Terence Tao  10 of 10 fresh; newest 2026-12-09 02:38Z
 STALE  Math with Bad Drawings  newest 2026-03-11
 STALE  Wolfram Writings  newest 2026-10-23
@@ -116,14 +116,14 @@ FAIL   ProofWiki recent changes  HTTP Error 403: Forbidden
 STALE  Math Doubts  newest 2026-02-20
 FAIL   Hexagon Math  syntax error: line 2, column 0
 FAIL   Proofs and Prompts  HTTP Error 403: Forbidden
-STALE  IACR ePrint  newest 2026-12-06
-OK     IACR News  64 of 64 fresh; newest 2026-12-09 04:48Z
-OK     Cryptographic Engineering (Green)  1 of 10 fresh; newest 2026-10-11 14:14Z
-OK     Trail of Bits  2 of 20 fresh; newest 2026-12-08 07:00Z
-OK     Schneier on Security  3 of 10 fresh; newest 2026-12-09 12:03Z
+STALE  IACR ePrint  newest 2026-12-07
+OK     IACR News  64 of 64 fresh; newest 2026-12-11 10:48Z
+STALE  Cryptographic Engineering (Green)  newest 2026-10-11
+OK     Trail of Bits  3 of 20 fresh; newest 2026-12-10 07:00Z
+OK     Schneier on Security  4 of 10 fresh; newest 2026-12-10 12:03Z
 OK     NIST Cryptography  3 of 40 fresh; newest 2026-12-09 12:00Z
 FAIL   Transparent Language Latin  HTTP Error 504: Gateway Time-out
-OK     Rogue Classicism (Nuntii Latini Graecique)  6 of 15 fresh; newest 2026-12-09 17:18Z
+OK     Rogue Classicism (Nuntii Latini Graecique)  6 of 15 fresh; newest 2026-12-10 17:18Z
 FAIL   Latinitium  HTTP Error 404: Not Found
 OFF    Ephemeris (Latin news)  
 OFF    Learn Latin with Fexingo  

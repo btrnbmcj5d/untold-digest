@@ -1,130 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(supplychain) [NEW] CBP’s looming import rule change sparks concern among supply chain stakeholders
-  2026-12-09 09:38Z | Supply Chain Dive (Center?)
-  Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.
-  https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/
+(government) [NEW] North Dakota Development Fund work to last into 2027 as Legislature weighs changes
+  2026-12-10 19:15Z | North Dakota Monitor (Not rated)
+  Officials representing a state-backed business financing program that met with a critical audit this fall expect their work will continue we
+  https://northdakotamonitor.com/2026/12/10/north-dakota-development-fund-work-to-last-into-2027-as-legislature-weighs-changes/
 
-(agriculture) [NEW] Farm Bill Needed Now
-  2026-12-09 20:32Z | Red River Farm Network (Not rated)
-  Minnesota Association of Wheat Growers President Austen Germolus is concerned about the ramifications of Congress waiting until January to a
-  https://www.rrfn.com/2026/12/09/farm-bill-needed-now/
+(science) [NEW] Seven neutrino detectors deployed
+  2026-12-10 22:06Z | Fermilab news (Not rated)
+  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
+  https://news.fnal.gov/2026/12/seven-neutrino-detectors-deployed/
 
-(agriculture) [NEW] Soil Fertility Minute
-  2026-12-09 17:05Z | Red River Farm Network (Not rated)
-  In the latest update from the Agricultural Fertilizer Research and Education Council, University of Minnesota Extension Soil Fertility Speci
-  https://www.rrfn.com/2026/12/09/soil-fertility-minute-27/
+(science) [NEW] Fermilab to expand quantum education program for students across Illinois
+  2026-12-10 16:46Z | Fermilab news (Not rated)
+  A new funding award from Google.org will enable Fermilab to scale its Saturday Morning Quantum* educational program statewide, increasing ac
+  https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
 
-(government) [NEW] Republican Sen.-elect Braxton Seifert will be Minnesota’s youngest legislator at 22
-  2026-12-09 12:00Z | Minnesota Reformer (Lean Left?)
-  Republican Sen.-elect Braxton Seifert is used to being the youngest in the room — he was the state’s youngest auctioneer at 18 and the state
-  https://minnesotareformer.com/2026/12/09/republican-sen-elect-braxton-seifert-will-be-minnesotas-youngest-legislator-at-22/
+(agriculture) [NEW] USDA Report: A Nothing Burger
+  2026-12-11 02:12Z | Red River Farm Network (Not rated)
+  In the USDA supply and demand report, domestic soybean ending stocks were unchanged at 300 million bushels. Wheat ending stocks[more] The po
+  https://www.rrfn.com/2026/12/10/usda-report-a-nothing-burger/
 
-(government) [NEW] New North Dakota House rule to withhold pay for unexcused lawmaker absences
-  2026-12-09 11:00Z | North Dakota Monitor (Not rated)
-  The North Dakota House of Representatives will begin withholding lawmakers’ daily pay if they have more than three unexcused absences during
-  https://northdakotamonitor.com/2026/12/09/new-north-dakota-house-rule-to-withhold-pay-for-unexcused-lawmaker-absences/
+(science) [NEW] Efficiency Boost for Particle Accelerators
+  2026-12-10 10:00Z | Physics (APS) (Not rated)
+  Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Ph
+  http://link.aps.org/doi/10.1103/Physics.19.s162
 
-(science) [NEW] SI-powered platform turbocharges physics data processing with inference as a service
-  2026-12-09 18:05Z | Fermilab news (Not rated)
-  Fermi National Accelerator Laboratory and Lawrence Berkeley National Laboratory, together with collaborators, demonstrated their solution us
-  https://news.fnal.gov/2026/12/si-powered-platform-turbocharges-physics-data-processing-with-inference-as-a-service/
+(agriculture) [NEW] Wheat Growers Challenge Fuel Relief Payment Rate
+  2026-12-11 02:32Z | Red River Farm Network (Not rated)
+  The National Association of Wheat Growers is asking USDA to reconsider its payment rate for wheat under the Harvest Fuel[more] The post Whea
+  https://www.rrfn.com/2026/12/10/wheat-growers-challenge-fuel-relief-payment-rate/
 
-(defense) [NEW] US Air Force needs multiple large combat drone designs for different missions, general says
-  2026-12-09 20:26Z | Defense News (Center?)
-  The general overseeing Air Force weapons testing defended the service's recent decision to launch a new fighter drone acquisition effort to 
-  https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/
+(government) [NEW] Minnesota AG shuts down two ‘sham’ charities that staffed stadium concessions
+  2026-12-10 19:51Z | Minnesota Reformer (Lean Left?)
+  Two nonprofits that staffed concession stands at Target Field, U.S. Bank Stadium and other major Twin Cities venues shut down after an inves
+  https://minnesotareformer.com/2026/12/10/minnesota-ag-shuts-down-two-sham-charities-that-staffed-stadium-concessions/
 
-(defense) [NEW] US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress
-  2026-12-09 17:42Z | Defense News (Center?)
-  Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exp
-  https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/
+(atom) [NEW] An electron injector for the Electron-Ion Collider based on proton-driven plasma wakefield acceleration
+  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2605.07929v4 Announce Type: replace Abstract: We describe an electron bunch injector scheme based on proton-driven plasma wakefield ac
+  https://arxiv.org/abs/2605.07929
 
-(atom) [NEW] Beam Loading
-  2026-12-10 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.14643v1 Announce Type: new Abstract: Radio-frequency (RF) systems in particle accelerators are usually designed to transfer energ
-  https://arxiv.org/abs/2612.14643
+(atom) [NEW] Comment on "Beam blow up due to beamstrahlung in circular e+e- colliders"
+  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2610.22453v2 Announce Type: replace Abstract: The authors of the original article, Valdivia Garcia and Zimmermann (2021), state that t
+  https://arxiv.org/abs/2610.22453
 
-(science) [NEW] AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem
-  2026-12-09 17:05Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
-  A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinvent
-  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
-  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+(business) [NEW] Inflation recedes as declining energy costs offset broad price gains
+  2026-12-10 15:50Z | CFO Dive (Center?)
+  Price pressures across the economy affirm the Fed’s unanimous decision on Wednesday to raise the main rate by a quarter-point for the second
+  https://www.cfodive.com/news/inflation-recedes-declining-energy-costs-offset-broad-price-gains-fed-federal-reserve-warsh/877016/
 
-(defense) [NEW] House, Senate lawmakers propose restricting T-7 training over pressing concerns
-  2026-12-09 21:47Z | Breaking Defense (Not rated)
-  Breaking Defense reported in June that the Air Force’s forthcoming training jet faces a series of challenges.
-  https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns/
+(crypto) [NEW] If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography
+  2026-12-11 10:48Z | IACR News (Center?)
+  ePrint Report: If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography Sanjay Deshpande, Jakub Szefer Lattice-
+  https://iacr.org/news/item/30927
 
-(atom) [NEW] RF Feedback
-  2026-12-10 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.14663v1 Announce Type: new Abstract: Feedback systems are commonly applied to stabilize charged particle beams in accelerators. I
-  https://arxiv.org/abs/2612.14663
+(defense) [NEW] US Air Force restricts software delivery platform after discovering Chinese code, sources say
+  2026-12-10 18:24Z | Defense News (Center?)
+  It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.
+  https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/
 
-(supplychain) [NEW] How China’s tightened robot restrictions impact US manufacturing
-  2026-12-09 11:18Z | Manufacturing Dive (Center?)
-  New export controls on robotic hands, actuators and other technologies have companies scrambling to change their sourcing strategies.
-  https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/
-
-(government) [NEW] High court appears skeptical of Trump’s rapid deportations to third countries
-  2026-12-09 23:06Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  WASHINGTON — Most U.S. Supreme Court justices seemed concerned Wednesday about the Trump administration’s 24-hour notice to immigrants set t
-  https://northdakotamonitor.com/2026/12/09/repub/high-court-appears-skeptical-of-trumps-rapid-deportations-to-third-countries/
-  https://minnesotareformer.com/2026/12/09/repub/high-court-appears-skeptical-of-trumps-rapid-deportations-to-third-countries/
-
-(supplychain) [NEW] San Pedro Bay ports launch new truck voucher program
-  2026-12-09 10:00Z | Supply Chain Dive (Center?); Trucking Dive (Center?)
-  The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.
-  https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/
-  https://www.truckingdive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876623/
-
-(concrete) [NEW] Lead pipe replacement projects received $15B in IIJA funding. What did that accomplish?
-  2026-12-09 09:39Z | Construction Dive (Not rated); Smart Cities Dive (Center?)
-  As the funding ends, communities must find money, legal authority and operational capacity to replace the 4 million lead pipes that remain, 
-  https://www.constructiondive.com/news/lead-pipe-replacement-projects-received-15b-in-iija-funding-what-did-that/876790/
-  https://www.smartcitiesdive.com/news/lead-pipe-replacement-duckworth-report/876682/
+(supplychain) [NEW] How non-food CPGs are reworking supply chains to absorb rising costs
+  2026-12-10 13:58Z | Supply Chain Dive (Center?)
+  Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price frei
+  https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/
 
 (government) [NEW] State Medicaid spending expected to grow even as enrollment declines, survey finds
-  2026-12-10 10:00Z | Stateline (Not rated)
+  2026-12-10 15:11Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
   State Medicaid agencies say they expect to spend more on the program next year even as enrollment declines and budget pressures mount, with 
+  https://minnesotareformer.com/2026/12/10/repub/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
   https://stateline.org/2026/12/10/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
 
-(government) [NEW] Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries
-  2026-12-09 23:05Z | SCOTUSblog (Not rated)
+(news) [NEW] GOP rep: 'Every American should be concerned' Huang's Nvidia scandal
+  2026-12-11 03:59Z | The Hill (Center)
+  Rep. Pat Fallon (R-Texas) said that he only felt worse after hearing from Nvidia CEO Jensen Huang Thursday, warning that all Americans “shou
+  https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/
+
+(crypto) [NEW] Ring-Bound Linkable Ring Signatures with Constant Online Cost
+  2026-12-11 10:24Z | IACR News (Center?)
+  ePrint Report: Ring-Bound Linkable Ring Signatures with Constant Online Cost Yuanshao Liang Linkable ring signatures hide the signer while a
+  https://iacr.org/news/item/30921
+
+(government) [NEW] Forecasting the Supreme Court’s AR-15 decision: Five votes, but for what?
+  2026-12-10 14:30Z | SCOTUSblog (Not rated)
   
-  https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/
+  https://www.scotusblog.com/2026/12/forecasting-the-supreme-courts-ar-15-decision-five-votes-but-for-what/
 
-(government) [NEW] Key US Supreme Court justices seem sympathetic to GOP arguments in voting case
-  2026-12-08 21:21Z | Stateline (Not rated)
-  The U.S. Supreme Court’s conservative justices on Tuesday appeared open to siding with the Republican Party in a major voting rights case th
-  https://stateline.org/2026/12/08/repub/key-us-supreme-court-justices-seem-sympathetic-to-gop-arguments-in-voting-case/
+(defense) [NEW] Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch
+  2026-12-11 10:22Z | Defense News (Center?)
+  Rheinmetall has unveiled a model of a Boxer-based air defense missile vehicle designed to protect German Army troops on the move, aiming to 
+  https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/
 
-(local) [NEW] 6 best practices to help districts avoid hiring snafus
-  2026-12-10 05:00Z | K-12 Dive (Center?)
-  Background check compliance concerns in three Virginia districts are among the latest hiring issues to vex school systems nationwide.
-  https://www.k12dive.com/news/6-best-practices-to-help-districts-avoid-hiring-snafus/876869/
+(defense) [NEW] ‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says
+  2026-12-10 19:19Z | Defense One (Not rated)
+  Lawmakers sought reassurances after Ukraine unexpectedly saw reduced satellite-communications service.
+  https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/
 
-(local) [NEW] After-school programs out of reach for 22.6M students, report says
-  2026-12-09 15:32Z | K-12 Dive (Center?)
-  Funds from Meta’s $17 billion social media settlement could help bridge access gaps for this programming, says Afterschool Alliance’s execut
-  https://www.k12dive.com/news/after-school-programs-out-of-reach-for-226m-students-report-says/876838/
+(defense) [NEW] Airbus pushes drone-killer role for Tiger helo after French success in Middle East
+  2026-12-10 19:47Z | Breaking Defense (Not rated)
+  The French military made two key, rapid modifications to the deployed helicopters: It mounted Link 16 to the aircraft, and integrated Mistra
+  https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/
 
-(news) [NEW] House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump
-  2026-12-10 00:45Z | The Hill (Center)
-  The House on Wednesday passed a bill that would tweak a major new bipartisan permitting law in an attempt to mitigate tribal concerns. The p
-  https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/
+(defense) [NEW] Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications
+  2026-12-10 19:41Z | Defense News (Center?)
+  Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and 
+  https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/
 
-(science) [NEW] The value of Physics World: what our new website subscription offers you
-  2026-12-10 09:49Z | Physics World (Center?)
-  Matin Durrani reflects on what makes Physics World worth reading and what our new website subscription will offer The post The value of <em>
-  https://physicsworld.com/a/the-value-of-physics-world-what-our-new-website-subscription-offers-you/
+(defense) [NEW] Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney
+  2026-12-10 19:24Z | Breaking Defense (Not rated)
+  The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.
+  https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/
 
-(science) [NEW] New absorber unlocks high-performance mid-infrared lasers
-  2026-12-09 22:40Z | Phys.org Physics (Center?)
-  A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrare
-  https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html
+(defense) [NEW] UK selects Anduril for Apache drone wingman project
+  2026-12-10 18:44Z | Breaking Defense (Not rated)
+  The wingmen are expected to be multi-mission capable and take on roles such as reconnaissance, target acquisition and strike, in addition to
+  https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/
 
-(science) [NEW] Stacked nanosheets produce laser-like emission at ultralow power
-  2026-12-09 18:40Z | Phys.org Physics (Center?)
-  An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material,
-  https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html
+(science) [NEW] The surface qubit: New quantum sensor gets closer to its targets
+  2026-12-10 17:30Z | Phys.org Physics (Center?)
+  Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need 
+  https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html
+
+(science) [NEW] Silicon-related semiconductor shows unusual quantum effects
+  2026-12-10 16:20Z | Phys.org Physics (Center?)
+  Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively 
+  https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html

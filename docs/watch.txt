@@ -1,8 +1,9 @@
-Pages watched for changes (2026-12-10 10:59Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
+Pages watched for changes (2026-12-11 10:58Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
 
-[CHANGED] NewPages calls for submissions (poetry) https://www.newpages.com/classifieds/calls-for-submissions/
 [CHANGED] Fermilab news (atom) https://news.fnal.gov/
+[CHANGED] CERN news (atom) https://home.cern/news
 [same] Dirt Freckles submissions (poetry) https://dirtfreckleslitmag.wixsite.com/dirt-freckles-1/submissions
+[same] NewPages calls for submissions (poetry) https://www.newpages.com/classifieds/calls-for-submissions/
 [same] Chill Subs blog (poetry) https://www.chillsubs.com/blog
 [UNREACHABLE] Sub Club archive (poetry) https://subclub.substack.com/archive
 [same] AGNI submit (poetry) https://agnionline.bu.edu/submit/
@@ -14,4 +15,3 @@ Pages watched for changes (2026-12-10 10:59Z). CHANGED = page text changed since
 [UNREACHABLE] Ephemeris Latin news (latin) https://ephemeris.alcuinus.net/
 [same] NovaRoma Latin resources (latin) https://www.novaroma.org/
 [UNREACHABLE] Symmetry Magazine (atom) https://www.symmetrymagazine.org/
-[same] CERN news (atom) https://home.cern/news
