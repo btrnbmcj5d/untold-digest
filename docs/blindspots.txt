@@ -1,63 +1,65 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] RC Bulletin ~ December 10, 2026
-  2026-12-10 17:18Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Radar Scans Help Rescue a Sinking Roman Mosaic in Sicily – GreekReporter.com Inscriptions From Ancient Greek Miletus Reveal a 
+[NEW] Senate passes House bill to avoid government shutdown
+  2026-12-11 21:13Z | CBS News (Lean Left?); CBS News (Lean Left?); The Hill (Center); The Hill (Center)
+  The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of th
+  https://www.cbsnews.com/news/government-shutdown-senate-house/
+  https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/
+  https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/
+  https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/
+
+[NEW] RC Bulletin ~ December 11, 2026
+  2026-12-11 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … ‘Ghost Inscription’ Whispers The Name of a Roman Emperor Erased From History : ScienceAlert Corinium Museum’s iconic Hare Mosa
+  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
   https://rogueclassicism.com/2026/12/10/rc-bulletin-december-10-2026/
   https://rogueclassicism.com/2026/12/09/rc-bulletin-december-9-2026/
-  https://rogueclassicism.com/2026/12/08/rc-bulletin-december-8-2026/
 
-[NEW] This Day in Ancient History: ante diem iv idus decembres
-  2026-12-10 14:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
+[NEW] This Day in Ancient History: ante diem iii idus decembres
+  2026-12-11 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Agonalia — the fourth and final occurrence of this festival in the Roman calendar; like all instances, the Rex Sacrorum would sacrifice a ra
+  https://rogueclassicism.com/2026/12/11/this-day-in-ancient-history-ante-diem-iii-idus-decembres-4/
   https://rogueclassicism.com/2026/12/10/this-day-in-ancient-history-ante-diem-iv-idus-decembres-4/
   https://rogueclassicism.com/2026/12/09/this-day-in-ancient-history-ante-diem-v-idus-decembres-5/
-  https://rogueclassicism.com/2026/12/08/this-day-in-ancient-history-ante-diem-vi-idus-decembres-4/
 
-[NEW] US at risk of crippling AI attacks, congressional panel told
-  2026-12-10 23:02Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  The United States is vulnerable to devastating cyberattacks powered by artificial intelligence that could knock out basic services like wate
-  https://northdakotamonitor.com/2026/12/10/repub/us-at-risk-of-crippling-ai-attacks-congressional-panel-told/
-  https://minnesotareformer.com/2026/12/10/repub/us-at-risk-of-crippling-ai-attacks-congressional-panel-told/
+[NEW] What we know about the Milwaukee mosque shooting
+  2026-12-12 03:11Z | The Hill (Center); NPR (Center)
+  A Friday afternoon shooting at a mosque in Milwaukee, Wis. resulted in the deaths of two people, including the gunman. The attack occurred o
+  https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/
+  https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque
 
-[NEW] Senate releases year-end health package
-  2026-12-10 11:34Z | HR Dive (Center?); Healthcare Dive (Center?)
-  The Senate’s multi-trillion-dollar legislation includes a potpourri of reforms to price transparency, prior authorizations and more.
-  https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/
-  https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863/
+[NEW] Pentagon can’t discipline US Sen. Mark Kelly over illegal orders video, appeals court rules
+  2026-12-11 21:23Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  WASHINGTON — A federal appeals court on Friday ruled that the U.S. Department of Defense can’t punish Democratic Sen. Mark Kelly over a vide
+  https://northdakotamonitor.com/2026/12/11/repub/pentagon-cant-discipline-us-sen-mark-kelly-over-illegal-orders-video-appeals-court-rules/
+  https://minnesotareformer.com/2026/12/11/repub/pentagon-cant-discipline-us-sen-mark-kelly-over-illegal-orders-video-appeals-court-rules/
 
-[NEW] Fed raises main rate by quarter point, seeking to curb rising inflation
-  2026-12-10 10:29Z | Supply Chain Dive (Center?); Trucking Dive (Center?)
-  Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three 
-  https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/
-  https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/
+[NEW] Microsoft discloses another vulnerability in widely used besieged system
+  2026-12-11 15:18Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
+  Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address.
+  https://www.ciodive.com/news/microsoft-nemesiis-vulnerability-cybersccurity/877141/
+  https://www.cybersecuritydive.com/news/microsoft-vulnerability-besieged-system-IIS/877080/
 
-[NEW] State Medicaid spending expected to grow even as enrollment declines, survey finds
-  2026-12-10 15:11Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
-  State Medicaid agencies say they expect to spend more on the program next year even as enrollment declines and budget pressures mount, with 
-  https://minnesotareformer.com/2026/12/10/repub/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
-  https://stateline.org/2026/12/10/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
+[NEW] Farm bill with delay of more state costs for food assistance glides through US House
+  2026-12-11 19:09Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
+  WASHINGTON — The U.S. House passed a long-awaited farm bill Friday that touches nearly every agricultural industry across the United States,
+  https://minnesotareformer.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
+  https://northdakotamonitor.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
 
-[NEW] Key US senators preparing ‘Medicare for All’ action next year
-  2026-12-10 11:00Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  WASHINGTON — The incoming leaders of the U.S. Senate committees dealing with healthcare and taxes said Wednesday they will push to pass “Med
-  https://northdakotamonitor.com/2026/12/10/repub/key-us-senators-preparing-medicare-for-all-action-next-year/
-  https://minnesotareformer.com/2026/12/09/repub/key-us-senators-preparing-medicare-for-all-action-next-year/
+[NEW] The AI Avalanche Continues to Sweep Over Math
+  2026-12-11 16:15Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
+  Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The 
+  https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+  https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
 
-[SEEN SINCE 2026-12-10] Attackers pounce on critical Microsoft vulnerability within hours of disclosure
-  2026-12-09 15:25Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
-  Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.
-  https://www.ciodive.com/news/attackers-pounce-on-critical-microsoft-vulnerability-within-hours-of-disclo/876874/
-  https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/
+[NEW] Little Caesars deepens NFL sponsorship as it builds global brand platform
+  2026-12-11 10:55Z | Restaurant Dive (Center?); Marketing Dive (Center?)
+  The multiyear contract renewal gives the value-focused QSR a larger presence at NFL international games, which are also expanding.
+  https://www.restaurantdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877089/
+  https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/
 
-[SEEN SINCE 2026-12-10] AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem
-  2026-12-09 17:05Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
-  A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinvent
-  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
-  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
-
-[SEEN SINCE 2026-12-10] San Pedro Bay ports launch new truck voucher program
-  2026-12-09 10:00Z | Supply Chain Dive (Center?); Trucking Dive (Center?)
-  The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.
-  https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/
-  https://www.truckingdive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876623/
+[NEW] Creators drive $1B in sales on TikTok Shop during Black Friday campaign
+  2026-12-11 10:53Z | Retail Dive (Center?); Marketing Dive (Center?)
+  Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.
+  https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/
+  https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/

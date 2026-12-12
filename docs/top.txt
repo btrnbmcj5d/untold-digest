@@ -1,127 +1,126 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] North Dakota Development Fund work to last into 2027 as Legislature weighs changes
-  2026-12-10 19:15Z | North Dakota Monitor (Not rated)
-  Officials representing a state-backed business financing program that met with a critical audit this fall expect their work will continue we
-  https://northdakotamonitor.com/2026/12/10/north-dakota-development-fund-work-to-last-into-2027-as-legislature-weighs-changes/
+(agriculture) [NEW] Corn Rootworm Alert
+  2026-12-11 15:38Z | Red River Farm Network (Not rated)
+  Corn rootworm continues to move north, with reports reaching North Dakota. Syngenta Corn Portfolio Strategy Head Joe Bollman advises growers
+  https://www.rrfn.com/2026/12/11/corn-rootworm-alert/
 
-(science) [NEW] Seven neutrino detectors deployed
-  2026-12-10 22:06Z | Fermilab news (Not rated)
-  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
-  https://news.fnal.gov/2026/12/seven-neutrino-detectors-deployed/
+(agriculture) [NEW] Biodiesel Demand for Residential Heating
+  2026-12-11 14:46Z | Red River Farm Network (Not rated)
+  Minnesota Soybean Research and Promotion Council District Director Paul Freeman will travel to New York City in the upcoming week[more] The 
+  https://www.rrfn.com/2026/12/11/biodiesel-demand-for-residential-heating/
 
-(science) [NEW] Fermilab to expand quantum education program for students across Illinois
-  2026-12-10 16:46Z | Fermilab news (Not rated)
-  A new funding award from Google.org will enable Fermilab to scale its Saturday Morning Quantum* educational program statewide, increasing ac
-  https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
+(science) [NEW] Illinois quantum workforce expected to expand thanks to $3M Google investment
+  2026-12-11 18:37Z | Fermilab news (Not rated)
+  During the Chicago Quantum Summit, Google announced a $3 million investment over two years that’ll expand access to high-paying quantum and 
+  https://news.fnal.gov/2026/12/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
 
-(agriculture) [NEW] USDA Report: A Nothing Burger
-  2026-12-11 02:12Z | Red River Farm Network (Not rated)
-  In the USDA supply and demand report, domestic soybean ending stocks were unchanged at 300 million bushels. Wheat ending stocks[more] The po
-  https://www.rrfn.com/2026/12/10/usda-report-a-nothing-burger/
+(government) [NEW] Former North Dakota lawmaker agrees to ethics training to settle complaints
+  2026-12-11 21:55Z | North Dakota Monitor (Not rated)
+  A former lawmaker who now works for a state agency has reached a settlement agreement with the North Dakota Ethics Commission to resolve a p
+  https://northdakotamonitor.com/2026/12/11/former-north-dakota-lawmaker-agrees-to-ethics-training-to-settle-complaints/
 
-(science) [NEW] Efficiency Boost for Particle Accelerators
-  2026-12-10 10:00Z | Physics (APS) (Not rated)
-  Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Ph
-  http://link.aps.org/doi/10.1103/Physics.19.s162
+(government) [NEW] AG Wrigley files to dismiss North Dakota ethics panel’s lawsuit on ‘void’ advisory opinion
+  2026-12-11 11:00Z | North Dakota Monitor (Not rated)
+  North Dakota Attorney General Drew Wrigley on Wednesday asked a court to throw out a lawsuit by the state Ethics Commission over a disputed 
+  https://northdakotamonitor.com/2026/12/11/ag-wrigley-files-to-dismiss-north-dakota-ethics-panels-lawsuit-on-void-advisory-opinion/
 
-(agriculture) [NEW] Wheat Growers Challenge Fuel Relief Payment Rate
-  2026-12-11 02:32Z | Red River Farm Network (Not rated)
-  The National Association of Wheat Growers is asking USDA to reconsider its payment rate for wheat under the Harvest Fuel[more] The post Whea
-  https://www.rrfn.com/2026/12/10/wheat-growers-challenge-fuel-relief-payment-rate/
+(business) [NEW] Costco recoups $489M in tariff refunds with inflows to ebb, CFO says
+  2026-12-11 15:18Z | CFO Dive (Center?)
+  The wholesale club retailer is sticking with its strategy of using tariff refunds to help lower certain prices in spite of litigation it has
+  https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/
 
-(government) [NEW] Minnesota AG shuts down two ‘sham’ charities that staffed stadium concessions
-  2026-12-10 19:51Z | Minnesota Reformer (Lean Left?)
-  Two nonprofits that staffed concession stands at Target Field, U.S. Bank Stadium and other major Twin Cities venues shut down after an inves
-  https://minnesotareformer.com/2026/12/10/minnesota-ag-shuts-down-two-sham-charities-that-staffed-stadium-concessions/
+(agriculture) [NEW] Ikley Earns NCWCC Award
+  2026-12-11 18:26Z | Red River Farm Network (Not rated)
+  North Central Weed Science Society has presented its Young Scientist Award to Dr. Joe Ikley of North Dakota State University.[more] The post
+  https://www.rrfn.com/2026/12/11/ikley-earns-ncwcc-award/
 
-(atom) [NEW] An electron injector for the Electron-Ion Collider based on proton-driven plasma wakefield acceleration
-  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2605.07929v4 Announce Type: replace Abstract: We describe an electron bunch injector scheme based on proton-driven plasma wakefield ac
-  https://arxiv.org/abs/2605.07929
+(government) [NEW] Commentary: Now is no time to cut a key Minneapolis food program
+  2026-12-11 15:00Z | Minnesota Reformer (Lean Left?)
+  With the future of the Supplemental Nutrition Assistance Program under debate in Washington, D.C., the work of Homegrown Minneapolis is more
+  https://minnesotareformer.com/2026/12/11/now-is-no-time-to-cut-a-key-minneapolis-food-program/
 
-(atom) [NEW] Comment on "Beam blow up due to beamstrahlung in circular e+e- colliders"
-  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2610.22453v2 Announce Type: replace Abstract: The authors of the original article, Valdivia Garcia and Zimmermann (2021), state that t
-  https://arxiv.org/abs/2610.22453
+(defense) [NEW] Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher
+  2026-12-11 17:09Z | Breaking Defense (Not rated)
+  The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of 
+  https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/
 
-(business) [NEW] Inflation recedes as declining energy costs offset broad price gains
-  2026-12-10 15:50Z | CFO Dive (Center?)
-  Price pressures across the economy affirm the Fed’s unanimous decision on Wednesday to raise the main rate by a quarter-point for the second
-  https://www.cfodive.com/news/inflation-recedes-declining-energy-costs-offset-broad-price-gains-fed-federal-reserve-warsh/877016/
+(defense) [NEW] Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement
+  2026-12-11 15:37Z | Defense News (Center?)
+  The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace th
+  https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/
 
-(crypto) [NEW] If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography
-  2026-12-11 10:48Z | IACR News (Center?)
-  ePrint Report: If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography Sanjay Deshpande, Jakub Szefer Lattice-
-  https://iacr.org/news/item/30927
+(supplychain) [NEW] FY 2027 NDAA restricts exports of advanced semiconductors
+  2026-12-11 11:56Z | Manufacturing Dive (Center?)
+  In the wake of the Nvidia scandal, both the House and the Senate versions of the National Defense Authorization Act have identical language 
+  https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/
 
-(defense) [NEW] US Air Force restricts software delivery platform after discovering Chinese code, sources say
-  2026-12-10 18:24Z | Defense News (Center?)
-  It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.
-  https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/
+(supplychain) [NEW] Trucking, broker groups voice issues over transaction reg proposal
+  2026-12-11 08:36Z | Trucking Dive (Center?)
+  Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it exce
+  https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956/
 
-(supplychain) [NEW] How non-food CPGs are reworking supply chains to absorb rising costs
-  2026-12-10 13:58Z | Supply Chain Dive (Center?)
-  Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price frei
-  https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/
+(local) [NEW] Security concerns limit official AI use by Arkansas local governments, but informal use is common: survey
+  2026-12-11 10:50Z | Smart Cities Dive (Center?)
+  More than 76% of Arkansas municipal officials say staffers are using AI at work on their own initiative, a University Arkansas study found.
+  https://www.smartcitiesdive.com/news/security-concerns-limit-official-ai-use-by-arkansas-local-governments-but/877085/
 
-(government) [NEW] State Medicaid spending expected to grow even as enrollment declines, survey finds
-  2026-12-10 15:11Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
-  State Medicaid agencies say they expect to spend more on the program next year even as enrollment declines and budget pressures mount, with 
-  https://minnesotareformer.com/2026/12/10/repub/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
-  https://stateline.org/2026/12/10/state-medicaid-spending-expected-to-grow-even-as-enrollment-declines-survey-finds/
+(science) [NEW] Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation
+  2026-12-11 15:40Z | Phys.org Physics (Center?)
+  Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under 
+  https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html
 
-(news) [NEW] GOP rep: 'Every American should be concerned' Huang's Nvidia scandal
-  2026-12-11 03:59Z | The Hill (Center)
-  Rep. Pat Fallon (R-Texas) said that he only felt worse after hearing from Nvidia CEO Jensen Huang Thursday, warning that all Americans “shou
-  https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/
+(science) [NEW] Chaotic quantum systems could make the most precise stopwatches
+  2026-12-11 15:20Z | Phys.org Physics (Center?)
+  When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the res
+  https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html
 
-(crypto) [NEW] Ring-Bound Linkable Ring Signatures with Constant Online Cost
-  2026-12-11 10:24Z | IACR News (Center?)
-  ePrint Report: Ring-Bound Linkable Ring Signatures with Constant Online Cost Yuanshao Liang Linkable ring signatures hide the signer while a
-  https://iacr.org/news/item/30921
+(science) [NEW] Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point
+  2026-12-11 14:20Z | Phys.org Physics (Center?)
+  Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laborat
+  https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html
 
-(government) [NEW] Forecasting the Supreme Court’s AR-15 decision: Five votes, but for what?
-  2026-12-10 14:30Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/forecasting-the-supreme-courts-ar-15-decision-five-votes-but-for-what/
+(government) [NEW] US Supreme Court blocks reinstatement of legal protections for Venezuelans
+  2026-12-11 23:15Z | North Dakota Monitor (Not rated)
+  WASHINGTON — The U.S. Supreme Court Friday granted, for now, the Trump administration’s emergency request to pause a lower court ruling rein
+  https://northdakotamonitor.com/2026/12/11/repub/us-supreme-court-blocks-reinstatement-of-legal-protections-for-venezuelans/
 
-(defense) [NEW] Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch
-  2026-12-11 10:22Z | Defense News (Center?)
-  Rheinmetall has unveiled a model of a Boxer-based air defense missile vehicle designed to protect German Army troops on the move, aiming to 
-  https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/
+(government) [NEW] Supreme Court Grants Cert in Horseracing Cases…
+  2026-12-11 22:21Z | Reason (Lean Right?)
+  ...but, unfortunately, not the petitions that raised Appointments Clause issues.
+  https://reason.com/volokh/2026/12/11/supreme-court-grants-cert-in-horseracing-cases/
 
-(defense) [NEW] ‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says
-  2026-12-10 19:19Z | Defense One (Not rated)
-  Lawmakers sought reassurances after Ukraine unexpectedly saw reduced satellite-communications service.
-  https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/
+(government) [NEW] Why Bowie Knives Kept Coming Up in the Supreme Court Debate About AR-15 Bans
+  2026-12-11 22:00Z | Reason (Lean Right?)
+  History does not favor the argument that modern rifle prohibitions resemble 19th century restrictions on fighting knives.
+  https://reason.com/2026/12/11/why-bowie-knives-kept-coming-up-in-the-supreme-court-debate-about-ar-15-bans/
 
-(defense) [NEW] Airbus pushes drone-killer role for Tiger helo after French success in Middle East
-  2026-12-10 19:47Z | Breaking Defense (Not rated)
-  The French military made two key, rapid modifications to the deployed helicopters: It mounted Link 16 to the aircraft, and integrated Mistra
-  https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/
+(government) [NEW] Majority of states need to delay enforcing work requirements on Medicaid populations
+  2026-12-11 15:19Z | Stateline (Not rated)
+  At least 30 of the 44 states and jurisdictions mandated to implement work requirements in their Medicaid programs by Jan. 1 have opted into 
+  https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
 
-(defense) [NEW] Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications
-  2026-12-10 19:41Z | Defense News (Center?)
-  Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and 
-  https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/
+(government) [NEW] Data center tax breaks face repeal as lawmakers cite voter anger
+  2026-12-11 12:00Z | Stateline (Not rated)
+  In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their leg
+  https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
 
-(defense) [NEW] Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney
-  2026-12-10 19:24Z | Breaking Defense (Not rated)
-  The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.
-  https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/
+(government) [NEW] DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run
+  2026-12-11 12:00Z | Minnesota Reformer (Lean Left?)
+  Sen.-elect Kristy Janigo, DFL-Maple Grove, extended the Democrats’ successful expansion into the farther reaches of the suburbs by winning S
+  https://minnesotareformer.com/2026/12/11/dfl-sen-elect-kristy-janigo-says-the-legislatures-failure-to-pass-one-bill-pushed-her-to-run/
 
-(defense) [NEW] UK selects Anduril for Apache drone wingman project
-  2026-12-10 18:44Z | Breaking Defense (Not rated)
-  The wingmen are expected to be multi-mission capable and take on roles such as reconnaissance, target acquisition and strike, in addition to
-  https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/
+(crypto) [NEW] Error-Tolerant Public-Key Steganography from Lattice Ciphertexts
+  2026-12-12 05:12Z | IACR News (Center?)
+  ePrint Report: Error-Tolerant Public-Key Steganography from Lattice Ciphertexts Jiarui Deng, Shanxiang Lyu, Shijun Xiang, Xinpeng Zhang Publ
+  https://iacr.org/news/item/30960
 
-(science) [NEW] The surface qubit: New quantum sensor gets closer to its targets
-  2026-12-10 17:30Z | Phys.org Physics (Center?)
-  Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need 
-  https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html
+(crypto) [NEW] EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging
+  2026-12-12 05:00Z | IACR News (Center?)
+  ePrint Report: EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging Katina Thongvong, Nektarios Georgios Tsoutsos Electri
+  https://iacr.org/news/item/30955
 
-(science) [NEW] Silicon-related semiconductor shows unusual quantum effects
-  2026-12-10 16:20Z | Phys.org Physics (Center?)
-  Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively 
-  https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html
+(defense) [NEW] Pentagon has approved classified version of long-awaited cyber strategy, sources say
+  2026-12-11 17:27Z | Defense One (Not rated)
+  It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.
+  https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/

@@ -1,49 +1,48 @@
-Untold digest file: letters. Built 2026-12-11 10:58Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-12 10:38Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] I Love My Broken, Inefficient Writing System
-  2026-12-11 09:00Z | Literary Hub (Not rated)
-  This first appeared in Lit Hub’s Craft of Writing newsletter—sign up here. Like all writers, I have a fondness for my broken, inefficient sy
-  https://lithub.com/i-love-my-broken-inefficient-writing-system/
-[NEW] Part Book, Part Puzzle: Six Great Works of Ergodic Literature
-  2026-12-11 08:55Z | Literary Hub (Not rated)
-  Typically, when someone begins to read a book, they start on the first page and then continue in linear order until they reach the end. Ther
-  https://lithub.com/part-book-part-puzzle-six-great-works-of-ergodic-literature/
-[NEW] The Weird and Wonderful Victorian Comedy of Jerome K. Jerome
-  2026-12-11 08:50Z | Literary Hub (Not rated)
-  People seldom imagine the Victorian era as a heyday of comic writing. Instead we commonly picture bearded patriarchs and their stiffly unsmi
-  https://lithub.com/the-weird-and-wonderful-victorian-comedy-of-jerome-k-jerome/
+[NEW] Thomas Meaney is leaving his position as the editor of Granta.
+  2026-12-11 17:36Z | Literary Hub (Not rated)
+  After three and a half years at the head of Granta magazine, writer and editor Thomas Meaney has stepped down from his post as editor, as re
+  https://lithub.com/thomas-meaney-is-leaving-his-position-as-the-editor-of-granta/
+[NEW] Ho, ho, ho…ckey! We’re getting a Heated Rivalry Christmas movie.
+  2026-12-11 18:57Z | Literary Hub (Not rated)
+  All ye horny hockey jocks, looks like Santa’s heard your prayers. Heated Rivalry, the seismic franchise about star-crossed players whose com
+  https://lithub.com/ho-ho-ho-ckey-were-getting-a-heated-rivalry-christmas-movie/
+[NEW] Sarah Chihaya, bibliophile and memoirist, has died at 44.
+  2026-12-11 17:55Z | Literary Hub (Not rated)
+  In April, the beloved author Sarah Chihaya was diagnosed with multiple system atrophy-C, a rare neurodegenerative disorder. Chihaya died yes
+  https://lithub.com/sarah-chihaya-bibliophile-and-memoirist-has-died-at-44/
 
-## deepdives (6)
-[NEW] Noema’s Top Artwork Of 2026
-  2026-12-10 18:41Z | Noema (Not rated)
-  The post Noema’s Top Artwork Of 2026 appeared first on NOEMA .
-  https://www.noemamag.com/noemas-top-artwork-of-2026
-[NEW] Ani
-  2026-12-10 11:01Z | Aeon (Not rated)
-  To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Wa
-  https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one
-[NEW] Our vital systems
-  2026-12-10 11:00Z | Aeon (Not rated)
-  The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorel
-  https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have
+## deepdives (5)
+[NEW] The vindication of Ernst Mach?
+  2026-12-11 11:00Z | Aeon (Not rated)
+  Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine 
+  https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us
 [SEEN SINCE 2026-12-09] The whole of capitalism
   2026-12-08 11:00Z | Aeon (Not rated)
   The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert 
   https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role
+[SEEN SINCE 2026-12-11] Noema’s Top Artwork Of 2026
+  2026-12-10 18:41Z | Noema (Not rated)
+  The post Noema’s Top Artwork Of 2026 appeared first on NOEMA .
+  https://www.noemamag.com/noemas-top-artwork-of-2026
+[SEEN SINCE 2026-12-11] Ani
+  2026-12-10 11:01Z | Aeon (Not rated)
+  To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Wa
+  https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one
 - [S] Noema’s Top 10 Reads Of 2026 | Noema | 12-08 | https://www.noemamag.com/noemas-top-10-reads-of-2026
-- [S] The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel | Noema | 12-04 | https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 10, 2026
-  2026-12-10 17:18Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Radar Scans Help Rescue a Sinking Roman Mosaic in Sicily – GreekReporter.com Inscriptions From Ancient Greek Miletus Reveal a 
+[NEW] RC Bulletin ~ December 11, 2026
+  2026-12-11 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … ‘Ghost Inscription’ Whispers The Name of a Roman Emperor Erased From History : ScienceAlert Corinium Museum’s iconic Hare Mosa
+  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
   https://rogueclassicism.com/2026/12/10/rc-bulletin-december-10-2026/
   https://rogueclassicism.com/2026/12/09/rc-bulletin-december-9-2026/
-  https://rogueclassicism.com/2026/12/08/rc-bulletin-december-8-2026/
-[NEW] This Day in Ancient History: ante diem iv idus decembres
-  2026-12-10 14:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
+[NEW] This Day in Ancient History: ante diem iii idus decembres
+  2026-12-11 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Agonalia — the fourth and final occurrence of this festival in the Roman calendar; like all instances, the Rex Sacrorum would sacrifice a ra
+  https://rogueclassicism.com/2026/12/11/this-day-in-ancient-history-ante-diem-iii-idus-decembres-4/
   https://rogueclassicism.com/2026/12/10/this-day-in-ancient-history-ante-diem-iv-idus-decembres-4/
   https://rogueclassicism.com/2026/12/09/this-day-in-ancient-history-ante-diem-v-idus-decembres-5/
-  https://rogueclassicism.com/2026/12/08/this-day-in-ancient-history-ante-diem-vi-idus-decembres-4/

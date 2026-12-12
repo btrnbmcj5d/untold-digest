@@ -1,90 +1,83 @@
-Untold digest file: science. Built 2026-12-11 10:58Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-12 10:38Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Seven neutrino detectors deployed
-  2026-12-10 22:06Z | Fermilab news (Not rated)
-  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
-  https://news.fnal.gov/2026/12/seven-neutrino-detectors-deployed/
-[NEW] Fermilab to expand quantum education program for students across Illinois
-  2026-12-10 16:46Z | Fermilab news (Not rated)
-  A new funding award from Google.org will enable Fermilab to scale its Saturday Morning Quantum* educational program statewide, increasing ac
-  https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
-[NEW] Efficiency Boost for Particle Accelerators
-  2026-12-10 10:00Z | Physics (APS) (Not rated)
-  Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Ph
-  http://link.aps.org/doi/10.1103/Physics.19.s162
-[NEW] The surface qubit: New quantum sensor gets closer to its targets
-  2026-12-10 17:30Z | Phys.org Physics (Center?)
-  Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need 
-  https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html
-- [N] Silicon-related semiconductor shows unusual quantum effects | Phys.org Physics | 12-10 | https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html
-- [N] Revealed: the Physics World Top 10 Breakthroughs of the Year for 2026 | Physics World | 12-10 | https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/
-- [N] We talk about this year’s best physics research in our Top 10 Breakthroughs of 2026 | Physics World | 12-10 | https://physicsworld.com/a/we-talk-about-this-years-best-physics-research-in-our-top-10-breakthroughs-of-2026/
-- [N] Nonlinear torque broadens control of antiferromagnets | Physics World | 12-10 | https://physicsworld.com/a/nonlinear-torque-broadens-control-of-antiferromagnets/
-- [N] Electrolyte Flow Gives Particles a Lift | Physics (APS) | 12-10 | http://link.aps.org/doi/10.1103/Physics.19.s154
-- [N] A chemical strategy for controlling magnetic orientation in solid-state materials | Phys.org Physics | 12-11 | https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html
-- [N] Who Says a Raspberry Pi Can’t Run DOS! | Hackaday | 12-11 | https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/
-- [N] Drink Carton Clock Shows Everyone a Trashy Time | Hackaday | 12-11 | https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/
-- [N] Interfacing with Neurons Using an Artificial Post-Synaptic Neuron | Hackaday | 12-11 | https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/
-- [N] The maggot makes the Malbec | Nature News | 12-10 | https://www.nature.com/articles/d41586-026-03991-3
-- [N] How to spot a sham scientific society — and protect your reputation | Nature News | 12-10 | https://www.nature.com/articles/d41586-026-03758-w
-- [N] I work with an astronaut on Earth-bound research — perhaps you could, too | Nature News | 12-10 | https://www.nature.com/articles/d41586-026-04034-7
+[NEW] Illinois quantum workforce expected to expand thanks to $3M Google investment
+  2026-12-11 18:37Z | Fermilab news (Not rated)
+  During the Chicago Quantum Summit, Google announced a $3 million investment over two years that’ll expand access to high-paying quantum and 
+  https://news.fnal.gov/2026/12/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
+[NEW] Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation
+  2026-12-11 15:40Z | Phys.org Physics (Center?)
+  Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under 
+  https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html
+[NEW] Chaotic quantum systems could make the most precise stopwatches
+  2026-12-11 15:20Z | Phys.org Physics (Center?)
+  When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the res
+  https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html
+[NEW] Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point
+  2026-12-11 14:20Z | Phys.org Physics (Center?)
+  Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laborat
+  https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html
+- [N] Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor | Hackaday | 12-11 | https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor/
+- [N] Quiz of the week: the largest image released this week from NASA’s Nancy Grace Roman Space Telescope contains how many gigapixels? | Physics World | 12-11 | https://physicsworld.com/a/quiz-of-the-week-the-largest-image-released-this-week-from-nasas-nancy-grace-roman-space-telescope-contains-how-many-gigapixels/
+- [N] Researchers uncover the mechanics of barley head loss | Physics World | 12-11 | https://physicsworld.com/a/researchers-uncover-the-mechanics-of-barley-head-loss/
+- [N] Seeing the invisible with a new approach to real-time hyperspectral imaging | Physics World | 12-11 | https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/
+- [N] Modeling Fluctuations in Electric Power Grids | Physics (APS) | 12-11 | http://link.aps.org/doi/10.1103/Physics.19.173
+- [N] The AI Avalanche Continues to Sweep Over Math | Quanta Magazine +1 | 12-11 | https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+- [N] Scanning Film Negatives Starts With Tight Color Control | Hackaday | 12-12 | https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/
+- [N] Baofeng DM-32 Radio Hacked Over-the-Air | Hackaday | 12-12 | https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/
+- [N] US lawmakers block controversial White House science overhaul | Nature News | 12-12 | https://www.nature.com/articles/d41586-026-04068-x
+- [N] A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | IEEE Spectrum | 12-11 | https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria
+- [N] Humans Have Rights. Machines Do Not | IEEE Spectrum | 12-11 | https://spectrum.ieee.org/human-vs-machine-rights
+- [N] Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide | Nature News | 12-11 | https://www.nature.com/articles/s41586-026-11528-x
+- [N] How humpback whales beat the heat in tropical waters | Nature News | 12-11 | https://www.nature.com/articles/d41586-026-03995-z
 - [S] Fermilab, IBM and Nvidia plan a quantum codesign platform for error correction | Fermilab news | 11-30 | https://www.technology.org/2026/11/18/fermilab-ibm-nvidia-quantum-codesign-platform-error-correction/
+- [S] Seven neutrino detectors deployed | Fermilab news | 12-10 | https://news.fnal.gov/2026/12/seven-neutrino-detectors-deployed/
 - [S] The accelerator gap in cancer therapy | CERN Courier | 11-13 | https://cerncourier.com/a/the-accelerator-gap-in-cancer-therapy/
-- [S] Ukraine’s place in particle physics | CERN Courier | 11-13 | https://cerncourier.com/a/ukraines-place-in-particle-physics/
-- [S] Francis Halzen wins the Nobel Prize | CERN Courier | 11-13 | https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/
 
-## atom (9)
-[NEW] An electron injector for the Electron-Ion Collider based on proton-driven plasma wakefield acceleration
-  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2605.07929v4 Announce Type: replace Abstract: We describe an electron bunch injector scheme based on proton-driven plasma wakefield ac
-  https://arxiv.org/abs/2605.07929
-[NEW] Comment on "Beam blow up due to beamstrahlung in circular e+e- colliders"
-  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2610.22453v2 Announce Type: replace Abstract: The authors of the original article, Valdivia Garcia and Zimmermann (2021), state that t
-  https://arxiv.org/abs/2610.22453
-[NEW] A Farewell to Beams
-  2026-12-11 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.15923v1 Announce Type: new Abstract: This paper is my farewell to the field in which I have spent most of my scientific career--b
-  https://arxiv.org/abs/2612.15923
-[NEW] First Continuous Wave 7.1 MeV Electron Beam Acceleration with a ${\mathrm{Nb}}_{3}\mathrm{Sn}$ Superconducting Radio-Frequency Cryomodule at 4.3 K
+## atom (6)
+[NEW] Precise Measurement of the CKM Angle $γ$ with a Novel Approach
   2026-12-10 10:00Z | Physical Review Letters (Center?)
-  Author(s): Uttar Pudasaini, Gianluigi Ciovati, Ramakrishna Bachimanchi, Alejandro Castilla, Jonathan Creel, Matthew Poelker, Michael Drury, 
-  http://link.aps.org/doi/10.1103/dt7k-27hr
-- [N] Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts | arXiv hep-ex | 12-11 | https://arxiv.org/abs/2612.16455
-- [N] Nanowire-Based Thermal Interconnects for Enhanced Thermal Management in High-Density Modules | arXiv hep-ex | 12-11 | https://arxiv.org/abs/2612.16526
-- [N] Neutron$\unicode{x2013}$antineutron oscillations in storage bottles under gravity | arXiv hep-ex | 12-11 | https://arxiv.org/abs/2612.16772
-- [N] Temporal Entanglement and Witnesses of Nonclassicality | Physical Review Letters | 12-10 | http://link.aps.org/doi/10.1103/h1rh-cld4
-- [N] Observation of $ψ(3770)→p\overline{p}$ and Measurement of Electromagnetic Form Factors of Proton at $\sqrt{s}=3.510–4.946\text{ }\text{ }\mathrm{GeV}$ | Physical Review Letters | 12-10 | http://link.aps.org/doi/10.1103/tzt1-khk6
+  Author(s): M. Ablikim et al. (BESIII Collaboration † ["id", "col1"], LHCb Collaboration ‡ ["id", "col2"]) A measurement of the Cabibbo-Kobay
+  http://link.aps.org/doi/10.1103/bb61-xw2f
+[NEW] Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems
+  2026-12-11 10:00Z | Physical Review Letters (Center?)
+  Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, and Zala Lenarčič Observation of the quantum Mpemba effect has spurred much inte
+  http://link.aps.org/doi/10.1103/xrfl-drcm
+[NEW] From Integrability to Chaos in Tensionless ${\mathrm{AdS}}_{3}$ String Theory
+  2026-12-11 10:00Z | Physical Review Letters (Center?)
+  Author(s): Matthias R. Gaberdiel, Beat Nairz, and Cheng Peng We study quantum-gravitational corrections to the planar integrable structure o
+  http://link.aps.org/doi/10.1103/8dsh-5n9z
+[SEEN SINCE 2026-12-11] Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts
+  2026-12-12 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.16455v1 Announce Type: new Abstract: Domain knowledge can inform auxiliary tasks that guide representation learning and improve m
+  https://arxiv.org/abs/2612.16455
+- [S] Nanowire-Based Thermal Interconnects for Enhanced Thermal Management in High-Density Modules | arXiv hep-ex | 12-12 | https://arxiv.org/abs/2612.16526
+- [S] Neutron$\unicode{x2013}$antineutron oscillations in storage bottles under gravity | arXiv hep-ex | 12-12 | https://arxiv.org/abs/2612.16772
 
 ## chemistry (9)
-[NEW] Stereoselective radical polymerization mediated by organocobalt complexes
+[NEW] DOC Virtual Symposium: Richard Liu and Lara Zetzsche (PharmaBlock)
+  2026-12-11 20:34Z | ACS Organic Chemistry Division (Center?)
+  Join us for the next DOC Virtual Symposium on Wednesday, January 13, 2027 · 12:00 – 1:30 PM ET. Featuring: Richard Liu Harvard University Al
+  https://www.organicdivision.org/blog/news/doc-virtual-symposium-richard-liu-and-lara-zetzsche-pharmablock/
+[SEEN SINCE 2026-12-11] Stereoselective radical polymerization mediated by organocobalt complexes
   2026-12-11 00:00Z | Nature Chemistry (Center?)
   Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02295-3 Controlling polymer tacticity through radical polymeriz
   https://www.nature.com/articles/s41557-026-02295-3
-[NEW] Plasma-powered hydrocarbons: Extending carbon chains in CO2 and CO electroreduction
+[SEEN SINCE 2026-12-04] Division of Organic Chemistry 2026 Elections
+  2026-11-17 15:54Z | ACS Organic Chemistry Division (Center?)
+  The results for the Division of Organic Chemistry 2026 Elections are in: Chair-Elect: John Wood Treasurer (2028-31): Joe Ward (Michigan) Cou
+  https://www.organicdivision.org/blog/news/division-of-organic-chemistry-2026-elections/
+[SEEN SINCE 2026-12-11] Plasma-powered hydrocarbons: Extending carbon chains in CO2 and CO electroreduction
   2026-12-10 00:00Z | Cell Press (Chem) (Center?)
   Copper rarely carries CO2 past two carbons. In a recent publication in Nature Catalysis, Kim et al. place a non-thermal plasma upstream of a
   https://www.cell.com/chem/fulltext/S2451-9294(26)00367-0?rss=yes
-[NEW] Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes
-  2026-12-11 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02299-z Antibody-free targeted acyl-proteome mapping requires l
-  https://www.nature.com/articles/s41557-026-02299-z
-[NEW] Chem at 10: Daniele Leonori
-  2026-12-10 00:00Z | Cell Press (Chem) (Center?)
-  In this interview with Chem, Daniele Leonori reflects on how family conversations sparked his interest in chemistry, the setbacks he faced b
-  https://www.cell.com/chem/fulltext/S2451-9294(26)00434-1?rss=yes
-- [N] Chem at 10: Nuno Maulide | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00435-3?rss=yes
-- [S] Division of Organic Chemistry 2026 Elections | ACS Organic Chemistry Division | 11-17 | https://www.organicdivision.org/blog/news/division-of-organic-chemistry-2026-elections/
 - [S] Sustainable organofluorine challenges require teamwork | Nature Chemistry | 11-30 | https://www.nature.com/articles/s41557-026-02319-y
 - [S] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16 | ACS Organic Chemistry Division | 11-25 | https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
-- [S] Nominations for the 2027 TAOC Awards-Due Feb 2, 2027 | ACS Organic Chemistry Division | 11-23 | https://www.organicdivision.org/blog/news/nominations-for-the-2027-taoc-awards-due-feb-2-2027/
+- [S] Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes | Nature Chemistry | 12-11 | https://www.nature.com/articles/s41557-026-02299-z
+- [S] Chem at 10: Daniele Leonori | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00434-1?rss=yes
+- [S] Chem at 10: Nuno Maulide | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00435-3?rss=yes
 
 ## math (15)
-[NEW] How African American Vernacular English Can Help Us Understand the Logic Behind Variable Naming in Rhetorical Algebra
-  2026-12-10 14:00Z | MAA (Center?)
-  By Mark Apedo Before symbols were introduced, Rhetorical Algebra was the order of the day, the earliest form of algebra where equations were
-  https://maa.org/math-values/how-african-american-vernacular-english-can-help-us-understand-the-logic-behind-variable-naming-in-rhetorical-algebra/
 [SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
@@ -97,9 +90,13 @@ Untold digest file: science. Built 2026-12-11 10:58Z. Sections: science, atom, c
   2026-11-25 05:29Z | Terence Tao (Center?)
   [This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containin
   https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
-- [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
+[SEEN SINCE 2026-12-04] Lean for the working mathematician
+  2026-11-21 17:16Z | Xena Project (Center?)
+  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
+  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 - [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 - [S] Double Maths First Thing: Issue 76 | The Aperiodical +1 | 12-09 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
+- [S] How African American Vernacular English Can Help Us Understand the Logic Behind Variable Naming in Rhetorical Algebra | MAA | 12-10 | https://maa.org/math-values/how-african-american-vernacular-english-can-help-us-understand-the-logic-behind-variable-naming-in-rhetorical-algebra/
 - [S] Mathematical Monomatching | The Aperiodical | 12-09 | https://aperiodical.com/2026/12/mathematical-monomatching/
 - [S] There and Back Again: A Little Hard Thought | MAA | 12-08 | https://maa.org/math-values/there-and-back-again-a-little-hard-thought/
 - [S] Superdominoes: a MathsJam talk | The Aperiodical | 12-07 | https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/
@@ -109,27 +106,28 @@ Untold digest file: science. Built 2026-12-11 10:58Z. Sections: science, atom, c
 - [S] Homomorphically Encrypted Llama3-8B at 2 tokens/sec | Math N Programming | 11-30 | https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/
 - [S] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
 
-## crypto (12)
-[NEW] If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography
-  2026-12-11 10:48Z | IACR News (Center?)
-  ePrint Report: If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography Sanjay Deshpande, Jakub Szefer Lattice-
-  https://iacr.org/news/item/30927
-[NEW] Ring-Bound Linkable Ring Signatures with Constant Online Cost
-  2026-12-11 10:24Z | IACR News (Center?)
-  ePrint Report: Ring-Bound Linkable Ring Signatures with Constant Online Cost Yuanshao Liang Linkable ring signatures hide the signer while a
-  https://iacr.org/news/item/30921
-[NEW] Full-parameter Extraction of GPT-2
-  2026-12-11 10:48Z | IACR News (Center?)
-  ePrint Report: Full-parameter Extraction of GPT-2 Shi Tang, Sunan Wang We extract GPT-2 small, with 124 million parameters, twelve blocks, 1
-  https://iacr.org/news/item/30928
-[NEW] Character.ai Wants to Sell Its Personal Data
-  2026-12-10 12:03Z | Schneier on Security (Center?)
-  The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general 
-  https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html
-- [N] Unpatched critical vulnerabilities in orjson | Trail of Bits | 12-10 | https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+## crypto (13)
+[NEW] Error-Tolerant Public-Key Steganography from Lattice Ciphertexts
+  2026-12-12 05:12Z | IACR News (Center?)
+  ePrint Report: Error-Tolerant Public-Key Steganography from Lattice Ciphertexts Jiarui Deng, Shanxiang Lyu, Shijun Xiang, Xinpeng Zhang Publ
+  https://iacr.org/news/item/30960
+[NEW] EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging
+  2026-12-12 05:00Z | IACR News (Center?)
+  ePrint Report: EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging Katina Thongvong, Nektarios Georgios Tsoutsos Electri
+  https://iacr.org/news/item/30955
+[NEW] End-to-End Cryptanalytic Extraction of Privacy-Preserving Neural Networks
+  2026-12-12 05:24Z | IACR News (Center?)
+  ePrint Report: End-to-End Cryptanalytic Extraction of Privacy-Preserving Neural Networks Jaeseung Baek, Dongwon Lee, Yongsoo Song The widesp
+  https://iacr.org/news/item/30961
+[NEW] Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean
+  2026-12-11 22:06Z | Schneier on Security (Center?)
+  Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderati
+  https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html
+- [N] Stop the STOP CSAM Act | Cryptographic Engineering (Green) | 12-11 | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
+- [N] Stealing Cryptocurrency Using Look-Alike Addresses | Schneier on Security | 12-11 | https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html
 - [S] What Apple Knows About Its Users | Schneier on Security | 12-08 | https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html
 - [S] Answering your questions about Anthropic's lattice cryptography results | Trail of Bits | 12-01 | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
-- [S] AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity | Schneier on Security | 12-09 | https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
+- [S] Unpatched critical vulnerabilities in orjson | Trail of Bits | 12-10 | https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 - [S] NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST Cryptography | 12-09 | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
 - [S] A patching playbook built from 500+ merged fixes | Trail of Bits | 12-08 | https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
 - [S] NIST Finalizes Update to Privacy Framework, Releases Version 1.1 | NIST Cryptography | 12-08 | https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11
