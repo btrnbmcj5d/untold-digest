@@ -1,65 +1,61 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] Senate passes House bill to avoid government shutdown
-  2026-12-11 21:13Z | CBS News (Lean Left?); CBS News (Lean Left?); The Hill (Center); The Hill (Center)
-  The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of th
-  https://www.cbsnews.com/news/government-shutdown-senate-house/
-  https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/
-  https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/
-  https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/
+[NEW] Open Thread
+  2026-12-13 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/13/open-thread-417/
+  https://reason.com/volokh/2026/12/12/open-thread-416/
 
-[NEW] RC Bulletin ~ December 11, 2026
-  2026-12-11 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … ‘Ghost Inscription’ Whispers The Name of a Roman Emperor Erased From History : ScienceAlert Corinium Museum’s iconic Hare Mosa
-  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
-  https://rogueclassicism.com/2026/12/10/rc-bulletin-december-10-2026/
-  https://rogueclassicism.com/2026/12/09/rc-bulletin-december-9-2026/
-
-[NEW] This Day in Ancient History: ante diem iii idus decembres
-  2026-12-11 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Agonalia — the fourth and final occurrence of this festival in the Roman calendar; like all instances, the Rex Sacrorum would sacrifice a ra
-  https://rogueclassicism.com/2026/12/11/this-day-in-ancient-history-ante-diem-iii-idus-decembres-4/
-  https://rogueclassicism.com/2026/12/10/this-day-in-ancient-history-ante-diem-iv-idus-decembres-4/
-  https://rogueclassicism.com/2026/12/09/this-day-in-ancient-history-ante-diem-v-idus-decembres-5/
-
-[NEW] What we know about the Milwaukee mosque shooting
-  2026-12-12 03:11Z | The Hill (Center); NPR (Center)
-  A Friday afternoon shooting at a mosque in Milwaukee, Wis. resulted in the deaths of two people, including the gunman. The attack occurred o
-  https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/
-  https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque
-
-[NEW] Pentagon can’t discipline US Sen. Mark Kelly over illegal orders video, appeals court rules
+[SEEN SINCE 2026-12-12] Pentagon can’t discipline US Sen. Mark Kelly over illegal orders video, appeals court rules
   2026-12-11 21:23Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
   WASHINGTON — A federal appeals court on Friday ruled that the U.S. Department of Defense can’t punish Democratic Sen. Mark Kelly over a vide
   https://northdakotamonitor.com/2026/12/11/repub/pentagon-cant-discipline-us-sen-mark-kelly-over-illegal-orders-video-appeals-court-rules/
   https://minnesotareformer.com/2026/12/11/repub/pentagon-cant-discipline-us-sen-mark-kelly-over-illegal-orders-video-appeals-court-rules/
 
-[NEW] Microsoft discloses another vulnerability in widely used besieged system
+[SEEN SINCE 2026-12-12] Microsoft discloses another vulnerability in widely used besieged system
   2026-12-11 15:18Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
   Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address.
   https://www.ciodive.com/news/microsoft-nemesiis-vulnerability-cybersccurity/877141/
   https://www.cybersecuritydive.com/news/microsoft-vulnerability-besieged-system-IIS/877080/
 
-[NEW] Farm bill with delay of more state costs for food assistance glides through US House
+[SEEN SINCE 2026-12-12] Farm bill with delay of more state costs for food assistance glides through US House
   2026-12-11 19:09Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
   WASHINGTON — The U.S. House passed a long-awaited farm bill Friday that touches nearly every agricultural industry across the United States,
   https://minnesotareformer.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
   https://northdakotamonitor.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
 
-[NEW] The AI Avalanche Continues to Sweep Over Math
+[SEEN SINCE 2026-12-12] RC Bulletin ~ December 11, 2026
+  2026-12-11 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … ‘Ghost Inscription’ Whispers The Name of a Roman Emperor Erased From History : ScienceAlert Corinium Museum’s iconic Hare Mosa
+  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
+  https://rogueclassicism.com/2026/12/10/rc-bulletin-december-10-2026/
+
+[SEEN SINCE 2026-12-12] The AI Avalanche Continues to Sweep Over Math
   2026-12-11 16:15Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
   Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The 
   https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
   https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
 
-[NEW] Little Caesars deepens NFL sponsorship as it builds global brand platform
+[SEEN SINCE 2026-12-12] Little Caesars deepens NFL sponsorship as it builds global brand platform
   2026-12-11 10:55Z | Restaurant Dive (Center?); Marketing Dive (Center?)
   The multiyear contract renewal gives the value-focused QSR a larger presence at NFL international games, which are also expanding.
   https://www.restaurantdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877089/
   https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/
 
-[NEW] Creators drive $1B in sales on TikTok Shop during Black Friday campaign
-  2026-12-11 10:53Z | Retail Dive (Center?); Marketing Dive (Center?)
-  Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.
-  https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/
-  https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/
+[SEEN SINCE 2026-12-12] This Day in Ancient History: ante diem iii idus decembres
+  2026-12-11 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Agonalia — the fourth and final occurrence of this festival in the Roman calendar; like all instances, the Rex Sacrorum would sacrifice a ra
+  https://rogueclassicism.com/2026/12/11/this-day-in-ancient-history-ante-diem-iii-idus-decembres-4/
+  https://rogueclassicism.com/2026/12/10/this-day-in-ancient-history-ante-diem-iv-idus-decembres-4/
+
+[SEEN SINCE 2026-12-10] AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem
+  2026-12-09 17:05Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
+  A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinvent
+  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+  https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+
+[SEEN SINCE 2026-12-09] Double Maths First Thing: Issue 76
+  2026-12-09 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing must not troll the group chat Hello! My name is Colin and I am a mathematician to spread the joy and delight of doi
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/

@@ -1,133 +1,123 @@
-Untold digest file: front. Built 2026-12-12 10:38Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-13 10:45Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Senate passes House bill to avoid government shutdown
-  2026-12-11 21:13Z | CBS News (Lean Left?); CBS News (Lean Left?); The Hill (Center); The Hill (Center)
-  The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of th
-  https://www.cbsnews.com/news/government-shutdown-senate-house/
-  https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/
-  https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/
-  https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/
-[NEW] Lost Cat
-  2026-12-12 04:45Z | Christian Science Monitor (Center)
-  Poetry from the Weekly magazine for Nov. 16, 2026.
-  https://www.csmonitor.com/The-Home-Forum/2026/1212/poetry-lost-cat?icid=rss
-[NEW] What we know about the Milwaukee mosque shooting
-  2026-12-12 03:11Z | The Hill (Center); NPR (Center)
-  A Friday afternoon shooting at a mosque in Milwaukee, Wis. resulted in the deaths of two people, including the gunman. The attack occurred o
-  https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/
-  https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque
-[NEW] Several killed, hundreds injured in Serbian explosives factory blast
-  2026-12-12 05:33Z | CBS News (Lean Left?)
-  A detonation triggered a chain reaction at an explosives factory in Serbia.
-  https://www.cbsnews.com/news/serbia-explosives-factory-explosion/
-- [N] Why 'building a wall around the welfare state' won't stop massive immigrant cost exposed by new study: expert | Fox News | 12-12 | https://www.foxnews.com/politics/why-building-wall-welfare-state-wont-stop-massive-immigrant-cost-exposed-new-study-expert
-- [N] When people with eating disorders turn to AI chatbots, 'sick choices' can happen | NPR | 12-12 | https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude
-- [N] Women drivers love these autorickshaws. So does Prince William's Earthshot Prize | NPR | 12-12 | https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws
-- [N] Trump must give a delusional Putin a reason to make peace | Washington Examiner | 12-12 | https://www.washingtonexaminer.com/opinion/editorials/4828391/trump-delusional-putin-peace/
-- [N] State governments seek to ban AfD after seismic win in Saxony-Anhalt | Washington Examiner | 12-12 | https://www.washingtonexaminer.com/news/world/4831431/state-governments-seek-ban-afd-germany/
-- [N] Israel’s reality is more complicated than Netanyahu vs. Eisenkot | Washington Examiner | 12-12 | https://www.washingtonexaminer.com/op-eds/4831448/netanyahu-vs-eisenkot-israel-international-standing/
-- [N] The $10 bill | Christian Science Monitor | 12-12 | https://www.csmonitor.com/The-Home-Forum/2026/1212/vermont-new-beginnings?icid=rss
-- [N] A huge blast at a Serbian explosives factory causes fatalities and injures hundreds | NPR | 12-12 | https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds
-- [N] Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late' | Fox News | 12-12 | https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late
-- [N] The Cash Value of Ideas | Ruminant | The Dispatch | 12-12 | https://thedispatch.com/podcast/remnant/the-cash-value-of-ideas-ruminant/
-- [N] Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?' | Fox News | 12-12 | https://www.foxnews.com/us/bodycam-video-shows-boston-police-mocking-ben-franklin-impersonator-during-arrest-got-any-colonial-weapons
-- [N] Most Catholics Don’t Care About the Latin Mass Wars | The Dispatch | 12-12 | https://thedispatch.com/article/latin-mass-catholics-trads-book-review/
-- [N] The Lawyer Who Helped Write ‘I Have a Dream’ | The Dispatch | 12-12 | https://thedispatch.com/article/clarence-jones-mlk-baddest-speechwriter-netflix/
-- [N] Kelly: Incompetent Hegseth Created a 'Disaster' in the Middle East | Breitbart | 12-12 | https://www.breitbart.com/clips/2026/12/11/kelly-incompetent-hegseth-created-a-disaster-in-the-middle-east/
-- [N] Waters says congressional career 'will be over when I die' | The Hill | 12-12 | https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/
-- [N] Supreme Court halts order reinstating deportation protections for some | CBS News | 12-11 | https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/
+[NEW] How poetry can help you when you have a beauty emergency
+  2026-12-12 17:35Z | NPR (Center)
+  NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautif
+  https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency
+[NEW] Ridgevale Beach
+  2026-12-13 04:45Z | Christian Science Monitor (Center)
+  Poetry from the Weekly magazine for Nov. 30, 2026.
+  https://www.csmonitor.com/The-Home-Forum/2026/1213/poetry-ridgevale-beach?icid=rss
+[NEW] American woman, 116, becomes world's oldest living person, credits God for longevity
+  2026-12-13 05:30Z | Fox News (Lean Right?)
+  Naomi Whitehead, born in 1910 Georgia and now living in Pennsylvania, credits God for her longevity as she becomes the world's oldest living
+  https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity
+[NEW] Alabama woman accused of dumping dead newborn baby in box at cemetery
+  2026-12-13 05:11Z | Fox News (Lean Right?)
+  Shelbe Monique Perryman, 31, faces abuse of a corpse and child abuse charges after allegedly leaving a newborn baby in a box at a Birmingham
+  https://www.foxnews.com/us/alabama-woman-accused-dumping-dead-newborn-baby-box-cemetery
+- [N] American Culture Quiz: Test yourself on sober sips and holiday hustles | Fox News | 12-13 | https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-sober-sips-holiday-hustles
+- [N] As Trump hosts G20 in Miami, his guests will be navigating a shifting US | Christian Science Monitor | 12-13 | https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss
+- [N] A nun accused a bishop of rape, questioned her faith -- and then found it anew | NPR | 12-13 | https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
+- [N] This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S. | NPR | 12-13 | https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan
+- [N] Leaderless Republican Congress tees up Democrats for maximum leverage | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/opinion/editorials/4831406/leaderless-republican-congress-democrats-maximum-leverage/
+- [N] Gold Line transit route splits Washington Commanders fans as project faces funding gaps | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/policy/infrastructure/4831966/gold-line-transit-washington-commanders-fans-funding-gaps/
+- [N] Police say man used a suitcase to conceal missing fiancée's body | CBS News | 12-13 | https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/
+- [N] The Missing Fiancée | CBS News | 12-13 | https://www.cbsnews.com/video/121226-48-hours-the-missing-fiancee/
+- [N] Judge orders D.C. golf course and park to remain open indefinitely | CBS News | 12-13 | https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/
+- [N] California Logs 393 Flu Deaths as CDC Still Rates Season Severity 'Low' | Breitbart | 12-13 | https://www.breitbart.com/health/2026/12/12/california-logs-393-flu-deaths-as-cdc-still-rates-season-severity-low/
+- [N] Blake Miguez flips redistricted House seat in Louisiana runoff | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/news/campaigns/congressional/4832007/blake-miguez-chauna-banks-house-seat-louisiana-runoff-result/
+- [N] Trump says Putin will join G20 via Zoom | The Hill | 12-13 | https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/
+- [N] Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’ | Breitbart | 12-13 | https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/
+- [N] Moskowitz says he'll 'take a look' at 2028 Senate run against Ashley Moody | The Hill | 12-13 | https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/
+- [N] Do You Want Us to Do Everything? | Tangle | 12-13 | https://www.readtangle.com/otherposts/do-you-want-us-to-do-everything/
+- [N] Republican wins Louisiana runoff for Letlow seat | The Hill | 12-13 | https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/
 
-## government (18)
-[NEW] Former North Dakota lawmaker agrees to ethics training to settle complaints
-  2026-12-11 21:55Z | North Dakota Monitor (Not rated)
-  A former lawmaker who now works for a state agency has reached a settlement agreement with the North Dakota Ethics Commission to resolve a p
-  https://northdakotamonitor.com/2026/12/11/former-north-dakota-lawmaker-agrees-to-ethics-training-to-settle-complaints/
-[NEW] AG Wrigley files to dismiss North Dakota ethics panel’s lawsuit on ‘void’ advisory opinion
-  2026-12-11 11:00Z | North Dakota Monitor (Not rated)
-  North Dakota Attorney General Drew Wrigley on Wednesday asked a court to throw out a lawsuit by the state Ethics Commission over a disputed 
-  https://northdakotamonitor.com/2026/12/11/ag-wrigley-files-to-dismiss-north-dakota-ethics-panels-lawsuit-on-void-advisory-opinion/
-[NEW] Commentary: Now is no time to cut a key Minneapolis food program
-  2026-12-11 15:00Z | Minnesota Reformer (Lean Left?)
-  With the future of the Supplemental Nutrition Assistance Program under debate in Washington, D.C., the work of Homegrown Minneapolis is more
-  https://minnesotareformer.com/2026/12/11/now-is-no-time-to-cut-a-key-minneapolis-food-program/
-[NEW] US Supreme Court blocks reinstatement of legal protections for Venezuelans
-  2026-12-11 23:15Z | North Dakota Monitor (Not rated)
-  WASHINGTON — The U.S. Supreme Court Friday granted, for now, the Trump administration’s emergency request to pause a lower court ruling rein
-  https://northdakotamonitor.com/2026/12/11/repub/us-supreme-court-blocks-reinstatement-of-legal-protections-for-venezuelans/
-- [N] Supreme Court Grants Cert in Horseracing Cases… | Reason | 12-11 | https://reason.com/volokh/2026/12/11/supreme-court-grants-cert-in-horseracing-cases/
-- [N] Why Bowie Knives Kept Coming Up in the Supreme Court Debate About AR-15 Bans | Reason | 12-11 | https://reason.com/2026/12/11/why-bowie-knives-kept-coming-up-in-the-supreme-court-debate-about-ar-15-bans/
-- [N] Majority of states need to delay enforcing work requirements on Medicaid populations | Stateline | 12-11 | https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
-- [N] Data center tax breaks face repeal as lawmakers cite voter anger | Stateline | 12-11 | https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
-- [N] DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run | Minnesota Reformer | 12-11 | https://minnesotareformer.com/2026/12/11/dfl-sen-elect-kristy-janigo-says-the-legislatures-failure-to-pass-one-bill-pushed-her-to-run/
-- [N] The second half of the December sitting | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/the-second-half-of-the-december-sitting/
-- [N] Farm bill with delay of more state costs for food assistance glides through US House | Minnesota Reformer +1 | 12-11 | https://minnesotareformer.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
-- [N] Open Thread | Reason | 12-12 | https://reason.com/volokh/2026/12/12/open-thread-416/
-- [N] Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/
-- [N] Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults | Stateline | 12-11 | https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/
-- [N] AR-15s, six-packs of beer, terminated grants of asylum, and other criminal law tidbits | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/ar-15s-six-packs-of-beer-terminated-grants-of-asylum-and-other-criminal-law-tidbits/
-- [N] The nation’s cartoonists on the week in politics | Politico Politics | 12-11 | https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157
-- [S] Vance and Rubio’s Cold War? | Politico Politics | 12-11 | https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652
-- [S] Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview | Politico Politics | 12-11 | https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251
+## government (16)
+[NEW] Today in Supreme Court History: December 12, 1910
+  2026-12-12 12:00Z | Reason (Lean Right?)
+  12/12/1910: Chief Justice Edward Douglass White confirmed. The post Today in Supreme Court History: December 12, 1910 appeared first on Reas
+  https://reason.com/volokh/2026/12/12/today-in-supreme-court-history-december-12-1910-5/
+[NEW] Skepticism of ‘tower dump’ warrants grows after US Supreme Court privacy ruling
+  2026-12-12 11:00Z | North Dakota Monitor (Not rated)
+  Amid a 14-month spate of violent crimes around Jackson, Mississippi, that law enforcement suspected were gang-related, investigators in earl
+  https://northdakotamonitor.com/2026/12/12/repub/skepticism-of-tower-dump-warrants-grows-after-us-supreme-court-privacy-ruling/
+[NEW] Die Hard May Be a Christmas Movie, But It Was Not Available to Rent at a Video Store in December 1988
+  2026-12-12 17:32Z | Reason (Lean Right?)
+  The Supreme Court issued its first opinion of the 2026-27 term on Wednesday in Salazar v. Paramount Global. In Salazar the… The post Die Har
+  https://reason.com/volokh/2026/12/12/die-hard-may-be-a-christmas-movie-but-it-was-not-available-to-rent-at-a-video-store-in-december-1988/
+[NEW] Open Thread
+  2026-12-13 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/13/open-thread-417/
+  https://reason.com/volokh/2026/12/12/open-thread-416/
+- [S] Former North Dakota lawmaker agrees to ethics training to settle complaints | North Dakota Monitor | 12-11 | https://northdakotamonitor.com/2026/12/11/former-north-dakota-lawmaker-agrees-to-ethics-training-to-settle-complaints/
+- [S] Commentary: Now is no time to cut a key Minneapolis food program | Minnesota Reformer | 12-11 | https://minnesotareformer.com/2026/12/11/now-is-no-time-to-cut-a-key-minneapolis-food-program/
+- [S] US Supreme Court blocks reinstatement of legal protections for Venezuelans | North Dakota Monitor | 12-11 | https://northdakotamonitor.com/2026/12/11/repub/us-supreme-court-blocks-reinstatement-of-legal-protections-for-venezuelans/
+- [S] Supreme Court temporarily pauses lower court ruling preventing Trump administration from ending protections for Venezuelan nationals | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/
+- [S] Majority of states need to delay enforcing work requirements on Medicaid populations | Stateline | 12-11 | https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
+- [S] Data center tax breaks face repeal as lawmakers cite voter anger | Stateline | 12-11 | https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
+- [S] DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run | Minnesota Reformer | 12-11 | https://minnesotareformer.com/2026/12/11/dfl-sen-elect-kristy-janigo-says-the-legislatures-failure-to-pass-one-bill-pushed-her-to-run/
+- [S] The second half of the December sitting | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/the-second-half-of-the-december-sitting/
+- [S] Farm bill with delay of more state costs for food assistance glides through US House | Minnesota Reformer +1 | 12-11 | https://minnesotareformer.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
+- [S] Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/
+- [S] Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults | Stateline | 12-11 | https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/
+- [S] The nation’s cartoonists on the week in politics | Politico Politics | 12-11 | https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157
 
-## economics (9)
-[NEW] Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada
+## economics (8)
+[SEEN SINCE 2026-12-12] Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada
   2026-12-11 20:00Z | Tax Foundation (Not rated)
   President Trump’s Section 338 tariffs on $22.5 billion of Canadian imports are unjustified as the administration has failed to prove that Ca
   https://taxfoundation.org/blog/section-338-tariffs-canada/
-[NEW] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
+[SEEN SINCE 2026-12-12] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
   2026-12-11 16:00Z | Federal Reserve press releases (Not rated)
   Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee o
   https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
-[NEW] The New York Fed DSGE Model Forecast— December 2026
+[SEEN SINCE 2026-12-12] The New York Fed DSGE Model Forecast— December 2026
   2026-12-11 14:00Z | Liberty Street Economics (Not rated)
   This post presents an update of the economic forecasts generated by the Federal Reserve Bank of New York’s dynamic stochastic general equili
   https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
-[NEW] How JPMorgan, Wells Fargo and others prioritize cyber defenses
+[SEEN SINCE 2026-12-12] How JPMorgan, Wells Fargo and others prioritize cyber defenses
   2026-12-11 08:32Z | Banking Dive (Center?)
   One bank executive cited an “unconstrained” budget to fight the threat of cyberattacks. Another conjured the atmosphere of a “race.” And at 
   https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/
-- [N] How Citi, Ally and Charles Schwab gain value from AI investments | Banking Dive +1 | 12-11 | https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/
-- [N] Goldman Sachs hits $750B sustainable finance goal early | Banking Dive | 12-11 | https://www.bankingdive.com/news/goldman-sachs-hits-750-billion-sustainable-finance-goal-early/877115/
-- [S] Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system | Federal Reserve press releases | 12-10 | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
+- [S] Goldman Sachs hits $750B sustainable finance goal early | Banking Dive | 12-11 | https://www.bankingdive.com/news/goldman-sachs-hits-750-billion-sustainable-finance-goal-early/877115/
+- [S] FDIC cuts budget and staff, finalizes stablecoin rule | Banking Dive | 12-11 | https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/
 - [S] Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform | Tax Foundation | 12-09 | https://taxfoundation.org/blog/california-epr-program-reform/
 - [S] Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index | Tax Foundation | 12-08 | https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/
 
-## defense (11)
-[NEW] Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher
+## defense (7)
+[SEEN SINCE 2026-12-12] Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher
   2026-12-11 17:09Z | Breaking Defense (Not rated)
   The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of 
   https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/
-[NEW] Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement
+[SEEN SINCE 2026-12-12] Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement
   2026-12-11 15:37Z | Defense News (Center?)
   The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace th
   https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/
-[NEW] Pentagon has approved classified version of long-awaited cyber strategy, sources say
+[SEEN SINCE 2026-12-12] Pentagon has approved classified version of long-awaited cyber strategy, sources say
   2026-12-11 17:27Z | Defense One (Not rated)
   It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.
   https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/
-[NEW] Adversary drone cooperation expands amid new, higher casualty numbers
+[SEEN SINCE 2026-12-12] Adversary drone cooperation expands amid new, higher casualty numbers
   2026-12-11 21:01Z | Defense News (Center?)
   The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors.
   https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/
-- [N] Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/
-- [N] Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/
-- [N] Replacing Trump-class battleships with destroyers would save $66 billion: CBO | Defense News | 12-11 | https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/
-- [S] ‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says | Defense One | 12-10 | https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/
-- [S] Firepower, Signature, Endurance: Primary Factors in Naval Platform Design | War on the Rocks | 12-11 | https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/
-- [S] Foreign hackers targeted Cyber Command: sources | Defense One | 12-10 | https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/
-- [S] A Conversation with President Edgars Rinkēvičs of Latvia | War on the Rocks | 12-10 | https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/
+- [S] Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/
+- [S] Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/
+- [S] Replacing Trump-class battleships with destroyers would save $66 billion: CBO | Defense News | 12-11 | https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/
 
 ## law (3)
-[NEW] This Elite Biglaw Firm Lost A Name Partner To The Supreme Court
+[SEEN SINCE 2026-12-12] This Elite Biglaw Firm Lost A Name Partner To The Supreme Court
   2026-12-12 00:33Z | Above the Law (Lean Left?)
   A New Deal trio built it in 1946, then the Court came calling. The post This Elite Biglaw Firm Lost A Name Partner To The Supreme Court appe
   https://abovethelaw.com/2026/12/this-elite-biglaw-firm-lost-a-name-partner-to-the-supreme-court/
-[NEW] Clients Sometimes Use AI To Their Detriment
+[SEEN SINCE 2026-12-12] Clients Sometimes Use AI To Their Detriment
   2026-12-11 22:35Z | Above the Law (Lean Left?)
   One of the more difficult parts of these situations is explaining to clients why the work they performed using AI might not be particularly 
   https://abovethelaw.com/2026/12/clients-sometimes-use-ai-to-their-detriment/
-[NEW] AI May Save Time, But What Does That Mean For A Law Firm And Its Clients?
+[SEEN SINCE 2026-12-12] AI May Save Time, But What Does That Mean For A Law Firm And Its Clients?
   2026-12-11 21:34Z | Above the Law (Lean Left?)
   The challenge is how firms will show clients the true value of that efficiency. The post AI May Save Time, But What Does That Mean For A Law
   https://abovethelaw.com/2026/12/ai-may-save-time-but-what-does-that-mean-for-a-law-firm-and-its-clients/

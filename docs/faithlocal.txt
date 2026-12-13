@@ -1,71 +1,61 @@
-Untold digest file: faithlocal. Built 2026-12-12 10:38Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-13 10:45Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (11)
-[NEW] The Pastor Elected to Run a Controversial Sheriff’s Office
+## faith (10)
+[SEEN SINCE 2026-12-08] After Colorado flooding, Lutherans care for neighbors
+  2026-12-07 21:00Z | LCMS Reporter (Not rated)
+  More than 6,300 people were forced to evacuate their homes during a series of storms that moved through southwestern Colorado in late Octobe
+  https://reporter.lcms.org/2026/colorado-flooding-lutherans-care/
+[SEEN SINCE 2026-12-08] A Major Financial Blessing for Lutheran Schools
+  2026-12-07 14:27Z | Lutheran Witness (Not rated)
+  With the Federal Scholarship Tax Credit (FSTC), a donor may give up to $1,700 for student scholarships at any K-12 school, including parochi
+  https://witness.lcms.org/2026/a-major-financial-blessing-for-lutheran-schools/
+[SEEN SINCE 2026-12-12] The Pastor Elected to Run a Controversial Sheriff’s Office
   2026-12-11 11:00Z | Christianity Today (Center?)
   Shannon Long walked out of his North Carolina barber school in 2011 thinking about the conversations he had with his students, most of whom 
   https://www.christianitytoday.com/2026/12/the-pastor-elected-to-run-a-controversial-sheriffs-office-shannon-long-alamance-county/
-[NEW] Is Biblical Authority in Crisis?
-  2026-12-11 11:00Z | Christianity Today (Center?)
-  This piece was adapted from CT’s books newsletter. Subscribe here. John H. Walton, The Crisis of Biblical Authority: Interpreting Scripture 
-  https://www.christianitytoday.com/2026/12/crisis-of-biblical-authority-book-reviews/
-[NEW] Pride, Prejudice, and Feminization
-  2026-12-11 19:52Z | First Things (Lean Right?)
-  The editors discuss JD Vance’s future, AOC’s Senate run, Netflix’s new feminist Pride and Prejudice, and The Great Feminization. Link to Q&A
-  https://firstthings.com/pride-prejudice-and-feminization/
-[NEW] The Smartphone Prayer
-  2026-12-11 14:06Z | First Things (Lean Right?)
-  Dear Little Oracle, faithful friend, / steady sage I consult two hundred / times a day, you are my right hand / and my left, precious thing 
-  https://firstthings.com/the-smartphone-prayer/
-- [N] Agnosco Veteris Vestigia Flammae | First Things | 12-11 | https://firstthings.com/agnosco-veteris-vestigia-flammae/
-- [S] After Colorado flooding, Lutherans care for neighbors | LCMS Reporter | 12-07 | https://reporter.lcms.org/2026/colorado-flooding-lutherans-care/
-- [S] A Major Financial Blessing for Lutheran Schools | Lutheran Witness | 12-07 | https://witness.lcms.org/2026/a-major-financial-blessing-for-lutheran-schools/
-- [S] Save the date: Learn more about prison ministry | LCMS Reporter | 12-10 | https://reporter.lcms.org/2026/save-the-date-prison-ministry/
-- [S] As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor | Christianity Today | 12-10 | https://www.christianitytoday.com/2026/12/data-centers-nuclear-reactor-abilene-christian-university-clean-energy/
+[SEEN SINCE 2026-12-11] Save the date: Learn more about prison ministry
+  2026-12-10 21:31Z | LCMS Reporter (Not rated)
+  In 2027, the LCMS will offer events for people who are serving in or interested in prison ministry.
+  https://reporter.lcms.org/2026/save-the-date-prison-ministry/
+- [S] Is Biblical Authority in Crisis? | Christianity Today | 12-11 | https://www.christianitytoday.com/2026/12/crisis-of-biblical-authority-book-reviews/
+- [S] Pride, Prejudice, and Feminization | First Things | 12-11 | https://firstthings.com/pride-prejudice-and-feminization/
+- [S] The Smartphone Prayer | First Things | 12-11 | https://firstthings.com/the-smartphone-prayer/
+- [S] Agnosco Veteris Vestigia Flammae | First Things | 12-11 | https://firstthings.com/agnosco-veteris-vestigia-flammae/
 - [S] December ‘LW’: The Good News in Matthew | LCMS Reporter | 12-10 | https://reporter.lcms.org/2026/december-lw-the-good-news-in-matthew/
 - [S] Praying with Jesus: Lessons in Prayer from Matthew’s Gospel | Lutheran Witness | 12-08 | https://witness.lcms.org/2026/praying-with-jesus-lessons-in-prayer-from-matthews-gospel/
 
-## local (12)
-[NEW] Security concerns limit official AI use by Arkansas local governments, but informal use is common: survey
+## local (8)
+[NEW] North Dakota High School Basketball Scoreboard
+  2026-12-13 09:36Z | KFGO (Fargo) (Not rated)
+  North Dakota High School Basketball Scoreboard Girls & Boys Scores (from Saturday December 12, 2026) GIRLS PREP BASKETBALL= Bismarck St Mary
+  https://kfgo.com/2026/12/13/north-dakota-high-school-basketball-scoreboard-2/
+[NEW] No. 8 UND falls short, 2-1, to No. 4 Minnesota Duluth in 2026 finale
+  2026-12-13 09:22Z | KFGO (Fargo) (Not rated)
+  GRAND FORKS, N.D. (UND Athletics)- Eighth-ranked North Dakota fell, 2-1, on Saturday night to No. 4 Minnesota Duluth in front of a sellout c
+  https://kfgo.com/2026/12/13/no-8-und-falls-short-2-1-to-no-4-minnesota-duluth-in-2026-finale/
+[NEW] Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119
+  2026-12-13 09:33Z | KFGO (Fargo) (Not rated)
+  By DAVID BRANDT AP Sports Writer PHOENIX - Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves 
+  https://kfgo.com/2026/12/13/bones-hyland-scores-28-points-leading-the-timberwolves-past-the-suns-131-119/
+[SEEN SINCE 2026-12-12] Security concerns limit official AI use by Arkansas local governments, but informal use is common: survey
   2026-12-11 10:50Z | Smart Cities Dive (Center?)
   More than 76% of Arkansas municipal officials say staffers are using AI at work on their own initiative, a University Arkansas study found.
   https://www.smartcitiesdive.com/news/security-concerns-limit-official-ai-use-by-arkansas-local-governments-but/877085/
-[NEW] Tennis-‘Shadow of myself’: Kyrgios returns from ban for cocaine use
-  2026-12-12 10:04Z | KFGO (Fargo) (Not rated)
-  Dec 12 (Reuters) - Former Wimbledon finalist Nick Kyrgios returned from a one-month suspension for cocaine use to win a one-set exhibition a
-  https://kfgo.com/2026/12/12/tennis-shadow-of-myself-kyrgios-returns-from-ban-for-cocaine-use/
-[NEW] Exclusive-Alice ‘Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well
-  2026-12-12 10:04Z | KFGO (Fargo) (Not rated)
-  By Laurie Chen BEIJING, Dec 12 (Reuters) - Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her ex
-  https://kfgo.com/2026/12/12/exclusive-alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well/
-[NEW] Motor racing-Stewards reject McLaren F1 appeal bid, Red Bull stay third in 2026 championship
-  2026-12-12 10:00Z | KFGO (Fargo) (Not rated)
-  LONDON, Dec 12 (Reuters) - Formula One stewards rejected McLaren's bid to overturn a post-race penalty at the season-ending Abu Dhabi Grand 
-  https://kfgo.com/2026/12/12/motor-racing-stewards-reject-mclaren-f1-appeal-bid-red-bull-stay-third-in-2026-championship/
-- [N] New York denying ‘valid’ vaccine exemptions for students with disabilities, feds say | K-12 Dive | 12-11 | https://www.k12dive.com/news/new-york-denying-valid-vaccine-exemptions-for-students-with-disabilities/877152/
-- [N] Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus | Higher Ed Dive | 12-11 | https://www.highereddive.com/news/pennsylvania-lawmakers-unveil-plan-to-save-commonwealth-universitys-mansfi/877151/
-- [N] ‘Waste and abuse’ alleged in California High-Speed Rail watchdog report | Smart Cities Dive | 12-11 | https://www.smartcitiesdive.com/news/california-high-speed-rail-authority-wasted-state-funds-oig-report/877047/
-- [N] A critical safeguard for drinking water is hiding in plain sight | Smart Cities Dive | 12-11 | https://www.smartcitiesdive.com/news/a-critical-safeguard-for-drinking-water-is-hiding-in-plain-sight/877052/
-- [S] Test yourself on the past week’s K-12 news | K-12 Dive | 12-11 | https://www.k12dive.com/news/pop-quiz-test-k-12-news-december-11-2026/877036/
-- [S] University of Oregon to cut 143 positions as part of $63.3M budget plan | Higher Ed Dive | 12-10 | https://www.highereddive.com/news/university-of-oregon-to-cut-143-positions-as-part-of-633m-budget-plan/877026/
-- [S] Education Department revokes federal recognition of ABA’s accreditation arm | Higher Ed Dive | 12-10 | https://www.highereddive.com/news/education-department-revokes-federal-recognition-of-abas-accreditation-arm/877034/
-- [S] Head Start to be deregulated under HHS final rule | K-12 Dive | 12-10 | https://www.k12dive.com/news/head-start-to-be-deregulated-under-hhs-final-rule/876969/
+- [S] New York denying ‘valid’ vaccine exemptions for students with disabilities, feds say | K-12 Dive | 12-11 | https://www.k12dive.com/news/new-york-denying-valid-vaccine-exemptions-for-students-with-disabilities/877152/
+- [S] Pennsylvania lawmakers unveil plan to save Commonwealth University’s Mansfield campus | Higher Ed Dive | 12-11 | https://www.highereddive.com/news/pennsylvania-lawmakers-unveil-plan-to-save-commonwealth-universitys-mansfi/877151/
+- [S] ‘Waste and abuse’ alleged in California High-Speed Rail watchdog report | Smart Cities Dive | 12-11 | https://www.smartcitiesdive.com/news/california-high-speed-rail-authority-wasted-state-funds-oig-report/877047/
+- [S] A critical safeguard for drinking water is hiding in plain sight | Smart Cities Dive | 12-11 | https://www.smartcitiesdive.com/news/a-critical-safeguard-for-drinking-water-is-hiding-in-plain-sight/877052/
 
-## health (5)
-[NEW] Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit
+## health (3)
+[SEEN SINCE 2026-12-12] Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit
   2026-12-12 10:00Z | KFF Health News (Not rated)
   KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their ap
   https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/
-[NEW] Half of state Medicaid programs expect budget deficits in 2027: KFF
+[SEEN SINCE 2026-12-12] Half of state Medicaid programs expect budget deficits in 2027: KFF
   2026-12-11 11:10Z | Healthcare Dive (Center?)
   Enrollment in Medicaid is projected to fall next year even as spending continues to grow, leaving states “almost certain” they will face a b
   https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/
-[NEW] Oracle’s Ellison in the hot seat as lawmakers scrutinize VA EHR project
+[SEEN SINCE 2026-12-12] Oracle’s Ellison in the hot seat as lawmakers scrutinize VA EHR project
   2026-12-11 11:05Z | Healthcare Dive (Center?)
-  Ellison testified that Oracle “will meet the schedule” and “finish this project” during a tense House committee hearing. But lawmakers were 
+  Even as House representatives grilled him about the VA EHR project’s ballooning costs, Ellison maintained that Oracle “will meet the schedul
   https://www.healthcaredive.com/news/oracles-ellison-in-the-hot-seat-as-lawmakers-scrutinize-va-ehr-project/877093/
-[NEW] Labcorp partners with OpenAI to integrate test results into ChatGPT
-  2026-12-11 05:00Z | Healthcare Dive (Center?)
-  Users can connect their lab results to ChatGPT to inform conversations with the AI model.
-  https://www.healthcaredive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877087/
-- [S] In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities | KFF Health News | 12-11 | https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/
