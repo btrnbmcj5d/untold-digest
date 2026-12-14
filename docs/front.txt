@@ -1,123 +1,95 @@
-Untold digest file: front. Built 2026-12-13 10:45Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-14 11:17Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] How poetry can help you when you have a beauty emergency
-  2026-12-12 17:35Z | NPR (Center)
-  NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautif
-  https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency
-[NEW] Ridgevale Beach
-  2026-12-13 04:45Z | Christian Science Monitor (Center)
-  Poetry from the Weekly magazine for Nov. 30, 2026.
-  https://www.csmonitor.com/The-Home-Forum/2026/1213/poetry-ridgevale-beach?icid=rss
-[NEW] American woman, 116, becomes world's oldest living person, credits God for longevity
-  2026-12-13 05:30Z | Fox News (Lean Right?)
-  Naomi Whitehead, born in 1910 Georgia and now living in Pennsylvania, credits God for her longevity as she becomes the world's oldest living
-  https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity
-[NEW] Alabama woman accused of dumping dead newborn baby in box at cemetery
-  2026-12-13 05:11Z | Fox News (Lean Right?)
-  Shelbe Monique Perryman, 31, faces abuse of a corpse and child abuse charges after allegedly leaving a newborn baby in a box at a Birmingham
-  https://www.foxnews.com/us/alabama-woman-accused-dumping-dead-newborn-baby-box-cemetery
-- [N] American Culture Quiz: Test yourself on sober sips and holiday hustles | Fox News | 12-13 | https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-sober-sips-holiday-hustles
-- [N] As Trump hosts G20 in Miami, his guests will be navigating a shifting US | Christian Science Monitor | 12-13 | https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss
-- [N] A nun accused a bishop of rape, questioned her faith -- and then found it anew | NPR | 12-13 | https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
-- [N] This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S. | NPR | 12-13 | https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan
-- [N] Leaderless Republican Congress tees up Democrats for maximum leverage | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/opinion/editorials/4831406/leaderless-republican-congress-democrats-maximum-leverage/
-- [N] Gold Line transit route splits Washington Commanders fans as project faces funding gaps | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/policy/infrastructure/4831966/gold-line-transit-washington-commanders-fans-funding-gaps/
-- [N] Police say man used a suitcase to conceal missing fiancée's body | CBS News | 12-13 | https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/
-- [N] The Missing Fiancée | CBS News | 12-13 | https://www.cbsnews.com/video/121226-48-hours-the-missing-fiancee/
-- [N] Judge orders D.C. golf course and park to remain open indefinitely | CBS News | 12-13 | https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/
-- [N] California Logs 393 Flu Deaths as CDC Still Rates Season Severity 'Low' | Breitbart | 12-13 | https://www.breitbart.com/health/2026/12/12/california-logs-393-flu-deaths-as-cdc-still-rates-season-severity-low/
-- [N] Blake Miguez flips redistricted House seat in Louisiana runoff | Washington Examiner | 12-13 | https://www.washingtonexaminer.com/news/campaigns/congressional/4832007/blake-miguez-chauna-banks-house-seat-louisiana-runoff-result/
-- [N] Trump says Putin will join G20 via Zoom | The Hill | 12-13 | https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/
-- [N] Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’ | Breitbart | 12-13 | https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/
-- [N] Moskowitz says he'll 'take a look' at 2028 Senate run against Ashley Moody | The Hill | 12-13 | https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/
-- [N] Do You Want Us to Do Everything? | Tangle | 12-13 | https://www.readtangle.com/otherposts/do-you-want-us-to-do-everything/
-- [N] Republican wins Louisiana runoff for Letlow seat | The Hill | 12-13 | https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/
+[NEW] Hawley moves to ban U.S. AI tech exports and diversions to China
+  2026-12-14 06:12Z | CBS News (Lean Left?)
+  Senator Josh Hawley is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.
+  https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/
+[NEW] California law gives 80-year-old convicted teen killer chance at parole in just 7 years
+  2026-12-14 06:00Z | Fox News (Lean Right?)
+  Mark Stanley Personette, 80, convicted of the 1978 murder of Marissa Harvey, is eligible for California parole in seven years under Californ
+  https://www.foxnews.com/us/california-law-gives-80-year-old-convicted-teen-killer-chance-parole-7-years
+[NEW] Traveler urges ban on smelly plane food after he's 'infuriated' by boiled eggs incident
+  2026-12-14 06:00Z | Fox News (Lean Right?)
+  A flight passenger said his seatmates' boiled egg snack ruined his nap on a London-to-Alicante flight, sparking his call for smelly foods to
+  https://www.foxnews.com/food-drink/traveler-urges-ban-smelly-plane-food-hes-infuriated-boiled-eggs-incident
+[NEW] Trump brings world leaders onto his home turf with trade fights and old feuds far from settled
+  2026-12-14 06:00Z | Fox News (Lean Right?)
+  President Donald Trump hosts Xi Jinping at his Miami G20 summit as their trade truce nears expiration, with tariffs and energy dominance on 
+  https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled
+- [N] UN faces unprecedented leadership vacuum as powers deadlock over next chief | The Hill | 12-14 | https://thehill.com/policy/international/6276116-un-secretary-general-deadlock/
+- [N] Public land sales and swaps gain momentum under Trump as Congress weighs commission | The Hill | 12-14 | https://thehill.com/policy/energy-environment/6276200-trump-public-land-sales-commission/
+- [N] McMahon says Democratic Congress can help with 'hard reset' on education | The Hill | 12-14 | https://thehill.com/homenews/education/6275433-mcmahon-education-department-democratic-majorities-school-choice/
+- [N] Could Estonia beat Russia in a war? | Washington Examiner | 12-14 | https://www.washingtonexaminer.com/opinion/beltway-confidential/4830152/could-estonia-beat-russia-in-war/
+- [N] Iran’s dollar-store drone propaganda hides a real Russian and Chinese threat | Washington Examiner | 12-14 | https://www.washingtonexaminer.com/op-eds/4831465/iran-captured-us-drone-russia-china-pipeline/
+- [N] Outside groups lobby Democrats to change strategy for first 100 days in majority | Washington Examiner | 12-14 | https://www.washingtonexaminer.com/news/house/4831670/outside-groups-lobby-democrats-change-first-100-days-strategy/
+- [N] New Israeli foreign minister says government will change | CBS News | 12-14 | https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/
+- [N] Kansas’ next senator will bring a pastor’s touch to dialogue in Congress | Christian Science Monitor | 12-14 | https://www.csmonitor.com/USA/Politics/2026/1214/adam-hamilton-senate-bipartisan?icid=rss
+- [N] Reporters on the Job: From Aurora, Colo., to Fairford, England | Christian Science Monitor | 12-14 | https://www.csmonitor.com/World/2026/1214/reporters-on-the-job-1214?icid=rss
+- [N] Medicaid fraying under Trump's work rules: "This is ridiculous" | CBS News | 12-14 | https://www.cbsnews.com/news/medicaid-coverage-trump-work-rules/
+- [N] Meat grown from animal cells is showing up on menus. What is it? | NPR | 12-14 | https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells
+- [N] Our World: The week of Dec. 14, 2026 | Christian Science Monitor | 12-14 | https://www.csmonitor.com/World/2026/1214/south-korea-chile-sudan-fela-kuti?icid=rss
+- [N] Morning News Brief | NPR | 12-14 | https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief
+- [N] Boots On The Ground In Gaza? | Interview: Ken Pollack | The Dispatch | 12-14 | https://thedispatch.com/podcast/remnant/boots-on-the-ground-in-gaza-interview-ken-pollack/
+- [N] Earthquake in China kills at least 62 as rescuers search in freezing temperatures | NPR | 12-14 | https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china
+- [N] The Israeli Government Nobody Thought Possible | The Dispatch | 12-14 | https://thedispatch.com/article/gadi-eisenkot-israel-coalition-raam-utj/
 
-## government (16)
-[NEW] Today in Supreme Court History: December 12, 1910
-  2026-12-12 12:00Z | Reason (Lean Right?)
-  12/12/1910: Chief Justice Edward Douglass White confirmed. The post Today in Supreme Court History: December 12, 1910 appeared first on Reas
-  https://reason.com/volokh/2026/12/12/today-in-supreme-court-history-december-12-1910-5/
-[NEW] Skepticism of ‘tower dump’ warrants grows after US Supreme Court privacy ruling
-  2026-12-12 11:00Z | North Dakota Monitor (Not rated)
-  Amid a 14-month spate of violent crimes around Jackson, Mississippi, that law enforcement suspected were gang-related, investigators in earl
-  https://northdakotamonitor.com/2026/12/12/repub/skepticism-of-tower-dump-warrants-grows-after-us-supreme-court-privacy-ruling/
-[NEW] Die Hard May Be a Christmas Movie, But It Was Not Available to Rent at a Video Store in December 1988
-  2026-12-12 17:32Z | Reason (Lean Right?)
-  The Supreme Court issued its first opinion of the 2026-27 term on Wednesday in Salazar v. Paramount Global. In Salazar the… The post Die Har
-  https://reason.com/volokh/2026/12/12/die-hard-may-be-a-christmas-movie-but-it-was-not-available-to-rent-at-a-video-store-in-december-1988/
-[NEW] Open Thread
-  2026-12-13 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/13/open-thread-417/
-  https://reason.com/volokh/2026/12/12/open-thread-416/
-- [S] Former North Dakota lawmaker agrees to ethics training to settle complaints | North Dakota Monitor | 12-11 | https://northdakotamonitor.com/2026/12/11/former-north-dakota-lawmaker-agrees-to-ethics-training-to-settle-complaints/
-- [S] Commentary: Now is no time to cut a key Minneapolis food program | Minnesota Reformer | 12-11 | https://minnesotareformer.com/2026/12/11/now-is-no-time-to-cut-a-key-minneapolis-food-program/
-- [S] US Supreme Court blocks reinstatement of legal protections for Venezuelans | North Dakota Monitor | 12-11 | https://northdakotamonitor.com/2026/12/11/repub/us-supreme-court-blocks-reinstatement-of-legal-protections-for-venezuelans/
-- [S] Supreme Court temporarily pauses lower court ruling preventing Trump administration from ending protections for Venezuelan nationals | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/
-- [S] Majority of states need to delay enforcing work requirements on Medicaid populations | Stateline | 12-11 | https://stateline.org/2026/12/11/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
-- [S] Data center tax breaks face repeal as lawmakers cite voter anger | Stateline | 12-11 | https://stateline.org/2026/12/11/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
-- [S] DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run | Minnesota Reformer | 12-11 | https://minnesotareformer.com/2026/12/11/dfl-sen-elect-kristy-janigo-says-the-legislatures-failure-to-pass-one-bill-pushed-her-to-run/
-- [S] The second half of the December sitting | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/the-second-half-of-the-december-sitting/
-- [S] Farm bill with delay of more state costs for food assistance glides through US House | Minnesota Reformer +1 | 12-11 | https://minnesotareformer.com/2026/12/11/repub/farm-bill-with-delay-of-more-state-costs-for-food-assistance-glides-through-us-house/
-- [S] Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys | SCOTUSblog | 12-11 | https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/
-- [S] Trump pushes states to adopt tougher criminal penalties, prosecute more minors as adults | Stateline | 12-11 | https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/
-- [S] The nation’s cartoonists on the week in politics | Politico Politics | 12-11 | https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157
+## government (9)
+[NEW] New North Dakota ethanol plant plans to use part of Summit carbon storage
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  A company plans to build an ethanol plant in North Dakota with a pipeline connecting to a carbon storage area permitted to Summit Carbon Sol
+  https://northdakotamonitor.com/2026/12/14/new-north-dakota-ethanol-plant-plans-to-use-part-of-summit-carbon-storage/
+[NEW] Rep. Fedorchak to take questions on Grand Forks radio show
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  North Dakota Republican U.S. Rep. Julie Fedorchak will hold her last forum of the year Tuesday during an appearance on KNOX radio in Grand F
+  https://northdakotamonitor.com/2026/12/14/rep-fedorchak-to-take-questions-on-grand-forks-radio-show/
+[NEW] Data center tax breaks face repeal as lawmakers cite voter anger
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their leg
+  https://northdakotamonitor.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
+[NEW] Today in Supreme Court History: December 13, 1873
+  2026-12-13 12:00Z | Reason (Lean Right?)
+  12/13/1873: Justice Samuel Nelson died. The post Today in Supreme Court History: December 13, 1873 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/13/today-in-supreme-court-history-december-13-1873-7/
+- [N] Open Thread | Reason +1 | 12-14 | https://reason.com/volokh/2026/12/14/open-thread-418/
+- [N] A Big, Beautiful Stonewall? Democrats' Investigations Will Test the Limits of Presidential Secrecy. | Reason | 12-14 | https://reason.com/2026/12/14/a-big-beautiful-stonewall/
+- [N] Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer. | Politico Politics | 12-14 | https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305
+- [N] Trump takes the G20 stage | Politico Politics | 12-14 | https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957
+- [N] DNC picks Philadelphia for 2028 convention | Politico Politics | 12-13 | https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114
 
-## economics (8)
+## economics (7)
+[NEW] Control, not another pilot: why banks should build their own AI agents
+  2026-12-14 05:00Z | Banking Dive (Center?)
+  Pilots abound. Production does not. Banks can build their own AI agents behind their firewall.
+  https://www.bankingdive.com/spons/control-not-another-pilot-why-banks-should-build-their-own-ai-agents/876636/
+[NEW] The next banking scandal won’t start with a hacker
+  2026-12-14 05:00Z | Banking Dive (Center?)
+  You have to own the platform the agent runs on, the data it touches and the record it leaves
+  https://www.bankingdive.com/spons/the-next-banking-scandal-wont-start-with-a-hacker/876862/
+[NEW] The cost of running a retail bank branch network
+  2026-12-14 05:00Z | Banking Dive (Center?)
+  JLL benchmarked 4,713 U.S. retail bank branches to separate the costs a market sets from the costs a portfolio team can still influence.
+  https://www.bankingdive.com/spons/the-cost-of-running-a-retail-bank-branch-network-1/876997/
 [SEEN SINCE 2026-12-12] Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada
   2026-12-11 20:00Z | Tax Foundation (Not rated)
   President Trump’s Section 338 tariffs on $22.5 billion of Canadian imports are unjustified as the administration has failed to prove that Ca
   https://taxfoundation.org/blog/section-338-tariffs-canada/
-[SEEN SINCE 2026-12-12] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
-  2026-12-11 16:00Z | Federal Reserve press releases (Not rated)
-  Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee o
-  https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
-[SEEN SINCE 2026-12-12] The New York Fed DSGE Model Forecast— December 2026
-  2026-12-11 14:00Z | Liberty Street Economics (Not rated)
-  This post presents an update of the economic forecasts generated by the Federal Reserve Bank of New York’s dynamic stochastic general equili
-  https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
-[SEEN SINCE 2026-12-12] How JPMorgan, Wells Fargo and others prioritize cyber defenses
-  2026-12-11 08:32Z | Banking Dive (Center?)
-  One bank executive cited an “unconstrained” budget to fight the threat of cyberattacks. Another conjured the atmosphere of a “race.” And at 
-  https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/
-- [S] Goldman Sachs hits $750B sustainable finance goal early | Banking Dive | 12-11 | https://www.bankingdive.com/news/goldman-sachs-hits-750-billion-sustainable-finance-goal-early/877115/
-- [S] FDIC cuts budget and staff, finalizes stablecoin rule | Banking Dive | 12-11 | https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/
+- [S] The New York Fed DSGE Model Forecast— December 2026 | Liberty Street Economics | 12-11 | https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
 - [S] Unconstitutional California Recycling Provisions Create Opportunity for Broader Reform | Tax Foundation | 12-09 | https://taxfoundation.org/blog/california-epr-program-reform/
 - [S] Which States Have the Best Tax Codes? Inside the State Tax Competitiveness Index | Tax Foundation | 12-08 | https://taxfoundation.org/podcast/all/which-states-have-the-best-tax-codes-state-tax-competitiveness-index/
 
-## defense (7)
-[SEEN SINCE 2026-12-12] Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher
-  2026-12-11 17:09Z | Breaking Defense (Not rated)
-  The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of 
-  https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/
-[SEEN SINCE 2026-12-12] Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement
-  2026-12-11 15:37Z | Defense News (Center?)
-  The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace th
-  https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/
-[SEEN SINCE 2026-12-12] Pentagon has approved classified version of long-awaited cyber strategy, sources say
-  2026-12-11 17:27Z | Defense One (Not rated)
-  It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.
-  https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/
-[SEEN SINCE 2026-12-12] Adversary drone cooperation expands amid new, higher casualty numbers
-  2026-12-11 21:01Z | Defense News (Center?)
-  The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors.
-  https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/
-- [S] Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/
-- [S] Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official | Breaking Defense | 12-11 | https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/
-- [S] Replacing Trump-class battleships with destroyers would save $66 billion: CBO | Defense News | 12-11 | https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/
+## defense (2)
+[NEW] A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing
+  2026-12-14 09:00Z | War on the Rocks (Not rated)
+  Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent t
+  https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/
+[NEW] AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed
+  2026-12-14 08:30Z | War on the Rocks (Not rated)
+  In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the
+  https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/
 
-## law (3)
-[SEEN SINCE 2026-12-12] This Elite Biglaw Firm Lost A Name Partner To The Supreme Court
-  2026-12-12 00:33Z | Above the Law (Lean Left?)
-  A New Deal trio built it in 1946, then the Court came calling. The post This Elite Biglaw Firm Lost A Name Partner To The Supreme Court appe
-  https://abovethelaw.com/2026/12/this-elite-biglaw-firm-lost-a-name-partner-to-the-supreme-court/
-[SEEN SINCE 2026-12-12] Clients Sometimes Use AI To Their Detriment
-  2026-12-11 22:35Z | Above the Law (Lean Left?)
-  One of the more difficult parts of these situations is explaining to clients why the work they performed using AI might not be particularly 
-  https://abovethelaw.com/2026/12/clients-sometimes-use-ai-to-their-detriment/
-[SEEN SINCE 2026-12-12] AI May Save Time, But What Does That Mean For A Law Firm And Its Clients?
-  2026-12-11 21:34Z | Above the Law (Lean Left?)
-  The challenge is how firms will show clients the true value of that efficiency. The post AI May Save Time, But What Does That Mean For A Law
-  https://abovethelaw.com/2026/12/ai-may-save-time-but-what-does-that-mean-for-a-law-firm-and-its-clients/
+## law (1)
+[NEW] Running Up That Cahill — See Generally
+  2026-12-14 00:12Z | Above the Law (Lean Left?)
+  Hogan Lovells Has A Type: After talks with DLA Piper fell apart, Cahill Gordon agreed to combine with Hogan Lovells Cadwalader, the firm tha
+  https://abovethelaw.com/2026/12/running-up-that-cahill-see-generally/

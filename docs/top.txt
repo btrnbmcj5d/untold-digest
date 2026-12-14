@@ -1,127 +1,128 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(local) [NEW] North Dakota High School Basketball Scoreboard
-  2026-12-13 09:36Z | KFGO (Fargo) (Not rated)
-  North Dakota High School Basketball Scoreboard Girls & Boys Scores (from Saturday December 12, 2026) GIRLS PREP BASKETBALL= Bismarck St Mary
-  https://kfgo.com/2026/12/13/north-dakota-high-school-basketball-scoreboard-2/
+(science) [NEW] Fermilab’s 2026: Building toward big discoveries and leading innovation
+  2026-12-13 21:00Z | Fermilab news (Not rated)
+  New leadership. Underground construction. Breakthrough Prize. Major study of quantum materials. Here's how Fermilab moved closer to its bigg
+  https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/
 
-(agriculture) [NEW] Navigating Minnesota’s Political Landscape
-  2026-12-12 13:33Z | Red River Farm Network (Not rated)
-  Minnesota State Cattlemen’s Association President Jake Thompson is wrapping up four years as the organization’s leader. Thompson is proud of
-  https://www.rrfn.com/2026/12/12/navigating-minnesotas-political-landscape/
+(government) [NEW] New North Dakota ethanol plant plans to use part of Summit carbon storage
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  A company plans to build an ethanol plant in North Dakota with a pipeline connecting to a carbon storage area permitted to Summit Carbon Sol
+  https://northdakotamonitor.com/2026/12/14/new-north-dakota-ethanol-plant-plans-to-use-part-of-summit-carbon-storage/
 
-(local) [NEW] No. 8 UND falls short, 2-1, to No. 4 Minnesota Duluth in 2026 finale
-  2026-12-13 09:22Z | KFGO (Fargo) (Not rated)
-  GRAND FORKS, N.D. (UND Athletics)- Eighth-ranked North Dakota fell, 2-1, on Saturday night to No. 4 Minnesota Duluth in front of a sellout c
-  https://kfgo.com/2026/12/13/no-8-und-falls-short-2-1-to-no-4-minnesota-duluth-in-2026-finale/
+(atom) [NEW] Design of a Beam Spreader for a Multi-User High-Power X-Ray Free-Electron Laser with Flexible Time Structure
+  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.18806v1 Announce Type: new Abstract: Beam spreaders in high-power X-ray free-electron lasers are key systems for facility operati
+  https://arxiv.org/abs/2612.18806
 
-(crypto) [NEW] Small Potatoes Before Doomsday: AI-Generated Cryptanalysis of Digital Signature Schemes
-  2026-12-13 06:12Z | IACR News (Center?)
-  ePrint Report: Small Potatoes Before Doomsday: AI-Generated Cryptanalysis of Digital Signature Schemes Martin Feussner We present 20 cryptan
-  https://iacr.org/news/item/30970
+(agriculture) [NEW] Farming for the Future
+  2026-12-13 11:23Z | Red River Farm Network (Not rated)
+  The Minnesota Department of Agriculture is partnering with the Red River Farm Network and the Linder Farm Network to provide[more] The post 
+  https://www.rrfn.com/2026/12/13/farming-for-the-future-144/
 
-(supplychain) [NEW] Warehousing prices hit COVID-era highs as capacity shrinks
-  2026-12-13 01:30Z | FreightWaves (Center?)
-  Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing pri
-  https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks
+(business) [NEW] Surviving the 401(k) audit: How small businesses can overcome the compliance workload
+  2026-12-14 05:00Z | HR Dive (Center?)
+  Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.
+  https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/
 
-(news) [NEW] How poetry can help you when you have a beauty emergency
-  2026-12-12 17:35Z | NPR (Center)
-  NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautif
-  https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency
+(atom) [NEW] Multiobjective Optimizations of a Rectilinear 6D Ionization Cooling Channel for a Muon Collider
+  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.17796v1 Announce Type: new Abstract: Sufficiently high beam luminosity in a muon collider requires the 6D emittance of muon bunch
+  https://arxiv.org/abs/2612.17796
 
-(science) [NEW] Demonstrating Quantum Memory Based on a Waveguide Cavity
-  2026-12-12 21:00Z | Hackaday (Not rated)
-  Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory ra
-  https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/
+(atom) [NEW] Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking
+  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.17892v1 Announce Type: new Abstract: Particle tracking is a fundamental technique for accelerator beam dynamics studies. Conventi
+  https://arxiv.org/abs/2612.17892
 
-(government) [NEW] Today in Supreme Court History: December 12, 1910
-  2026-12-12 12:00Z | Reason (Lean Right?)
-  12/12/1910: Chief Justice Edward Douglass White confirmed. The post Today in Supreme Court History: December 12, 1910 appeared first on Reas
-  https://reason.com/volokh/2026/12/12/today-in-supreme-court-history-december-12-1910-5/
+(agriculture) [NEW] Dry Bean Scene
+  2026-12-13 11:38Z | Red River Farm Network (Not rated)
+  Northharvest Bean Growers Association Executive Director Mitch Coulter offers details on USDA’s expansion of revenue protection for crop ins
+  https://www.rrfn.com/2026/12/13/dry-bean-scene-443/
 
-(government) [NEW] Skepticism of ‘tower dump’ warrants grows after US Supreme Court privacy ruling
-  2026-12-12 11:00Z | North Dakota Monitor (Not rated)
-  Amid a 14-month spate of violent crimes around Jackson, Mississippi, that law enforcement suspected were gang-related, investigators in earl
-  https://northdakotamonitor.com/2026/12/12/repub/skepticism-of-tower-dump-warrants-grows-after-us-supreme-court-privacy-ruling/
+(local) [NEW] ‘Change the system, not the student’: What Portugal’s schools teach U.S. districts about inclusion
+  2026-12-14 05:00Z | K-12 Dive (Center?)
+  Cultural mediators, industry partners and student voice: How Portugal builds belonging in schools.
+  https://www.k12dive.com/spons/change-the-system-not-the-student-what-portugals-schools-teach-us-di/876449/
 
-(crypto) [NEW] Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme
-  2026-12-13 06:36Z | IACR News (Center?)
-  ePrint Report: Lattice-based Accumulation Scheme from Akita Polynomial Commitment Scheme Amirhossein Khajehpour, Mohammadtaghi Badakhshan, O
-  https://iacr.org/news/item/30975
+(local) [NEW] Public schools held to higher standards than those in 3 universal choice programs
+  2026-12-14 05:00Z | K-12 Dive (Center?)
+  Such programs in Arizona, Florida and Indiana have fewer accountability requirements for participating private schools, a GAO report says.
+  https://www.k12dive.com/news/public-schools-held-to-higher-standards-than-those-in-3-universal-choice-pr/876883/
 
-(crypto) [NEW] Splitting is Forging: Attacks on a LIP-Based Blind Signature
-  2026-12-13 06:24Z | IACR News (Center?)
-  ePrint Report: Splitting is Forging: Attacks on a LIP-Based Blind Signature Benjamin Benčina, Jan Niklas Siemer We present efficient attacks
-  https://iacr.org/news/item/30972
+(government) [NEW] Rep. Fedorchak to take questions on Grand Forks radio show
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  North Dakota Republican U.S. Rep. Julie Fedorchak will hold her last forum of the year Tuesday during an appearance on KNOX radio in Grand F
+  https://northdakotamonitor.com/2026/12/14/rep-fedorchak-to-take-questions-on-grand-forks-radio-show/
 
-(agriculture) [NEW] Expanded Crop Insurance Options for Dry Bean Growers
-  2026-12-12 13:54Z | Red River Farm Network (Not rated)
-  North Dakota dry bean growers outside designated crop insurance program counties will have access to revenue protection for the 2027[more] T
-  https://www.rrfn.com/2026/12/12/expanded-crop-insurance-options-for-dry-bean-growers/
+(government) [NEW] Data center tax breaks face repeal as lawmakers cite voter anger
+  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their leg
+  https://northdakotamonitor.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
 
-(agriculture) [NEW] Consider Carryover Fertility in Planting Decisions
-  2026-12-12 13:46Z | Red River Farm Network (Not rated)
-  Drought-reduced corn yields could influence crop rotations and fertilizer decisions for the 2027 growing season. Speaking at the Prairie Gra
-  https://www.rrfn.com/2026/12/12/consider-carryover-fertility-in-planting-decisions/
+(government) [NEW] Today in Supreme Court History: December 13, 1873
+  2026-12-13 12:00Z | Reason (Lean Right?)
+  12/13/1873: Justice Samuel Nelson died. The post Today in Supreme Court History: December 13, 1873 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/13/today-in-supreme-court-history-december-13-1873-7/
 
-(news) [NEW] Ridgevale Beach
-  2026-12-13 04:45Z | Christian Science Monitor (Center)
-  Poetry from the Weekly magazine for Nov. 30, 2026.
-  https://www.csmonitor.com/The-Home-Forum/2026/1213/poetry-ridgevale-beach?icid=rss
+(faith) [NEW] After Settler Attack on Palestinian Churches, Evangelicals Call for Action
+  2026-12-14 11:00Z | Christianity Today (Center?)
+  Attacks this month by Jewish settlers on two West Bank churches and a monastery prompted immediate condemnation. Gadi Eisenkot, then–opposit
+  https://www.christianitytoday.com/2026/12/after-settler-attack-on-palestinian-churches-evangelicals-call-for-action/
 
-(local) [NEW] Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119
-  2026-12-13 09:33Z | KFGO (Fargo) (Not rated)
-  By DAVID BRANDT AP Sports Writer PHOENIX - Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves 
-  https://kfgo.com/2026/12/13/bones-hyland-scores-28-points-leading-the-timberwolves-past-the-suns-131-119/
+(business) [NEW] How CIOs can use workload placement to control AI cost and performance
+  2026-12-14 05:00Z | CIO Dive (Center?)
+  As AI agents increase inference demand, placing workloads where they run best can help optimize AI.
+  https://www.ciodive.com/spons/how-cios-can-use-workload-placement-to-control-ai-cost-and-performance/875816/
 
-(government) [NEW] Die Hard May Be a Christmas Movie, But It Was Not Available to Rent at a Video Store in December 1988
-  2026-12-12 17:32Z | Reason (Lean Right?)
-  The Supreme Court issued its first opinion of the 2026-27 term on Wednesday in Salazar v. Paramount Global. In Salazar the… The post Die Har
-  https://reason.com/volokh/2026/12/12/die-hard-may-be-a-christmas-movie-but-it-was-not-available-to-rent-at-a-video-store-in-december-1988/
+(business) [NEW] 3 reasons disconnected technology costs in benefits management
+  2026-12-14 05:00Z | HR Dive (Center?)
+  Disconnected benefits technology wastes time, limits visibility and frustrates employees. Discover the hidden costs and benefits of unified 
+  https://www.hrdive.com/spons/3-reasons-disconnected-technology-costs-in-benefits-management/875819/
 
-(poetry) [NEW] Lit Hub Weekly: December 7 – 11, 2026
-  2026-12-12 11:30Z | Literary Hub (Not rated)
-  This was a great year for reading! These are the 42 books we loved most in 2026. | Lit Hub Who needs ASMR to fall asleep when you can listen
-  https://lithub.com/lit-hub-weekly-december-7-11-2026/
+(supplychain) [NEW] High visibility. Minimal disruption. New pilot shows promise for supply chains.
+  2026-12-14 05:00Z | Supply Chain Dive (Center?)
+  Could your RFID data be doing more? One pilot's results say yes.
+  https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/
 
-(government) [NEW] Open Thread
-  2026-12-13 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/13/open-thread-417/
-  https://reason.com/volokh/2026/12/12/open-thread-416/
+(supplychain) [NEW] Closing the manufacturing execution gap: Moving from visibility to AI-driven action
+  2026-12-14 05:00Z | Manufacturing Dive (Center?)
+  A five-minute fix can cost an hour of production. See how to close the manufacturing execution gap.
+  https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/
 
-(news) [NEW] American woman, 116, becomes world's oldest living person, credits God for longevity
-  2026-12-13 05:30Z | Fox News (Lean Right?)
-  Naomi Whitehead, born in 1910 Georgia and now living in Pennsylvania, credits God for her longevity as she becomes the world's oldest living
-  https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity
+(supplychain) [NEW] Why end of support is the worst reason to move to S/4HANA
+  2026-12-14 05:00Z | Manufacturing Dive (Center?)
+  End of support forces a move off ECC. How manufacturers can get more from it than new software.
+  https://www.manufacturingdive.com/spons/why-end-of-support-is-the-worst-reason-to-move-to-s4hana/876914/
 
-(news) [NEW] Alabama woman accused of dumping dead newborn baby in box at cemetery
-  2026-12-13 05:11Z | Fox News (Lean Right?)
-  Shelbe Monique Perryman, 31, faces abuse of a corpse and child abuse charges after allegedly leaving a newborn baby in a box at a Birmingham
-  https://www.foxnews.com/us/alabama-woman-accused-dumping-dead-newborn-baby-box-cemetery
+(supplychain) [NEW] Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth
+  2026-12-13 12:00Z | FreightWaves (Center?)
+  The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: 
+  https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth
 
-(news) [NEW] American Culture Quiz: Test yourself on sober sips and holiday hustles
-  2026-12-13 05:00Z | Fox News (Lean Right?)
-  The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of sober sips,
-  https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-sober-sips-holiday-hustles
+(poetry) [NEW] Four Poems by Colin Drohan
+  2026-12-14 08:10Z | Literary Hub (Not rated)
+  Solastalgia some real enormous earth worms on the ground today I sit at the pond to feel I am fulfilling an assigned task the loneliest whal
+  https://lithub.com/four-poems-by-colin-drohan/
 
-(news) [NEW] As Trump hosts G20 in Miami, his guests will be navigating a shifting US
-  2026-12-13 05:00Z | Christian Science Monitor (Center)
-  G20 nations charting new alliances and trade deals at the Miami summit must navigate a middle ground between Donald Trump’s lame-duck presid
-  https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss
+(atom) [NEW] To Precision PMNS Measurements and Beyond: the status and prospects of long-baseline neutrino oscillation experiments
+  2026-12-14 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.18576v1 Announce Type: new Abstract: Accelerator-based long-baseline experiments now constrain most of the PMNS neutrino oscillat
+  https://arxiv.org/abs/2612.18576
 
-(news) [NEW] A nun accused a bishop of rape, questioned her faith -- and then found it anew
-  2026-12-13 05:00Z | NPR (Center)
-  A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her 
-  https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing
+(agriculture) [NEW] USDEC Seeks Accountability from Canada
+  2026-12-13 14:34Z | Red River Farm Network (Not rated)
+  U.S. Dairy Export Council President and CEO Krysta Harden wants Canada to live up to its commitments under the U.S.-Mexico-Canada[more] The 
+  https://www.rrfn.com/2026/12/13/usdec-seeks-accountability-from-canada/
 
-(news) [NEW] This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.
-  2026-12-13 05:00Z | NPR (Center)
-  Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells
-  https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan
+(latin) [NEW] RC Bulletin ~ December 13, 2026
+  2026-12-13 19:51Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … 1,500-Year-Old Church Discovered at Ancient Roman Site Linked to Saint Paul in the New Testament | Arkeonews A Strange Bronze 
+  https://rogueclassicism.com/2026/12/13/rc-bulletin-december-13-2026/
+  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
 
-(news) [NEW] Leaderless Republican Congress tees up Democrats for maximum leverage
-  2026-12-13 10:00Z | Washington Examiner (Right)
-  President Donald Trump had an opportunity to lock in big policy wins, including reductions in Medicaid spending, the blockade of Iran, and f
-  https://www.washingtonexaminer.com/opinion/editorials/4831406/leaderless-republican-congress-democrats-maximum-leverage/
+(crypto) [NEW] Quadratic Statistical Randomized Encoding for All Functions
+  2026-12-13 13:12Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Quadratic Statistical Randomized Encoding for All Functions Benny Applebaum In their seminal FOCS'00 paper, Ishai and Kushile
+  https://iacr.org/news/item/31031
+  https://eprint.iacr.org/2026/3345
