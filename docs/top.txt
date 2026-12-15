@@ -1,128 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(science) [NEW] Fermilab’s 2026: Building toward big discoveries and leading innovation
-  2026-12-13 21:00Z | Fermilab news (Not rated)
-  New leadership. Underground construction. Breakthrough Prize. Major study of quantum materials. Here's how Fermilab moved closer to its bigg
-  https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/
+(science) [NEW] Seven neutrino detectors deployed
+  2026-12-10 22:06Z | Fermilab news (Not rated)
+  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
+  https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
 
-(government) [NEW] New North Dakota ethanol plant plans to use part of Summit carbon storage
-  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
-  A company plans to build an ethanol plant in North Dakota with a pipeline connecting to a carbon storage area permitted to Summit Carbon Sol
-  https://northdakotamonitor.com/2026/12/14/new-north-dakota-ethanol-plant-plans-to-use-part-of-summit-carbon-storage/
+(atom) [NEW] Thermal Design and Experimental Validation of a Water-Cooled Bimetallic Minichannel Beam Dump for High-Power Heavy-Ion Accelerators
+  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2608.09671v3 Announce Type: replace Abstract: Efficient thermal management of beam-intercepting devices is essential for high-power he
+  https://arxiv.org/abs/2608.09671
 
-(atom) [NEW] Design of a Beam Spreader for a Multi-User High-Power X-Ray Free-Electron Laser with Flexible Time Structure
-  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.18806v1 Announce Type: new Abstract: Beam spreaders in high-power X-ray free-electron lasers are key systems for facility operati
-  https://arxiv.org/abs/2612.18806
+(agriculture) [NEW] New Faces at the Minnesota Capitol
+  2026-12-14 14:43Z | Red River Farm Network (Not rated)
+  More than 50 of the 201 members of the Minnesota Legislature are newly elected. With that turnover and a new[more] The post New Faces at the
+  https://www.rrfn.com/2026/12/14/new-faces-at-the-minnesota-capitol/
 
-(agriculture) [NEW] Farming for the Future
-  2026-12-13 11:23Z | Red River Farm Network (Not rated)
-  The Minnesota Department of Agriculture is partnering with the Red River Farm Network and the Linder Farm Network to provide[more] The post 
-  https://www.rrfn.com/2026/12/13/farming-for-the-future-144/
+(defense) [NEW] From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda
+  2026-12-14 17:16Z | Breaking Defense (Not rated)
+  The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.
+  https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/
 
-(business) [NEW] Surviving the 401(k) audit: How small businesses can overcome the compliance workload
-  2026-12-14 05:00Z | HR Dive (Center?)
-  Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.
-  https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/
+(government) [NEW] Beer brewer Jen Fox will be first Democrat in Minnesota House to represent Hastings area in 45 years
+  2026-12-14 13:30Z | Minnesota Reformer (Lean Left?)
+  Former Hastings City Council member and small business owner Jen Fox expanded the Democrats’ majority in the Minnesota House by flipping a s
+  https://minnesotareformer.com/2026/12/14/beer-brewer-jen-fox-flipped-a-minnesota-house-seat-held-by-republicans-for-45-years/
 
-(atom) [NEW] Multiobjective Optimizations of a Rectilinear 6D Ionization Cooling Channel for a Muon Collider
-  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.17796v1 Announce Type: new Abstract: Sufficiently high beam luminosity in a muon collider requires the 6D emittance of muon bunch
-  https://arxiv.org/abs/2612.17796
+(government) [NEW] Fargo legislator Jared Hendrix, who championed term limits, dies after surgery complications
+  2026-12-14 13:06Z | North Dakota Monitor (Not rated)
+  Jared Hendrix, a Fargo legislator and term-limits advocate, has died after complications from spinal surgery. Hendrix, 43, underwent surgery
+  https://northdakotamonitor.com/2026/12/14/fargo-legislator-jared-hendrix-who-championed-term-limits-dies-after-surgery-complications/
 
-(atom) [NEW] Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking
-  2026-12-14 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.17892v1 Announce Type: new Abstract: Particle tracking is a fundamental technique for accelerator beam dynamics studies. Conventi
-  https://arxiv.org/abs/2612.17892
+(science) [NEW] Illinois quantum workforce expected to expand thanks to $3M Google investment
+  2026-12-11 18:37Z | Fermilab news (Not rated)
+  During the Chicago Quantum Summit, Google announced a $3 million investment over two years that’ll expand access to high-paying quantum and 
+  https://wgntv.com/news/chicago-news/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
 
-(agriculture) [NEW] Dry Bean Scene
-  2026-12-13 11:38Z | Red River Farm Network (Not rated)
-  Northharvest Bean Growers Association Executive Director Mitch Coulter offers details on USDA’s expansion of revenue protection for crop ins
-  https://www.rrfn.com/2026/12/13/dry-bean-scene-443/
+(atom) [NEW] Theoretical Analysis and PIC Simulations of Electromagnetic Wakefields Excited by Relativistic Beams in Magnetized Plasmas
+  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2604.25348v2 Announce Type: replace-cross Abstract: This study presents a theoretical and numerical investigation of the coupled longi
+  https://arxiv.org/abs/2604.25348
 
-(local) [NEW] ‘Change the system, not the student’: What Portugal’s schools teach U.S. districts about inclusion
-  2026-12-14 05:00Z | K-12 Dive (Center?)
-  Cultural mediators, industry partners and student voice: How Portugal builds belonging in schools.
-  https://www.k12dive.com/spons/change-the-system-not-the-student-what-portugals-schools-teach-us-di/876449/
+(supplychain) [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
+  2026-12-14 10:24Z | Trucking Dive (Center?)
+  The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.
+  https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/
 
-(local) [NEW] Public schools held to higher standards than those in 3 universal choice programs
-  2026-12-14 05:00Z | K-12 Dive (Center?)
-  Such programs in Arizona, Florida and Indiana have fewer accountability requirements for participating private schools, a GAO report says.
-  https://www.k12dive.com/news/public-schools-held-to-higher-standards-than-those-in-3-universal-choice-pr/876883/
+(agriculture) [NEW] A Century of Agricultural Advocacy
+  2026-12-14 14:31Z | Red River Farm Network (Not rated)
+  North Dakota Farmers Union marked a century of agricultural advocacy during its 100th annual convention in Bismarck. NDFU President Matt[mor
+  https://www.rrfn.com/2026/12/14/a-century-of-agricultural-advocacy/
 
-(government) [NEW] Rep. Fedorchak to take questions on Grand Forks radio show
-  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
-  North Dakota Republican U.S. Rep. Julie Fedorchak will hold her last forum of the year Tuesday during an appearance on KNOX radio in Grand F
-  https://northdakotamonitor.com/2026/12/14/rep-fedorchak-to-take-questions-on-grand-forks-radio-show/
+(agriculture) [NEW] Gray Takes the Reins of MSCA
+  2026-12-14 14:27Z | Red River Farm Network (Not rated)
+  Rachel Gray of Blackduck is the new president of the Minnesota State Cattlemen’s Association. Eric Zeltwanger of Morris is president-elect. 
+  https://www.rrfn.com/2026/12/14/gray-takes-the-reins-of-msca/
+
+(local) [NEW] No more NDAs: Cities demand transparency as data center backlash grows
+  2026-12-14 09:38Z | Smart Cities Dive (Center?)
+  Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, pane
+  https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/
+
+(science) [NEW] A Review on quantum materials based energy harvesting
+  2026-12-14 12:18Z | Physics World (Center?)
+  Interview with Dr Rajesh Kumar from Indian Institute of Technology Indore about their recent Review article The post A Review on quantum mat
+  https://physicsworld.com/a/a-review-on-quantum-materials-based-energy-harvesting/
+
+(faith) [NEW] ‘Equally valued and necessary’: Welcoming children with special needs in worship
+  2026-12-14 15:30Z | LCMS Reporter (Not rated)
+  Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
+  https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
+
+(atom) [NEW] A Semi-Empirical Model for Ion-Induced Sputtering and Erosion
+  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.19486v1 Announce Type: new Abstract: Recent observations of beam-induced material loss in accelerator components at the Facility 
+  https://arxiv.org/abs/2612.19486
+
+(supplychain) [NEW] New England Critical Freight Index: Expedited activity falls 13.5% in November
+  2026-12-14 20:30Z | FreightWaves (Center?)
+  28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index
+  https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november
+
+(supplychain) [NEW] Kodiak publishes safety report weeks before planned driverless highway launch
+  2026-12-14 10:30Z | Trucking Dive (Center?)
+  The autonomous trucking company’s internal readiness measure was at 99% at the end of October, and it won’t launch service until it hits 100
+  https://www.truckingdive.com/news/kodiak-publishes-safety-report-weeks-before-planned-driverless-highway-laun/877007/
 
 (government) [NEW] Data center tax breaks face repeal as lawmakers cite voter anger
-  2026-12-14 11:00Z | North Dakota Monitor (Not rated)
+  2026-12-14 12:00Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
   In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their leg
+  https://minnesotareformer.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
   https://northdakotamonitor.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
 
-(government) [NEW] Today in Supreme Court History: December 13, 1873
-  2026-12-13 12:00Z | Reason (Lean Right?)
-  12/13/1873: Justice Samuel Nelson died. The post Today in Supreme Court History: December 13, 1873 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/13/today-in-supreme-court-history-december-13-1873-7/
+(local) [NEW] District of the Year: Compton Unified School District
+  2026-12-15 05:00Z | K-12 Dive (Center?)
+  The Southern California school system’s meteoric turnaround over the last decade comes down to consistency and community engagement.
+  https://www.k12dive.com/news/district-of-the-year-compton-unified-school-district/877317/
 
-(faith) [NEW] After Settler Attack on Palestinian Churches, Evangelicals Call for Action
-  2026-12-14 11:00Z | Christianity Today (Center?)
-  Attacks this month by Jewish settlers on two West Bank churches and a monastery prompted immediate condemnation. Gadi Eisenkot, then–opposit
-  https://www.christianitytoday.com/2026/12/after-settler-attack-on-palestinian-churches-evangelicals-call-for-action/
+(local) [NEW] Tucson USD to close 3 schools in 2028-29
+  2026-12-15 05:00Z | K-12 Dive (Center?)
+  The Arizona district has cited declining birthrates and the state’s school choice policies for its downward enrollment trend.
+  https://www.k12dive.com/news/tucson-usd-to-close-3-schools-in-2028-29/877305/
 
-(business) [NEW] How CIOs can use workload placement to control AI cost and performance
-  2026-12-14 05:00Z | CIO Dive (Center?)
-  As AI agents increase inference demand, placing workloads where they run best can help optimize AI.
-  https://www.ciodive.com/spons/how-cios-can-use-workload-placement-to-control-ai-cost-and-performance/875816/
+(government) [NEW] Mamdani's Higher Taxes Won't Lower Costs
+  2026-12-14 22:52Z | Reason (Lean Right?)
+  Plus: J.D. Vance embraces economic populism, Barack Obama wants to expand the FCC's power, and BAAJA gets signed into law.
+  https://reason.com/podcast/2026/12/14/mamdanis-higher-taxes-wont-lower-costs/
 
-(business) [NEW] 3 reasons disconnected technology costs in benefits management
-  2026-12-14 05:00Z | HR Dive (Center?)
-  Disconnected benefits technology wastes time, limits visibility and frustrates employees. Discover the hidden costs and benefits of unified 
-  https://www.hrdive.com/spons/3-reasons-disconnected-technology-costs-in-benefits-management/875819/
+(government) [NEW] Majority of states need to delay enforcing work requirements on Medicaid populations
+  2026-12-14 21:59Z | North Dakota Monitor (Not rated)
+  At least 30 of the 44 states and jurisdictions mandated to implement work requirements in their Medicaid programs by Jan. 1 have opted into 
+  https://northdakotamonitor.com/2026/12/14/repub/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
 
-(supplychain) [NEW] High visibility. Minimal disruption. New pilot shows promise for supply chains.
-  2026-12-14 05:00Z | Supply Chain Dive (Center?)
-  Could your RFID data be doing more? One pilot's results say yes.
-  https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/
+(government) [NEW] Supreme Court declines to hear Ten Commandments cases from Louisiana, Texas
+  2026-12-14 19:32Z | Stateline (Not rated)
+  The U.S. Supreme Court has declined to weigh in on legal challenges to laws in Louisiana and Texas that require the Ten Commandments to be p
+  https://stateline.org/2026/12/14/repub/supreme-court-declines-to-hear-ten-commandments-cases-from-louisiana-texas/
 
-(supplychain) [NEW] Closing the manufacturing execution gap: Moving from visibility to AI-driven action
-  2026-12-14 05:00Z | Manufacturing Dive (Center?)
-  A five-minute fix can cost an hour of production. See how to close the manufacturing execution gap.
-  https://www.manufacturingdive.com/spons/closing-the-manufacturing-execution-gap-moving-from-visibility-to-ai-drive/876239/
+(government) [NEW] A collision between markets: The Kalshi litigation before the Supreme Court
+  2026-12-14 14:30Z | SCOTUSblog (Not rated)
+  
+  https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/
 
-(supplychain) [NEW] Why end of support is the worst reason to move to S/4HANA
-  2026-12-14 05:00Z | Manufacturing Dive (Center?)
-  End of support forces a move off ECC. How manufacturers can get more from it than new software.
-  https://www.manufacturingdive.com/spons/why-end-of-support-is-the-worst-reason-to-move-to-s4hana/876914/
-
-(supplychain) [NEW] Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth
-  2026-12-13 12:00Z | FreightWaves (Center?)
-  The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: 
-  https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth
-
-(poetry) [NEW] Four Poems by Colin Drohan
-  2026-12-14 08:10Z | Literary Hub (Not rated)
-  Solastalgia some real enormous earth worms on the ground today I sit at the pond to feel I am fulfilling an assigned task the loneliest whal
-  https://lithub.com/four-poems-by-colin-drohan/
-
-(atom) [NEW] To Precision PMNS Measurements and Beyond: the status and prospects of long-baseline neutrino oscillation experiments
-  2026-12-14 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.18576v1 Announce Type: new Abstract: Accelerator-based long-baseline experiments now constrain most of the PMNS neutrino oscillat
-  https://arxiv.org/abs/2612.18576
-
-(agriculture) [NEW] USDEC Seeks Accountability from Canada
-  2026-12-13 14:34Z | Red River Farm Network (Not rated)
-  U.S. Dairy Export Council President and CEO Krysta Harden wants Canada to live up to its commitments under the U.S.-Mexico-Canada[more] The 
-  https://www.rrfn.com/2026/12/13/usdec-seeks-accountability-from-canada/
-
-(latin) [NEW] RC Bulletin ~ December 13, 2026
-  2026-12-13 19:51Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … 1,500-Year-Old Church Discovered at Ancient Roman Site Linked to Saint Paul in the New Testament | Arkeonews A Strange Bronze 
-  https://rogueclassicism.com/2026/12/13/rc-bulletin-december-13-2026/
-  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
-
-(crypto) [NEW] Quadratic Statistical Randomized Encoding for All Functions
-  2026-12-13 13:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Quadratic Statistical Randomized Encoding for All Functions Benny Applebaum In their seminal FOCS'00 paper, Ishai and Kushile
-  https://iacr.org/news/item/31031
-  https://eprint.iacr.org/2026/3345
+(government) [NEW] Ethnic, racial and religious minorities rattled by recent hate crimes, backed by concerning data
+  2026-12-14 13:53Z | Minnesota Reformer (Lean Left?)
+  The fatal beatings of a Somali-American Uber driver outside Minneapolis and a Chinese-American chef on a New York City subway platform last 
+  https://minnesotareformer.com/2026/12/14/hate-crimes-are-more-common-in-the-past-decade-and-its-no-different-in-minnesota/

@@ -1,25 +1,29 @@
-Untold digest file: letters. Built 2026-12-14 11:17Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-15 10:59Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] Four Poems by Colin Drohan
-  2026-12-14 08:10Z | Literary Hub (Not rated)
-  Solastalgia some real enormous earth worms on the ground today I sit at the pond to feel I am fulfilling an assigned task the loneliest whal
-  https://lithub.com/four-poems-by-colin-drohan/
-[NEW] What Dr. Seuss’s the Grinch Tells Us About the Meaning of Christmas
-  2026-12-14 08:50Z | Literary Hub (Not rated)
-  It was December 26th, Theodor Seuss Geisel told Redbook magazine. “Something had gone wrong with Christmas, I realized, or more likely with 
-  https://lithub.com/what-dr-seusss-the-grinch-tells-us-about-the-meaning-of-christmas/
-[NEW] The 50 Biggest Literary News Stories of 2026
-  2026-12-14 09:00Z | Literary Hub (Not rated)
-  In 2026, we missed our flights and our emails. Zohran took New York and Texas went blue. We bolstered ourselves against slop and watched a g
-  https://lithub.com/the-50-biggest-literary-news-stories-of-2026/
+[NEW] The 34 Best (Old) Books We Read in 2026
+  2026-12-15 09:00Z | Literary Hub (Not rated)
+  At the end of the year, everyone still writing about books on the internet can’t help but round up their favorites of the year. It’s traditi
+  https://lithub.com/the-34-best-old-books-we-read-in-2026/
+[NEW] The Best Reviewed Nonfiction of 2026
+  2026-12-15 08:55Z | Literary Hub (Not rated)
+  After enjoying a boom during the pandemic, the nonfiction market is now in a multi-year slump–we are now in a full nonfiction sales crisis. 
+  https://lithub.com/the-best-reviewed-nonfiction-of-2026/
+[NEW] The Bible is Already Queer
+  2026-12-15 08:50Z | Literary Hub (Not rated)
+  I grew up hearing stories from the Bible: Noah’s ark, Moses leading the Israelites out of slavery, the Tower of Babel, the life and death of
+  https://lithub.com/the-bible-is-already-queer/
 
-## deepdives (5)
-[NEW] Do forests feel?
+## deepdives (6)
+[NEW] 2027 Is Our Last Chance To Control AI
+  2026-12-14 17:04Z | Noema (Not rated)
+  The post 2027 Is Our Last Chance To Control AI appeared first on NOEMA .
+  https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
+[SEEN SINCE 2026-12-14] Do forests feel?
   2026-12-14 11:01Z | Aeon (Not rated)
   From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watc
   https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
-[NEW] Liberal absolutism
+[SEEN SINCE 2026-12-14] Liberal absolutism
   2026-12-14 11:00Z | Aeon (Not rated)
   The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Ne
   https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america
@@ -27,20 +31,20 @@ Untold digest file: letters. Built 2026-12-14 11:17Z. Sections: poetry, deepdive
   2026-12-11 11:00Z | Aeon (Not rated)
   Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine 
   https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us
-[SEEN SINCE 2026-12-11] Noema’s Top Artwork Of 2026
-  2026-12-10 18:41Z | Noema (Not rated)
-  The post Noema’s Top Artwork Of 2026 appeared first on NOEMA .
-  https://www.noemamag.com/noemas-top-artwork-of-2026
+- [S] Noema’s Top Artwork Of 2026 | Noema | 12-10 | https://www.noemamag.com/noemas-top-artwork-of-2026
 - [S] Noema’s Top 10 Reads Of 2026 | Noema | 12-08 | https://www.noemamag.com/noemas-top-10-reads-of-2026
 
-## latin (2)
-[NEW] RC Bulletin ~ December 13, 2026
-  2026-12-13 19:51Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … 1,500-Year-Old Church Discovered at Ancient Roman Site Linked to Saint Paul in the New Testament | Arkeonews A Strange Bronze 
+## latin (3)
+[NEW] RC Bulletin ~ December 14, 2026
+  2026-12-14 16:51Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Forgotten 2,000-Year-Old Roman Fresco Depicts the Sacred Island of Hercules and a Giant Octopus | Arkeonews Biblical Archaeolo
+  https://rogueclassicism.com/2026/12/14/rc-bulletin-december-14-2026/
   https://rogueclassicism.com/2026/12/13/rc-bulletin-december-13-2026/
-  https://rogueclassicism.com/2026/12/11/rc-bulletin-december-11-2026/
-[NEW] This Day in Ancient History: idus decembres
-  2026-12-13 17:20Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+[NEW] This Day in Ancient History: ante diem xix kalendas januarias
+  2026-12-14 14:55Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  250 A.D. — martyrdom of Heron 283 A.D. — martyrdom of Justus and Abundius
+  https://rogueclassicism.com/2026/12/14/this-day-in-ancient-history-ante-diem-xix-kalendas-januarias-5/
+[SEEN SINCE 2026-12-14] This Day in Ancient History: idus decembres
+  2026-12-13 17:20Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   Rites in honour of Tellus, the earth goddess which perhaps included a lectisternium (a ‘dinner party’ at which images of the god(s) would ‘d
   https://rogueclassicism.com/2026/12/13/this-day-in-ancient-history-idus-decembres-5/
-  https://rogueclassicism.com/2026/12/11/this-day-in-ancient-history-ante-diem-iii-idus-decembres-4/
