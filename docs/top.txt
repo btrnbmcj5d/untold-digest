@@ -1,127 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(science) [NEW] Seven neutrino detectors deployed
-  2026-12-10 22:06Z | Fermilab news (Not rated)
-  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
-  https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
+(agriculture) [NEW] New Weed Control Options from UPL
+  2026-12-15 18:25Z | Red River Farm Network (Not rated)
+  UPL has two new herbicide options in its portfolio. Ignatia SC offers burndown control in corn, soybeans and wheat. Brovido[more] The post N
+  https://www.rrfn.com/2026/12/15/new-weed-control-options-from-upl/
 
-(atom) [NEW] Thermal Design and Experimental Validation of a Water-Cooled Bimetallic Minichannel Beam Dump for High-Power Heavy-Ion Accelerators
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2608.09671v3 Announce Type: replace Abstract: Efficient thermal management of beam-intercepting devices is essential for high-power he
-  https://arxiv.org/abs/2608.09671
+(government) [NEW] Minnesota files charges against a federal agent in killing of Alex Pretti
+  2026-12-15 22:18Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  A Border Patrol agent is charged with two counts of second-degree murder in the killing of Alex Pretti during the federal government’s immig
+  https://northdakotamonitor.com/2026/12/15/repub/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/
+  https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/
 
-(agriculture) [NEW] New Faces at the Minnesota Capitol
-  2026-12-14 14:43Z | Red River Farm Network (Not rated)
-  More than 50 of the 201 members of the Minnesota Legislature are newly elected. With that turnover and a new[more] The post New Faces at the
-  https://www.rrfn.com/2026/12/14/new-faces-at-the-minnesota-capitol/
+(science) [NEW] CU physicists help build the next big particle physics experiment as construction begins on DUNE
+  2026-12-15 17:14Z | Fermilab news (Not rated)
+  As construction is underway at the DUNE far site, a CU research team is working on a prototype of the near detector that will be housed at F
+  https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
 
-(defense) [NEW] From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda
-  2026-12-14 17:16Z | Breaking Defense (Not rated)
-  The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.
-  https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/
+(defense) [NEW] LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns
+  2026-12-15 17:35Z | Breaking Defense (Not rated)
+  A Congressional aide confirmed to Breaking Defense that LaNeve’s nomination, which the White House put forth on Nov. 16, has stalled out des
+  https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/
 
-(government) [NEW] Beer brewer Jen Fox will be first Democrat in Minnesota House to represent Hastings area in 45 years
-  2026-12-14 13:30Z | Minnesota Reformer (Lean Left?)
-  Former Hastings City Council member and small business owner Jen Fox expanded the Democrats’ majority in the Minnesota House by flipping a s
-  https://minnesotareformer.com/2026/12/14/beer-brewer-jen-fox-flipped-a-minnesota-house-seat-held-by-republicans-for-45-years/
+(atom) [NEW] DIAL-ST proposal: Dedicated International Accelerator Laboratory for Space Travel-related radiation research
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2611.38836v2 Announce Type: replace Abstract: The 21st century is expected to mark the era of human colonization of the Solar System, 
+  https://arxiv.org/abs/2611.38836
 
-(government) [NEW] Fargo legislator Jared Hendrix, who championed term limits, dies after surgery complications
-  2026-12-14 13:06Z | North Dakota Monitor (Not rated)
-  Jared Hendrix, a Fargo legislator and term-limits advocate, has died after complications from spinal surgery. Hendrix, 43, underwent surgery
-  https://northdakotamonitor.com/2026/12/14/fargo-legislator-jared-hendrix-who-championed-term-limits-dies-after-surgery-complications/
+(agriculture) [NEW] Soybean Trade Mission Planned for February
+  2026-12-15 20:15Z | Red River Farm Network (Not rated)
+  The Minnesota Soybean Research and Promotion Council continues to explore new opportunities to increase soybean demand. Council Director Dav
+  https://www.rrfn.com/2026/12/15/soybean-trade-mission-planned-for-february/
 
-(science) [NEW] Illinois quantum workforce expected to expand thanks to $3M Google investment
-  2026-12-11 18:37Z | Fermilab news (Not rated)
-  During the Chicago Quantum Summit, Google announced a $3 million investment over two years that’ll expand access to high-paying quantum and 
-  https://wgntv.com/news/chicago-news/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
+(agriculture) [NEW] Celebrating Women in Agriculture
+  2026-12-15 14:39Z | Red River Farm Network (Not rated)
+  As the International Year of the Woman Farmer comes to a close, Morgan, Minnesota farmer Lynn Pietig is encouraging more[more] The post Cele
+  https://www.rrfn.com/2026/12/15/celebrating-women-in-agriculture/
 
-(atom) [NEW] Theoretical Analysis and PIC Simulations of Electromagnetic Wakefields Excited by Relativistic Beams in Magnetized Plasmas
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2604.25348v2 Announce Type: replace-cross Abstract: This study presents a theoretical and numerical investigation of the coupled longi
-  https://arxiv.org/abs/2604.25348
+(science) [NEW] Nanolasers get even smaller
+  2026-12-16 10:00Z | Physics World (Center?)
+  Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Phy
+  https://physicsworld.com/a/nanolasers-get-even-smaller/
 
-(supplychain) [NEW] J&J Snack Foods tackles rising freight costs with leaner shipping
-  2026-12-14 10:24Z | Trucking Dive (Center?)
-  The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.
-  https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/
+(defense) [NEW] Chinese-made Wing Loong III combat drones spotted at Ethiopian air base
+  2026-12-15 16:43Z | Defense News (Center?)
+  Satellite images show the Chinese-made Wing Loong III drone at the Ethiopian air force’s main air base, suggesting the East African country 
+  https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/
 
-(agriculture) [NEW] A Century of Agricultural Advocacy
-  2026-12-14 14:31Z | Red River Farm Network (Not rated)
-  North Dakota Farmers Union marked a century of agricultural advocacy during its 100th annual convention in Bismarck. NDFU President Matt[mor
-  https://www.rrfn.com/2026/12/14/a-century-of-agricultural-advocacy/
+(atom) [NEW] Higher-order explicit symplectic integrators for weak-strong beam-beam simulations
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.24795v1 Announce Type: new Abstract: The beam-beam interaction is a significant dynamical effect in colliders and its modeling an
+  https://arxiv.org/abs/2612.24795
 
-(agriculture) [NEW] Gray Takes the Reins of MSCA
-  2026-12-14 14:27Z | Red River Farm Network (Not rated)
-  Rachel Gray of Blackduck is the new president of the Minnesota State Cattlemen’s Association. Eric Zeltwanger of Morris is president-elect. 
-  https://www.rrfn.com/2026/12/14/gray-takes-the-reins-of-msca/
+(atom) [NEW] Numerical Convergence of Beam-Beam Simulations in the High-Disruption Regime
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.24849v1 Announce Type: new Abstract: Reliable beam-beam simulations are essential for predicting luminosity and beam-induced back
+  https://arxiv.org/abs/2612.24849
 
-(local) [NEW] No more NDAs: Cities demand transparency as data center backlash grows
-  2026-12-14 09:38Z | Smart Cities Dive (Center?)
-  Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, pane
-  https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/
+(supplychain) [NEW] Freight tech shake-up: Trimble sells logistics unit for $2.2B
+  2026-12-15 23:34Z | FreightWaves (Center?)
+  Trimble is selling its transportation and logistics business for $2.2 billion. The post Freight tech shake-up: Trimble sells logistics unit 
+  https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b
 
-(science) [NEW] A Review on quantum materials based energy harvesting
-  2026-12-14 12:18Z | Physics World (Center?)
-  Interview with Dr Rajesh Kumar from Indian Institute of Technology Indore about their recent Review article The post A Review on quantum mat
-  https://physicsworld.com/a/a-review-on-quantum-materials-based-energy-harvesting/
+(supplychain) [NEW] Rail Rates Up 10%? The 2027 Freight Market Warning
+  2026-12-15 19:14Z | FreightWaves (Center?)
+  Rail contract rates are projected to jump 8% to 10% in 2027 even as service speeds slow down. Dr. David Correll breaks down the freight rail
+  https://www.freightwaves.com/news/rail-rates-up-10-the-2027-freight-market-warning
 
-(faith) [NEW] ‘Equally valued and necessary’: Welcoming children with special needs in worship
-  2026-12-14 15:30Z | LCMS Reporter (Not rated)
-  Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
-  https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
+(business) [NEW] Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks
+  2026-12-15 15:48Z | CFO Dive (Center?)
+  “Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New Yo
+  https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/
 
-(atom) [NEW] A Semi-Empirical Model for Ion-Induced Sputtering and Erosion
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.19486v1 Announce Type: new Abstract: Recent observations of beam-induced material loss in accelerator components at the Facility 
-  https://arxiv.org/abs/2612.19486
+(local) [NEW] Superintendent of the Year: Mike Miles, Houston Independent School District
+  2026-12-16 05:00Z | K-12 Dive (Center?)
+  The now-former leader of Texas' largest district oversaw significant systemic changes he is confident will outlive his state-appointed role.
+  https://www.k12dive.com/news/superintendent-of-the-year-mike-miles-houston-independent-school-district/885985/
 
-(supplychain) [NEW] New England Critical Freight Index: Expedited activity falls 13.5% in November
-  2026-12-14 20:30Z | FreightWaves (Center?)
-  28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index
-  https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november
+(news) [NEW] NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report
+  2026-12-15 22:59Z | Fox News (Lean Right?)
+  Damian Lillard faces an NBA Fitness to Play panel review over possible new blood clots in his right calf that have sidelined him three weeks
+  https://www.foxnews.com/outkick-sports/nba-panel-reviews-damian-lillard-status-possible-new-blood-clots-raise-concerns-report
 
-(supplychain) [NEW] Kodiak publishes safety report weeks before planned driverless highway launch
-  2026-12-14 10:30Z | Trucking Dive (Center?)
-  The autonomous trucking company’s internal readiness measure was at 99% at the end of October, and it won’t launch service until it hits 100
-  https://www.truckingdive.com/news/kodiak-publishes-safety-report-weeks-before-planned-driverless-highway-laun/877007/
+(science) [NEW] Transforming quantum dots into programmable sources of coherent light
+  2026-12-16 08:16Z | Physics World (Center?)
+  Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots The post Transforming q
+  https://physicsworld.com/a/transforming-quantum-dots-into-programmable-sources-of-coherent-light/
 
-(government) [NEW] Data center tax breaks face repeal as lawmakers cite voter anger
-  2026-12-14 12:00Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
-  In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their leg
-  https://minnesotareformer.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
-  https://northdakotamonitor.com/2026/12/14/repub/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/
+(science) [NEW] The Kondo effect: how an impossible prediction reshaped modern physics
+  2026-12-15 11:00Z | Physics World (Center?)
+  Mayank Shreshtha explains how an impossible prediction in Jun Kondo's theory helped change how physicists think about scale The post The Kon
+  https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/
 
-(local) [NEW] District of the Year: Compton Unified School District
-  2026-12-15 05:00Z | K-12 Dive (Center?)
-  The Southern California school system’s meteoric turnaround over the last decade comes down to consistency and community engagement.
-  https://www.k12dive.com/news/district-of-the-year-compton-unified-school-district/877317/
+(science) [NEW] What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution
+  2026-12-15 00:00Z | Nature News (Center?)
+  Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference
+  https://www.nature.com/articles/d41586-026-04069-w
 
-(local) [NEW] Tucson USD to close 3 schools in 2028-29
-  2026-12-15 05:00Z | K-12 Dive (Center?)
-  The Arizona district has cited declining birthrates and the state’s school choice policies for its downward enrollment trend.
-  https://www.k12dive.com/news/tucson-usd-to-close-3-schools-in-2028-29/877305/
+(government) [NEW] State legislator, St. Paul City Councilmember arrested at homeless encampment clearing
+  2026-12-15 23:04Z | Minnesota Reformer (Lean Left?)
+  Minnesota House Rep. Liish Kozlowski, DFL-Duluth, and St. Paul City Council Member HwaJeong Kim were among the 11 people arrested at the swe
+  https://minnesotareformer.com/2026/12/15/state-legislator-st-paul-city-councilmember-arrested-at-homeless-encampment-clearing/
 
-(government) [NEW] Mamdani's Higher Taxes Won't Lower Costs
-  2026-12-14 22:52Z | Reason (Lean Right?)
-  Plus: J.D. Vance embraces economic populism, Barack Obama wants to expand the FCC's power, and BAAJA gets signed into law.
-  https://reason.com/podcast/2026/12/14/mamdanis-higher-taxes-wont-lower-costs/
+(government) [NEW] Ohio and New York Lead State Coalition Suing Trump Administration Over Prediction Market Regulation.
+  2026-12-15 21:55Z | Reason (Lean Right?)
+  A bipartisan 24-state coalition says federal regulators had no authority to write a new rule sanctioning sports betting on prediction market
+  https://reason.com/2026/12/15/ohio-and-new-york-lead-state-coalition-suing-trump-administration-over-prediction-market-regulation/
 
-(government) [NEW] Majority of states need to delay enforcing work requirements on Medicaid populations
-  2026-12-14 21:59Z | North Dakota Monitor (Not rated)
-  At least 30 of the 44 states and jurisdictions mandated to implement work requirements in their Medicaid programs by Jan. 1 have opted into 
-  https://northdakotamonitor.com/2026/12/14/repub/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/
+(government) [NEW] Oil coalition seeks solution to ‘widespread’ Bakken contamination
+  2026-12-15 20:36Z | North Dakota Monitor (Not rated)
+  A coalition of oil companies, state agencies and researchers is implementing systematic testing in North Dakota’s oil fields to find and eli
+  https://northdakotamonitor.com/2026/12/15/oil-coalition-seeks-solution-to-widespread-bakken-contamination/
 
-(government) [NEW] Supreme Court declines to hear Ten Commandments cases from Louisiana, Texas
-  2026-12-14 19:32Z | Stateline (Not rated)
-  The U.S. Supreme Court has declined to weigh in on legal challenges to laws in Louisiana and Texas that require the Ten Commandments to be p
-  https://stateline.org/2026/12/14/repub/supreme-court-declines-to-hear-ten-commandments-cases-from-louisiana-texas/
+(government) [NEW] Supreme Court won’t enter Ten Commandments battle
+  2026-12-15 14:00Z | SCOTUSblog (Not rated)
+  Plus, the court will release one or more opinions on January 8.
+  https://www.scotusblog.com/2026/12/supreme-court-wont-enter-ten-commandments-battle/
 
-(government) [NEW] A collision between markets: The Kalshi litigation before the Supreme Court
-  2026-12-14 14:30Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/
+(poetry) [NEW] “Lipstick,” a Poem by Aseel A. Salama
+  2026-12-16 08:20Z | Literary Hub (Not rated)
+  At the bottom of the bag, between grains of sand that had trailed in from the tent, I found a lipstick. The last trace of the young woman I 
+  https://lithub.com/lipstick-a-poem-by-aseel-a-salama/
 
-(government) [NEW] Ethnic, racial and religious minorities rattled by recent hate crimes, backed by concerning data
-  2026-12-14 13:53Z | Minnesota Reformer (Lean Left?)
-  The fatal beatings of a Somali-American Uber driver outside Minneapolis and a Chinese-American chef on a New York City subway platform last 
-  https://minnesotareformer.com/2026/12/14/hate-crimes-are-more-common-in-the-past-decade-and-its-no-different-in-minnesota/
+(defense) [NEW] General Atomics bets $600 million of its own money to restart Reaper fleet production
+  2026-12-15 22:58Z | Defense One (Not rated)
+  The Air Force is speeding up the search for a more expendable long-range drone to replace the Reaper, a competition that GA is also in.
+  https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/

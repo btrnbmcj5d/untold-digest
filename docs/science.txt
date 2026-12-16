@@ -1,61 +1,61 @@
-Untold digest file: science. Built 2026-12-15 10:59Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-16 10:08Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Seven neutrino detectors deployed
-  2026-12-10 22:06Z | Fermilab news (Not rated)
-  Fermilab deployed seven of the ten neutrino detectors in Lake vermilion before ending the work for the season. The detectors are now gatheri
-  https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
-[NEW] Illinois quantum workforce expected to expand thanks to $3M Google investment
-  2026-12-11 18:37Z | Fermilab news (Not rated)
-  During the Chicago Quantum Summit, Google announced a $3 million investment over two years that’ll expand access to high-paying quantum and 
-  https://wgntv.com/news/chicago-news/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
-[NEW] A Review on quantum materials based energy harvesting
-  2026-12-14 12:18Z | Physics World (Center?)
-  Interview with Dr Rajesh Kumar from Indian Institute of Technology Indore about their recent Review article The post A Review on quantum mat
-  https://physicsworld.com/a/a-review-on-quantum-materials-based-energy-harvesting/
-[NEW] Levitated magnet sets new spinning speed record
-  2026-12-15 09:00Z | Physics World (Center?)
-  New device might aid the search for certain types of dark matter The post Levitated magnet sets new spinning speed record appeared first on 
-  https://physicsworld.com/a/levitated-magnet-sets-new-spinning-speed-record/
-- [N] A first-order polarization process as an alternative to antiferroelectricity | Phys.org Physics | 12-14 | https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html
-- [N] How to spot a quark–gluon plasma when light nuclei collide | Physics World | 12-14 | https://physicsworld.com/a/how-to-spot-a-quark-gluon-plasma-when-light-nuclei-collide/
-- [N] The Dawn of Nuclear Timekeeping | Physics (APS) | 12-14 | http://link.aps.org/doi/10.1103/Physics.19.172
-- [N] Highlights of the Year | Physics (APS) | 12-14 | http://link.aps.org/doi/10.1103/Physics.19.174
-- [N] Graphics on a 16×2 LCD | Hackaday | 12-15 | https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/
-- [N] Telly Boy Makes Color TV On Any Microcontroller | Hackaday | 12-15 | https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/
-- [N] Voyager 1 Lives Once More | Hackaday | 12-15 | https://hackaday.com/2026/12/14/voyager-1-lives-once-more/
-- [N] Newly discovered trick for controlling light in fish could inspire smart materials | Phys.org Physics | 12-14 | https://phys.org/news/2026-12-newly-fish-smart-materials.html
-- [N] Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice | Nature News | 12-15 | https://www.nature.com/articles/s41586-026-11525-0
-- [N] Sweater science: Teaching an old fiber new tricks | Phys.org Physics | 12-14 | https://phys.org/news/2026-12-sweater-science-fiber.html
-- [N] IEEE TryEngineering At 20 Continues to Inspire Future Engineers | IEEE Spectrum | 12-14 | https://spectrum.ieee.org/tryengineering-at-20
-- [N] A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta Magazine | 12-14 | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
-- [N] Author Correction: Mitochondrial origins of the pressure to sleep | Nature News | 12-14 | https://www.nature.com/articles/s41586-026-11527-y
-- [N] Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice | Nature News | 12-14 | https://www.nature.com/articles/s41586-026-11517-0
-- [N] Self-driving labs will revolutionize how new materials are discovered | Knowable Magazine | 12-12 | https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science
-- [N] The year’s top science stories: 2026 in environment and climate | Knowable Magazine | 12-10 | https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate
+[NEW] CU physicists help build the next big particle physics experiment as construction begins on DUNE
+  2026-12-15 17:14Z | Fermilab news (Not rated)
+  As construction is underway at the DUNE far site, a CU research team is working on a prototype of the near detector that will be housed at F
+  https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
+[NEW] Nanolasers get even smaller
+  2026-12-16 10:00Z | Physics World (Center?)
+  Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Phy
+  https://physicsworld.com/a/nanolasers-get-even-smaller/
+[NEW] Transforming quantum dots into programmable sources of coherent light
+  2026-12-16 08:16Z | Physics World (Center?)
+  Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots The post Transforming q
+  https://physicsworld.com/a/transforming-quantum-dots-into-programmable-sources-of-coherent-light/
+[NEW] The Kondo effect: how an impossible prediction reshaped modern physics
+  2026-12-15 11:00Z | Physics World (Center?)
+  Mayank Shreshtha explains how an impossible prediction in Jun Kondo's theory helped change how physicists think about scale The post The Kon
+  https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/
+- [N] What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution | Nature News | 12-15 | https://www.nature.com/articles/d41586-026-04069-w
+- [N] X-ray method reveals hidden defects in qubits | Phys.org Physics | 12-15 | https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html
+- [N] Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process | Phys.org Physics | 12-15 | https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html
+- [N] Chemical clue leads custom AI model to new family of superconductors | Phys.org Physics | 12-16 | https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html
+- [N] Pull The Chain, Stop the Train? Not So Fast | Hackaday | 12-16 | https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/
+- [N] Take a Sip Coaster Gently Reminds You to Hydrate | Hackaday | 12-16 | https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/
+- [N] RNGesus Takes The Wheel In A Surprising Number of Papers | Hackaday | 12-16 | https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/
+- [N] How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum | 12-15 | https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
+- [N] Power to the PhDs: early-career researchers must organize for greater research autonomy | Nature News | 12-15 | https://www.nature.com/articles/d41586-026-04088-7
+- [N] Who gets trusted access to frontier AI during a disease outbreak? | Nature News | 12-15 | https://www.nature.com/articles/d41586-026-04086-9
+- [S] Seven neutrino detectors deployed | Fermilab news | 12-10 | https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
+- [S] Fermilab to expand quantum education program for students across Illinois | Fermilab news | 12-10 | https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
+- [S] Efficiency Boost for Particle Accelerators | Physics (APS) | 12-10 | http://link.aps.org/doi/10.1103/Physics.19.s162
+- [S] AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | Quanta Magazine +1 | 12-09 | https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- [S] The Dawn of Nuclear Timekeeping | Physics (APS) | 12-14 | http://link.aps.org/doi/10.1103/Physics.19.172
+- [S] Highlights of the Year | Physics (APS) | 12-14 | http://link.aps.org/doi/10.1103/Physics.19.174
 
 ## atom (9)
-[NEW] Thermal Design and Experimental Validation of a Water-Cooled Bimetallic Minichannel Beam Dump for High-Power Heavy-Ion Accelerators
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2608.09671v3 Announce Type: replace Abstract: Efficient thermal management of beam-intercepting devices is essential for high-power he
-  https://arxiv.org/abs/2608.09671
-[NEW] Theoretical Analysis and PIC Simulations of Electromagnetic Wakefields Excited by Relativistic Beams in Magnetized Plasmas
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2604.25348v2 Announce Type: replace-cross Abstract: This study presents a theoretical and numerical investigation of the coupled longi
-  https://arxiv.org/abs/2604.25348
-[NEW] A Semi-Empirical Model for Ion-Induced Sputtering and Erosion
-  2026-12-15 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.19486v1 Announce Type: new Abstract: Recent observations of beam-induced material loss in accelerator components at the Facility 
-  https://arxiv.org/abs/2612.19486
-[NEW] DAMSA at an Electron Beam Dump
-  2026-12-15 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.20342v1 Announce Type: new Abstract: We investigate the search potential for bosonic mediators such as axion-like particles (ALPs
-  https://arxiv.org/abs/2612.20342
-- [N] Studying Electron Beam Coherence Using Plasmon Interference | Physical Review Letters | 12-14 | http://link.aps.org/doi/10.1103/v1p9-kgcy
-- [N] Energy-Loss Mechanisms and Sensitivity of Polymeric Nuclear Track Detectors to Magnetic Monopoles | arXiv hep-ex | 12-15 | https://arxiv.org/abs/2612.19831
-- [N] Cosmic axion Background Search with a Tunable Spin-Based Sensor | arXiv hep-ex | 12-15 | https://arxiv.org/abs/2612.20945
-- [N] Lattice QCD Determination of the $γZ$ Box Contribution to the Proton Weak Charge | Physical Review Letters | 12-14 | http://link.aps.org/doi/10.1103/zk63-p5q3
-- [N] Sensing $T$-Violating Nuclear Moments of Paramagnetic Ions in Crystals | Physical Review Letters | 12-14 | http://link.aps.org/doi/10.1103/2w5y-174s
+[NEW] DIAL-ST proposal: Dedicated International Accelerator Laboratory for Space Travel-related radiation research
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2611.38836v2 Announce Type: replace Abstract: The 21st century is expected to mark the era of human colonization of the Solar System, 
+  https://arxiv.org/abs/2611.38836
+[NEW] Higher-order explicit symplectic integrators for weak-strong beam-beam simulations
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.24795v1 Announce Type: new Abstract: The beam-beam interaction is a significant dynamical effect in colliders and its modeling an
+  https://arxiv.org/abs/2612.24795
+[NEW] Numerical Convergence of Beam-Beam Simulations in the High-Disruption Regime
+  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.24849v1 Announce Type: new Abstract: Reliable beam-beam simulations are essential for predicting luminosity and beam-induced back
+  https://arxiv.org/abs/2612.24849
+[NEW] Measurement of inclusive W$^+$W$^-$ and $\mathrm{t\bar{t}}$ cross sections with one $\tau$ lepton in the final state in proton-proton collisions at $\sqrt{s}$ = 13.6 TeV
+  2026-12-16 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.23449v1 Announce Type: new Abstract: A measurement of the opposite-sign W boson pair production (WW) and top quark pair productio
+  https://arxiv.org/abs/2612.23449
+- [N] Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction | arXiv hep-ex | 12-16 | https://arxiv.org/abs/2612.24154
+- [N] Two-channel model for the field-assisted recovery of charge collection efficiency in cryogenic single-crystal CVD diamond detectors | arXiv hep-ex | 12-16 | https://arxiv.org/abs/2612.24415
+- [N] On-Site Interaction Energies for Hubbard Models with Shielded Polar Molecules | Physical Review Letters | 12-15 | http://link.aps.org/doi/10.1103/1ylr-fvkn
+- [N] Self-Similar Breakup of a Viscous Liquid Filament with a Solid Particle | Physical Review Letters | 12-15 | http://link.aps.org/doi/10.1103/sk23-2l8m
+- [N] High-Density Ultracold Neutron Source for Low-Energy Particle Physics Experiments | Physical Review Letters | 12-15 | http://link.aps.org/doi/10.1103/r7s2-rsgb
 
 ## chemistry (9)
 [SEEN SINCE 2026-12-11] Stereoselective radical polymerization mediated by organocobalt complexes
@@ -81,57 +81,56 @@ Untold digest file: science. Built 2026-12-15 10:59Z. Sections: science, atom, c
 - [S] Two-carbon homologation of alkenyl boronic esters preserving the C( sp 2 )–B bond | Nature Chemistry | 12-08 | https://www.nature.com/articles/s41557-026-02318-z
 
 ## math (15)
-[SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
-  2026-11-12 00:50Z | Xena Project (Center?)
-  This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
-  https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
-[SEEN SINCE 2026-12-04] On a Physicist’s Version of Proofs and Prompts
-  2026-11-30 23:57Z | Terence Tao (Center?)
-  [This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format
-  https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/
-[SEEN SINCE 2026-12-04] G.R.H. Polymath
-  2026-11-25 05:29Z | Terence Tao (Center?)
-  [This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containin
-  https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
-[SEEN SINCE 2026-12-04] Lean for the working mathematician
-  2026-11-21 17:16Z | Xena Project (Center?)
-  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
-  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
+[NEW] Double Maths First Thing: Issue 77
+  2026-12-16 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing should probably do some wrapping Hello! My name is Colin and I am a mathematician on a mission to spread the joy an
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
+[NEW] Computing an inverse modulo a power of two
+  2026-12-15 13:50Z | Math N Programming (Center?)
+  Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: "
+  https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
+[NEW] A motivated explanation of the negative solution to the invariant subspace problem
+  2026-12-15 18:07Z | Terence Tao (Center?)
+  I’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat exp
+  https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/
+[NEW] Undergraduate Mathematics: The Curriculum Foundations Project
+  2026-12-15 14:00Z | MAA (Center?)
+  By David Bressoud As of 2024, new Launchings columns appear on the third Tuesday of the month. This is a continuation of the Launchings colu
+  https://maa.org/math-values/undergraduate-mathematics-the-curriculum-foundations-project/
+- [S] “…and the proof is checked in Lean” | Xena Project | 11-12 | https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+- [S] On a Physicist’s Version of Proofs and Prompts | Terence Tao | 11-30 | https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/
+- [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 - [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
-- [S] Double Maths First Thing: Issue 76 | The Aperiodical +1 | 12-09 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
 - [S] How African American Vernacular English Can Help Us Understand the Logic Behind Variable Naming in Rhetorical Algebra | MAA | 12-10 | https://maa.org/math-values/how-african-american-vernacular-english-can-help-us-understand-the-logic-behind-variable-naming-in-rhetorical-algebra/
 - [S] Mathematical Monomatching | The Aperiodical | 12-09 | https://aperiodical.com/2026/12/mathematical-monomatching/
 - [S] There and Back Again: A Little Hard Thought | MAA | 12-08 | https://maa.org/math-values/there-and-back-again-a-little-hard-thought/
 - [S] Superdominoes: a MathsJam talk | The Aperiodical | 12-07 | https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/
 - [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
-- [S] Risk-Taking Grading: Giving Credit for the Right Kind of Wrong | MAA | 12-03 | https://maa.org/math-values/risk-taking-grading-giving-credit-for-the-right-kind-of-wrong/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
-- [S] Homomorphically Encrypted Llama3-8B at 2 tokens/sec | Math N Programming | 11-30 | https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/
 - [S] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
 
-## crypto (16)
-[NEW] Upcoming Speaking Engagements
+## crypto (13)
+[NEW] AI Recovers Typing from Audio
+  2026-12-15 12:03Z | Schneier on Security (Center?)
+  Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy an
+  https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html
+[SEEN SINCE 2026-12-14] Efficient SIS$^\infty$ Algorithms with Fewer Columns
+  2026-12-13 13:12Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Efficient SIS$^\infty$ Algorithms with Fewer Columns Tianren Liu, Jiawei Sun We study $\ell_\infty$ short integer solution (S
+  https://iacr.org/news/item/31034
+  https://eprint.iacr.org/2026/3348
+[SEEN SINCE 2026-12-15] Upcoming Speaking Engagements
   2026-12-14 17:09Z | Schneier on Security (Center?)
   This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs
   https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html
-[NEW] Postdoctoral Fellowship in Computer-Aided Cryptology, with Focus on Symmetric Cryptology
+[SEEN SINCE 2026-12-15] Postdoctoral Fellowship in Computer-Aided Cryptology, with Focus on Symmetric Cryptology
   2026-12-14 16:12Z | IACR News (Center?)
   Job Posting: Postdoctoral Fellowship in Computer-Aided Cryptology, with Focus on Symmetric Cryptology Umeå University, Swedensity The projec
   https://iacr.org/news/item/31041
-[NEW] Tenure-eligible Lecturer Position in Cryptography
-  2026-12-14 16:12Z | IACR News (Center?)
-  Job Posting: Tenure-eligible Lecturer Position in Cryptography Universitat Rovira i Virgili The Department of Computer Engineering and Mathe
-  https://iacr.org/news/item/31040
-[NEW] PhD and Postdoctoral Positions at the Center for Secure Agentic Control, MBZUAI
-  2026-12-14 16:12Z | IACR News (Center?)
-  Job Posting: PhD and Postdoctoral Positions at the Center for Secure Agentic Control, MBZUAI Mohamed bin Zayed University of Artificial Inte
-  https://iacr.org/news/item/31039
-- [N] AI Solves J.O. Mauborgone’s 1915 Cipher | Schneier on Security | 12-14 | https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html
-- [N] ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints | IACR ePrint | 12-13 | https://eprint.iacr.org/2026/3347
-- [N] Gordias: A Verifiable Delay Function from Richelot Isogeny Chains | IACR ePrint | 12-13 | https://eprint.iacr.org/2026/3346
-- [N] Quadratic Statistical Randomized Encoding for All Functions | IACR ePrint | 12-13 | https://eprint.iacr.org/2026/3345
-- [S] Answering your questions about Anthropic's lattice cryptography results | Trail of Bits | 12-01 | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
-- [S] Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean | Schneier on Security | 12-11 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html
+- [S] Tenure-eligible Lecturer Position in Cryptography | IACR News | 12-14 | https://iacr.org/news/item/31040
+- [S] AI Solves J.O. Mauborgone’s 1915 Cipher | Schneier on Security | 12-14 | https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html
+- [S] ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints | IACR ePrint | 12-13 | https://eprint.iacr.org/2026/3347
 - [S] Stop the STOP CSAM Act | Cryptographic Engineering (Green) | 12-11 | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 - [S] Unpatched critical vulnerabilities in orjson | Trail of Bits | 12-10 | https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 - [S] NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST Cryptography | 12-09 | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks

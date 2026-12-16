@@ -1,72 +1,71 @@
-Untold digest file: faithlocal. Built 2026-12-15 10:59Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-16 10:08Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## faith (10)
-[NEW] ‘Equally valued and necessary’: Welcoming children with special needs in worship
-  2026-12-14 15:30Z | LCMS Reporter (Not rated)
-  Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
-  https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
-[NEW] A ‘Set Apart to Serve’ Christmas poem
-  2026-12-14 15:54Z | LCMS Reporter (Not rated)
-  The staff of 'Set Apart to Serve' wishes everyone in the LCMS a very merry Christmas and blessed new year.
-  https://reporter.lcms.org/2026/a-set-apart-to-serve-christmas-poem/
-[NEW] On Turning Ninety
+[NEW] Weaponizing Wickedness in Germany
+  2026-12-16 06:00Z | First Things (Lean Right?)
+  The extraordinary public response to Pope Leo XIV’s evangelically rich papal pilgrimages of recent months—to Spain, France, and Latin Americ
+  https://firstthings.com/weaponizing-wickedness-in-germany/
+[NEW] Died: Bill Gothard, Controversial Minister Whose Movement Shaped Millions
+  2026-12-16 00:34Z | Christianity Today (Center?)
+  Bill Gothard, the controversial minister who advocated for homeschooling, large families, male family leadership, women dressing modestly, a
+  https://www.christianitytoday.com/2026/12/died-bill-gothard-homeschooling-duggar-family-iblp/
+[NEW] When Doubt Strikes, Eat, Sleep, and Pray
+  2026-12-15 11:00Z | Christianity Today (Center?)
+  Often, when I’m desperate for answers, I’m really looking for control. I don’t really want “the truth”; I want to soothe my anxiety. It’s li
+  https://www.christianitytoday.com/2026/12/when-doubt-strikes-eat-sleep-and-pray/
+[NEW] When Shakespeare Speaks to Me of God
   2026-12-15 06:00Z | First Things (Lean Right?)
-  A medical staffer opens the door, calls your name, and then, as you come in, asks, “How are you?” If you could answer “Just fine,” you would
-  https://firstthings.com/on-turning-ninety/
-[NEW] Matthew’s Gospel: Jesus Brings the Reign of God
-  2026-12-14 17:45Z | Lutheran Witness (Not rated)
-  Matthew never tires of emphasizing that a day is coming when God’s reign in Jesus will come fully, in power and without limit or reservation
-  https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
-- [N] The Conservative Romance of Malfoid | First Things | 12-14 | https://firstthings.com/the-conservative-romance-of-malfoid/
-- [N] The Liberal Faith of Cristian Mungiu | First Things | 12-14 | https://firstthings.com/the-liberal-faith-of-cristian-mungiu/
+  You can’t understand literature without turning your mind to God. Stories inevitably link material life to the invisible world of values, mo
+  https://firstthings.com/when-shakespeare-speaks-to-me-of-god/
+- [S] ‘Equally valued and necessary’: Welcoming children with special needs in worship | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
+- [S] A ‘Set Apart to Serve’ Christmas poem | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/a-set-apart-to-serve-christmas-poem/
 - [S] After Settler Attack on Palestinian Churches, Evangelicals Call for Action | Christianity Today | 12-14 | https://www.christianitytoday.com/2026/12/after-settler-attack-on-palestinian-churches-evangelicals-call-for-action/
 - [S] Save the date: Learn more about prison ministry | LCMS Reporter | 12-10 | https://reporter.lcms.org/2026/save-the-date-prison-ministry/
-- [S] We’re More Like Scrooge Than We Assume | Christianity Today | 12-14 | https://www.christianitytoday.com/2026/12/more-like-scrooge-than-assume-christmas-carol/
-- [S] Praying with Jesus: Lessons in Prayer from Matthew’s Gospel | Lutheran Witness | 12-08 | https://witness.lcms.org/2026/praying-with-jesus-lessons-in-prayer-from-matthews-gospel/
+- [S] On Turning Ninety | First Things | 12-15 | https://firstthings.com/on-turning-ninety/
+- [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
 
 ## local (12)
-[NEW] No more NDAs: Cities demand transparency as data center backlash grows
-  2026-12-14 09:38Z | Smart Cities Dive (Center?)
-  Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, pane
-  https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/
-[NEW] District of the Year: Compton Unified School District
-  2026-12-15 05:00Z | K-12 Dive (Center?)
-  The Southern California school system’s meteoric turnaround over the last decade comes down to consistency and community engagement.
-  https://www.k12dive.com/news/district-of-the-year-compton-unified-school-district/877317/
-[NEW] Tucson USD to close 3 schools in 2028-29
-  2026-12-15 05:00Z | K-12 Dive (Center?)
-  The Arizona district has cited declining birthrates and the state’s school choice policies for its downward enrollment trend.
-  https://www.k12dive.com/news/tucson-usd-to-close-3-schools-in-2028-29/877305/
-[NEW] Supreme Court keeps Ten Commandments laws in place
-  2026-12-14 11:27Z | K-12 Dive (Center?); Higher Ed Dive (Center?)
-  Parents sought reviews of controversial Louisiana and Texas laws requiring religious displays in schools, but justices denied hearing relate
-  https://www.k12dive.com/news/supreme-court-keeps-ten-commandments-laws-in-place/877231/
-  https://www.highereddive.com/news/supreme-court-keeps-ten-commandments-laws-in-place/877316/
-- [N] Tesla’s assisted driving system wins EU-wide approval | KFGO (Fargo) | 12-15 | https://kfgo.com/2026/12/15/teslas-assisted-driving-system-wins-eu-wide-approval/
-- [N] Doug’s Dime: From The Brink Of Extinction | KFGO (Fargo) | 12-15 | https://kfgo.com/2026/12/15/dougs-dime-46/
-- [N] Italy adjusts terms of building amnesty following criticism | KFGO (Fargo) | 12-15 | https://kfgo.com/2026/12/15/italy-adjusts-terms-of-building-amnesty-following-criticism/
-- [N] Purdue Global plans to pay $680M to end Kaplan contract | Higher Ed Dive | 12-14 | https://www.highereddive.com/news/purdue-global-plans-to-pay-680m-to-end-kaplan-contract/877313/
-- [N] Penn State board approves sale of 4 more regional campuses | Higher Ed Dive | 12-14 | https://www.highereddive.com/news/penn-state-board-approves-sale-of-4-more-regional-campuses/877303/
-- [N] Congress temporarily blocks OMB grant rule — again | Higher Ed Dive | 12-14 | https://www.highereddive.com/news/congress-temporarily-blocks-omb-grant-rule-again/877294/
-- [N] Deep cuts to transportation remain in stopgap funding bill | Smart Cities Dive | 12-14 | https://www.smartcitiesdive.com/news/stopgap-funding-bill-leaves-transportation-with-deep-cuts/877165/
-- [N] Single-staircase provisions in ROAD to Housing Act remain intact — for now | Smart Cities Dive | 12-14 | https://www.smartcitiesdive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/877225/
+[NEW] Superintendent of the Year: Mike Miles, Houston Independent School District
+  2026-12-16 05:00Z | K-12 Dive (Center?)
+  The now-former leader of Texas' largest district oversaw significant systemic changes he is confident will outlive his state-appointed role.
+  https://www.k12dive.com/news/superintendent-of-the-year-mike-miles-houston-independent-school-district/885985/
+[NEW] Supreme Court turns away handful of education cases
+  2026-12-16 05:00Z | K-12 Dive (Center?)
+  A case on special education access for private or homeschooled students and another on pronoun usage policies were among those rejected.
+  https://www.k12dive.com/news/supreme-court-turns-away-handful-of-education-cases/885983/
+[NEW] USDA’s December wheat price forecast slips a dime as world supplies begin to swell
+  2026-12-16 10:02Z | KFGO (Fargo) (Not rated)
+  Global wheat production is climbing, while U.S. wheat prices face continued pressure, according to USDA's December supply and demand estimat
+  https://kfgo.com/2026/12/16/usdas-wheat-price-forecast-slips-as-world-supplies-grow/
+[NEW] Taiwan says it has signed economic framework agreement with Japan
+  2026-12-16 09:44Z | KFGO (Fargo) (Not rated)
+  TAIPEI, Dec 16 (Reuters) - Taiwan's government said on Wednesday that it had signed an economic framework agreement with Japan, aiming to de
+  https://kfgo.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/
+- [N] More than 1,000 Russian POWs to return home on Wednesday, Moscow’s chief negotiator says | KFGO (Fargo) | 12-16 | https://kfgo.com/2026/12/16/more-than-1000-russian-pows-to-return-home-on-wednesday-moscows-chief-negotiator-says/
+- [N] PASSHE delays vote on Mansfield campus closure until the spring | Higher Ed Dive | 12-15 | https://www.highereddive.com/news/passhe-delays-vote-on-mansfield-campus-closure-until-the-spring/885977/
+- [N] Robotaxi charging depots proliferate across the US | Smart Cities Dive | 12-15 | https://www.smartcitiesdive.com/news/voltera-electric-robotaxi-charging-hubs-6-cities/877264/
+- [N] Critical services restored in settlement rescinding DOGE cuts, local officials say | Smart Cities Dive | 12-15 | https://www.smartcitiesdive.com/news/critical-services-restored-in-settlement-rescinding-doge-cuts-local-offici/877340/
+- [S] No more NDAs: Cities demand transparency as data center backlash grows | Smart Cities Dive | 12-14 | https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/
+- [S] District of the Year: Compton Unified School District | K-12 Dive | 12-15 | https://www.k12dive.com/news/district-of-the-year-compton-unified-school-district/877317/
+- [S] Purdue Global plans to pay $680M to end Kaplan contract | Higher Ed Dive | 12-14 | https://www.highereddive.com/news/purdue-global-plans-to-pay-680m-to-end-kaplan-contract/877313/
+- [S] Penn State board approves sale of 4 more regional campuses | Higher Ed Dive | 12-14 | https://www.highereddive.com/news/penn-state-board-approves-sale-of-4-more-regional-campuses/877303/
 
 ## health (6)
-[NEW] FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.
-  2026-12-15 10:00Z | KFF Health News (Not rated)
-  Six rural counties in western North Carolina that bore the brunt of Hurricane Helene flipped from red to blue, helping send a Democrat from 
-  https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/
-[NEW] Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System
-  2026-12-15 10:00Z | KFF Health News (Not rated)
-  Secretary of Health and Human Services Robert F. Kennedy Jr., who has long pushed the unsubstantiated claim that vaccines cause autism, is l
-  https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/
-[NEW] Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements
-  2026-12-15 10:00Z | KFF Health News (Not rated)
-  More than 1,100 dietary supplements claim to aid memory. Two top health officials in the Trump administration are fans of supplements, yet t
-  https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/
-[NEW] Oura closes acquisition of Counsel Health
-  2026-12-14 11:34Z | Healthcare Dive (Center?)
-  Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.
-  https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/
-- [N] Froedtert ThedaCare CEO departs | Healthcare Dive | 12-14 | https://www.healthcaredive.com/news/froedtert-thedacare-ceo-departs/877227/
-- [N] Elevance taps new chief accounting officer | Healthcare Dive | 12-14 | https://www.healthcaredive.com/news/elevance-taps-new-chief-accounting-officer/877224/
+[NEW] 31 states opt to push back Medicaid work requirements: KFF
+  2026-12-15 10:38Z | Healthcare Dive (Center?)
+  More than half of U.S. states will delay Medicaid work requirements by six months amid growing concerns over the rules' impact. A dozen stat
+  https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/
+[NEW] How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices
+  2026-12-16 10:00Z | KFF Health News (Not rated)
+  Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major 
+  https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/
+[NEW] New Maternity Billing System Rollout Is No Bundle of Joy
+  2026-12-16 10:00Z | KFF Health News (Not rated)
+  For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher ou
+  https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/
+[NEW] Health Gorilla dropped from Epic’s lawsuit alleging EHR misuse
+  2026-12-15 15:45Z | Healthcare Dive (Center?)
+  The data exchange facilitator exits Epic's EHR data lawsuit, but the fight isn't over as claims still stand against other health tech compan
+  https://www.healthcaredive.com/news/health-gorilla-dropped-epic-lawsuit-aehr-misuse/885969/
+- [N] Most hospitals use AI for billing, sparking questions about healthcare costs: KFF | Healthcare Dive | 12-15 | https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/
+- [S] FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy. | KFF Health News | 12-15 | https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/
