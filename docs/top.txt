@@ -1,127 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] New Weed Control Options from UPL
-  2026-12-15 18:25Z | Red River Farm Network (Not rated)
-  UPL has two new herbicide options in its portfolio. Ignatia SC offers burndown control in corn, soybeans and wheat. Brovido[more] The post N
-  https://www.rrfn.com/2026/12/15/new-weed-control-options-from-upl/
+(government) [NEW] Fargo legislator Jim Kasper resigns amid health issues
+  2026-12-16 17:58Z | North Dakota Monitor (Not rated)
+  Fargo Republican state Rep. Jim Kasper, who suffered a stroke, is resigning his seat in the North Dakota Legislature. Kasper’s resignation i
+  https://northdakotamonitor.com/2026/12/16/fargo-legislator-jim-kasper-resigns-amid-health-issues/
 
-(government) [NEW] Minnesota files charges against a federal agent in killing of Alex Pretti
-  2026-12-15 22:18Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  A Border Patrol agent is charged with two counts of second-degree murder in the killing of Alex Pretti during the federal government’s immig
-  https://northdakotamonitor.com/2026/12/15/repub/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/
-  https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/
+(atom) [NEW] Accelerator-assisted search for muonium-to-antimuonium conversion using laser ionization
+  2026-12-17 00:00Z | arXiv physics.acc-ph (Not rated); arXiv hep-ex (Not rated)
+  arXiv:2612.26720v1 Announce Type: cross Abstract: Muonium-to-antimuonium conversion provides a promising approach to search for physics beyo
+  https://arxiv.org/abs/2612.26720
+  https://arxiv.org/abs/2612.26720
 
-(science) [NEW] CU physicists help build the next big particle physics experiment as construction begins on DUNE
-  2026-12-15 17:14Z | Fermilab news (Not rated)
-  As construction is underway at the DUNE far site, a CU research team is working on a prototype of the near detector that will be housed at F
-  https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
+(defense) [NEW] Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program
+  2026-12-16 20:10Z | Defense News (Center?)
+  Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categor
+  https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/
 
-(defense) [NEW] LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns
-  2026-12-15 17:35Z | Breaking Defense (Not rated)
-  A Congressional aide confirmed to Breaking Defense that LaNeve’s nomination, which the White House put forth on Nov. 16, has stalled out des
-  https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/
+(government) [NEW] Lawmaker’s death before primary leads to bill to fix North Dakota election law
+  2026-12-16 11:00Z | North Dakota Monitor (Not rated)
+  North Dakota legislators and election officials are seeking to fill a gap in state law that was exposed by the death of a lawmaker earlier t
+  https://northdakotamonitor.com/2026/12/16/lawmakers-death-before-primary-leads-to-bill-to-fix-north-dakota-election-law/
 
-(atom) [NEW] DIAL-ST proposal: Dedicated International Accelerator Laboratory for Space Travel-related radiation research
-  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2611.38836v2 Announce Type: replace Abstract: The 21st century is expected to mark the era of human colonization of the Solar System, 
-  https://arxiv.org/abs/2611.38836
+(defense) [NEW] Army’s new munitions tracker uses AI to forecast usage, solve problems
+  2026-12-16 22:26Z | Defense One (Not rated)
+  The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.
+  https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/
 
-(agriculture) [NEW] Soybean Trade Mission Planned for February
-  2026-12-15 20:15Z | Red River Farm Network (Not rated)
-  The Minnesota Soybean Research and Promotion Council continues to explore new opportunities to increase soybean demand. Council Director Dav
-  https://www.rrfn.com/2026/12/15/soybean-trade-mission-planned-for-february/
+(government) [NEW] Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments
+  2026-12-17 02:58Z | Minnesota Reformer (Lean Left?)
+  The 1,400-page bill that Minnesota Democrats passed in the final hours of the 2024 legislative session suffered another legal blow Tuesday, 
+  https://minnesotareformer.com/2026/12/16/minnesota-judge-strikes-down-more-of-2024-mega-omnibus-including-paid-leave-amendments/
 
-(agriculture) [NEW] Celebrating Women in Agriculture
-  2026-12-15 14:39Z | Red River Farm Network (Not rated)
-  As the International Year of the Woman Farmer comes to a close, Morgan, Minnesota farmer Lynn Pietig is encouraging more[more] The post Cele
-  https://www.rrfn.com/2026/12/15/celebrating-women-in-agriculture/
+(government) [NEW] Federal attention on Minnesota puts Minneapolis on edge
+  2026-12-16 21:45Z | Minnesota Reformer (Lean Left?)
+  Renewed national attention on Minnesota and reports of increased immigration agent sightings in Minneapolis have heightened fears among immi
+  https://minnesotareformer.com/2026/12/16/federal-attention-on-minnesota-puts-minneapolis-on-edge/
 
-(science) [NEW] Nanolasers get even smaller
-  2026-12-16 10:00Z | Physics World (Center?)
-  Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Phy
-  https://physicsworld.com/a/nanolasers-get-even-smaller/
+(government) [NEW] Republican Sen.-elect Chris Knoll brings nursing home experience to the Legislature
+  2026-12-16 13:00Z | Minnesota Reformer (Lean Left?)
+  Republican Sen.-elect Chris Knoll, a nursing home administrator, was moved by pandemic-era nursing home lockdown policies to run for office.
+  https://minnesotareformer.com/2026/12/16/republican-sen-elect-chris-knoll-brings-nursing-home-experience-to-the-legislature/
 
-(defense) [NEW] Chinese-made Wing Loong III combat drones spotted at Ethiopian air base
-  2026-12-15 16:43Z | Defense News (Center?)
-  Satellite images show the Chinese-made Wing Loong III drone at the Ethiopian air force’s main air base, suggesting the East African country 
-  https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/
+(agriculture) [NEW] Balancing Wheat Yield and Protein
+  2026-12-16 15:22Z | Red River Farm Network (Not rated)
+  Despite challenging wheat prices, the crop remains an important component of the rotation for many Northern Plains farmers. “Wheat is[more] 
+  https://www.rrfn.com/2026/12/16/balancing-wheat-yield-and-protein/
 
-(atom) [NEW] Higher-order explicit symplectic integrators for weak-strong beam-beam simulations
-  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.24795v1 Announce Type: new Abstract: The beam-beam interaction is a significant dynamical effect in colliders and its modeling an
-  https://arxiv.org/abs/2612.24795
+(agriculture) [NEW] Brazilian Soybean Crop Estimate Reduced
+  2026-12-16 15:17Z | Red River Farm Network (Not rated)
+  Weather concerns are prompting analysts to lower their Brazilian soybean production estimates. Soybean and Corn Advisor President Michael Co
+  https://www.rrfn.com/2026/12/16/brazilian-soybean-crop-estimate-reduced/
 
-(atom) [NEW] Numerical Convergence of Beam-Beam Simulations in the High-Disruption Regime
-  2026-12-16 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.24849v1 Announce Type: new Abstract: Reliable beam-beam simulations are essential for predicting luminosity and beam-induced back
-  https://arxiv.org/abs/2612.24849
+(defense) [NEW] Pentagon sees decade-long slip in aircraft readiness rates: GAO
+  2026-12-16 19:50Z | Breaking Defense (Not rated)
+  The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and su
+  https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/
 
-(supplychain) [NEW] Freight tech shake-up: Trimble sells logistics unit for $2.2B
-  2026-12-15 23:34Z | FreightWaves (Center?)
-  Trimble is selling its transportation and logistics business for $2.2 billion. The post Freight tech shake-up: Trimble sells logistics unit 
-  https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b
+(concrete) [NEW] No more NDAs: Cities demand transparency as data center backlash grows
+  2026-12-16 10:12Z | Construction Dive (Not rated)
+  Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, pane
+  https://www.constructiondive.com/news/no-more-ndas-cities-demand-transparency-data-center-backlash/886004/
 
-(supplychain) [NEW] Rail Rates Up 10%? The 2027 Freight Market Warning
-  2026-12-15 19:14Z | FreightWaves (Center?)
-  Rail contract rates are projected to jump 8% to 10% in 2027 even as service speeds slow down. Dr. David Correll breaks down the freight rail
-  https://www.freightwaves.com/news/rail-rates-up-10-the-2027-freight-market-warning
+(atom) [NEW] Search for three top quark production in single-lepton, same-sign dilepton, and multilepton final states in proton-proton collisions at $\sqrt{s}$ = 13 TeV
+  2026-12-17 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.25344v1 Announce Type: new Abstract: A search for the standard model production of three top quarks is presented. The data analyz
+  https://arxiv.org/abs/2612.25344
 
-(business) [NEW] Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks
-  2026-12-15 15:48Z | CFO Dive (Center?)
-  “Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New Yo
-  https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/
+(atom) [NEW] Ditau Mass Reconstruction for TeV-Scale Resonances at the HL-LHC: Kinematic, Likelihood-Based and Machine-Learning Methods
+  2026-12-17 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.25532v1 Announce Type: cross Abstract: Searches for new physics involving tau lepton pairs have been widely studied at colliders.
+  https://arxiv.org/abs/2612.25532
 
-(local) [NEW] Superintendent of the Year: Mike Miles, Houston Independent School District
-  2026-12-16 05:00Z | K-12 Dive (Center?)
-  The now-former leader of Texas' largest district oversaw significant systemic changes he is confident will outlive his state-appointed role.
-  https://www.k12dive.com/news/superintendent-of-the-year-mike-miles-houston-independent-school-district/885985/
+(supplychain) [NEW] Railcar Shortage Ahead? 200,000 Old Cars Face Replacement
+  2026-12-16 21:55Z | FreightWaves (Center?)
+  Rail freight is surging, but the railcar replacement math is getting tight. Trinity Rail says about 200,000 railcars are 40+ years old, whil
+  https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement
 
-(news) [NEW] NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report
-  2026-12-15 22:59Z | Fox News (Lean Right?)
-  Damian Lillard faces an NBA Fitness to Play panel review over possible new blood clots in his right calf that have sidelined him three weeks
-  https://www.foxnews.com/outkick-sports/nba-panel-reviews-damian-lillard-status-possible-new-blood-clots-raise-concerns-report
+(agriculture) [NEW] FSIS Staff Relocation Moves Forward
+  2026-12-16 12:16Z | Red River Farm Network (Not rated)
+  A federal court order blocked USDA from closing or eliminating offices at eight of its agencies this past fall. However,[more] The post FSIS
+  https://www.rrfn.com/2026/12/16/fsis-staff-relocation-moves-forward/
 
-(science) [NEW] Transforming quantum dots into programmable sources of coherent light
-  2026-12-16 08:16Z | Physics World (Center?)
-  Researchers overcome symmetry constraints to produce programmable, multidirectional light emission from quantum dots The post Transforming q
-  https://physicsworld.com/a/transforming-quantum-dots-into-programmable-sources-of-coherent-light/
+(news) [NEW] DHS: Minnesota Democrats Push 'Politically Motivated' Prosecution of ICE Agent
+  2026-12-17 03:32Z | Breitbart (Right?)
+  The Department of Homeland Security blasted dangerous "sanctuary policies" of the state of Minnesota after a local county prosecutor put out
+  https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/
 
-(science) [NEW] The Kondo effect: how an impossible prediction reshaped modern physics
-  2026-12-15 11:00Z | Physics World (Center?)
-  Mayank Shreshtha explains how an impossible prediction in Jun Kondo's theory helped change how physicists think about scale The post The Kon
-  https://physicsworld.com/a/the-kondo-effect-how-an-impossible-prediction-reshaped-modern-physics/
+(news) [NEW] Minnesota charges against agent in Pretti killing set up state-federal legal battle
+  2026-12-16 18:55Z | PBS NewsHour (Center?)
+  Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, i
+  https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle
 
-(science) [NEW] What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution
-  2026-12-15 00:00Z | Nature News (Center?)
-  Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference
-  https://www.nature.com/articles/d41586-026-04069-w
+(local) [NEW] Federal school choice proposed rule divides speakers
+  2026-12-17 05:00Z | K-12 Dive (Center?)
+  Speakers delivered praise, criticism — and lots of suggestions — for the Education Freedom Tax Credit’s final rule during a Treasury and IRS
+  https://www.k12dive.com/news/federal-school-choice-proposed-rule-divides-speakers/885973/
 
-(government) [NEW] State legislator, St. Paul City Councilmember arrested at homeless encampment clearing
-  2026-12-15 23:04Z | Minnesota Reformer (Lean Left?)
-  Minnesota House Rep. Liish Kozlowski, DFL-Duluth, and St. Paul City Council Member HwaJeong Kim were among the 11 people arrested at the swe
-  https://minnesotareformer.com/2026/12/15/state-legislator-st-paul-city-councilmember-arrested-at-homeless-encampment-clearing/
+(local) [NEW] Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC
+  2026-12-16 17:00Z | K-12 Dive (Center?)
+  The Federal Trade Commission said Google violated a children’s privacy law in integrating Gemini into Google Search without parental consent
+  https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084/
 
-(government) [NEW] Ohio and New York Lead State Coalition Suing Trump Administration Over Prediction Market Regulation.
-  2026-12-15 21:55Z | Reason (Lean Right?)
-  A bipartisan 24-state coalition says federal regulators had no authority to write a new rule sanctioning sports betting on prediction market
-  https://reason.com/2026/12/15/ohio-and-new-york-lead-state-coalition-suing-trump-administration-over-prediction-market-regulation/
+(science) [NEW] SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments
+  2026-12-16 18:00Z | Phys.org Physics (Center?)
+  SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the hi
+  https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html
 
-(government) [NEW] Oil coalition seeks solution to ‘widespread’ Bakken contamination
-  2026-12-15 20:36Z | North Dakota Monitor (Not rated)
-  A coalition of oil companies, state agencies and researchers is implementing systematic testing in North Dakota’s oil fields to find and eli
-  https://northdakotamonitor.com/2026/12/15/oil-coalition-seeks-solution-to-widespread-bakken-contamination/
+(poetry) [NEW] 8 Magazines You Gotta Submit To Right Now!
+  2026-12-14 18:05Z | Sub Club (new calls) (Center?)
+  Detailed Personalized Notes + 107 More Opportunities Recently Opened & Closing Soon
+  https://www.submityourwriting.com/p/8-magazines-you-gotta-submit-to-right-17d
 
-(government) [NEW] Supreme Court won’t enter Ten Commandments battle
-  2026-12-15 14:00Z | SCOTUSblog (Not rated)
-  Plus, the court will release one or more opinions on January 8.
-  https://www.scotusblog.com/2026/12/supreme-court-wont-enter-ten-commandments-battle/
+(defense) [NEW] Defense Business Brief: 1:1 with the Army’s chief weapons buyer
+  2026-12-17 02:05Z | Defense One (Not rated)
+  
+  https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/
 
-(poetry) [NEW] “Lipstick,” a Poem by Aseel A. Salama
-  2026-12-16 08:20Z | Literary Hub (Not rated)
-  At the bottom of the bag, between grains of sand that had trailed in from the tent, I found a lipstick. The last trace of the young woman I 
-  https://lithub.com/lipstick-a-poem-by-aseel-a-salama/
+(defense) [NEW] Senators prepared to work through weekend as NDAA remains unresolved
+  2026-12-17 01:20Z | Defense News (Center?)
+  Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.
+  https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/
 
-(defense) [NEW] General Atomics bets $600 million of its own money to restart Reaper fleet production
-  2026-12-15 22:58Z | Defense One (Not rated)
-  The Air Force is speeding up the search for a more expendable long-range drone to replace the Reaper, a competition that GA is also in.
-  https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/
+(defense) [NEW] Army names Lockheed ‘deployment manager’ for Next Gen Command and Control
+  2026-12-16 20:48Z | Breaking Defense (Not rated)
+  The $90 million ceiling will ensure delivery execution and optimization across software and hardware with existing C2 and network capabiliti
+  https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/
