@@ -1,71 +1,71 @@
-Untold digest file: faithlocal. Built 2026-12-17 10:03Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-18 10:02Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## faith (10)
-[NEW] Male Mona Lisa
-  2026-12-16 06:00Z | First Things (Lean Right?)
-  Nineteen months ago, the cardinals of the Catholic Church took the world by surprise. Coming together for a papal conclave expected to be te
-  https://firstthings.com/male-mona-lisa/
-[NEW] Small Prophets Is Comedy at Its Best
-  2026-12-17 06:00Z | First Things (Lean Right?)
-  When I lived in Wyoming, I used to play poker once a month in a friend’s garage. Hanging high on the wall above the poker table was a poster
-  https://firstthings.com/small-prophets-is-comedy-at-its-best/
-[NEW] Admiring Christ Is Not Following Him
-  2026-12-16 11:00Z | Christianity Today (Center?)
-  The crowd on the eastern shore of Galilee had just watched 5,000 men eat from a boy’s lunch. The miracle, for them, led to a true but inadeq
-  https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/
-[NEW] Young Men Are Cliff Diving to Feel Alive—but You Don’t Have to
-  2026-12-16 11:00Z | Christianity Today (Center?)
-  Cliff jumping is having a moment. Between viral videos of cliff jumpers like Nick Coulter making audacious leaps from staggering heights and
-  https://www.christianitytoday.com/2026/12/young-men-cliff-diving-to-feel-alive-irenaeus-flourishing/
-- [N] Jensen Huang’s Surprising Southern Baptist Roots | Christianity Today | 12-16 | https://www.christianitytoday.com/2026/12/jensen-huang-nvidia-southern-baptist-kentucky-taiwan/
+[NEW] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’
+  2026-12-17 18:02Z | Lutheran Witness (Not rated)
+  Lutheranism contains both sense and sensibility, but far greater than either is faith, which is neither an emotion nor a mathematical proof.
+  https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
+[NEW] The Gospel Is Bigger Than Conversions and Culture Wars
+  2026-12-17 11:00Z | Christianity Today (Center?)
+  During my junior year of high school, I remember turning on the local news and seeing a story that is burned into my memory. Bay Area Fellow
+  https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/
+[NEW] John Wilson’s Year of Reading—2026
+  2026-12-18 06:00Z | First Things (Lean Right?)
+  Ah, dear readers, the end of another year approaches. For 2026, I am hewing to a strict ten entries, capped by a Book of the Year, much as I
+  https://firstthings.com/john-wilsons-year-of-reading-2026/
+[NEW] Nativity Exhibit in Bethlehem Draws Thousands, Including Local Muslims
+  2026-12-17 11:00Z | Christianity Today (Center?)
+  On a rainy Saturday in early December, an energetic group of 25 students from a private Latin grade school in Bethlehem sat in rows before a
+  https://www.christianitytoday.com/2026/12/bethlehem-christmas-nativity-encounter-jerusalem/
 - [S] ‘Equally valued and necessary’: Welcoming children with special needs in worship | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
 - [S] A ‘Set Apart to Serve’ Christmas poem | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/a-set-apart-to-serve-christmas-poem/
-- [S] Save the date: Learn more about prison ministry | LCMS Reporter | 12-10 | https://reporter.lcms.org/2026/save-the-date-prison-ministry/
-- [S] Weaponizing Wickedness in Germany | First Things | 12-16 | https://firstthings.com/weaponizing-wickedness-in-germany/
+- [S] At War with Normal | First Things | 12-17 | https://firstthings.com/at-war-with-normal/
+- [S] Small Prophets Is Comedy at Its Best | First Things | 12-17 | https://firstthings.com/small-prophets-is-comedy-at-its-best/
+- [S] Admiring Christ Is Not Following Him | Christianity Today | 12-16 | https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/
 - [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
 
 ## local (12)
-[NEW] Federal school choice proposed rule divides speakers
-  2026-12-17 05:00Z | K-12 Dive (Center?)
-  Speakers delivered praise, criticism — and lots of suggestions — for the Education Freedom Tax Credit’s final rule during a Treasury and IRS
-  https://www.k12dive.com/news/federal-school-choice-proposed-rule-divides-speakers/885973/
-[NEW] Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC
-  2026-12-16 17:00Z | K-12 Dive (Center?)
-  The Federal Trade Commission said Google violated a children’s privacy law in integrating Gemini into Google Search without parental consent
-  https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084/
-[NEW] Principal of the Year: Nicole Garza, Grosse Ile Elementary
-  2026-12-17 05:00Z | K-12 Dive (Center?)
-  The Michigan school leader led two schools through a difficult consolidation process, and students and staff are now thriving.
-  https://www.k12dive.com/news/principal-of-the-year-nicole-garza-grosse-ile-elementary/886030/
-[NEW] Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case
-  2026-12-17 09:47Z | KFGO (Fargo) (Not rated)
-  By Dan Rosenzweig-Ziff and Richard Cowan WASHINGTON, Dec 17 (Reuters) - A top US Democratic lawmaker is launching a new Nvidia inquiry exami
-  https://kfgo.com/2026/12/17/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-in-chip-smuggling-case/
-- [N] Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says | KFGO (Fargo) | 12-17 | https://kfgo.com/2026/12/17/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/
-- [N] Explainer-What next for Le Pen’s legal woes ahead of French presidential election | KFGO (Fargo) | 12-17 | https://kfgo.com/2026/12/17/explainer-what-next-for-le-pens-legal-woes-ahead-of-french-presidential-election/
-- [N] House lawmakers pass amended Protect College Sports Act | Higher Ed Dive | 12-16 | https://www.highereddive.com/news/house-lawmakers-pass-amended-protect-college-sports-act/886116/
-- [N] $192M project to extend light rail in St. Louis complete | Smart Cities Dive | 12-16 | https://www.smartcitiesdive.com/news/st-louis-light-rail-extension-red-line/885998/
-- [N] LA’s new mayor begins homelessness reforms by cutting ties with overseeing agency | Smart Cities Dive | 12-16 | https://www.smartcitiesdive.com/news/la-mayor-homelessness-reforms-lahsa-raman/886036/
-- [N] HEPI: Colleges’ costs up 4% in FY26 | Higher Ed Dive | 12-15 | https://www.highereddive.com/news/hepi-colleges-costs-up-4-in-fy26/885962/
-- [S] PASSHE delays vote on Mansfield campus closure until the spring | Higher Ed Dive | 12-15 | https://www.highereddive.com/news/passhe-delays-vote-on-mansfield-campus-closure-until-the-spring/885977/
-- [S] Critical services restored in settlement rescinding DOGE cuts, local officials say | Smart Cities Dive | 12-15 | https://www.smartcitiesdive.com/news/critical-services-restored-in-settlement-rescinding-doge-cuts-local-offici/877340/
+[NEW] The New School braces for more faculty and staff layoffs
+  2026-12-17 16:13Z | Higher Ed Dive (Center?)
+  The private institution’s structural deficit is well above initial projections for this fiscal year as it wrestles with rising healthcare co
+  https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
+[NEW] School choice temporary rule is unlawful, lawsuit charges
+  2026-12-17 15:36Z | K-12 Dive (Center?)
+  Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department 
+  https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
+[NEW] Final Exam: Test yourself on the past year’s K-12 news
+  2026-12-18 05:00Z | K-12 Dive (Center?)
+  From public school enrollment declines to the first nationwide school choice program’s pending launch, what did you learn from our stories i
+  https://www.k12dive.com/news/final-exam-test-k-12-news-2026/886257/
+[NEW] Moody’s issues negative outlook for districts, charters in 2027
+  2026-12-18 05:00Z | K-12 Dive (Center?)
+  The company predicts 2027 will be the third consecutive year that revenues will lag behind expenses for districts.
+  https://www.k12dive.com/news/K-12-school-districts-negative-outlook-2027/886233/
+- [N] Japan unveils data centre action plan, activists stress follow-through | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/japan-unveils-data-centre-action-plan-activists-stress-follow-through/
+- [N] Exclusive-ECB policymakers sparred over higher inflation projections, sources say | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/exclusive-ecb-policymakers-sparred-over-higher-inflation-projections-sources-say/
+- [N] At least 35 Thais recruited in Russia’s war with Ukraine, foreign minister says | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/
+- [N] First-year applications on Common App up 5% this admissions cycle | Higher Ed Dive | 12-17 | https://www.highereddive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886251/
+- [N] Intercity bus ridership grows with low fares, newer buses, station upgrades | Smart Cities Dive | 12-17 | https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/
+- [N] Harassment driving women away from local leadership, researchers say | Smart Cities Dive | 12-17 | https://www.smartcitiesdive.com/news/harassment-driving-women-away-from-local-leadership-researchers-say/886141/
+- [N] Federal student borrowing drops 13% amid new lending caps, analysis finds | Higher Ed Dive | 12-16 | https://www.highereddive.com/news/federal-student-borrowing-drops-13-amid-new-lending-caps-analysis-finds/886114/
+- [S] $192M project to extend light rail in St. Louis complete | Smart Cities Dive | 12-16 | https://www.smartcitiesdive.com/news/st-louis-light-rail-extension-red-line/885998/
 
 ## health (6)
-[NEW] CMS extends HealthCare.gov sign-up deadline amid enrollment friction
-  2026-12-16 09:33Z | Healthcare Dive (Center?)
-  Stricter ID checks enacted by the Trump administration are jamming the ACA sign-up process, raising concerns that eligible people won’t be a
-  https://www.healthcaredive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886012/
-[NEW] Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost
-  2026-12-17 10:00Z | KFF Health News (Not rated)
-  Parents and patients pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and among 
-  https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/
-[NEW] Planned Parenthood Sees ‘Redemption Arc’ as It Reopens Clinic in South
-  2026-12-17 10:00Z | KFF Health News (Not rated)
-  A New Orleans health center is one of only six Planned Parenthood facilities to open since Jan. 1, 2025. In the same period, more than 60 of
-  https://kffhealthnews.org/health-industry/planned-parenthood-clinics-abortion-closed-reproductive-care-louisiana-new-orleans/
-[NEW] Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements
-  2026-12-16 21:50Z | KFF Health News (Not rated)
-  The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affor
-  https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/
-- [N] Tampa General takes another legal swing at Eli Lilly’s 340B conditions | Healthcare Dive | 12-16 | https://www.healthcaredive.com/news/tampa-general-eli-lilly-340b-lawsuit/886049/
-- [S] 31 states opt to push back Medicaid work requirements: KFF | Healthcare Dive | 12-15 | https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/
+[NEW] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid
+  2026-12-18 10:00Z | KFF Health News (Not rated)
+  Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte exec
+  https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/
+[NEW] On Democrats’ To-Do List: Turn Promises Into Health Policy
+  2026-12-18 10:00Z | KFF Health News (Not rated)
+  Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to ma
+  https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/
+[NEW] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles
+  2026-12-18 10:00Z | KFF Health News (Not rated)
+  After big midterm election gains, Democrats face pressure to expand government health coverage. Republicans, the health industry, and financ
+  https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/
+[NEW] US spent $5.7 trillion on healthcare in 2025, CMS says
+  2026-12-17 11:35Z | Healthcare Dive (Center?)
+  Health spending continued to balloon last year as demand for services stayed high and care got increasingly complex, according to new data.
+  https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/
+- [N] Hospital margins weaken as costs keep climbing, Kaufman Hall finds | Healthcare Dive | 12-17 | https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/
+- [N] Nurses can’t be an afterthought in AI development, execs say | Healthcare Dive | 12-17 | https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/

@@ -1,131 +1,133 @@
-Untold digest file: front. Built 2026-12-17 10:03Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-18 10:02Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] DHS: Minnesota Democrats Push 'Politically Motivated' Prosecution of ICE Agent
-  2026-12-17 03:32Z | Breitbart (Right?)
-  The Department of Homeland Security blasted dangerous "sanctuary policies" of the state of Minnesota after a local county prosecutor put out
-  https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/
-[NEW] Minnesota charges against agent in Pretti killing set up state-federal legal battle
-  2026-12-16 18:55Z | PBS NewsHour (Center?)
-  Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, i
-  https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle
-[NEW] Dobbs didn't just send abortion back to the states. It opened the door for Congress
-  2026-12-17 05:00Z | Fox News (Lean Right?)
-  Dobbs didn't just send abortion back to the states. It returned the issue to Congress, and the 14th Amendment's word 'person' gives lawmaker
-  https://www.foxnews.com/opinion/dobbs-didnt-just-send-abortion-back-states-opened-door-congress
-[NEW] 5 holiday gifts for everyone left on your list
-  2026-12-17 05:00Z | Fox News (Lean Right?)
-  Shop last-minute gifts for teachers, coworkers and even your mail carriers, featuring picks from Baked by Melissa, Crock-Pot and more.
-  https://www.foxnews.com/deals/gifts-for-everyone-left-on-your-list
-- [N] Great movies for the whole family? They arrive once in a blue moon. | Christian Science Monitor | 12-17 | https://www.csmonitor.com/Arts-Culture/Movies/2026/1217/10-family-movies-red-balloon-big-night?icid=rss
-- [N] As Route 66 turned 100, I found an American story beyond what I expected | Christian Science Monitor | 12-17 | https://www.csmonitor.com/USA/Society/2026/1217/route-66-100th-anniversary-road-trip?icid=rss
-- [N] Trump’s G20 triumph for Russia | Washington Examiner | 12-17 | https://www.washingtonexaminer.com/opinion/editorials/4833563/trump-g20-triumph-russia/
-- [N] GOP group pressures Trump to stop Medicare Advantage cuts with six-figure spend | Washington Examiner | 12-17 | https://www.washingtonexaminer.com/policy/finance/4836044/gop-group-trump-medicare-advantage-cuts-ad/
-- [N] Democrats want to kill the Cruz school choice credit. Trump must stop them | Fox News | 12-17 | https://www.foxnews.com/opinion/democrats-want-kill-cruz-school-choice-credit-trump-must-stop-them
-- [N] Morning news brief | NPR | 12-17 | https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief
-- [N] The Defamation Case Involving E. Jean Carroll | The Dispatch | 12-17 | https://thedispatch.com/podcast/advisoryopinions/the-defamation-case-involving-e-jean-carroll/
-- [N] Man who plotted to behead King Charles sentenced to 20 years | CBS News | 12-17 | https://www.cbsnews.com/news/uk-terror-plot-king-charles-behead-ilyas-akhtar-lone-wolf-islamic-terrorism/
-- [N] How Big Is America’s AI Lead Over China? | The Dispatch | 12-17 | https://thedispatch.com/article/china-us-ai-race-anthropic-moonshot-compute/
-- [N] The Age of Malaise | The Dispatch | 12-17 | https://thedispatch.com/article/malaise-lethargy-duty-inertia/
-- [N] Trump vetoes Epstein files bill minutes before midnight deadline | CBS News | 12-17 | https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/
-- [N] Trump vetoes Epstein transparency bill, as lawmakers look to override | NPR | 12-17 | https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein
-- [N] Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912 | Breitbart | 12-17 | https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/
-- [N] Trump vetoes Epstein bill, setting up dramatic congressional override | Washington Examiner | 12-17 | https://www.washingtonexaminer.com/news/white-house/4837341/trump-veto-epstein-bill-congressional-override/
-- [N] Feds Charge Repeat Offenders in Subway Hammer Attack, Open 'Safe Passage' | Breitbart | 12-17 | https://www.breitbart.com/law-and-order/2026/12/16/feds-charge-repeat-offenders-in-subway-hammer-attack-open-safe-passage/
-- [N] Trump vetoes Epstein files bill at the last minute | The Hill | 12-17 | https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/
+[NEW] National Somali American Council accused of running $1.8 million child nutrition fraud operation
+  2026-12-18 03:06Z | Washington Examiner (Right)
+  The Minnesota attorney general’s office has brought a civil fraud case against the National Somali American Council, seeking to dissolve the
+  https://www.washingtonexaminer.com/news/investigations/4838673/national-somali-american-council-child-nutrition-fraud-operation/
+[NEW] Young French protesters say education has become a privilege, not a right
+  2026-12-18 05:00Z | Christian Science Monitor (Center)
+  Young people in France argue that the right to education has become restricted, thanks to vague admissions policies and too few university s
+  https://www.csmonitor.com/World/Europe/2026/1218/france-education-protests-parcoursup-public-university-admissions?icid=rss
+[NEW] Jack Smith may have misled Congress about seeking lawmakers’ texts, Grassley report suggests
+  2026-12-18 10:00Z | Washington Examiner (Right)
+  Former special counsel Jack Smith may have misled Congress about whether he sought the contents of lawmakers’ text messages during his inves
+  https://www.washingtonexaminer.com/news/justice/4838940/jack-smith-may-have-misled-congress-grassley-report/
+[NEW] Medicaid dollars should be spent on healthcare, not welfare
+  2026-12-18 10:00Z | Washington Examiner (Right)
+  Medicaid spending grew by 9.5% nationally this year and is projected to grow by another 8.2% next year, even as enrollment fell 4.4% this ye
+  https://www.washingtonexaminer.com/opinion/editorials/4836309/medicaid-dollars-healthcare-not-welfare/
+- [N] In the year’s 10 best films, the past and present often connect | Christian Science Monitor | 12-18 | https://www.csmonitor.com/Arts-Culture/Movies/2026/1218/top-ten-films-2026?icid=rss
+- [N] Morning news brief | NPR | 12-18 | https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief
+- [N] Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files | Fox News | 12-18 | https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files
+- [N] Christmas break in New York's public school system sparks backlash from frustrated parents and teachers | Fox News | 12-18 | https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers
+- [N] Officials to reboot investigation into deadly campsite shooting | CBS News | 12-18 | https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/
+- [N] Best College Football Betting Sites and Apps for 2026 | Fox News | 12-18 | https://www.foxnews.com/outkick-betting/best-college-football-betting-sites-apps-2026
+- [N] Trump’s Lies Are Getting Dumber | The Dispatch | 12-18 | https://thedispatch.com/article/trump-carroll-immunity-supreme-court/
+- [N] The Abject Failure of the Federal Measles Response | The Dispatch | 12-18 | https://thedispatch.com/article/rfk-jr-measles-outbreaks-failure/
+- [N] What Gen Z Is Doing Right | The Dispatch | 12-18 | https://thedispatch.com/article/gen-z-culture-economy-technology/
+- [N] 3 killed in latest U.S. strike on alleged drug boat in Caribbean | CBS News | 12-17 | https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/
+- [N] House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances | The Hill | 12-18 | https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/
+- [N] Plane reported missing in New Hampshire found abandoned in Canada | CBS News | 12-17 | https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/
+- [N] Marjorie Taylor Greene: Trump 'Absolutely Toxic,' No Republican Will Want His Endorsement | Breitbart | 12-18 | https://www.breitbart.com/clips/2026/12/17/marjorie-taylor-greene-trump-absolutely-toxic-no-republican-will-want-his-endorsement/
+- [N] California Court of Appeals Rules LADWP Cannot Be Held Liable for Palisades Fire Damages | Breitbart | 12-18 | https://www.breitbart.com/politics/2026/12/17/california-court-appeals-ladwp-not-held-liable-palisades-fire-damages/
+- [N] Houston Police Turn over Zero Illegal Aliens to ICE Since Mayor's Order | Breitbart | 12-18 | https://www.breitbart.com/immigration/2026/12/17/houston-police-turnover-zero-illegal-aliens-ice-mayors-order/
+- [N] Why Massie pointed to the Laken Riley Act while defending his Epstein bill | The Hill | 12-18 | https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/
 
 ## government (18)
-[NEW] Fargo legislator Jim Kasper resigns amid health issues
-  2026-12-16 17:58Z | North Dakota Monitor (Not rated)
-  Fargo Republican state Rep. Jim Kasper, who suffered a stroke, is resigning his seat in the North Dakota Legislature. Kasper’s resignation i
-  https://northdakotamonitor.com/2026/12/16/fargo-legislator-jim-kasper-resigns-amid-health-issues/
-[NEW] Lawmaker’s death before primary leads to bill to fix North Dakota election law
-  2026-12-16 11:00Z | North Dakota Monitor (Not rated)
-  North Dakota legislators and election officials are seeking to fill a gap in state law that was exposed by the death of a lawmaker earlier t
-  https://northdakotamonitor.com/2026/12/16/lawmakers-death-before-primary-leads-to-bill-to-fix-north-dakota-election-law/
-[NEW] Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments
-  2026-12-17 02:58Z | Minnesota Reformer (Lean Left?)
-  The 1,400-page bill that Minnesota Democrats passed in the final hours of the 2024 legislative session suffered another legal blow Tuesday, 
-  https://minnesotareformer.com/2026/12/16/minnesota-judge-strikes-down-more-of-2024-mega-omnibus-including-paid-leave-amendments/
-[NEW] Federal attention on Minnesota puts Minneapolis on edge
-  2026-12-16 21:45Z | Minnesota Reformer (Lean Left?)
-  Renewed national attention on Minnesota and reports of increased immigration agent sightings in Minneapolis have heightened fears among immi
-  https://minnesotareformer.com/2026/12/16/federal-attention-on-minnesota-puts-minneapolis-on-edge/
-- [N] Republican Sen.-elect Chris Knoll brings nursing home experience to the Legislature | Minnesota Reformer | 12-16 | https://minnesotareformer.com/2026/12/16/republican-sen-elect-chris-knoll-brings-nursing-home-experience-to-the-legislature/
-- [N] Senate votes to confirm Phil Axt to federal judge seat | North Dakota Monitor | 12-16 | https://northdakotamonitor.com/2026/12/16/senate-votes-to-confirm-phil-axt-to-federal-judge-seat/
-- [N] Josh Shapiro Is the Latest Democratic Governor To Embrace Trump's School Choice Tax Credit | Reason | 12-16 | https://reason.com/2026/12/16/josh-shapiro-is-the-latest-democratic-governor-to-embrace-trumps-school-choice-tax-credit/
-- [N] Supreme Court to decide constitutionality of large-capacity magazine bans | SCOTUSblog | 12-16 | https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/
-- [N] Supreme Court vacates lower court ruling that found Alabama congressional map to be racially discriminatory | SCOTUSblog | 12-16 | https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/
-- [N] Meet the Kid Capitalists Who've Made Nearly $10 Million | Reason | 12-16 | https://reason.com/2026/12/16/meet-the-kid-capitalists-whove-made-nearly-10-million/
-- [N] Brickbat: Needs Further Study | Reason | 12-17 | https://reason.com/2026/12/17/brickbat-needs-further-study/
-- [N] Deluzio taps former Fetterman finance director as he readies Senate challenge | Politico Politics | 12-16 | https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701
-- [N] Pregnancy center network faces $1M fine and injunction over abortion pill reversal claims | Stateline | 12-16 | https://stateline.org/2026/12/16/pregnancy-center-network-faces-1m-fine-and-injunction-over-abortion-pill-reversal-claims/
-- [N] National healthcare spending in 2025 outpaced economy for third year, researchers say | Stateline | 12-16 | https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/
-- [N] Google to allow schools to opt out of its AI features in billion-dollar FTC settlement | Stateline | 12-16 | https://stateline.org/2026/12/16/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/
-- [N] Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit | SCOTUSblog | 12-16 | https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/
-- [N] Republicans’ newest 2028 problem: Texas | Politico Politics | 12-16 | https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261
-- [N] Could Texas swing purple? | Politico Politics | 12-16 | https://www.politico.com/video/2026/12/16/could-texas-swing-purple-2256156
+[NEW] CoreCivic denies Minnesota health inspectors access to Appleton detention facility
+  2026-12-17 15:38Z | Minnesota Reformer (Lean Left?)
+  Regulators from the Minnesota Department of Health appeared unannounced at the Appleton immigrant detention center on Tuesday, and were deni
+  https://minnesotareformer.com/2026/12/17/corecivic-denies-minnesota-health-inspectors-access-to-appleton-detention-facility/
+[NEW] North Dakota population tops 800,000 for the first time
+  2026-12-17 21:48Z | North Dakota Monitor (Not rated)
+  North Dakota population growth is outpacing the nation as whole, topping 800,000 for the first time, according to U.S. Census estimates. Nor
+  https://northdakotamonitor.com/2026/12/17/north-dakota-population-tops-800000-for-the-first-time/
+[NEW] Walz renames Minnesota House office building after Melissa Hortman
+  2026-12-17 19:53Z | Minnesota Reformer (Lean Left?)
+  Gov. Tim Walz signed an executive order Thursday renaming the State Office Building after the late House Speaker Melissa Hortman. The State 
+  https://minnesotareformer.com/2026/12/17/walz-renames-minnesota-house-office-building-after-melissa-hortman/
+[NEW] States look to fine Walmart, Amazon for low-wage workers on Medicaid
+  2026-12-17 14:42Z | Stateline (Not rated)
+  More states are looking to force large corporations such as Walmart and Amazon to help shoulder health insurance costs when a significant nu
+  https://stateline.org/2026/12/17/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid/
+- [N] We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On | Reason | 12-18 | https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/
+- [N] ACLU files four lawsuits over alleged abuses during Operation Metro Surge | Minnesota Reformer | 12-17 | https://minnesotareformer.com/2026/12/17/aclu-files-four-lawsuits-over-alleged-abuses-during-operation-metro-surge/
+- [N] Who writes the Supreme Court's unsigned emergency orders? | SCOTUSblog | 12-17 | https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/
+- [N] School voucher program in GOP mega-bill faces federal suit 2 weeks before start date | North Dakota Monitor +1 | 12-17 | https://northdakotamonitor.com/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/
+- [N] Population growth at historic low; 17 states and DC saw losses | North Dakota Monitor +1 | 12-17 | https://northdakotamonitor.com/2026/12/17/repub/population-growth-at-historic-low-17-states-and-dc-saw-losses/
+- [N] Trump administration doubles down on push to exclude some noncitizens from census count | Stateline +1 | 12-17 | https://stateline.org/2026/12/17/repub/trump-administration-doubles-down-on-push-to-exclude-some-noncitizens-from-census-count/
+- [N] The nation’s cartoonists on the week in politics | Politico Politics | 12-18 | https://www.politico.com/gallery/2026/12/18/the-nations-cartoonists-on-the-week-in-politics-01220245
+- [N] Brickbat: A Man's Home Is No Longer His Castle | Reason | 12-18 | https://reason.com/2026/12/18/brickbat-a-mans-home-is-no-longer-his-castle/
+- [N] Open Thread | Reason | 12-18 | https://reason.com/volokh/2026/12/18/open-thread-422/
+- [N] Greg Casar is prepared to push his party to the left | Politico Politics | 12-18 | https://www.politico.com/video/2026/12/18/greg-casar-is-prepared-to-push-his-party-to-the-left-2258207
+- [N] America’s death penalty faces a new reckoning in the states | Stateline | 12-17 | https://stateline.org/2026/12/17/americas-death-penalty-faces-a-new-reckoning-in-the-states/
+- [N] Trump administration stumbles over basic questions at third-country removal oral argument | SCOTUSblog | 12-17 | https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/
+- [N] Court adds major cases to oral argument docket | SCOTUSblog | 12-17 | https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/
+- [N] Lutnick takes the hot seat | Politico Politics | 12-17 | https://www.politico.com/video/2026/12/17/lutnick-takes-the-hot-seat-2257094
 
-## economics (9)
-[NEW] How engineers at American Express, U.S. Bank own AI work
-  2026-12-16 05:52Z | Banking Dive (Center?); CIO Dive (Center?)
-  Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs.
-  https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955/
-  https://www.ciodive.com/news/american-express-us-bank-engineering-AI/877295/
-[NEW] Citi’s compliance chief is leaving next year
-  2026-12-16 12:24Z | Banking Dive (Center?)
-  Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.
-  https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062/
-[NEW] HUD investigating SouthState over mortgage lending
-  2026-12-16 12:21Z | Banking Dive (Center?)
-  SouthState Bank’s five-year, $8.3 billion plan to serve certain communities may run afoul of the Fair Housing Act, the Department of Housing
-  https://www.bankingdive.com/news/hud-investigating-southstate-over-mortgage-lending/886059/
-[NEW] AI Exposure and the Rise of Labor Market Pessimism
-  2026-12-16 15:00Z | Liberty Street Economics (Not rated)
-  There is growing evidence that artificial intelligence (AI) is changing the labor market. AI is reshaping the tasks workers perform, and rec
-  https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/
+## economics (12)
+[NEW] Effective Tax Rates Have Moved Closer to Statutory Rates
+  2026-12-17 22:38Z | Tax Foundation (Not rated)
+  Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory 
+  https://taxfoundation.org/blog/global-effective-tax-rates-statutory/
+[NEW] Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy
+  2026-12-17 20:30Z | Federal Reserve press releases (Not rated)
+  Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect c
+  https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
+[NEW] AI-enabled attacks top of mind for the Fed: Bowman
+  2026-12-17 12:23Z | Banking Dive (Center?)
+  Regulators are working together and with the intelligence community, and are sharing information with banks as it’s received to bolster bank
+  https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/
+[NEW] Federal Reserve Board issues enforcement action with former employee of Heritage State Bank
+  2026-12-17 16:00Z | Federal Reserve press releases (Not rated)
+  Federal Reserve Board issues enforcement action with former employee of Heritage State Bank
+  https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
+- [N] Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank | Federal Reserve press releases | 12-17 | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
+- [N] DOJ blasts JPMorgan, other banks in debanking report | Banking Dive | 12-17 | https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/
+- [N] Senators press regulators on banks’ cyber preparedness | Banking Dive | 12-17 | https://www.bankingdive.com/news/occ-fed-fdic-banks-cybersecurity-examiners-senate-banking/886135/
+- [N] Creating Tokenized Money | Liberty Street Economics | 12-17 | https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
+- [N] After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework | Tax Foundation | 12-17 | https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a/
 - [S] 2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027 | Tax Foundation | 12-15 | https://taxfoundation.org/podcast/all/2026-tax-policy-review/
-- [S] Corporate Tax Rates Around the World, 2026 | Tax Foundation | 12-14 | https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026/
-- [S] Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada | Tax Foundation | 12-11 | https://taxfoundation.org/blog/section-338-tariffs-canada/
 - [S] The New York Fed DSGE Model Forecast— December 2026 | Liberty Street Economics | 12-11 | https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
 - [S] When Flood Insurance Prices Reflect Risk, Who Stays Covered? | Liberty Street Economics | 12-14 | https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/
 
 ## defense (12)
-[NEW] Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program
-  2026-12-16 20:10Z | Defense News (Center?)
+[NEW] Hegseth announces expansion of Drone Dominance program to 8 categories
+  2026-12-17 16:00Z | Defense News (Center?)
   Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categor
-  https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/
-[NEW] Army’s new munitions tracker uses AI to forecast usage, solve problems
-  2026-12-16 22:26Z | Defense One (Not rated)
-  The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.
-  https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/
-[NEW] Pentagon sees decade-long slip in aircraft readiness rates: GAO
-  2026-12-16 19:50Z | Breaking Defense (Not rated)
-  The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and su
-  https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/
-[NEW] Defense Business Brief: 1:1 with the Army’s chief weapons buyer
-  2026-12-17 02:05Z | Defense One (Not rated)
-  
-  https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/
-- [N] Senators prepared to work through weekend as NDAA remains unresolved | Defense News | 12-17 | https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/
-- [N] Army names Lockheed ‘deployment manager’ for Next Gen Command and Control | Breaking Defense | 12-16 | https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/
-- [N] US Army sends crewless cargo ship on 90-day logistics trial | Defense News | 12-16 | https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/
-- [N] Military Readiness in an Age of Contractor-Managed Infrastructure | War on the Rocks | 12-17 | https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/
-- [N] Nuclear threats justify further investment in the Sentinel ICBM | Breaking Defense | 12-16 | https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm/
-- [N] Europe’s Glue: NATO 3.0 and the Risk of Fragmentation | War on the Rocks | 12-17 | https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/
-- [N] The estimated cost of the Sentinel ICBM program has doubled | Defense One | 12-16 | https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/
-- [S] “Thirty Days, Not Years”: Shortening Workforce Training Pipelines | War on the Rocks | 12-16 | https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/
+  https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/
+[NEW] Senator says Army chief’s nomination held due to lack of confidence in Hegseth
+  2026-12-17 20:45Z | Defense News (Center?)
+  Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a "vote of no confidenc
+  https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/
+[NEW] North Korea’s Emerging Drone-Enabled Way of War
+  2026-12-18 08:30Z | War on the Rocks (Not rated)
+  What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since
+  https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/
+[NEW] Powering America’s drone dominance starts with domestic battery manufacturing
+  2026-12-17 20:16Z | Breaking Defense (Not rated)
+  [Sponsored] Building reliable supply chains is critical to meeting increasing demand for battery capacity.
+  https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/
+- [N] EU defense R&D fund to cover railgun, lasers and drone swarms in 2027 | Defense News | 12-17 | https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/
+- [N] Outcomes from the G20 Summit | War on the Rocks | 12-17 | https://warontherocks.com/outcomes-from-the-g20-summit/
+- [N] From Taurus to Leopards: Germany splashes $22 billion on major defense programs | Breaking Defense | 12-17 | https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/
+- [N] Inside a deceptive, global, AI-powered Russian recruiting campaign | Defense One | 12-17 | https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/
+- [N] Europe selects MBDA-led consortium to advance hypersonic interceptor program | Breaking Defense | 12-17 | https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/
+- [N] Defense firms can use Chinese AI for now, but new rules may loom ahead | Defense One | 12-17 | https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/
+- [N] Judge: Trump admin cannot tie security grants to election-rule changes | Defense One | 12-17 | https://www.defenseone.com/policy/2026/12/judge-trump-security-grants-election-changes/417871/
+- [S] Military Readiness in an Age of Contractor-Managed Infrastructure | War on the Rocks | 12-17 | https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/
 
 ## law (3)
-[NEW] Do You Have More Integrity Than A DOJ Attorney? — See Also
-  2026-12-17 00:13Z | Above the Law (Lean Left?)
-  Choose Your Own Failure : Remember those Choose Your Own Adventure books? Well, the Trump administration has tried -- over and over -- to pu
-  https://abovethelaw.com/2026/12/do-you-have-more-integrity-than-a-doj-attorney-see-also/
-[NEW] Two Schools Lap The Field For SCOTUS Clerks
-  2026-12-16 23:32Z | Above the Law (Lean Left?)
-  Over five terms, the top spot came down to a single clerkship. The post Two Schools Lap The Field For SCOTUS Clerks appeared first on Above 
-  https://abovethelaw.com/2026/12/two-schools-lap-the-field-for-scotus-clerks/
-[NEW] A Victory Lap To Gloat Over My Most Prescient 2026 Predictions That Came To Pass During A Pretty Sucky Year
-  2026-12-16 22:45Z | Above the Law (Lean Left?)
-  It was a pretty acute microcosm of the year as a whole: two-thirds terrible. The post A Victory Lap To Gloat Over My Most Prescient 2026 Pre
-  https://abovethelaw.com/2026/12/a-victory-lap-to-gloat-over-my-most-prescient-2026-predictions-that-came-to-pass-during-a-pretty-sucky-year/
+[NEW] Putting Trump’s Worst Judicial Picks On A Wanted Poster Is A Choice — See Also
+  2026-12-18 00:33Z | Above the Law (Lean Left?)
+  Trump's Judicial Nominees Deserve The Roast, Judges Don't Deserve The Wanted Poster: It's December, Senator. The Naughty List was right ther
+  https://abovethelaw.com/2026/12/putting-trumps-worst-judicial-picks-on-a-wanted-poster-is-a-choice-see-also/
+[NEW] The Lawyer Population Is Booming In One State More Than Anywhere Else
+  2026-12-18 00:00Z | Above the Law (Lean Left?)
+  While others shed lawyers, this one added them the fastest. The post The Lawyer Population Is Booming In One State More Than Anywhere Else a
+  https://abovethelaw.com/2026/12/the-lawyer-population-is-booming-in-one-state-more-than-anywhere-else/
+[NEW] An Illinois Judge Throws The AI Baby Out With The Bathwater
+  2026-12-17 23:16Z | Above the Law (Lean Left?)
+  Arguments should be evaluated on their merits, not on where they came from. The post An Illinois Judge Throws The AI Baby Out With The Bathw
+  https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/

@@ -1,127 +1,126 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] Fargo legislator Jim Kasper resigns amid health issues
-  2026-12-16 17:58Z | North Dakota Monitor (Not rated)
-  Fargo Republican state Rep. Jim Kasper, who suffered a stroke, is resigning his seat in the North Dakota Legislature. Kasper’s resignation i
-  https://northdakotamonitor.com/2026/12/16/fargo-legislator-jim-kasper-resigns-amid-health-issues/
+(government) [NEW] CoreCivic denies Minnesota health inspectors access to Appleton detention facility
+  2026-12-17 15:38Z | Minnesota Reformer (Lean Left?)
+  Regulators from the Minnesota Department of Health appeared unannounced at the Appleton immigrant detention center on Tuesday, and were deni
+  https://minnesotareformer.com/2026/12/17/corecivic-denies-minnesota-health-inspectors-access-to-appleton-detention-facility/
 
-(atom) [NEW] Accelerator-assisted search for muonium-to-antimuonium conversion using laser ionization
-  2026-12-17 00:00Z | arXiv physics.acc-ph (Not rated); arXiv hep-ex (Not rated)
-  arXiv:2612.26720v1 Announce Type: cross Abstract: Muonium-to-antimuonium conversion provides a promising approach to search for physics beyo
-  https://arxiv.org/abs/2612.26720
-  https://arxiv.org/abs/2612.26720
-
-(defense) [NEW] Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program
-  2026-12-16 20:10Z | Defense News (Center?)
+(defense) [NEW] Hegseth announces expansion of Drone Dominance program to 8 categories
+  2026-12-17 16:00Z | Defense News (Center?)
   Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categor
-  https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/
+  https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/
 
-(government) [NEW] Lawmaker’s death before primary leads to bill to fix North Dakota election law
-  2026-12-16 11:00Z | North Dakota Monitor (Not rated)
-  North Dakota legislators and election officials are seeking to fill a gap in state law that was exposed by the death of a lawmaker earlier t
-  https://northdakotamonitor.com/2026/12/16/lawmakers-death-before-primary-leads-to-bill-to-fix-north-dakota-election-law/
+(government) [NEW] North Dakota population tops 800,000 for the first time
+  2026-12-17 21:48Z | North Dakota Monitor (Not rated)
+  North Dakota population growth is outpacing the nation as whole, topping 800,000 for the first time, according to U.S. Census estimates. Nor
+  https://northdakotamonitor.com/2026/12/17/north-dakota-population-tops-800000-for-the-first-time/
 
-(defense) [NEW] Army’s new munitions tracker uses AI to forecast usage, solve problems
-  2026-12-16 22:26Z | Defense One (Not rated)
-  The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.
-  https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/
+(government) [NEW] Walz renames Minnesota House office building after Melissa Hortman
+  2026-12-17 19:53Z | Minnesota Reformer (Lean Left?)
+  Gov. Tim Walz signed an executive order Thursday renaming the State Office Building after the late House Speaker Melissa Hortman. The State 
+  https://minnesotareformer.com/2026/12/17/walz-renames-minnesota-house-office-building-after-melissa-hortman/
 
-(government) [NEW] Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments
-  2026-12-17 02:58Z | Minnesota Reformer (Lean Left?)
-  The 1,400-page bill that Minnesota Democrats passed in the final hours of the 2024 legislative session suffered another legal blow Tuesday, 
-  https://minnesotareformer.com/2026/12/16/minnesota-judge-strikes-down-more-of-2024-mega-omnibus-including-paid-leave-amendments/
+(science) [NEW] Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics
+  2026-12-17 17:10Z | Phys.org Physics (Center?)
+  For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's the
+  https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html
 
-(government) [NEW] Federal attention on Minnesota puts Minneapolis on edge
-  2026-12-16 21:45Z | Minnesota Reformer (Lean Left?)
-  Renewed national attention on Minnesota and reports of increased immigration agent sightings in Minneapolis have heightened fears among immi
-  https://minnesotareformer.com/2026/12/16/federal-attention-on-minnesota-puts-minneapolis-on-edge/
+(defense) [NEW] Senator says Army chief’s nomination held due to lack of confidence in Hegseth
+  2026-12-17 20:45Z | Defense News (Center?)
+  Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a "vote of no confidenc
+  https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/
 
-(government) [NEW] Republican Sen.-elect Chris Knoll brings nursing home experience to the Legislature
-  2026-12-16 13:00Z | Minnesota Reformer (Lean Left?)
-  Republican Sen.-elect Chris Knoll, a nursing home administrator, was moved by pandemic-era nursing home lockdown policies to run for office.
-  https://minnesotareformer.com/2026/12/16/republican-sen-elect-chris-knoll-brings-nursing-home-experience-to-the-legislature/
+(supplychain) [NEW] 3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania
+  2026-12-17 10:02Z | Trucking Dive (Center?)
+  Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.
+  https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/
 
-(agriculture) [NEW] Balancing Wheat Yield and Protein
-  2026-12-16 15:22Z | Red River Farm Network (Not rated)
-  Despite challenging wheat prices, the crop remains an important component of the rotation for many Northern Plains farmers. “Wheat is[more] 
-  https://www.rrfn.com/2026/12/16/balancing-wheat-yield-and-protein/
+(business) [NEW] Tech Bytes: Microsoft software pricing shift means higher costs for CIOs
+  2026-12-17 07:00Z | CIO Dive (Center?)
+  The FinOps Foundation also added a new AI billing standard as executives keep their sights on budgets.
+  https://www.ciodive.com/news/tech-bytes-microsoft-software-pricing-shift-higher-costs-cio/886092/
 
-(agriculture) [NEW] Brazilian Soybean Crop Estimate Reduced
-  2026-12-16 15:17Z | Red River Farm Network (Not rated)
-  Weather concerns are prompting analysts to lower their Brazilian soybean production estimates. Soybean and Corn Advisor President Michael Co
-  https://www.rrfn.com/2026/12/16/brazilian-soybean-crop-estimate-reduced/
+(agriculture) [NEW] Petersen to Continue as Minnesota Ag Commissioner
+  2026-12-17 13:48Z | Red River Farm Network (Not rated)
+  Minnesota Agriculture Commissioner Thom Petersen will continue in that role in Governor-elect Amy Klobuchar’s administration. During a recen
+  https://www.rrfn.com/2026/12/17/petersen-to-continue-as-minnesota-ag-commissioner/
 
-(defense) [NEW] Pentagon sees decade-long slip in aircraft readiness rates: GAO
-  2026-12-16 19:50Z | Breaking Defense (Not rated)
-  The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and su
-  https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/
+(government) [NEW] States look to fine Walmart, Amazon for low-wage workers on Medicaid
+  2026-12-17 14:42Z | Stateline (Not rated)
+  More states are looking to force large corporations such as Walmart and Amazon to help shoulder health insurance costs when a significant nu
+  https://stateline.org/2026/12/17/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid/
 
-(concrete) [NEW] No more NDAs: Cities demand transparency as data center backlash grows
-  2026-12-16 10:12Z | Construction Dive (Not rated)
-  Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, pane
-  https://www.constructiondive.com/news/no-more-ndas-cities-demand-transparency-data-center-backlash/886004/
+(science) [NEW] A century of quantum spin: From probing protons to searching for dark matter
+  2026-12-17 14:20Z | Phys.org Physics (Center?)
+  From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spi
+  https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html
 
-(atom) [NEW] Search for three top quark production in single-lepton, same-sign dilepton, and multilepton final states in proton-proton collisions at $\sqrt{s}$ = 13 TeV
-  2026-12-17 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.25344v1 Announce Type: new Abstract: A search for the standard model production of three top quarks is presented. The data analyz
-  https://arxiv.org/abs/2612.25344
+(science) [NEW] Quantum firms urge rapid adoption of quantum communication protocols amid AI advances
+  2026-12-17 13:00Z | Physics World (Center?)
+  The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communicati
+  https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/
 
-(atom) [NEW] Ditau Mass Reconstruction for TeV-Scale Resonances at the HL-LHC: Kinematic, Likelihood-Based and Machine-Learning Methods
-  2026-12-17 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.25532v1 Announce Type: cross Abstract: Searches for new physics involving tau lepton pairs have been widely studied at colliders.
-  https://arxiv.org/abs/2612.25532
+(science) [NEW] Could spacetime behave like a quantum fluid?
+  2026-12-17 10:52Z | Physics World (Center?)
+  Interactions between hypothetical atoms of geometry may create collective excitations that gently modulate an emerging universe’s expansion 
+  https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/
 
-(supplychain) [NEW] Railcar Shortage Ahead? 200,000 Old Cars Face Replacement
-  2026-12-16 21:55Z | FreightWaves (Center?)
-  Rail freight is surging, but the railcar replacement math is getting tight. Trinity Rail says about 200,000 railcars are 40+ years old, whil
-  https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement
+(science) [NEW] Antineutrinos Uncover Gaps in Interaction Models
+  2026-12-16 10:00Z | Physics (APS) (Not rated)
+  Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experime
+  http://link.aps.org/doi/10.1103/Physics.19.s158
 
-(agriculture) [NEW] FSIS Staff Relocation Moves Forward
-  2026-12-16 12:16Z | Red River Farm Network (Not rated)
-  A federal court order blocked USDA from closing or eliminating offices at eight of its agencies this past fall. However,[more] The post FSIS
-  https://www.rrfn.com/2026/12/16/fsis-staff-relocation-moves-forward/
+(atom) [NEW] Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields
+  2026-12-18 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2607.06458v5 Announce Type: replace-cross Abstract: Analytical modeling of a plasma wakefield driven by a relativistic proton beam is 
+  https://arxiv.org/abs/2607.06458
 
-(news) [NEW] DHS: Minnesota Democrats Push 'Politically Motivated' Prosecution of ICE Agent
-  2026-12-17 03:32Z | Breitbart (Right?)
-  The Department of Homeland Security blasted dangerous "sanctuary policies" of the state of Minnesota after a local county prosecutor put out
-  https://www.breitbart.com/immigration/2026/12/16/dhs-minnesota-democrats-push-politically-motivated-prosecution-ice-agent/
+(supplychain) [NEW] No deal at G20: US-Mexico freight braces for more trade uncertainty
+  2026-12-17 20:19Z | FreightWaves (Center?)
+  Manufacturers continue expanding in Mexico, but tariff uncertainty and unresolved trade issues could discourage new companies from entering 
+  https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty
 
-(news) [NEW] Minnesota charges against agent in Pretti killing set up state-federal legal battle
-  2026-12-16 18:55Z | PBS NewsHour (Center?)
-  Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, i
-  https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle
+(supplychain) [NEW] Truckers applaud Congress’ passage of foreign connected vehicle ban
+  2026-12-17 18:26Z | FreightWaves (Center?)
+  Congress passed connected vehicle restrictions Thursday, drawing support from trucking groups concerned about foreign-sourced technology. Th
+  https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban
 
-(local) [NEW] Federal school choice proposed rule divides speakers
-  2026-12-17 05:00Z | K-12 Dive (Center?)
-  Speakers delivered praise, criticism — and lots of suggestions — for the Education Freedom Tax Credit’s final rule during a Treasury and IRS
-  https://www.k12dive.com/news/federal-school-choice-proposed-rule-divides-speakers/885973/
+(agriculture) [NEW] Put Residual Nitrogen to Work
+  2026-12-17 13:53Z | Red River Farm Network (Not rated)
+  With fertilizer costs weighing on farm profitability, farmers may want to reconsider their crop rotation plans to capitalize on nutrients[mo
+  https://www.rrfn.com/2026/12/17/put-residual-nitrogen-to-work/
 
-(local) [NEW] Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC
-  2026-12-16 17:00Z | K-12 Dive (Center?)
-  The Federal Trade Commission said Google violated a children’s privacy law in integrating Gemini into Google Search without parental consent
-  https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084/
+(local) [NEW] The New School braces for more faculty and staff layoffs
+  2026-12-17 16:13Z | Higher Ed Dive (Center?)
+  The private institution’s structural deficit is well above initial projections for this fiscal year as it wrestles with rising healthcare co
+  https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
 
-(science) [NEW] SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments
-  2026-12-16 18:00Z | Phys.org Physics (Center?)
-  SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the hi
-  https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html
+(local) [NEW] School choice temporary rule is unlawful, lawsuit charges
+  2026-12-17 15:36Z | K-12 Dive (Center?)
+  Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department 
+  https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
 
-(poetry) [NEW] 8 Magazines You Gotta Submit To Right Now!
-  2026-12-14 18:05Z | Sub Club (new calls) (Center?)
-  Detailed Personalized Notes + 107 More Opportunities Recently Opened & Closing Soon
-  https://www.submityourwriting.com/p/8-magazines-you-gotta-submit-to-right-17d
+(government) [NEW] We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On
+  2026-12-18 01:22Z | Reason (Lean Right?)
+  Maybe Walmart should take over the state judiciary?
+  https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/
 
-(defense) [NEW] Defense Business Brief: 1:1 with the Army’s chief weapons buyer
-  2026-12-17 02:05Z | Defense One (Not rated)
+(government) [NEW] ACLU files four lawsuits over alleged abuses during Operation Metro Surge
+  2026-12-17 19:11Z | Minnesota Reformer (Lean Left?)
+  The American Civil Liberties Union of Minnesota has filed four lawsuits on behalf of Minnesotans who say they suffered abuse from federal ag
+  https://minnesotareformer.com/2026/12/17/aclu-files-four-lawsuits-over-alleged-abuses-during-operation-metro-surge/
+
+(government) [NEW] Who writes the Supreme Court's unsigned emergency orders?
+  2026-12-17 15:00Z | SCOTUSblog (Not rated)
   
-  https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/
+  https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/
 
-(defense) [NEW] Senators prepared to work through weekend as NDAA remains unresolved
-  2026-12-17 01:20Z | Defense News (Center?)
-  Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.
-  https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/
+(poetry) [NEW] 36 Literary Magazines People Will Still Be Reading After You Die
+  2026-12-17 16:49Z | Sub Club (new calls) (Center?)
+  Publish somewhere that’ll help your work outlive you! ✷ Cool Lists & Rankings
+  https://www.submityourwriting.com/p/36-literary-magazines-people-will
 
-(defense) [NEW] Army names Lockheed ‘deployment manager’ for Next Gen Command and Control
-  2026-12-16 20:48Z | Breaking Defense (Not rated)
-  The $90 million ceiling will ensure delivery execution and optimization across software and hardware with existing C2 and network capabiliti
-  https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/
+(science) [NEW] New form of radioactive decay may have been hiding in plain sight
+  2026-12-18 09:00Z | Physics World (Center?)
+  Proposed alpha-beta decay would combine two familiar mechanisms into a single quantum process The post New form of radioactive decay may hav
+  https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/
