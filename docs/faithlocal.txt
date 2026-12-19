@@ -1,71 +1,72 @@
-Untold digest file: faithlocal. Built 2026-12-18 10:02Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-19 09:52Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (10)
-[NEW] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’
-  2026-12-17 18:02Z | Lutheran Witness (Not rated)
-  Lutheranism contains both sense and sensibility, but far greater than either is faith, which is neither an emotion nor a mathematical proof.
-  https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
-[NEW] The Gospel Is Bigger Than Conversions and Culture Wars
-  2026-12-17 11:00Z | Christianity Today (Center?)
-  During my junior year of high school, I remember turning on the local news and seeing a story that is burned into my memory. Bay Area Fellow
-  https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/
-[NEW] John Wilson’s Year of Reading—2026
-  2026-12-18 06:00Z | First Things (Lean Right?)
-  Ah, dear readers, the end of another year approaches. For 2026, I am hewing to a strict ten entries, capped by a Book of the Year, much as I
-  https://firstthings.com/john-wilsons-year-of-reading-2026/
-[NEW] Nativity Exhibit in Bethlehem Draws Thousands, Including Local Muslims
-  2026-12-17 11:00Z | Christianity Today (Center?)
-  On a rainy Saturday in early December, an energetic group of 25 students from a private Latin grade school in Bethlehem sat in rows before a
-  https://www.christianitytoday.com/2026/12/bethlehem-christmas-nativity-encounter-jerusalem/
+## faith (11)
+[NEW] Church work student enrollment on the rise
+  2026-12-18 20:16Z | LCMS Reporter (Not rated)
+  After dropping to an all-time low in 2022–2023, enrollment in undergraduate church work programs across the Concordia University System is e
+  https://reporter.lcms.org/2026/church-work-student-enrollment-on-the-rise/
+[NEW] Boards hold last meetings of 2026
+  2026-12-18 19:04Z | LCMS Reporter (Not rated)
+  The LCMS Board for International Mission, Board for National Mission, Council of Presidents and Board of Directors held their regularly sche
+  https://reporter.lcms.org/2026/boards-hold-last-meetings-of-2026/
+[NEW] Harry Potter and the Cursed Meme
+  2026-12-18 17:20Z | First Things (Lean Right?)
+  The editors discuss the new Chronicles of Narnia adaptation and the feminization of Aslan, the controversy surrounding “Malfoid” and fan fic
+  https://firstthings.com/harry-potter-and-the-cursed-meme/
+[NEW] Use of Bible Apps Surges in Parts of Africa
+  2026-12-18 11:00Z | Christianity Today (Center?)
+  Peter Jerry gathers with 40 worshipers on Sundays in Solademi, an agrarian community northeast of Lagos, Nigeria. No building in the area ca
+  https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/
+- [N] Decoding and Deciphering the Past | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/decoding-deciphering-the-past-book-of-lost-languages-review/
+- [N] Postliberal Theology at Yale | First Things | 12-18 | https://firstthings.com/postliberal-theology-at-yale/
 - [S] ‘Equally valued and necessary’: Welcoming children with special needs in worship | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
-- [S] A ‘Set Apart to Serve’ Christmas poem | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/a-set-apart-to-serve-christmas-poem/
-- [S] At War with Normal | First Things | 12-17 | https://firstthings.com/at-war-with-normal/
-- [S] Small Prophets Is Comedy at Its Best | First Things | 12-17 | https://firstthings.com/small-prophets-is-comedy-at-its-best/
-- [S] Admiring Christ Is Not Following Him | Christianity Today | 12-16 | https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/
+- [S] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’ | Lutheran Witness | 12-17 | https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
+- [S] The Gospel Is Bigger Than Conversions and Culture Wars | Christianity Today | 12-17 | https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/
+- [S] John Wilson’s Year of Reading—2026 | First Things | 12-18 | https://firstthings.com/john-wilsons-year-of-reading-2026/
 - [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
 
 ## local (12)
-[NEW] The New School braces for more faculty and staff layoffs
-  2026-12-17 16:13Z | Higher Ed Dive (Center?)
-  The private institution’s structural deficit is well above initial projections for this fiscal year as it wrestles with rising healthcare co
-  https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
-[NEW] School choice temporary rule is unlawful, lawsuit charges
-  2026-12-17 15:36Z | K-12 Dive (Center?)
-  Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department 
-  https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
-[NEW] Final Exam: Test yourself on the past year’s K-12 news
-  2026-12-18 05:00Z | K-12 Dive (Center?)
-  From public school enrollment declines to the first nationwide school choice program’s pending launch, what did you learn from our stories i
-  https://www.k12dive.com/news/final-exam-test-k-12-news-2026/886257/
-[NEW] Moody’s issues negative outlook for districts, charters in 2027
-  2026-12-18 05:00Z | K-12 Dive (Center?)
-  The company predicts 2027 will be the third consecutive year that revenues will lag behind expenses for districts.
-  https://www.k12dive.com/news/K-12-school-districts-negative-outlook-2027/886233/
-- [N] Japan unveils data centre action plan, activists stress follow-through | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/japan-unveils-data-centre-action-plan-activists-stress-follow-through/
-- [N] Exclusive-ECB policymakers sparred over higher inflation projections, sources say | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/exclusive-ecb-policymakers-sparred-over-higher-inflation-projections-sources-say/
-- [N] At least 35 Thais recruited in Russia’s war with Ukraine, foreign minister says | KFGO (Fargo) | 12-18 | https://kfgo.com/2026/12/18/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/
-- [N] First-year applications on Common App up 5% this admissions cycle | Higher Ed Dive | 12-17 | https://www.highereddive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886251/
-- [N] Intercity bus ridership grows with low fares, newer buses, station upgrades | Smart Cities Dive | 12-17 | https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/
-- [N] Harassment driving women away from local leadership, researchers say | Smart Cities Dive | 12-17 | https://www.smartcitiesdive.com/news/harassment-driving-women-away-from-local-leadership-researchers-say/886141/
-- [N] Federal student borrowing drops 13% amid new lending caps, analysis finds | Higher Ed Dive | 12-16 | https://www.highereddive.com/news/federal-student-borrowing-drops-13-amid-new-lending-caps-analysis-finds/886114/
-- [S] $192M project to extend light rail in St. Louis complete | Smart Cities Dive | 12-16 | https://www.smartcitiesdive.com/news/st-louis-light-rail-extension-red-line/885998/
+[NEW] Minnesota | North Dakota High School Basketball Scoreboard
+  2026-12-19 09:19Z | KFGO (Fargo) (Not rated)
+  Minnesota | North Dakota High School Basketball Scoreboard from Friday games of December 18, 2026 North Dakota BOYS PREP BASKETBALL Beulah 5
+  https://kfgo.com/2026/12/19/minnesota-north-dakota-high-school-basketball-scoreboard/
+[NEW] Over 100 incidents of ICE enforcement documented near schools
+  2026-12-18 16:39Z | K-12 Dive (Center?)
+  The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations,
+  https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/
+[NEW] Doug’s Dime: Want To Be A Veternarian
+  2026-12-19 09:46Z | KFGO (Fargo) (Not rated)
+  There are 133,000 veterinarians in the United States, but just 9,000 of them work with animals destined to become food, such as cattle and h
+  https://kfgo.com/2026/12/19/dougs-dime-49/
+[NEW] US Treasury lifts sanctions on six companies and nine tankers
+  2026-12-19 09:16Z | KFGO (Fargo) (Not rated)
+  DUBAI, Dec 19 (Reuters) - The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network
+  https://kfgo.com/2026/12/19/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/
+- [N] Feds finalize increased pay rates for H-1B visa holders, other foreign workers | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372/
+- [N] California Community Colleges failed to halt financial aid fraud, audit finds | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/california-community-colleges-failed-to-halt-financial-aid-fraud-audit-fin/886381/
+- [N] Only 8 transit projects opened in 2026 | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/
+- [N] How 2 cities are bolstering eviction prevention | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/
+- [N] Houston’s new ICE policy triggers federal lawsuit | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/
+- [S] The New School braces for more faculty and staff layoffs | Higher Ed Dive | 12-17 | https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
+- [S] School choice temporary rule is unlawful, lawsuit charges | K-12 Dive | 12-17 | https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
+- [S] Federal school choice proposed rule divides K-12 stakeholders | K-12 Dive | 12-17 | https://www.k12dive.com/news/federal-school-choice-proposed-rule-divides-speakers/885973/
 
 ## health (6)
-[NEW] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid
+[NEW] Healthcare costs are expected to become more volatile in 2027
+  2026-12-18 13:00Z | Healthcare Dive (Center?)
+  Employers may need to reassess how they manage their benefits in order to provide plans that meet employees’ needs while offering some measu
+  https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/
+[NEW] HHS reins in 340B discounts for STD, tuberculosis clinics
+  2026-12-18 12:00Z | Healthcare Dive (Center?)
+  New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received fr
+  https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/
+[NEW] California sues CMS for blocking $2.3B in Medicaid funding
+  2026-12-18 11:25Z | Healthcare Dive (Center?)
+  The state alleges the CMS unlawfully stopped the funds due to California’s political opposition to the Trump administration. Financing for C
+  https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/
+[SEEN SINCE 2026-12-18] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid
   2026-12-18 10:00Z | KFF Health News (Not rated)
   Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte exec
   https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/
-[NEW] On Democrats’ To-Do List: Turn Promises Into Health Policy
-  2026-12-18 10:00Z | KFF Health News (Not rated)
-  Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to ma
-  https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/
-[NEW] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles
-  2026-12-18 10:00Z | KFF Health News (Not rated)
-  After big midterm election gains, Democrats face pressure to expand government health coverage. Republicans, the health industry, and financ
-  https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/
-[NEW] US spent $5.7 trillion on healthcare in 2025, CMS says
-  2026-12-17 11:35Z | Healthcare Dive (Center?)
-  Health spending continued to balloon last year as demand for services stayed high and care got increasingly complex, according to new data.
-  https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183/
-- [N] Hospital margins weaken as costs keep climbing, Kaufman Hall finds | Healthcare Dive | 12-17 | https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/
-- [N] Nurses can’t be an afterthought in AI development, execs say | Healthcare Dive | 12-17 | https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/
+- [S] On Democrats’ To-Do List: Turn Promises Into Health Policy | KFF Health News | 12-18 | https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/
+- [S] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles | KFF Health News | 12-18 | https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/

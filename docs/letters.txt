@@ -1,53 +1,50 @@
-Untold digest file: letters. Built 2026-12-18 10:02Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-19 09:52Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (6)
-[NEW] 36 Literary Magazines People Will Still Be Reading After You Die
-  2026-12-17 16:49Z | Sub Club (new calls) (Center?)
-  Publish somewhere that’ll help your work outlive you! ✷ Cool Lists & Rankings
-  https://www.submityourwriting.com/p/36-literary-magazines-people-will
-[NEW] The Award-Winning Novels of 2026
+## poetry (3)
+[NEW] Here’s what’s making us happy this week.
+  2026-12-18 19:54Z | Literary Hub (Not rated)
+  We’re on the last spool of 2026, dear readers. Tis the season for frantic gift guide perusal, nervous reflection, and too much eggnog at the
+  https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/
+[NEW] Lit Hub Daily: December 18, 2026
+  2026-12-18 11:30Z | Literary Hub (Not rated)
+  Demetris Papadimitropoulos recommends great queer books from 2026 by Yoon Ha Lee, Jane Schoenbrun, and Morgan Thomas, and more! | Lit Hub Re
+  https://lithub.com/lit-hub-daily-december-18-2026/
+[SEEN SINCE 2026-12-18] The Award-Winning Novels of 2026
   2026-12-18 09:00Z | Literary Hub (Not rated)
   Daniel Kraus’s tale of a fallen angel on a WWI battlefield bagged the Pulitzer, Hannah Lillith Assadi’s portrait of a Palestinian exile won 
   https://lithub.com/the-award-winning-novels-of-2026/
-[NEW] 14 Great Queer Books from 2026
-  2026-12-18 08:50Z | Literary Hub (Not rated)
-  The video store in Jane Schoenbrun’s “Public Access Afterworld” has gone to the trouble of organizing its stock into genres without putting 
-  https://lithub.com/14-great-queer-books-from-2026/
-[NEW] Five Great Parenting Books That Go Beyond “How To”
-  2026-12-18 08:45Z | Literary Hub (Not rated)
-  For the past 20 years, I have been learning from communities around the world about how they support children’s agency. My book, Smart and C
-  https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/
-- [S] 8 Magazines You Gotta Submit To Right Now! | Sub Club (new calls) | 12-14 | https://www.submityourwriting.com/p/8-magazines-you-gotta-submit-to-right-17d
-- [S] Do Agents Want Your Micro Fiction & Story Collections? + 10 Agents For You | Sub Club (new calls) | 12-16 | https://www.submityourwriting.com/p/do-agents-want-your-micro-fiction
 
 ## deepdives (6)
-[NEW] The End Of Empathy
-  2026-12-17 15:40Z | Noema (Not rated)
-  The post The End Of Empathy appeared first on NOEMA .
-  https://www.noemamag.com/the-end-of-empathy
-[NEW] The search for dark matter
-  2026-12-17 11:01Z | Aeon (Not rated)
-  Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch
-  https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter
-[NEW] The afterlife of certainty
-  2026-12-17 11:00Z | Aeon (Not rated)
-  In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick K
-  https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide
+[NEW] Doulas at the threshold
+  2026-12-18 11:00Z | Aeon (Not rated)
+  The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Har
+  https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
 [SEEN SINCE 2026-12-16] Structural limits
   2026-12-15 11:00Z | Aeon (Not rated)
   AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Gresl
   https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
+[SEEN SINCE 2026-12-14] Do forests feel?
+  2026-12-14 11:01Z | Aeon (Not rated)
+  From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watc
+  https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
+[SEEN SINCE 2026-12-18] The End Of Empathy
+  2026-12-17 15:40Z | Noema (Not rated)
+  The post The End Of Empathy appeared first on NOEMA .
+  https://www.noemamag.com/the-end-of-empathy
 - [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 - [S] 2027 Is Our Last Chance To Control AI | Noema | 12-14 | https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
 
-## latin (2)
-[SEEN SINCE 2026-12-17] RC Bulletin ~ December 16, 2026
-  2026-12-16 16:58Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets | ScienceDaily 2,800-Year-Old Channel Network 
+## latin (3)
+[NEW] This Day in Ancient History: ante diem iv idus decembres
+  2026-12-18 14:38Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
+  https://rogueclassicism.com/2026/12/18/this-day-in-ancient-history-ante-diem-iv-idus-decembres-5/
+[NEW] RC Bulletin ~ December 28, 2026
+  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Biblical Archaeology Society – More Monumental Jerusalem Waterworks Discovered Waste worth having: Pompeii poo pile discovery 
+  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
   https://rogueclassicism.com/2026/12/16/rc-bulletin-december-16-2026/
-  https://rogueclassicism.com/2026/12/15/rc-bulletin-december-15-2026/
 [SEEN SINCE 2026-12-17] This Day in Ancient History: ante diem xvii kalendas januarias
-  2026-12-16 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  2026-12-16 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   ca. 250 A.D. — martyrdom of Albina at Formia
   https://rogueclassicism.com/2026/12/16/this-day-in-ancient-history-ante-diem-xvii-kalendas-januarias-5/
-  https://rogueclassicism.com/2026/12/15/this-day-in-ancient-history-ante-diem-xviii-kalendas-januarias-5/

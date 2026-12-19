@@ -1,61 +1,62 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] School voucher program in GOP mega-bill faces federal suit 2 weeks before start date
+[NEW] US Senate clears 5-year farm bill with delay to SNAP funding changes
+  2026-12-18 18:28Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
+  WASHINGTON — The U.S. Senate sent a five-year farm bill to President Donald Trump’s desk Friday morning, capping a years-long negotiation wi
+  https://minnesotareformer.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+  https://stateline.org/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+  https://northdakotamonitor.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+
+[NEW] Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing
+  2026-12-18 23:22Z | CBS News (Lean Left?); Breitbart (Right?)
+  Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.
+  https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/
+  https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/
+
+[NEW] Senators press regulators on banks’ cyber preparedness
+  2026-12-18 15:26Z | CIO Dive (Center?); Banking Dive (Center?)
+  Sen. Mark Warner pressed banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistan
+  https://www.ciodive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886236/
+  https://www.bankingdive.com/news/occ-fed-fdic-banks-cybersecurity-examiners-senate-banking/886135/
+
+[NEW] Americans’ support for single-payer healthcare hits record high: Gallup
+  2026-12-18 14:58Z | HR Dive (Center?); Healthcare Dive (Center?)
+  For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democra
+  https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/
+  https://www.healthcaredive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886293/
+
+[NEW] RC Bulletin ~ December 28, 2026
+  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Biblical Archaeology Society – More Monumental Jerusalem Waterworks Discovered Waste worth having: Pompeii poo pile discovery 
+  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
+  https://rogueclassicism.com/2026/12/16/rc-bulletin-december-16-2026/
+
+[NEW] AI-enabled attacks top of mind for the Fed: Bowman
+  2026-12-18 10:57Z | Cybersecurity Dive (Center?); Banking Dive (Center?)
+  Regulators are working together and with the intelligence community, and are sharing information with banks as it’s received to bolster bank
+  https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/
+  https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/
+
+[NEW] Waabi autonomous trucks delivering cement for Crusoe data center project
+  2026-12-18 09:47Z | Construction Dive (Not rated); Trucking Dive (Center?)
+  The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.
+  https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/
+  https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/
+
+[NEW] Population growth at historic low; 17 states and DC saw losses
+  2026-12-18 12:00Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
+  New U.S. Census Bureau estimates show the nation’s population in a historic slowdown this year, but not yet dropping as some experts had pre
+  https://minnesotareformer.com/2026/12/18/repub/population-growth-at-historic-low-17-states-and-dc-saw-losses/
+  https://stateline.org/2026/12/17/population-growth-at-historic-low-17-states-and-dc-saw-losses/
+
+[SEEN SINCE 2026-12-18] School voucher program in GOP mega-bill faces federal suit 2 weeks before start date
   2026-12-17 22:30Z | North Dakota Monitor (Not rated); Stateline (Not rated)
   WASHINGTON — A coalition of public school districts, advocates and families sued the Trump administration Thursday, aiming to effectively bl
   https://northdakotamonitor.com/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/
   https://stateline.org/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/
 
-[NEW] New York City passes bill tightening oversight on Amazon delivery model
+[SEEN SINCE 2026-12-18] New York City passes bill tightening oversight on Amazon delivery model
   2026-12-17 17:01Z | Retail Dive (Center?); Supply Chain Dive (Center?)
   Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from 
   https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/
   https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/
-
-[NEW] Trump Commerce secretary defends administration’s actions on Nvidia exports
-  2026-12-17 21:47Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
-  WASHINGTON — U.S. Secretary of Commerce Howard Lutnick repeatedly denied responsibility for advanced Nvidia computing chips being funneled t
-  https://minnesotareformer.com/2026/12/17/repub/trump-commerce-secretary-defends-administrations-actions-on-nvidia-exports/
-  https://northdakotamonitor.com/2026/12/17/repub/trump-commerce-secretary-defends-administrations-actions-on-nvidia-exports/
-
-[NEW] Population growth at historic low; 17 states and DC saw losses
-  2026-12-17 21:39Z | North Dakota Monitor (Not rated); Stateline (Not rated)
-  New U.S. Census Bureau estimates show the nation’s population in a historic slowdown this year, but not yet dropping as some experts had pre
-  https://northdakotamonitor.com/2026/12/17/repub/population-growth-at-historic-low-17-states-and-dc-saw-losses/
-  https://stateline.org/2026/12/17/population-growth-at-historic-low-17-states-and-dc-saw-losses/
-
-[NEW] MGM Resorts debuts $280M Aria remodel amid luxury focus in Vegas
-  2026-12-17 10:33Z | Construction Dive (Not rated); Facilities Dive (Center?)
-  More than 3,200 guest rooms will be redesigned as part of the operator’s strategy to deploy capital toward luxury offerings to drive long-te
-  https://www.constructiondive.com/news/mgm-resorts-debuts-280m-aria-remodel-amid-luxury-focus-in-vegas/886151/
-  https://www.facilitiesdive.com/news/mgm-resorts-debuts-280m-aria-remodel-amid-luxury-focus-in-vegas/885941/
-
-[NEW] Congress overrides Trump veto of Epstein transparency bill in bipartisan rebuke
-  2026-12-17 15:20Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  WASHINGTON — Congress voted Thursday to override President Donald Trump’s veto of legislation to force disclosure of additional files relate
-  https://northdakotamonitor.com/2026/12/17/repub/trump-vetoes-epstein-transparency-bill-override-vote-expected/
-  https://minnesotareformer.com/2026/12/17/repub/trump-vetoes-epstein-transparency-bill-override-vote-expected/
-
-[NEW] Trump administration doubles down on push to exclude some noncitizens from census count
-  2026-12-17 14:33Z | Stateline (Not rated); Minnesota Reformer (Lean Left?)
-  When the U.S. Department of Justice quietly withdrew a major 1988 memo that said the census must count immigrants who are in the United Stat
-  https://stateline.org/2026/12/17/repub/trump-administration-doubles-down-on-push-to-exclude-some-noncitizens-from-census-count/
-  https://minnesotareformer.com/2026/12/17/repub/trump-administration-doubles-down-on-push-to-exclude-some-noncitizens-from-census-count/
-
-[SEEN SINCE 2026-12-17] Allstate, MetLife and Athene hit by wave of attacks targeting insurers
-  2026-12-16 16:11Z | CIO Dive (Center?); Cybersecurity Dive (Center?)
-  Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks.
-  https://www.ciodive.com/news/allstate-metlife-athene-insurance-attacks-AI/886090/
-  https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/
-
-[SEEN SINCE 2026-12-17] RC Bulletin ~ December 16, 2026
-  2026-12-16 16:58Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets | ScienceDaily 2,800-Year-Old Channel Network 
-  https://rogueclassicism.com/2026/12/16/rc-bulletin-december-16-2026/
-  https://rogueclassicism.com/2026/12/15/rc-bulletin-december-15-2026/
-
-[SEEN SINCE 2026-12-17] This Day in Ancient History: ante diem xvii kalendas januarias
-  2026-12-16 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  ca. 250 A.D. — martyrdom of Albina at Formia
-  https://rogueclassicism.com/2026/12/16/this-day-in-ancient-history-ante-diem-xvii-kalendas-januarias-5/
-  https://rogueclassicism.com/2026/12/15/this-day-in-ancient-history-ante-diem-xviii-kalendas-januarias-5/

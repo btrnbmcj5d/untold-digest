@@ -1,126 +1,129 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] CoreCivic denies Minnesota health inspectors access to Appleton detention facility
-  2026-12-17 15:38Z | Minnesota Reformer (Lean Left?)
-  Regulators from the Minnesota Department of Health appeared unannounced at the Appleton immigrant detention center on Tuesday, and were deni
-  https://minnesotareformer.com/2026/12/17/corecivic-denies-minnesota-health-inspectors-access-to-appleton-detention-facility/
+(local) [NEW] Minnesota | North Dakota High School Basketball Scoreboard
+  2026-12-19 09:19Z | KFGO (Fargo) (Not rated)
+  Minnesota | North Dakota High School Basketball Scoreboard from Friday games of December 18, 2026 North Dakota BOYS PREP BASKETBALL Beulah 5
+  https://kfgo.com/2026/12/19/minnesota-north-dakota-high-school-basketball-scoreboard/
 
-(defense) [NEW] Hegseth announces expansion of Drone Dominance program to 8 categories
-  2026-12-17 16:00Z | Defense News (Center?)
-  Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categor
-  https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/
+(concrete) [NEW] Waabi autonomous trucks delivering cement for Crusoe data center project
+  2026-12-18 09:47Z | Construction Dive (Not rated); Trucking Dive (Center?)
+  The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.
+  https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/
+  https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/
 
-(government) [NEW] North Dakota population tops 800,000 for the first time
-  2026-12-17 21:48Z | North Dakota Monitor (Not rated)
-  North Dakota population growth is outpacing the nation as whole, topping 800,000 for the first time, according to U.S. Census estimates. Nor
-  https://northdakotamonitor.com/2026/12/17/north-dakota-population-tops-800000-for-the-first-time/
+(agriculture) [NEW] WestBred Wheat Report
+  2026-12-18 19:46Z | Red River Farm Network (Not rated)
+  In the WestBred Wheat Report, Technical Product Manager Justin Berg highlights WestBred wheat varieties that best handle drought stress. Lis
+  https://www.rrfn.com/2026/12/18/westbred-wheat-report-54/
 
-(government) [NEW] Walz renames Minnesota House office building after Melissa Hortman
-  2026-12-17 19:53Z | Minnesota Reformer (Lean Left?)
-  Gov. Tim Walz signed an executive order Thursday renaming the State Office Building after the late House Speaker Melissa Hortman. The State 
-  https://minnesotareformer.com/2026/12/17/walz-renames-minnesota-house-office-building-after-melissa-hortman/
+(science) [NEW] A Festive Ring Accelerator for the Holidays
+  2026-12-19 09:00Z | Hackaday (Not rated)
+  The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods,
+  https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/
 
-(science) [NEW] Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics
-  2026-12-17 17:10Z | Phys.org Physics (Center?)
-  For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's the
-  https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html
+(government) [NEW] North Dakota approves battery storage, wind farm, grid upgrade for data center
+  2026-12-18 20:06Z | North Dakota Monitor (Not rated)
+  North Dakota utility regulators on Friday approved a battery storage project that will pair with a solar farm and potential data center in C
+  https://northdakotamonitor.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/
 
-(defense) [NEW] Senator says Army chief’s nomination held due to lack of confidence in Hegseth
-  2026-12-17 20:45Z | Defense News (Center?)
-  Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a "vote of no confidenc
-  https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/
+(government) [NEW] Walz says goodbye in last press conference as Minnesota governor
+  2026-12-18 19:36Z | Minnesota Reformer (Lean Left?)
+  Gov. Tim Walz thanked Minnesotans in a farewell address Friday for the eight years they trusted him to lead Minnesota during some of the sta
+  https://minnesotareformer.com/2026/12/18/walz-says-goodbye-in-last-press-conference-as-minnesota-governor/
 
-(supplychain) [NEW] 3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania
-  2026-12-17 10:02Z | Trucking Dive (Center?)
-  Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.
-  https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/
+(government) [NEW] Commentary: Minnesota judge makes the right call on Constitution’s single-subject rule — again
+  2026-12-18 12:00Z | Minnesota Reformer (Lean Left?)
+  Ramsey County District Court Judge Leonardo Castro, who was appointed by DFL Gov. Mark Dayton in 2012, ruled in 2024 that a victorious DFL H
+  https://minnesotareformer.com/2026/12/18/minnesota-judge-makes-the-right-call-on-constitutions-single-subject-rule-again/
 
-(business) [NEW] Tech Bytes: Microsoft software pricing shift means higher costs for CIOs
-  2026-12-17 07:00Z | CIO Dive (Center?)
-  The FinOps Foundation also added a new AI billing standard as executives keep their sights on budgets.
-  https://www.ciodive.com/news/tech-bytes-microsoft-software-pricing-shift-higher-costs-cio/886092/
+(government) [NEW] What even is the beleaguered North Dakota Development Fund? A quick guide to ND public capital
+  2026-12-18 11:00Z | North Dakota Monitor (Not rated)
+  This story originally published on Technical.ly. Join their weekly newsletter to keep up with all things tech and startups in North Dakota. 
+  https://northdakotamonitor.com/2026/12/18/nd-legacy-fund-vs-growth-fund-vs-development-fund/
 
-(agriculture) [NEW] Petersen to Continue as Minnesota Ag Commissioner
-  2026-12-17 13:48Z | Red River Farm Network (Not rated)
-  Minnesota Agriculture Commissioner Thom Petersen will continue in that role in Governor-elect Amy Klobuchar’s administration. During a recen
-  https://www.rrfn.com/2026/12/17/petersen-to-continue-as-minnesota-ag-commissioner/
+(supplychain) [NEW] Mary Kay taps R&D vet to serve as chief supply chain officer
+  2026-12-18 11:35Z | Supply Chain Dive (Center?)
+  Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty compa
+  https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/
 
-(government) [NEW] States look to fine Walmart, Amazon for low-wage workers on Medicaid
-  2026-12-17 14:42Z | Stateline (Not rated)
-  More states are looking to force large corporations such as Walmart and Amazon to help shoulder health insurance costs when a significant nu
-  https://stateline.org/2026/12/17/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid/
+(science) [NEW] Measuring Spin-Polarized Bosons at the Large Hadron Collider
+  2026-12-17 10:00Z | Physics (APS) (Not rated)
+  Author(s): Marric Stephens New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Physics 19, s151] Publis
+  http://link.aps.org/doi/10.1103/Physics.19.s151
 
-(science) [NEW] A century of quantum spin: From probing protons to searching for dark matter
-  2026-12-17 14:20Z | Phys.org Physics (Center?)
-  From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spi
-  https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html
+(government) [NEW] US Senate clears 5-year farm bill with delay to SNAP funding changes
+  2026-12-18 18:28Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
+  WASHINGTON — The U.S. Senate sent a five-year farm bill to President Donald Trump’s desk Friday morning, capping a years-long negotiation wi
+  https://minnesotareformer.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+  https://stateline.org/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+  https://northdakotamonitor.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
 
-(science) [NEW] Quantum firms urge rapid adoption of quantum communication protocols amid AI advances
-  2026-12-17 13:00Z | Physics World (Center?)
-  The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communicati
-  https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/
+(defense) [NEW] From the departure of two top Army leaders to a new campaign plan: 2026 in review
+  2026-12-18 20:00Z | Breaking Defense (Not rated)
+  The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a st
+  https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/
 
-(science) [NEW] Could spacetime behave like a quantum fluid?
-  2026-12-17 10:52Z | Physics World (Center?)
-  Interactions between hypothetical atoms of geometry may create collective excitations that gently modulate an emerging universe’s expansion 
-  https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/
+(supplychain) [NEW] Campbell’s freight costs pushed higher by truck driver shortage
+  2026-12-18 07:35Z | Supply Chain Dive (Center?)
+  The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.
+  https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/
 
-(science) [NEW] Antineutrinos Uncover Gaps in Interaction Models
-  2026-12-16 10:00Z | Physics (APS) (Not rated)
-  Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experime
-  http://link.aps.org/doi/10.1103/Physics.19.s158
+(business) [NEW] How AI cost management shaped FinOps this year
+  2026-12-18 07:00Z | CIO Dive (Center?)
+  As the bills piled up, CIOs grappled with scaling adoption while keeping spend in check. And then FinOps entered the chat.
+  https://www.ciodive.com/news/how-ai-cost-management-shaped-finops-2026/886228/
 
-(atom) [NEW] Exact 1D Nonlinear Solutions for Proton-Driven Plasma Wakefields
-  2026-12-18 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2607.06458v5 Announce Type: replace-cross Abstract: Analytical modeling of a plasma wakefield driven by a relativistic proton beam is 
-  https://arxiv.org/abs/2607.06458
+(news) [NEW] Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter
+  2026-12-19 03:56Z | Breitbart (Right?)
+  The Minnesota Legislature's 2027 session calendar names a break for Eid and a break for Passover but makes no mention of Easter, according t
+  https://www.breitbart.com/politics/2026/12/18/minnesota-legislature-names-eid-and-passover-breaks-for-2027-but-not-easter/
 
-(supplychain) [NEW] No deal at G20: US-Mexico freight braces for more trade uncertainty
-  2026-12-17 20:19Z | FreightWaves (Center?)
-  Manufacturers continue expanding in Mexico, but tariff uncertainty and unresolved trade issues could discourage new companies from entering 
-  https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty
+(news) [NEW] Minnesota legislature drops Easter from calendar despite keeping other religious holidays
+  2026-12-19 02:33Z | Washington Examiner (Right)
+  Minnesota lawmakers removed Easter from the state’s legislative calendar despite keeping other religious holidays on the schedule, sparking 
+  https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/
 
-(supplychain) [NEW] Truckers applaud Congress’ passage of foreign connected vehicle ban
-  2026-12-17 18:26Z | FreightWaves (Center?)
-  Congress passed connected vehicle restrictions Thursday, drawing support from trucking groups concerned about foreign-sourced technology. Th
-  https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban
+(local) [NEW] Over 100 incidents of ICE enforcement documented near schools
+  2026-12-18 16:39Z | K-12 Dive (Center?)
+  The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations,
+  https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/
 
-(agriculture) [NEW] Put Residual Nitrogen to Work
-  2026-12-17 13:53Z | Red River Farm Network (Not rated)
-  With fertilizer costs weighing on farm profitability, farmers may want to reconsider their crop rotation plans to capitalize on nutrients[mo
-  https://www.rrfn.com/2026/12/17/put-residual-nitrogen-to-work/
+(agriculture) [NEW] Dry Bean Scene
+  2026-12-19 09:44Z | Red River Farm Network (Not rated)
+  In the Dry Bean Scene, we learn a small crop in 2026 resulted in attractive contracts for the upcoming year.[more] The post Dry Bean Scene f
+  https://www.rrfn.com/2026/12/19/dry-bean-scene-444/
 
-(local) [NEW] The New School braces for more faculty and staff layoffs
-  2026-12-17 16:13Z | Higher Ed Dive (Center?)
-  The private institution’s structural deficit is well above initial projections for this fiscal year as it wrestles with rising healthcare co
-  https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
+(agriculture) [NEW] Canola Minute
+  2026-12-19 09:41Z | Red River Farm Network (Not rated)
+  Northern Canola Growers Association Executive Director Barry Coleman talks about the recent canola research conference. Click here. The post
+  https://www.rrfn.com/2026/12/19/canola-minute-401/
 
-(local) [NEW] School choice temporary rule is unlawful, lawsuit charges
-  2026-12-17 15:36Z | K-12 Dive (Center?)
-  Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department 
-  https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
+(science) [NEW] What is fluctuation engineering? How light in the dark can reshape materials
+  2026-12-18 18:00Z | Phys.org Physics (Center?)
+  There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other exte
+  https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html
 
-(government) [NEW] We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On
-  2026-12-18 01:22Z | Reason (Lean Right?)
-  Maybe Walmart should take over the state judiciary?
-  https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/
+(science) [NEW] Reading hidden polarization patterns with quantum light
+  2026-12-18 15:20Z | Phys.org Physics (Center?)
+  Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, thi
+  https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html
 
-(government) [NEW] ACLU files four lawsuits over alleged abuses during Operation Metro Surge
-  2026-12-17 19:11Z | Minnesota Reformer (Lean Left?)
-  The American Civil Liberties Union of Minnesota has filed four lawsuits on behalf of Minnesotans who say they suffered abuse from federal ag
-  https://minnesotareformer.com/2026/12/17/aclu-files-four-lawsuits-over-alleged-abuses-during-operation-metro-surge/
+(science) [NEW] To speed up muons, scientists have to make them sluggish first
+  2026-12-18 12:40Z | Phys.org Physics (Center?)
+  Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accel
+  https://phys.org/news/2026-12-muons-scientists-sluggish.html
 
-(government) [NEW] Who writes the Supreme Court's unsigned emergency orders?
-  2026-12-17 15:00Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/who-writes-the-supreme-courts-unsigned-emergency-orders/
+(science) [NEW] Festive physics: from the world’s smallest Christmas tree to ultraviolet deer
+  2026-12-18 15:00Z | Physics World (Center?)
+  The latest research and stories about the holiday season The post Festive physics: from the world’s smallest Christmas tree to ultraviolet d
+  https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/
 
-(poetry) [NEW] 36 Literary Magazines People Will Still Be Reading After You Die
-  2026-12-17 16:49Z | Sub Club (new calls) (Center?)
-  Publish somewhere that’ll help your work outlive you! ✷ Cool Lists & Rankings
-  https://www.submityourwriting.com/p/36-literary-magazines-people-will
+(science) [NEW] Magical leaves and dug-up poetry: Books in brief
+  2026-12-18 00:00Z | Nature News (Center?)
+  Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.
+  https://www.nature.com/articles/d41586-026-04046-3
 
-(science) [NEW] New form of radioactive decay may have been hiding in plain sight
-  2026-12-18 09:00Z | Physics World (Center?)
-  Proposed alpha-beta decay would combine two familiar mechanisms into a single quantum process The post New form of radioactive decay may hav
-  https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/
+(government) [NEW] School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students
+  2026-12-18 21:50Z | Reason (Lean Right?)
+  The National School Board Association and the Southern Poverty Law Center are worried that students will leave public schools—and take their
+  https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/
