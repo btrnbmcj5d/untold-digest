@@ -1,129 +1,130 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(local) [NEW] Minnesota | North Dakota High School Basketball Scoreboard
-  2026-12-19 09:19Z | KFGO (Fargo) (Not rated)
-  Minnesota | North Dakota High School Basketball Scoreboard from Friday games of December 18, 2026 North Dakota BOYS PREP BASKETBALL Beulah 5
-  https://kfgo.com/2026/12/19/minnesota-north-dakota-high-school-basketball-scoreboard/
+(agriculture) [NEW] MN Beef Update
+  2026-12-19 10:13Z | Red River Farm Network (Not rated)
+  In the Minnesota Beef Update, American National CattleWomen’s President-Elect Debbie Chute from Aitkin, Minnesota offers information on the 
+  https://www.rrfn.com/2026/12/19/mn-beef-update-264/
 
-(concrete) [NEW] Waabi autonomous trucks delivering cement for Crusoe data center project
-  2026-12-18 09:47Z | Construction Dive (Not rated); Trucking Dive (Center?)
-  The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.
-  https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/
-  https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/
+(agriculture) [NEW] MFU Minute
+  2026-12-19 10:06Z | Red River Farm Network (Not rated)
+  In this midweek message from Minnesota Farmers Union President Gary Wertish, we get an upate on the farm bill process.[more] The post MFU Mi
+  https://www.rrfn.com/2026/12/19/mfu-minute-201/
 
-(agriculture) [NEW] WestBred Wheat Report
-  2026-12-18 19:46Z | Red River Farm Network (Not rated)
-  In the WestBred Wheat Report, Technical Product Manager Justin Berg highlights WestBred wheat varieties that best handle drought stress. Lis
-  https://www.rrfn.com/2026/12/18/westbred-wheat-report-54/
+(agriculture) [NEW] MN Corn Matters
+  2026-12-19 10:03Z | Red River Farm Network (Not rated)
+  MAIZALL is a collaboration between corn grower organizations from the U.S., Brazil and Argentina. MAIZALL President Chad Willis, who farms[m
+  https://www.rrfn.com/2026/12/19/mn-corn-matters-208/
 
-(science) [NEW] A Festive Ring Accelerator for the Holidays
-  2026-12-19 09:00Z | Hackaday (Not rated)
-  The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods,
-  https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/
+(crypto) [NEW] Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication
+  2026-12-20 09:36Z | IACR News (Center?)
+  ePrint Report: Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication Re
+  https://iacr.org/news/item/31069
 
-(government) [NEW] North Dakota approves battery storage, wind farm, grid upgrade for data center
-  2026-12-18 20:06Z | North Dakota Monitor (Not rated)
-  North Dakota utility regulators on Friday approved a battery storage project that will pair with a solar farm and potential data center in C
-  https://northdakotamonitor.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/
+(news) [NEW] Minnesota lawmakers restore Easter to legislative calendar after widespread backlash
+  2026-12-20 00:09Z | Fox News (Lean Right?)
+  Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome rev
+  https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash
 
-(government) [NEW] Walz says goodbye in last press conference as Minnesota governor
-  2026-12-18 19:36Z | Minnesota Reformer (Lean Left?)
-  Gov. Tim Walz thanked Minnesotans in a farewell address Friday for the eight years they trusted him to lead Minnesota during some of the sta
-  https://minnesotareformer.com/2026/12/18/walz-says-goodbye-in-last-press-conference-as-minnesota-governor/
+(government) [NEW] Today in Supreme Court History: December 19, 1940
+  2026-12-19 12:00Z | Reason (Lean Right?)
+  12/19/1940: U.S. v. Darby argued. The post Today in Supreme Court History: December 19, 1940 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/19/today-in-supreme-court-history-december-19-1940-8/
 
-(government) [NEW] Commentary: Minnesota judge makes the right call on Constitution’s single-subject rule — again
-  2026-12-18 12:00Z | Minnesota Reformer (Lean Left?)
-  Ramsey County District Court Judge Leonardo Castro, who was appointed by DFL Gov. Mark Dayton in 2012, ruled in 2024 that a victorious DFL H
-  https://minnesotareformer.com/2026/12/18/minnesota-judge-makes-the-right-call-on-constitutions-single-subject-rule-again/
+(math) [NEW] Lean kernel challenge – stage 1 report
+  2026-12-20 03:44Z | Terence Tao (Center?)
+  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
+  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
 
-(government) [NEW] What even is the beleaguered North Dakota Development Fund? A quick guide to ND public capital
-  2026-12-18 11:00Z | North Dakota Monitor (Not rated)
-  This story originally published on Technical.ly. Join their weekly newsletter to keep up with all things tech and startups in North Dakota. 
-  https://northdakotamonitor.com/2026/12/18/nd-legacy-fund-vs-growth-fund-vs-development-fund/
+(science) [NEW] Two-tesla field shifts exciton energies by a record amount in a layered semiconductor
+  2026-12-19 14:00Z | Phys.org Physics (Center?)
+  A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Tech
+  https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html
 
-(supplychain) [NEW] Mary Kay taps R&D vet to serve as chief supply chain officer
-  2026-12-18 11:35Z | Supply Chain Dive (Center?)
-  Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty compa
-  https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/
+(supplychain) [NEW] Why truckload capacity didn’t recover in 2026
+  2026-12-20 01:30Z | FreightWaves (Center?)
+  Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover i
+  https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026
 
-(science) [NEW] Measuring Spin-Polarized Bosons at the Large Hadron Collider
-  2026-12-17 10:00Z | Physics (APS) (Not rated)
-  Author(s): Marric Stephens New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Physics 19, s151] Publis
-  http://link.aps.org/doi/10.1103/Physics.19.s151
+(supplychain) [NEW] EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?
+  2026-12-19 18:33Z | FreightWaves (Center?)
+  When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a 
+  https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers
 
-(government) [NEW] US Senate clears 5-year farm bill with delay to SNAP funding changes
-  2026-12-18 18:28Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
-  WASHINGTON — The U.S. Senate sent a five-year farm bill to President Donald Trump’s desk Friday morning, capping a years-long negotiation wi
-  https://minnesotareformer.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
-  https://stateline.org/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
-  https://northdakotamonitor.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
+(faith) [NEW] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18
+  2026-12-19 14:25Z | Lutheran Witness (Not rated)
+  Christians who experience conflict before and after family gatherings sometimes struggle to find appropriate biblical direction.
+  https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
 
-(defense) [NEW] From the departure of two top Army leaders to a new campaign plan: 2026 in review
-  2026-12-18 20:00Z | Breaking Defense (Not rated)
-  The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a st
-  https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/
+(news) [NEW] Congress approves sweeping overhaul of college sports
+  2026-12-20 04:22Z | CBS News (Lean Left?); NPR (Center)
+  The bill establishes national rules governing compensation for athletes and new restrictions on transfers.
+  https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/
+  https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports
 
-(supplychain) [NEW] Campbell’s freight costs pushed higher by truck driver shortage
-  2026-12-18 07:35Z | Supply Chain Dive (Center?)
-  The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.
-  https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/
+(news) [NEW] Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
+  2026-12-20 01:27Z | NPR (Center); PBS NewsHour (Center?)
+  Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet sinc
+  https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
+  https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office
 
-(business) [NEW] How AI cost management shaped FinOps this year
-  2026-12-18 07:00Z | CIO Dive (Center?)
-  As the bills piled up, CIOs grappled with scaling adoption while keeping spend in check. And then FinOps entered the chat.
-  https://www.ciodive.com/news/how-ai-cost-management-shaped-finops-2026/886228/
+(news) [NEW] Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth
+  2026-12-20 02:50Z | Washington Examiner (Right); PBS NewsHour (Center?)
+  Ohio’s Supreme Court upheld the state’s ban on providing hormone therapy and puberty blockers to transgender individuals under 18 for the pu
+  https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/
+  https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth
 
-(news) [NEW] Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter
-  2026-12-19 03:56Z | Breitbart (Right?)
-  The Minnesota Legislature's 2027 session calendar names a break for Eid and a break for Passover but makes no mention of Easter, according t
-  https://www.breitbart.com/politics/2026/12/18/minnesota-legislature-names-eid-and-passover-breaks-for-2027-but-not-easter/
+(government) [NEW] Open Thread
+  2026-12-20 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/20/open-thread-424/
+  https://reason.com/volokh/2026/12/19/open-thread-423/
 
-(news) [NEW] Minnesota legislature drops Easter from calendar despite keeping other religious holidays
-  2026-12-19 02:33Z | Washington Examiner (Right)
-  Minnesota lawmakers removed Easter from the state’s legislative calendar despite keeping other religious holidays on the schedule, sparking 
-  https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/
+(crypto) [NEW] Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES
+  2026-12-20 09:48Z | IACR News (Center?)
+  ePrint Report: Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES Qingliang Hou, Liyuan Tang, Xiaoyang Dong Rebound a
+  https://iacr.org/news/item/31071
 
-(local) [NEW] Over 100 incidents of ICE enforcement documented near schools
-  2026-12-18 16:39Z | K-12 Dive (Center?)
-  The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations,
-  https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/
+(crypto) [NEW] BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints
+  2026-12-20 09:48Z | IACR News (Center?)
+  ePrint Report: BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints Nitin Mathai, Talia 
+  https://iacr.org/news/item/31070
 
-(agriculture) [NEW] Dry Bean Scene
-  2026-12-19 09:44Z | Red River Farm Network (Not rated)
-  In the Dry Bean Scene, we learn a small crop in 2026 resulted in attractive contracts for the upcoming year.[more] The post Dry Bean Scene f
-  https://www.rrfn.com/2026/12/19/dry-bean-scene-444/
+(local) [NEW] China records first shipment of gallium to the US since 2023
+  2026-12-20 09:25Z | KFGO (Fargo) (Not rated)
+  Dec 20 (Reuters) - China sent in November its first shipment of gallium to the United States since introducing export controls on the strate
+  https://kfgo.com/2026/12/20/china-records-first-shipment-of-gallium-to-the-us-since-2023/
 
-(agriculture) [NEW] Canola Minute
-  2026-12-19 09:41Z | Red River Farm Network (Not rated)
-  Northern Canola Growers Association Executive Director Barry Coleman talks about the recent canola research conference. Click here. The post
-  https://www.rrfn.com/2026/12/19/canola-minute-401/
+(local) [NEW] French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports
+  2026-12-20 09:20Z | KFGO (Fargo) (Not rated)
+  PARIS, Dec 20 (Reuters) - French prosecutors have valued funds stolen in a cyberattack on Credit Mutuel Arkea bank at 220 million ($235 mill
+  https://kfgo.com/2026/12/20/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/
 
-(science) [NEW] What is fluctuation engineering? How light in the dark can reshape materials
-  2026-12-18 18:00Z | Phys.org Physics (Center?)
-  There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other exte
-  https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html
+(local) [NEW] NHL roundup: Oilers’ Connor McDavid scores OT goal, reaches milestone
+  2026-12-20 08:46Z | KFGO (Fargo) (Not rated)
+  By Field Level Media Dec 20 (Field Level Media) - Connor McDavid scored the overtime winner and added an assist to become the 40th player in
+  https://kfgo.com/2026/12/20/nhl-roundup-oilers-connor-mcdavid-scores-ot-goal-reaches-milestone/
 
-(science) [NEW] Reading hidden polarization patterns with quantum light
-  2026-12-18 15:20Z | Phys.org Physics (Center?)
-  Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, thi
-  https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html
+(news) [NEW] Do our children still know the Christmas story?
+  2026-12-20 09:00Z | Washington Examiner (Right)
+  Five hundred years ago, William Tyndale changed the course of history as his English translation of the New Testament was printed for the fi
+  https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/
 
-(science) [NEW] To speed up muons, scientists have to make them sluggish first
-  2026-12-18 12:40Z | Phys.org Physics (Center?)
-  Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accel
-  https://phys.org/news/2026-12-muons-scientists-sluggish.html
+(news) [NEW] Romania accuses Russia of attacking its ships, shoots down drone
+  2026-12-20 03:42Z | CBS News (Lean Left?)
+  Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.
+  https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/
 
-(science) [NEW] Festive physics: from the world’s smallest Christmas tree to ultraviolet deer
-  2026-12-18 15:00Z | Physics World (Center?)
-  The latest research and stories about the holiday season The post Festive physics: from the world’s smallest Christmas tree to ultraviolet d
-  https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/
+(news) [NEW] Senate sinks $1.15 trillion defense bill
+  2026-12-20 08:38Z | The Hill (Center)
+  A procedural vote on the massive $1.15 trillion defense policy bill failed in the Senate on Sunday morning, marking the legislation’s near-c
+  https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/
 
-(science) [NEW] Magical leaves and dug-up poetry: Books in brief
-  2026-12-18 00:00Z | Nature News (Center?)
-  Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.
-  https://www.nature.com/articles/d41586-026-04046-3
+(news) [NEW] Senate passes bipartisan health care package
+  2026-12-20 08:19Z | The Hill (Center)
+  The Senate in an early Sunday morning vote passed bipartisan health legislation that boosts price transparency, protects physician pay and r
+  https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/
 
-(government) [NEW] School Districts Sue To Stop a Federal Tax Credit That Could Cost Them Students
-  2026-12-18 21:50Z | Reason (Lean Right?)
-  The National School Board Association and the Southern Poverty Law Center are worried that students will leave public schools—and take their
-  https://reason.com/2026/12/18/school-districts-sue-to-stop-a-federal-tax-credit-that-could-cost-them-students/
+(news) [NEW] Senate passes short-term FISA renewal measures
+  2026-12-20 08:15Z | The Hill (Center)
+  The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump adminis
+  https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/

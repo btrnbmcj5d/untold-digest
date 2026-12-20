@@ -1,24 +1,20 @@
-Untold digest file: letters. Built 2026-12-19 09:52Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-20 09:51Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] Here’s what’s making us happy this week.
+[NEW] Lit Hub Weekly: December 14 – 18, 2026
+  2026-12-19 11:30Z | Literary Hub (Not rated)
+  Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Her
+  https://lithub.com/lit-hub-weekly-december-14-18-2026/
+[SEEN SINCE 2026-12-19] Here’s what’s making us happy this week.
   2026-12-18 19:54Z | Literary Hub (Not rated)
   We’re on the last spool of 2026, dear readers. Tis the season for frantic gift guide perusal, nervous reflection, and too much eggnog at the
   https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/
-[NEW] Lit Hub Daily: December 18, 2026
+[SEEN SINCE 2026-12-19] Lit Hub Daily: December 18, 2026
   2026-12-18 11:30Z | Literary Hub (Not rated)
   Demetris Papadimitropoulos recommends great queer books from 2026 by Yoon Ha Lee, Jane Schoenbrun, and Morgan Thomas, and more! | Lit Hub Re
   https://lithub.com/lit-hub-daily-december-18-2026/
-[SEEN SINCE 2026-12-18] The Award-Winning Novels of 2026
-  2026-12-18 09:00Z | Literary Hub (Not rated)
-  Daniel Kraus’s tale of a fallen angel on a WWI battlefield bagged the Pulitzer, Hannah Lillith Assadi’s portrait of a Palestinian exile won 
-  https://lithub.com/the-award-winning-novels-of-2026/
 
 ## deepdives (6)
-[NEW] Doulas at the threshold
-  2026-12-18 11:00Z | Aeon (Not rated)
-  The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Har
-  https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness
 [SEEN SINCE 2026-12-16] Structural limits
   2026-12-15 11:00Z | Aeon (Not rated)
   AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Gresl
@@ -27,6 +23,10 @@ Untold digest file: letters. Built 2026-12-19 09:52Z. Sections: poetry, deepdive
   2026-12-14 11:01Z | Aeon (Not rated)
   From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watc
   https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
+[SEEN SINCE 2026-12-14] Liberal absolutism
+  2026-12-14 11:00Z | Aeon (Not rated)
+  The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Ne
+  https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america
 [SEEN SINCE 2026-12-18] The End Of Empathy
   2026-12-17 15:40Z | Noema (Not rated)
   The post The End Of Empathy appeared first on NOEMA .
@@ -34,17 +34,12 @@ Untold digest file: letters. Built 2026-12-19 09:52Z. Sections: poetry, deepdive
 - [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 - [S] 2027 Is Our Last Chance To Control AI | Noema | 12-14 | https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
 
-## latin (3)
-[NEW] This Day in Ancient History: ante diem iv idus decembres
+## latin (2)
+[SEEN SINCE 2026-12-19] This Day in Ancient History: ante diem iv idus decembres
   2026-12-18 14:38Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
   https://rogueclassicism.com/2026/12/18/this-day-in-ancient-history-ante-diem-iv-idus-decembres-5/
-[NEW] RC Bulletin ~ December 28, 2026
-  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+[SEEN SINCE 2026-12-19] RC Bulletin ~ December 18, 2026
+  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … Biblical Archaeology Society – More Monumental Jerusalem Waterworks Discovered Waste worth having: Pompeii poo pile discovery 
   https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
-  https://rogueclassicism.com/2026/12/16/rc-bulletin-december-16-2026/
-[SEEN SINCE 2026-12-17] This Day in Ancient History: ante diem xvii kalendas januarias
-  2026-12-16 14:42Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  ca. 250 A.D. — martyrdom of Albina at Formia
-  https://rogueclassicism.com/2026/12/16/this-day-in-ancient-history-ante-diem-xvii-kalendas-januarias-5/

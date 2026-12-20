@@ -1,72 +1,69 @@
-Untold digest file: faithlocal. Built 2026-12-19 09:52Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-20 09:51Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (11)
-[NEW] Church work student enrollment on the rise
+## faith (9)
+[NEW] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18
+  2026-12-19 14:25Z | Lutheran Witness (Not rated)
+  Christians who experience conflict before and after family gatherings sometimes struggle to find appropriate biblical direction.
+  https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
+[SEEN SINCE 2026-12-15] ‘Equally valued and necessary’: Welcoming children with special needs in worship
+  2026-12-14 15:30Z | LCMS Reporter (Not rated)
+  Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
+  https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
+[SEEN SINCE 2026-12-19] Church work student enrollment on the rise
   2026-12-18 20:16Z | LCMS Reporter (Not rated)
   After dropping to an all-time low in 2022–2023, enrollment in undergraduate church work programs across the Concordia University System is e
   https://reporter.lcms.org/2026/church-work-student-enrollment-on-the-rise/
-[NEW] Boards hold last meetings of 2026
+[SEEN SINCE 2026-12-19] Boards hold last meetings of 2026
   2026-12-18 19:04Z | LCMS Reporter (Not rated)
   The LCMS Board for International Mission, Board for National Mission, Council of Presidents and Board of Directors held their regularly sche
   https://reporter.lcms.org/2026/boards-hold-last-meetings-of-2026/
-[NEW] Harry Potter and the Cursed Meme
-  2026-12-18 17:20Z | First Things (Lean Right?)
-  The editors discuss the new Chronicles of Narnia adaptation and the feminization of Aslan, the controversy surrounding “Malfoid” and fan fic
-  https://firstthings.com/harry-potter-and-the-cursed-meme/
-[NEW] Use of Bible Apps Surges in Parts of Africa
-  2026-12-18 11:00Z | Christianity Today (Center?)
-  Peter Jerry gathers with 40 worshipers on Sundays in Solademi, an agrarian community northeast of Lagos, Nigeria. No building in the area ca
-  https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/
-- [N] Decoding and Deciphering the Past | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/decoding-deciphering-the-past-book-of-lost-languages-review/
-- [N] Postliberal Theology at Yale | First Things | 12-18 | https://firstthings.com/postliberal-theology-at-yale/
-- [S] ‘Equally valued and necessary’: Welcoming children with special needs in worship | LCMS Reporter | 12-14 | https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
 - [S] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’ | Lutheran Witness | 12-17 | https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
-- [S] The Gospel Is Bigger Than Conversions and Culture Wars | Christianity Today | 12-17 | https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/
-- [S] John Wilson’s Year of Reading—2026 | First Things | 12-18 | https://firstthings.com/john-wilsons-year-of-reading-2026/
+- [S] Harry Potter and the Cursed Meme | First Things | 12-18 | https://firstthings.com/harry-potter-and-the-cursed-meme/
+- [S] Use of Bible Apps Surges in Africa | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/
+- [S] Decoding and Deciphering the Past | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/decoding-deciphering-the-past-book-of-lost-languages-review/
 - [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
 
-## local (12)
-[NEW] Minnesota | North Dakota High School Basketball Scoreboard
-  2026-12-19 09:19Z | KFGO (Fargo) (Not rated)
-  Minnesota | North Dakota High School Basketball Scoreboard from Friday games of December 18, 2026 North Dakota BOYS PREP BASKETBALL Beulah 5
-  https://kfgo.com/2026/12/19/minnesota-north-dakota-high-school-basketball-scoreboard/
-[NEW] Over 100 incidents of ICE enforcement documented near schools
+## local (11)
+[NEW] China records first shipment of gallium to the US since 2023
+  2026-12-20 09:25Z | KFGO (Fargo) (Not rated)
+  Dec 20 (Reuters) - China sent in November its first shipment of gallium to the United States since introducing export controls on the strate
+  https://kfgo.com/2026/12/20/china-records-first-shipment-of-gallium-to-the-us-since-2023/
+[NEW] French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports
+  2026-12-20 09:20Z | KFGO (Fargo) (Not rated)
+  PARIS, Dec 20 (Reuters) - French prosecutors have valued funds stolen in a cyberattack on Credit Mutuel Arkea bank at 220 million ($235 mill
+  https://kfgo.com/2026/12/20/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/
+[NEW] NHL roundup: Oilers’ Connor McDavid scores OT goal, reaches milestone
+  2026-12-20 08:46Z | KFGO (Fargo) (Not rated)
+  By Field Level Media Dec 20 (Field Level Media) - Connor McDavid scored the overtime winner and added an assist to become the 40th player in
+  https://kfgo.com/2026/12/20/nhl-roundup-oilers-connor-mcdavid-scores-ot-goal-reaches-milestone/
+[SEEN SINCE 2026-12-19] Over 100 incidents of ICE enforcement documented near schools
   2026-12-18 16:39Z | K-12 Dive (Center?)
-  The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations,
+  The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locat
   https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/
-[NEW] Doug’s Dime: Want To Be A Veternarian
-  2026-12-19 09:46Z | KFGO (Fargo) (Not rated)
-  There are 133,000 veterinarians in the United States, but just 9,000 of them work with animals destined to become food, such as cattle and h
-  https://kfgo.com/2026/12/19/dougs-dime-49/
-[NEW] US Treasury lifts sanctions on six companies and nine tankers
-  2026-12-19 09:16Z | KFGO (Fargo) (Not rated)
-  DUBAI, Dec 19 (Reuters) - The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network
-  https://kfgo.com/2026/12/19/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/
-- [N] Feds finalize increased pay rates for H-1B visa holders, other foreign workers | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372/
-- [N] California Community Colleges failed to halt financial aid fraud, audit finds | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/california-community-colleges-failed-to-halt-financial-aid-fraud-audit-fin/886381/
-- [N] Only 8 transit projects opened in 2026 | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/
-- [N] How 2 cities are bolstering eviction prevention | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/
-- [N] Houston’s new ICE policy triggers federal lawsuit | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/
-- [S] The New School braces for more faculty and staff layoffs | Higher Ed Dive | 12-17 | https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245/
-- [S] School choice temporary rule is unlawful, lawsuit charges | K-12 Dive | 12-17 | https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234/
-- [S] Federal school choice proposed rule divides K-12 stakeholders | K-12 Dive | 12-17 | https://www.k12dive.com/news/federal-school-choice-proposed-rule-divides-speakers/885973/
+- [S] Final Exam: Test yourself on the past year’s K-12 news | K-12 Dive | 12-18 | https://www.k12dive.com/news/final-exam-test-k-12-news-2026/886257/
+- [S] Feds finalize increased pay rates for H-1B visa holders, other foreign workers | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372/
+- [S] California Community Colleges failed to halt financial aid fraud, audit finds | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/california-community-colleges-failed-to-halt-financial-aid-fraud-audit-fin/886381/
+- [S] Few transit projects opened in 2026, and the federal funding picture remains bleak, researcher says | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/
+- [S] How 2 cities are bolstering eviction prevention | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/
+- [S] Houston’s new ICE policy triggers federal lawsuit | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/
+- [S] Moody’s issues negative outlook for districts, charters in 2027 | K-12 Dive | 12-18 | https://www.k12dive.com/news/K-12-school-districts-negative-outlook-2027/886233/
 
 ## health (6)
-[NEW] Healthcare costs are expected to become more volatile in 2027
+[NEW] Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts
+  2026-12-19 10:00Z | KFF Health News (Not rated)
+  KFF Health News journalists made the rounds on national or local media recently to discuss topical stories. Here’s a collection of their app
+  https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/
+[SEEN SINCE 2026-12-19] Healthcare costs are expected to become more volatile in 2027
   2026-12-18 13:00Z | Healthcare Dive (Center?)
   Employers may need to reassess how they manage their benefits in order to provide plans that meet employees’ needs while offering some measu
   https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/
-[NEW] HHS reins in 340B discounts for STD, tuberculosis clinics
+[SEEN SINCE 2026-12-19] HHS reins in 340B discounts for STD, tuberculosis clinics
   2026-12-18 12:00Z | Healthcare Dive (Center?)
   New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received fr
   https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/
-[NEW] California sues CMS for blocking $2.3B in Medicaid funding
+[SEEN SINCE 2026-12-19] California sues CMS for blocking $2.3B in Medicaid funding
   2026-12-18 11:25Z | Healthcare Dive (Center?)
   The state alleges the CMS unlawfully stopped the funds due to California’s political opposition to the Trump administration. Financing for C
   https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/
-[SEEN SINCE 2026-12-18] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid
-  2026-12-18 10:00Z | KFF Health News (Not rated)
-  Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte exec
-  https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/
+- [S] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid | KFF Health News | 12-18 | https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/
 - [S] On Democrats’ To-Do List: Turn Promises Into Health Policy | KFF Health News | 12-18 | https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/
-- [S] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles | KFF Health News | 12-18 | https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/

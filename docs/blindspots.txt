@@ -1,62 +1,44 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] US Senate clears 5-year farm bill with delay to SNAP funding changes
+[SEEN SINCE 2026-12-19] US Senate clears 5-year farm bill with delay to SNAP funding changes
   2026-12-18 18:28Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
   WASHINGTON — The U.S. Senate sent a five-year farm bill to President Donald Trump’s desk Friday morning, capping a years-long negotiation wi
   https://minnesotareformer.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
   https://stateline.org/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
   https://northdakotamonitor.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/
 
-[NEW] Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing
-  2026-12-18 23:22Z | CBS News (Lean Left?); Breitbart (Right?)
-  Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.
-  https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/
-  https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/
+[NEW] Congress approves sweeping overhaul of college sports
+  2026-12-20 04:22Z | CBS News (Lean Left?); NPR (Center)
+  The bill establishes national rules governing compensation for athletes and new restrictions on transfers.
+  https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/
+  https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports
 
-[NEW] Senators press regulators on banks’ cyber preparedness
-  2026-12-18 15:26Z | CIO Dive (Center?); Banking Dive (Center?)
-  Sen. Mark Warner pressed banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistan
-  https://www.ciodive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886236/
-  https://www.bankingdive.com/news/occ-fed-fdic-banks-cybersecurity-examiners-senate-banking/886135/
+[NEW] Open Thread
+  2026-12-20 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/20/open-thread-424/
+  https://reason.com/volokh/2026/12/19/open-thread-423/
 
-[NEW] Americans’ support for single-payer healthcare hits record high: Gallup
+[NEW] Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
+  2026-12-20 01:27Z | NPR (Center); PBS NewsHour (Center?)
+  Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet sinc
+  https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
+  https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office
+
+[NEW] Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth
+  2026-12-20 02:50Z | Washington Examiner (Right); PBS NewsHour (Center?)
+  Ohio’s Supreme Court upheld the state’s ban on providing hormone therapy and puberty blockers to transgender individuals under 18 for the pu
+  https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/
+  https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth
+
+[SEEN SINCE 2026-12-19] Americans’ support for single-payer healthcare hits record high: Gallup
   2026-12-18 14:58Z | HR Dive (Center?); Healthcare Dive (Center?)
   For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democra
   https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/
   https://www.healthcaredive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886293/
 
-[NEW] RC Bulletin ~ December 28, 2026
-  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Biblical Archaeology Society – More Monumental Jerusalem Waterworks Discovered Waste worth having: Pompeii poo pile discovery 
-  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
-  https://rogueclassicism.com/2026/12/16/rc-bulletin-december-16-2026/
-
-[NEW] AI-enabled attacks top of mind for the Fed: Bowman
-  2026-12-18 10:57Z | Cybersecurity Dive (Center?); Banking Dive (Center?)
-  Regulators are working together and with the intelligence community, and are sharing information with banks as it’s received to bolster bank
-  https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/
-  https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/
-
-[NEW] Waabi autonomous trucks delivering cement for Crusoe data center project
-  2026-12-18 09:47Z | Construction Dive (Not rated); Trucking Dive (Center?)
-  The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.
-  https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/
-  https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/
-
-[NEW] Population growth at historic low; 17 states and DC saw losses
-  2026-12-18 12:00Z | Minnesota Reformer (Lean Left?); Stateline (Not rated)
-  New U.S. Census Bureau estimates show the nation’s population in a historic slowdown this year, but not yet dropping as some experts had pre
-  https://minnesotareformer.com/2026/12/18/repub/population-growth-at-historic-low-17-states-and-dc-saw-losses/
-  https://stateline.org/2026/12/17/population-growth-at-historic-low-17-states-and-dc-saw-losses/
-
-[SEEN SINCE 2026-12-18] School voucher program in GOP mega-bill faces federal suit 2 weeks before start date
-  2026-12-17 22:30Z | North Dakota Monitor (Not rated); Stateline (Not rated)
-  WASHINGTON — A coalition of public school districts, advocates and families sued the Trump administration Thursday, aiming to effectively bl
-  https://northdakotamonitor.com/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/
-  https://stateline.org/2026/12/17/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/
-
-[SEEN SINCE 2026-12-18] New York City passes bill tightening oversight on Amazon delivery model
-  2026-12-17 17:01Z | Retail Dive (Center?); Supply Chain Dive (Center?)
-  Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from 
-  https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/
-  https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/
+[SEEN SINCE 2026-12-16] Double Maths First Thing: Issue 77
+  2026-12-16 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing should probably do some wrapping Hello! My name is Colin and I am a mathematician on a mission to spread the joy an
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
