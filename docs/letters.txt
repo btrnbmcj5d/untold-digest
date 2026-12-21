@@ -1,18 +1,18 @@
-Untold digest file: letters. Built 2026-12-20 09:51Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-21 10:16Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] Lit Hub Weekly: December 14 – 18, 2026
-  2026-12-19 11:30Z | Literary Hub (Not rated)
-  Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they’re (mostly) new to us. Her
-  https://lithub.com/lit-hub-weekly-december-14-18-2026/
-[SEEN SINCE 2026-12-19] Here’s what’s making us happy this week.
-  2026-12-18 19:54Z | Literary Hub (Not rated)
-  We’re on the last spool of 2026, dear readers. Tis the season for frantic gift guide perusal, nervous reflection, and too much eggnog at the
-  https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/
-[SEEN SINCE 2026-12-19] Lit Hub Daily: December 18, 2026
-  2026-12-18 11:30Z | Literary Hub (Not rated)
-  Demetris Papadimitropoulos recommends great queer books from 2026 by Yoon Ha Lee, Jane Schoenbrun, and Morgan Thomas, and more! | Lit Hub Re
-  https://lithub.com/lit-hub-daily-december-18-2026/
+[NEW] A Short History of Feminist Biography
+  2026-12-21 08:50Z | Literary Hub (Not rated)
+  I thought I was late to the party when the biography of three reform-minded sisters I began writing in 1985, at the height of the women’s bi
+  https://lithub.com/a-short-history-of-feminist-biography/
+[NEW] Searching for Ernest Hemingway and Richard Brautigan in Idaho’s Lakes
+  2026-12-21 08:40Z | Literary Hub (Not rated)
+  The West is so damn big that sometimes I feel I can never see and experience enough of it. But one must try. So, I loaded the pickup, and we
+  https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/
+[NEW] Ukrainian Writers on Navigating Language in Times of War
+  2026-12-21 08:30Z | Literary Hub (Not rated)
+  In this time of war and horror, we invite you to join us in listening to work by writers from Ukraine and, in doing so, to honor our shared 
+  https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/
 
 ## deepdives (6)
 [SEEN SINCE 2026-12-16] Structural limits
@@ -34,12 +34,17 @@ Untold digest file: letters. Built 2026-12-20 09:51Z. Sections: poetry, deepdive
 - [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 - [S] 2027 Is Our Last Chance To Control AI | Noema | 12-14 | https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
 
-## latin (2)
+## latin (3)
+[NEW] RC Bulletin ~ December 20, 2026
+  2026-12-20 17:19Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Vandal decapitates statues at Rome’s Villa Albani Torlonia in €11 mill Rare Roman Inscription Extends the Known Reach of the M
+  https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
+  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
+[NEW] This Day in Ancient History:ante diem xiii kalendas januarias
+  2026-12-20 15:47Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Saturnalia continues (day 4) – major, popular festival in honour of Saturn with banquets, the wearing of soft caps (pilei), and general good
+  https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/
 [SEEN SINCE 2026-12-19] This Day in Ancient History: ante diem iv idus decembres
   2026-12-18 14:38Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
   https://rogueclassicism.com/2026/12/18/this-day-in-ancient-history-ante-diem-iv-idus-decembres-5/
-[SEEN SINCE 2026-12-19] RC Bulletin ~ December 18, 2026
-  2026-12-18 18:14Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Biblical Archaeology Society – More Monumental Jerusalem Waterworks Discovered Waste worth having: Pompeii poo pile discovery 
-  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/

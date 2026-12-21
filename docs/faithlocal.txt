@@ -1,10 +1,10 @@
-Untold digest file: faithlocal. Built 2026-12-20 09:51Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-21 10:16Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (9)
-[NEW] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18
-  2026-12-19 14:25Z | Lutheran Witness (Not rated)
-  Christians who experience conflict before and after family gatherings sometimes struggle to find appropriate biblical direction.
-  https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
+## faith (7)
+[NEW] A Poet’s Library
+  2026-12-21 10:00Z | First Things (Lean Right?)
+  In the latest installment of the ongoing interview series with contributing editor Mark Bauerlein, Dana Gioia joins in to discuss his essay 
+  https://firstthings.com/a-poets-library/
 [SEEN SINCE 2026-12-15] ‘Equally valued and necessary’: Welcoming children with special needs in worship
   2026-12-14 15:30Z | LCMS Reporter (Not rated)
   Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
@@ -18,52 +18,39 @@ Untold digest file: faithlocal. Built 2026-12-20 09:51Z. Sections: faith, local,
   The LCMS Board for International Mission, Board for National Mission, Council of Presidents and Board of Directors held their regularly sche
   https://reporter.lcms.org/2026/boards-hold-last-meetings-of-2026/
 - [S] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’ | Lutheran Witness | 12-17 | https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
-- [S] Harry Potter and the Cursed Meme | First Things | 12-18 | https://firstthings.com/harry-potter-and-the-cursed-meme/
-- [S] Use of Bible Apps Surges in Africa | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/
-- [S] Decoding and Deciphering the Past | Christianity Today | 12-18 | https://www.christianitytoday.com/2026/12/decoding-deciphering-the-past-book-of-lost-languages-review/
+- [S] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18 | Lutheran Witness | 12-19 | https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
 - [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
 
-## local (11)
-[NEW] China records first shipment of gallium to the US since 2023
-  2026-12-20 09:25Z | KFGO (Fargo) (Not rated)
-  Dec 20 (Reuters) - China sent in November its first shipment of gallium to the United States since introducing export controls on the strate
-  https://kfgo.com/2026/12/20/china-records-first-shipment-of-gallium-to-the-us-since-2023/
-[NEW] French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports
-  2026-12-20 09:20Z | KFGO (Fargo) (Not rated)
-  PARIS, Dec 20 (Reuters) - French prosecutors have valued funds stolen in a cyberattack on Credit Mutuel Arkea bank at 220 million ($235 mill
-  https://kfgo.com/2026/12/20/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/
-[NEW] NHL roundup: Oilers’ Connor McDavid scores OT goal, reaches milestone
-  2026-12-20 08:46Z | KFGO (Fargo) (Not rated)
-  By Field Level Media Dec 20 (Field Level Media) - Connor McDavid scored the overtime winner and added an assist to become the 40th player in
-  https://kfgo.com/2026/12/20/nhl-roundup-oilers-connor-mcdavid-scores-ot-goal-reaches-milestone/
-[SEEN SINCE 2026-12-19] Over 100 incidents of ICE enforcement documented near schools
-  2026-12-18 16:39Z | K-12 Dive (Center?)
-  The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locat
-  https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379/
-- [S] Final Exam: Test yourself on the past year’s K-12 news | K-12 Dive | 12-18 | https://www.k12dive.com/news/final-exam-test-k-12-news-2026/886257/
-- [S] Feds finalize increased pay rates for H-1B visa holders, other foreign workers | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372/
-- [S] California Community Colleges failed to halt financial aid fraud, audit finds | Higher Ed Dive | 12-18 | https://www.highereddive.com/news/california-community-colleges-failed-to-halt-financial-aid-fraud-audit-fin/886381/
-- [S] Few transit projects opened in 2026, and the federal funding picture remains bleak, researcher says | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/
-- [S] How 2 cities are bolstering eviction prevention | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/
-- [S] Houston’s new ICE policy triggers federal lawsuit | Smart Cities Dive | 12-18 | https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/
-- [S] Moody’s issues negative outlook for districts, charters in 2027 | K-12 Dive | 12-18 | https://www.k12dive.com/news/K-12-school-districts-negative-outlook-2027/886233/
+## local (6)
+[NEW] 5 lessons top school administrators taught us in 2026
+  2026-12-21 05:00Z | K-12 Dive (Center?)
+  This year’s conversations offered insights on positive culture, career-connected learning, ethical AI use and more.
+  https://www.k12dive.com/news/5-lessons-top-school-administrators-taught-us-in-2026/886377/
+[NEW] Week in Review: K-12 Dive announces its 2026 Dive Awards
+  2026-12-21 05:00Z | K-12 Dive (Center?)
+  We’re rounding up last week’s news, from school closures to hearings about the federal tax credit scholarship program.
+  https://www.k12dive.com/news/week-in-review-december-21-2026/886348/
+[NEW] Week in review: Purdue Global’s $680M exit from Kaplan deal
+  2026-12-21 05:00Z | Higher Ed Dive (Center?)
+  We’re rounding up last week’s most interesting stories, from Pennsylvania State University’s campus sales to The New School’s looming layoff
+  https://www.highereddive.com/news/week-in-review-purdue-globals-680m-exit-from-kaplan-deal/886367/
+[NEW] Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike
+  2026-12-21 10:07Z | KFGO (Fargo) (Not rated)
+  MOSCOW, Dec 21 (Reuters) - Russia's government said on Monday that train passengers between Crimea and southern Russia will be transported b
+  https://kfgo.com/2026/12/21/russia-says-it-will-ferry-passengers-to-and-from-crimea-by-boat-after-ukrainian-bridge-strike/
+- [N] Analysis-Bank of Japan’s rate-hike push faces political test in 2027 | KFGO (Fargo) | 12-21 | https://kfgo.com/2026/12/21/analysis-bank-of-japans-rate-hike-push-faces-political-test-in-2027/
+- [N] Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 | KFGO (Fargo) | 12-21 | https://kfgo.com/2026/12/21/egypts-iconic-singer-mohamed-mounir-who-brought-nubian-culture-to-centre-stage-dies-at-72/
 
-## health (6)
-[NEW] Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts
-  2026-12-19 10:00Z | KFF Health News (Not rated)
-  KFF Health News journalists made the rounds on national or local media recently to discuss topical stories. Here’s a collection of their app
-  https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/
-[SEEN SINCE 2026-12-19] Healthcare costs are expected to become more volatile in 2027
-  2026-12-18 13:00Z | Healthcare Dive (Center?)
-  Employers may need to reassess how they manage their benefits in order to provide plans that meet employees’ needs while offering some measu
-  https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/
-[SEEN SINCE 2026-12-19] HHS reins in 340B discounts for STD, tuberculosis clinics
-  2026-12-18 12:00Z | Healthcare Dive (Center?)
-  New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received fr
-  https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/
-[SEEN SINCE 2026-12-19] California sues CMS for blocking $2.3B in Medicaid funding
-  2026-12-18 11:25Z | Healthcare Dive (Center?)
-  The state alleges the CMS unlawfully stopped the funds due to California’s political opposition to the Trump administration. Financing for C
-  https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/
-- [S] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid | KFF Health News | 12-18 | https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/
-- [S] On Democrats’ To-Do List: Turn Promises Into Health Policy | KFF Health News | 12-18 | https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/
+## health (3)
+[NEW] Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine
+  2026-12-21 10:00Z | KFF Health News (Not rated)
+  KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KF
+  https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/
+[NEW] Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived.
+  2026-12-21 10:00Z | KFF Health News (Not rated)
+  Hundreds of infants die each year from necrotizing enterocolitis. Tripp made it out of the NICU and is now a lively toddler. His mom cares f
+  https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/
+[NEW] Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery
+  2026-12-21 10:00Z | KFF Health News (Not rated)
+  Anthem Blue Cross and Blue Shield of New Hampshire, part of the giant company Elevance Health, agreed to cover a member’s operation only aft
+  https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/

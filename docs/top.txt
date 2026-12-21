@@ -1,130 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] MN Beef Update
-  2026-12-19 10:13Z | Red River Farm Network (Not rated)
-  In the Minnesota Beef Update, American National CattleWomen’s President-Elect Debbie Chute from Aitkin, Minnesota offers information on the 
-  https://www.rrfn.com/2026/12/19/mn-beef-update-264/
+(atom) [NEW] Operation and performance of the ALICE Muon IDentifier RPCs during LHC Run 3
+  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.30740v1 Announce Type: new Abstract: ALICE (A Large Ion Collider Experiment) is a multi-purpose detector installed at the CERN La
+  https://arxiv.org/abs/2612.30740
 
-(agriculture) [NEW] MFU Minute
-  2026-12-19 10:06Z | Red River Farm Network (Not rated)
-  In this midweek message from Minnesota Farmers Union President Gary Wertish, we get an upate on the farm bill process.[more] The post MFU Mi
-  https://www.rrfn.com/2026/12/19/mfu-minute-201/
+(agriculture) [NEW] Corn Comments
+  2026-12-21 09:45Z | Red River Farm Network (Not rated)
+  In the South Dakota Corn Comments, Jim Wooster offers a special Christmas message. Listen. The post Corn Comments first appeared on Red Rive
+  https://www.rrfn.com/2026/12/21/corn-comments-58/
 
-(agriculture) [NEW] MN Corn Matters
-  2026-12-19 10:03Z | Red River Farm Network (Not rated)
-  MAIZALL is a collaboration between corn grower organizations from the U.S., Brazil and Argentina. MAIZALL President Chad Willis, who farms[m
-  https://www.rrfn.com/2026/12/19/mn-corn-matters-208/
+(agriculture) [NEW] Belchim USA Expands Portfolio
+  2026-12-20 14:31Z | Red River Farm Network (Not rated)
+  Belchim USA is adding BELTHOS XB to its portfolio. Sourced from FMC, this insecticide/fungicide for corn and soybeans is an[more] The post B
+  https://www.rrfn.com/2026/12/20/belchim-usa-expands-portfolio/
 
-(crypto) [NEW] Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication
-  2026-12-20 09:36Z | IACR News (Center?)
-  ePrint Report: Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication Re
-  https://iacr.org/news/item/31069
+(agriculture) [NEW] Ibach Returns to USDA
+  2026-12-20 12:38Z | Red River Farm Network (Not rated)
+  The Senate unanimously confirmed Greg Ibach as USDA’s undersecretary of trade and foreign agricultural affairs. Ibach served as undersecreta
+  https://www.rrfn.com/2026/12/20/ibach-returns-to-usda/
 
-(news) [NEW] Minnesota lawmakers restore Easter to legislative calendar after widespread backlash
-  2026-12-20 00:09Z | Fox News (Lean Right?)
-  Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome rev
-  https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash
+(atom) [NEW] Design of a Compact 10 MeV, 1 MW Accelerator for Irradiation Purposes Based on Conduction-Cooled SRF Technology
+  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.29863v1 Announce Type: new Abstract: This contribution describes the conceptual design for an accelerator that can provide up to 
+  https://arxiv.org/abs/2612.29863
 
-(government) [NEW] Today in Supreme Court History: December 19, 1940
-  2026-12-19 12:00Z | Reason (Lean Right?)
-  12/19/1940: U.S. v. Darby argued. The post Today in Supreme Court History: December 19, 1940 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/19/today-in-supreme-court-history-december-19-1940-8/
+(local) [NEW] 5 lessons top school administrators taught us in 2026
+  2026-12-21 05:00Z | K-12 Dive (Center?)
+  This year’s conversations offered insights on positive culture, career-connected learning, ethical AI use and more.
+  https://www.k12dive.com/news/5-lessons-top-school-administrators-taught-us-in-2026/886377/
 
-(math) [NEW] Lean kernel challenge – stage 1 report
-  2026-12-20 03:44Z | Terence Tao (Center?)
-  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
-  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+(news) [NEW] Americans Let Poetry Go. It’s Time to Take It Back.
+  2026-12-21 06:00Z | The Dispatch (Lean Right)
+  An ode to the verse of a red-blooded nation.
+  https://thedispatch.com/article/american-poetry-decline-resurgence/
 
-(science) [NEW] Two-tesla field shifts exciton energies by a record amount in a layered semiconductor
-  2026-12-19 14:00Z | Phys.org Physics (Center?)
-  A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Tech
-  https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html
+(news) [NEW] Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North
+  2026-12-20 23:33Z | Fox News (Lean Right?)
+  Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores' defense, with seven sacks harassing Kirk C
+  https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north
 
-(supplychain) [NEW] Why truckload capacity didn’t recover in 2026
-  2026-12-20 01:30Z | FreightWaves (Center?)
-  Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover i
-  https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026
+(news) [NEW] Minnesota senator says Border Patrol agent charges ‘not about politics’
+  2026-12-20 22:37Z | Washington Examiner (Right)
+  Sen. Tina Smith (D-MN) defended the recent charges brought against the Border Patrol agent who allegedly killed activist Alex Pretti in Minn
+  https://www.washingtonexaminer.com/policy/immigration/4841008/minnesota-senator-agent-charges-not-about-politics/
 
-(supplychain) [NEW] EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?
-  2026-12-19 18:33Z | FreightWaves (Center?)
-  When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a 
-  https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers
+(defense) [NEW] In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review
+  2026-12-21 10:00Z | Breaking Defense (Not rated)
+  Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.
+  https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/
 
-(faith) [NEW] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18
-  2026-12-19 14:25Z | Lutheran Witness (Not rated)
-  Christians who experience conflict before and after family gatherings sometimes struggle to find appropriate biblical direction.
-  https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
+(defense) [NEW] An Assessment of the U.S. Army’s New Warfighting Blueprint
+  2026-12-21 08:30Z | War on the Rocks (Not rated)
+  When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 1
+  https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/
 
-(news) [NEW] Congress approves sweeping overhaul of college sports
-  2026-12-20 04:22Z | CBS News (Lean Left?); NPR (Center)
-  The bill establishes national rules governing compensation for athletes and new restrictions on transfers.
-  https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/
-  https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports
+(government) [NEW] On An Actual "Shadow" Docket, The Supreme Court Secretly Concocts A Judicial Immunity To Protect The Justices Who Rejected Executive Immunity
+  2026-12-20 19:13Z | Reason (Lean Right?)
+  The irony is delicious that the Trump v. United States dissenters cling to a made-up immunity doctrine to shield their clerks from legal scr
+  https://reason.com/volokh/2026/12/20/on-an-actual-shadow-docket-the-supreme-court-secretly-concocts-a-judicial-immunity-to-protect-the-justices-who-rejected-executive-immunity/
 
-(news) [NEW] Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office
-  2026-12-20 01:27Z | NPR (Center); PBS NewsHour (Center?)
-  Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet sinc
-  https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot
-  https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office
+(government) [NEW] Today in Supreme Court History: December 20, 1976
+  2026-12-20 12:00Z | Reason (Lean Right?)
+  12/20/1976: Craig v. Boren decided. The post Today in Supreme Court History: December 20, 1976 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/20/today-in-supreme-court-history-december-20-1976-8/
 
-(news) [NEW] Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth
-  2026-12-20 02:50Z | Washington Examiner (Right); PBS NewsHour (Center?)
-  Ohio’s Supreme Court upheld the state’s ban on providing hormone therapy and puberty blockers to transgender individuals under 18 for the pu
-  https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/
-  https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth
+(science) [NEW] A Dutch train platform reveals the physics of waiting
+  2026-12-21 00:00Z | Phys.org Physics (Center?)
+  At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on p
+  https://phys.org/news/2026-12-dutch-platform-reveals-physics.html
 
-(government) [NEW] Open Thread
-  2026-12-20 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/20/open-thread-424/
-  https://reason.com/volokh/2026/12/19/open-thread-423/
+(science) [NEW] Artifical general intelligence is coming: taming it will require democratic reforms
+  2026-12-21 00:00Z | Nature News (Center?)
+  Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies
+  https://www.nature.com/articles/d41586-026-04045-4
 
-(crypto) [NEW] Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES
-  2026-12-20 09:48Z | IACR News (Center?)
-  ePrint Report: Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES Qingliang Hou, Liyuan Tang, Xiaoyang Dong Rebound a
-  https://iacr.org/news/item/31071
+(atom) [NEW] Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration
+  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2609.37228v2 Announce Type: replace-cross Abstract: Laser polarization affects both the production of betatron x rays and their angula
+  https://arxiv.org/abs/2609.37228
 
-(crypto) [NEW] BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints
-  2026-12-20 09:48Z | IACR News (Center?)
-  ePrint Report: BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints Nitin Mathai, Talia 
-  https://iacr.org/news/item/31070
+(atom) [NEW] Disentangling interference among ALP operators at the LHC with machine learning
+  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.29834v1 Announce Type: cross Abstract: We study the production of an axion-like particle (ALP) in association with a top quark, a
+  https://arxiv.org/abs/2612.29834
 
-(local) [NEW] China records first shipment of gallium to the US since 2023
-  2026-12-20 09:25Z | KFGO (Fargo) (Not rated)
-  Dec 20 (Reuters) - China sent in November its first shipment of gallium to the United States since introducing export controls on the strate
-  https://kfgo.com/2026/12/20/china-records-first-shipment-of-gallium-to-the-us-since-2023/
+(law) [NEW] Donald Trump Is Exactly Why Lawyers Aren’t Supposed To Let Clients Dictate Briefs — See Generally
+  2026-12-20 23:13Z | Above the Law (Lean Left?)
+  Arch Stupidity: DOJ's request to revive Trump's 250-foot triumphal arch reads a lot like a Truth Social post. Choose Your Own Indictment: We
+  https://abovethelaw.com/2026/12/donald-trump-is-exactly-why-lawyers-arent-supposed-to-let-clients-dictate-briefs-see-generally/
 
-(local) [NEW] French prosecutors put Credit Mutuel Arkea cyber heist at 220 million euros, Les Echos reports
-  2026-12-20 09:20Z | KFGO (Fargo) (Not rated)
-  PARIS, Dec 20 (Reuters) - French prosecutors have valued funds stolen in a cyberattack on Credit Mutuel Arkea bank at 220 million ($235 mill
-  https://kfgo.com/2026/12/20/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/
+(crypto) [NEW] COMFiZ: CORDIC-based Masked Fixed-point SamplerZ
+  2026-12-20 20:12Z | IACR News (Center?)
+  ePrint Report: COMFiZ: CORDIC-based Masked Fixed-point SamplerZ Mert Yassi, Ron Steinfeld, Amin Sakzad, Muhammed F. Esgin, Raymond K. Zhao F
+  https://iacr.org/news/item/31098
 
-(local) [NEW] NHL roundup: Oilers’ Connor McDavid scores OT goal, reaches milestone
-  2026-12-20 08:46Z | KFGO (Fargo) (Not rated)
-  By Field Level Media Dec 20 (Field Level Media) - Connor McDavid scored the overtime winner and added an assist to become the 40th player in
-  https://kfgo.com/2026/12/20/nhl-roundup-oilers-connor-mcdavid-scores-ot-goal-reaches-milestone/
+(crypto) [NEW] Short(er) Signatures from Diffie Hellman Assumptions
+  2026-12-20 14:00Z | IACR News (Center?)
+  ePrint Report: Short(er) Signatures from Diffie Hellman Assumptions Dario Catalano, Valentina Frasca, Emanuele Giunta Digital signatures are
+  https://iacr.org/news/item/31091
 
-(news) [NEW] Do our children still know the Christmas story?
-  2026-12-20 09:00Z | Washington Examiner (Right)
-  Five hundred years ago, William Tyndale changed the course of history as his English translation of the New Testament was printed for the fi
-  https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/
+(supplychain) [NEW] Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist
+  2026-12-20 12:00Z | FreightWaves (Center?)
+  Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks contin
+  https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist
 
-(news) [NEW] Romania accuses Russia of attacking its ships, shoots down drone
-  2026-12-20 03:42Z | CBS News (Lean Left?)
-  Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.
-  https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/
+(latin) [NEW] RC Bulletin ~ December 20, 2026
+  2026-12-20 17:19Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Vandal decapitates statues at Rome’s Villa Albani Torlonia in €11 mill Rare Roman Inscription Extends the Known Reach of the M
+  https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
+  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
 
-(news) [NEW] Senate sinks $1.15 trillion defense bill
-  2026-12-20 08:38Z | The Hill (Center)
-  A procedural vote on the massive $1.15 trillion defense policy bill failed in the Senate on Sunday morning, marking the legislation’s near-c
-  https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/
+(local) [NEW] Week in Review: K-12 Dive announces its 2026 Dive Awards
+  2026-12-21 05:00Z | K-12 Dive (Center?)
+  We’re rounding up last week’s news, from school closures to hearings about the federal tax credit scholarship program.
+  https://www.k12dive.com/news/week-in-review-december-21-2026/886348/
 
-(news) [NEW] Senate passes bipartisan health care package
-  2026-12-20 08:19Z | The Hill (Center)
-  The Senate in an early Sunday morning vote passed bipartisan health legislation that boosts price transparency, protects physician pay and r
-  https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/
+(local) [NEW] Week in review: Purdue Global’s $680M exit from Kaplan deal
+  2026-12-21 05:00Z | Higher Ed Dive (Center?)
+  We’re rounding up last week’s most interesting stories, from Pennsylvania State University’s campus sales to The New School’s looming layoff
+  https://www.highereddive.com/news/week-in-review-purdue-globals-680m-exit-from-kaplan-deal/886367/
 
-(news) [NEW] Senate passes short-term FISA renewal measures
-  2026-12-20 08:15Z | The Hill (Center)
-  The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump adminis
-  https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/
+(news) [NEW] Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’
+  2026-12-21 00:23Z | The Hill (Center)
+  Minnesota Gov.-elect Amy Klobuchar (D) stated she believed that the local resistance to the Trump administration’s Operation Metro Surge wou
+  https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/

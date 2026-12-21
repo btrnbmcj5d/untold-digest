@@ -1,52 +1,61 @@
-Untold digest file: science. Built 2026-12-20 09:51Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-21 10:16Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Two-tesla field shifts exciton energies by a record amount in a layered semiconductor
-  2026-12-19 14:00Z | Phys.org Physics (Center?)
-  A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Tech
-  https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html
-[NEW] Nothing Jingles Like Bells You Make Yourself
-  2026-12-20 09:00Z | Hackaday (Not rated)
-  Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand too
-  https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/
-[NEW] Reviving the N-Gage Online Experience
-  2026-12-20 06:00Z | Hackaday (Not rated)
-  For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capabil
-  https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/
-[NEW] Useless Box Finds Its Purpose as Xmas Decor
-  2026-12-20 03:00Z | Hackaday (Not rated)
-  The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there’s
-  https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/
-- [N] Researchers develop new ways to understand binding in complex proteins | Phys.org Physics | 12-19 | https://phys.org/news/2026-12-ways-complex-proteins.html
-- [N] Protein self-assembly offers clues to how neurons build their synapses | Phys.org Physics | 12-19 | https://phys.org/news/2026-12-protein-clues-neurons-synapses.html
-- [N] California Compels Big Tech to Label Media to Reveal Deepfakes | IEEE Spectrum | 12-19 | https://spectrum.ieee.org/california-deepfake-law
-- [N] 100 Years of Attenborough: a festive song by Nature | Nature News | 12-19 | https://www.nature.com/articles/d41586-026-04164-y
+[NEW] A Dutch train platform reveals the physics of waiting
+  2026-12-21 00:00Z | Phys.org Physics (Center?)
+  At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on p
+  https://phys.org/news/2026-12-dutch-platform-reveals-physics.html
+[NEW] Artifical general intelligence is coming: taming it will require democratic reforms
+  2026-12-21 00:00Z | Nature News (Center?)
+  Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies
+  https://www.nature.com/articles/d41586-026-04045-4
+[NEW] Sharing Your Music With the World Silently
+  2026-12-21 09:00Z | Hackaday (Not rated)
+  We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in a
+  https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/
+[NEW] Teardown of a TDS Water Quality Meter
+  2026-12-21 06:00Z | Hackaday (Not rated)
+  Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d 
+  https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/
+- [N] Mac Classic Spends Two Years on a Hot Canadian Roof | Hackaday | 12-21 | https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/
+- [N] Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects | Phys.org Physics | 12-20 | https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html
+- [N] Spotted lanternfly whips its sticky waste away with a built-in catapult | Phys.org Physics | 12-20 | https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html
 - [S] Seven neutrino detectors deployed | Fermilab news | 12-10 | https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
 - [S] Fermilab to expand quantum education program for students across Illinois | Fermilab news | 12-10 | https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
 - [S] Fermilab-led research takes the noise out of quantum networking | Fermilab news | 12-07 | https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/
 - [S] Measuring Spin-Polarized Bosons at the Large Hadron Collider | Physics (APS) | 12-17 | http://link.aps.org/doi/10.1103/Physics.19.s151
 - [S] Antineutrinos Uncover Gaps in Interaction Models | Physics (APS) | 12-16 | http://link.aps.org/doi/10.1103/Physics.19.s158
-- [S] Festive physics: from the world’s smallest Christmas tree to ultraviolet deer | Physics World | 12-18 | https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/
-- [S] Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions? | Physics World | 12-18 | https://physicsworld.com/a/quiz-of-the-week-what-could-confirm-the-creation-of-a-quark-gluon-plasma-in-light-nuclei-collisions/
 - [S] Why Does Nature Rhyme? | Quanta Magazine | 12-18 | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 - [S] New Measurement of Nuclear Size | Physics (APS) | 12-18 | http://link.aps.org/doi/10.1103/Physics.19.179
+- [S] California Compels Big Tech to Label Media to Reveal Deepfakes | IEEE Spectrum | 12-19 | https://spectrum.ieee.org/california-deepfake-law
 - [S] Powering Progress With Renewable Energy | IEEE Spectrum | 12-18 | https://spectrum.ieee.org/wei-jen-lee-renewable-energy
-- [S] Metamaterials: engineering sound, strength and invisibility | Physics World | 12-18 | https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/
 - [S] Why Tonga Is Betting on Underwater Volcano Power | IEEE Spectrum | 12-18 | https://spectrum.ieee.org/tonga-offshore-geothermal
+- [S] Could environmental DNA — in air, in dust — help identify those who were at crime scenes? | Knowable Magazine | 12-17 | https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes
+- [S] These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? | Quanta Magazine | 12-16 | https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
+- [S] A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta Magazine | 12-14 | https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 
-## atom (3)
-[SEEN SINCE 2026-12-19] Locality of Quantum Theory Does Not Require Complex Numbers
-  2026-12-18 10:00Z | Physical Review Letters (Center?)
-  Author(s): Timothée Hoffreumon and Mischa P. Woods Complex numbers are central to the standard formulation of quantum theory, but whether th
-  http://link.aps.org/doi/10.1103/s5z8-5v7x
-[SEEN SINCE 2026-12-19] Quantum Metrology of Mixed States via Purification
-  2026-12-18 10:00Z | Physical Review Letters (Center?)
-  Author(s): Sisi Zhou Multiparameter quantum metrology is ubiquitous in physics, yet it remains fundamentally challenging. As reflected by th
-  http://link.aps.org/doi/10.1103/cwjg-wvd6
-[SEEN SINCE 2026-12-19] Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory
-  2026-12-18 10:00Z | Physical Review Letters (Center?)
-  Author(s): Gert Aarts, Diaa E. Habibi, Andreas Ipp, David I. Müller, Thomas R. Ranner, Lingxiao Wang, Wei Wang, and Qianteng Zhu We demonstr
-  http://link.aps.org/doi/10.1103/lhpb-v7q7
+## atom (9)
+[NEW] Operation and performance of the ALICE Muon IDentifier RPCs during LHC Run 3
+  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.30740v1 Announce Type: new Abstract: ALICE (A Large Ion Collider Experiment) is a multi-purpose detector installed at the CERN La
+  https://arxiv.org/abs/2612.30740
+[NEW] Design of a Compact 10 MeV, 1 MW Accelerator for Irradiation Purposes Based on Conduction-Cooled SRF Technology
+  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.29863v1 Announce Type: new Abstract: This contribution describes the conceptual design for an accelerator that can provide up to 
+  https://arxiv.org/abs/2612.29863
+[NEW] Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration
+  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2609.37228v2 Announce Type: replace-cross Abstract: Laser polarization affects both the production of betatron x rays and their angula
+  https://arxiv.org/abs/2609.37228
+[NEW] Disentangling interference among ALP operators at the LHC with machine learning
+  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.29834v1 Announce Type: cross Abstract: We study the production of an axion-like particle (ALP) in association with a top quark, a
+  https://arxiv.org/abs/2612.29834
+- [N] Enhancing $t\bar t$ Resonance Searches with CP Violation and Quantum Tomography | arXiv hep-ex | 12-21 | https://arxiv.org/abs/2612.29523
+- [N] Effect of impurities on the superheating field of superconductors near the type-I--type-II boundary: Implications for impurity-diffused niobium | arXiv physics.acc-ph | 12-21 | https://arxiv.org/abs/2612.30325
+- [S] Locality of Quantum Theory Does Not Require Complex Numbers | Physical Review Letters | 12-18 | http://link.aps.org/doi/10.1103/s5z8-5v7x
+- [S] Quantum Metrology of Mixed States via Purification | Physical Review Letters | 12-18 | http://link.aps.org/doi/10.1103/cwjg-wvd6
+- [S] Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory | Physical Review Letters | 12-18 | http://link.aps.org/doi/10.1103/lhpb-v7q7
 
 ## chemistry (9)
 [SEEN SINCE 2026-12-11] Stereoselective radical polymerization mediated by organocobalt complexes
@@ -72,23 +81,23 @@ Untold digest file: science. Built 2026-12-20 09:51Z. Sections: science, atom, c
 - [S] Chem at 10: Nuno Maulide | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00435-3?rss=yes
 
 ## math (15)
-[NEW] Lean kernel challenge – stage 1 report
-  2026-12-20 03:44Z | Terence Tao (Center?)
-  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
-  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+[NEW] AI and the Infinite Beach of Mathematics
+  2026-12-21 04:19Z | Terence Tao (Center?)
+  [This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters
+  https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/
 [SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
   https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+[SEEN SINCE 2026-12-20] Lean kernel challenge – stage 1 report
+  2026-12-20 03:44Z | Terence Tao (Center?)
+  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
+  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
 [SEEN SINCE 2026-12-04] Lean for the working mathematician
   2026-11-21 17:16Z | Xena Project (Center?)
   [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
   https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
-[SEEN SINCE 2026-12-14] More posts, repositories, interviews
-  2026-12-13 22:07Z | Terence Tao (Center?)
-  Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof comment
-  https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
-- [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
+- [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
 - [S] Double Maths First Thing: Issue 77 | The Aperiodical +1 | 12-16 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
 - [S] Out of Touch, Out of Times Tables | MAA | 12-16 | https://maa.org/math-values/out-of-touch-out-of-times-tables/
 - [S] Computing an inverse modulo a power of two | Math N Programming | 12-15 | https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
@@ -101,18 +110,18 @@ Untold digest file: science. Built 2026-12-20 09:51Z. Sections: science, atom, c
 - [S] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
 
 ## crypto (12)
-[NEW] Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication
-  2026-12-20 09:36Z | IACR News (Center?)
-  ePrint Report: Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication Re
-  https://iacr.org/news/item/31069
-[NEW] Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES
-  2026-12-20 09:48Z | IACR News (Center?)
-  ePrint Report: Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES Qingliang Hou, Liyuan Tang, Xiaoyang Dong Rebound a
-  https://iacr.org/news/item/31071
-[NEW] BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints
-  2026-12-20 09:48Z | IACR News (Center?)
-  ePrint Report: BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints Nitin Mathai, Talia 
-  https://iacr.org/news/item/31070
+[NEW] COMFiZ: CORDIC-based Masked Fixed-point SamplerZ
+  2026-12-20 20:12Z | IACR News (Center?)
+  ePrint Report: COMFiZ: CORDIC-based Masked Fixed-point SamplerZ Mert Yassi, Ron Steinfeld, Amin Sakzad, Muhammed F. Esgin, Raymond K. Zhao F
+  https://iacr.org/news/item/31098
+[NEW] Short(er) Signatures from Diffie Hellman Assumptions
+  2026-12-20 14:00Z | IACR News (Center?)
+  ePrint Report: Short(er) Signatures from Diffie Hellman Assumptions Dario Catalano, Valentina Frasca, Emanuele Giunta Digital signatures are
+  https://iacr.org/news/item/31091
+[NEW] Exponentially many swaps in LLL at ? = 1
+  2026-12-20 19:24Z | IACR News (Center?)
+  ePrint Report: Exponentially many swaps in LLL at ? = 1 Yi-Lin Hung We construct an explicit family of integer lattice bases for which the s
+  https://iacr.org/news/item/31095
 [SEEN SINCE 2026-12-19] Friday Squid Blogging: Two Hours of Squid
   2026-12-18 22:03Z | Schneier on Security (Center?)
   The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:5

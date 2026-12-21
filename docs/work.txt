@@ -1,10 +1,6 @@
-Untold digest file: work. Built 2026-12-20 09:51Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-21 10:16Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (15)
-[SEEN SINCE 2026-12-19] Waabi autonomous trucks delivering cement for Crusoe data center project
-  2026-12-18 09:47Z | Construction Dive (Not rated)
-  The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.
-  https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/
+## concrete (5)
 [SEEN SINCE 2026-12-17] Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order
   2026-12-17 05:00Z | Federal Register: cement (Not rated)
   As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revoc
@@ -13,93 +9,42 @@ Untold digest file: work. Built 2026-12-20 09:51Z. Sections: concrete, supplycha
   2026-12-11 05:00Z | Federal Register: cement (Not rated)
   As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revoc
   https://www.federalregister.gov/documents/2026/12/11/2026-25147/certain-steel-nails-from-the-republic-of-korea-malaysia-the-sultanate-of-oman-taiwan-and-the
-[SEEN SINCE 2026-12-19] Multifamily starts ticked up YOY in November
-  2026-12-18 11:47Z | Multifamily Dive (Center?)
-  However, single-family starts dropped year over year last month, weighed down by high mortgage rates and affordability concerns, per data fr
-  https://www.multifamilydive.com/news/multifamily-starts-up-yoy-november-hud/886316/
-- [S] Multifamily transactions nose-dived 47% YOY in November | Multifamily Dive | 12-18 | https://www.multifamilydive.com/news/msci-apartment-sales-cap-rates/886353/
-- [S] Texas judge rules OSHA walkaround rule unlawful | Construction Dive | 12-18 | https://www.constructiondive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886334/
-- [S] Disconnect between physical security, IT remains an issue: report | Facilities Dive | 12-18 | https://www.facilitiesdive.com/news/disconnect-between-physical-security-it-remains-an-issue-report/886209/
-- [S] STO Building Group names new CEO | Construction Dive | 12-18 | https://www.constructiondive.com/news/sto-building-group-new-ceo/886321/
-- [S] Air Force to pilot KODE OS building data platform | Facilities Dive | 12-18 | https://www.facilitiesdive.com/news/air-force-to-pilot-kode-os-building-data-platform/886320/
-- [S] Walmart completes over 25 rapid store remodels | Facilities Dive | 12-18 | https://www.facilitiesdive.com/news/walmart-completes-over-25-rapid-store-remodels/886219/
-- [S] New York, other states sue Trump administration over $1.22B offshore wind buyback | Utility Dive | 12-18 | https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/
-- [S] Construction Starts Rise 0.8% in November | Dodge Construction Network | 12-18 | https://www.construction.com/construction-starts-rise-0-8-in-november/
-- [S] Construction begins on large gas plant with carbon capture, possibly a first in the US | Utility Dive | 12-18 | https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/
-- [S] Interstate Transport Plan Review for the 2015 Ozone NAAQS | Federal Register: cement | 12-18 | https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
+[SEEN SINCE 2026-12-19] Construction Starts Rise 0.8% in November
+  2026-12-18 15:34Z | Dodge Construction Network (Center?)
+  Total construction starts improved 34.1% in May to a seasonally adjusted annual rate of $1.78 trillion, according to Dodge Construction Netw
+  https://www.construction.com/construction-starts-rise-0-8-in-november/
+[SEEN SINCE 2026-12-18] Interstate Transport Plan Review for the 2015 Ozone NAAQS
+  2026-12-18 05:00Z | Federal Register: cement (Not rated)
+  Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions
+  https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 - [S] Dodge Momentum Index Rebounds 7% in November | Dodge Construction Network | 12-07 | https://www.construction.com/dodge-momentum-index-rebounds-7-in-november/
 
-## supplychain (12)
-[NEW] Why truckload capacity didn’t recover in 2026
+## supplychain (3)
+[NEW] Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist
+  2026-12-20 12:00Z | FreightWaves (Center?)
+  Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks contin
+  https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist
+[SEEN SINCE 2026-12-20] Why truckload capacity didn’t recover in 2026
   2026-12-20 01:30Z | FreightWaves (Center?)
   Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover i
   https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026
-[NEW] EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?
+[SEEN SINCE 2026-12-20] EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?
   2026-12-19 18:33Z | FreightWaves (Center?)
   When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a 
   https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers
-[SEEN SINCE 2026-12-19] Mary Kay taps R&D vet to serve as chief supply chain officer
-  2026-12-18 11:35Z | Supply Chain Dive (Center?)
-  Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty compa
-  https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/
-[SEEN SINCE 2026-12-19] Campbell’s freight costs pushed higher by truck driver shortage
-  2026-12-18 07:35Z | Supply Chain Dive (Center?)
-  The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.
-  https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/
-- [S] Maverick Transportation names CEO effective Jan. 1 | Trucking Dive | 12-18 | https://www.truckingdive.com/news/maverick-transportation-names-ceo-effective-jan-1/877155/
-- [S] Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review | FreightWaves | 12-18 | https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review
-- [S] $1.1T defense bill with industrial investments stalls on Capitol Hill | Manufacturing Dive | 12-18 | https://www.manufacturingdive.com/news/ndaa-fy2027-congress-defense-industrial-base-dod-pete-hegseth/877010/
-- [S] Micron, Samsung make multibillion-dollar US semiconductor investments | Manufacturing Dive | 12-18 | https://www.manufacturingdive.com/news/micron-samsung-multibillion-dollar-us-semiconductor-investments/886203/
-- [S] Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks | Supply Chain Dive | 12-18 | https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/
-- [S] US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs | Manufacturing Dive | 12-18 | https://www.manufacturingdive.com/news/us-steel-gary-indiana-degasser-path-robotics-ge-aerospace-ohio-airbus/886290/
-- [S] EPA finalizes emissions requirements for heavy-duty truck engines | Trucking Dive | 12-18 | https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/
-- [S] Mullen Group projects LTL revenue gain in 2027 | Trucking Dive | 12-18 | https://www.truckingdive.com/news/mullen-group-projects-ltl-revenue-gain-in-2027/885970/
 
-## business (20)
-[SEEN SINCE 2026-12-19] How AI cost management shaped FinOps this year
-  2026-12-18 07:00Z | CIO Dive (Center?)
-  As the bills piled up, CIOs grappled with scaling adoption while keeping spend in check. And then FinOps entered the chat.
-  https://www.ciodive.com/news/how-ai-cost-management-shaped-finops-2026/886228/
-[SEEN SINCE 2026-12-19] Scaling AI requires new cost playbook, Gartner says
-  2026-12-18 15:52Z | CFO Dive (Center?)
-  While token prices may be declining, the cost of completing a task with AI agents can rise as workflows become more complex, an analyst said
-  https://www.cfodive.com/news/scaling-ai-requires-new-cost-playbook-gartner-says/886363/
-[SEEN SINCE 2026-12-19] Neoclouds grapple with debt reliance, their place in the AI ecosystem
-  2026-12-18 15:33Z | CIO Dive (Center?)
-  The specialty compute providers "will go through ups and downs as the AI market inevitably shakes out," according to a report from Bain & Co
-  https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/
-[SEEN SINCE 2026-12-19] Americans’ support for single-payer healthcare hits record high: Gallup
-  2026-12-18 14:58Z | HR Dive (Center?); Healthcare Dive (Center?)
-  For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democra
-  https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/
-  https://www.healthcaredive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886293/
-- [S] Consumer sentiment hits 10-month high at holiday shopping peak: UMichigan | CFO Dive | 12-18 | https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/
-- [S] Olive Garden signs exclusive Uber delivery deal | Restaurant Dive | 12-18 | https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/
-- [S] Senators press regulators on banks’ cyber preparedness | CIO Dive | 12-18 | https://www.ciodive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886236/
-- [S] Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit | HR Dive | 12-18 | https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/
-- [S] Employers’ mandatory union meetings are back on the table, NLRB says | HR Dive | 12-18 | https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/
-- [S] Where are the holiday mall shoppers? | Retail Dive | 12-18 | https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/
-- [S] Nike’s turnaround may be running into more trouble | Retail Dive | 12-18 | https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/
-- [S] Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure | Cybersecurity Dive | 12-18 | https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/
-- [S] AI-enabled attacks top of mind for the Fed: Bowman | Cybersecurity Dive | 12-18 | https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/
-- [S] Hardee’s names permanent COO | Restaurant Dive | 12-18 | https://www.restaurantdive.com/news/hardees-appoints-ed-stutz-chief-operating-officer/886204/
-- [S] Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal | Retail Dive | 12-18 | https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/
-- [S] Amex, Fiserv expand ties | Payments Dive | 12-18 | https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/
-- [S] How Target is tailoring its holiday ads to reach last-minute shoppers | Marketing Dive | 12-18 | https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/
-- [S] Marketing salaries reflect AI premium: What the numbers say | Marketing Dive | 12-18 | https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/
-- [S] US government agencies are failing to prevent hackers from impersonating them | Cybersecurity Dive | 12-18 | https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/
-- [S] Bb.q Chicken hires Tasty Restaurant Group vet as CEO | Restaurant Dive | 12-18 | https://www.restaurantdive.com/news/bbq-chicken-korean-chain-hires-tae-kim-ceo/886196/
+## business (0)
 
 ## agriculture (3)
-[NEW] MN Beef Update
-  2026-12-19 10:13Z | Red River Farm Network (Not rated)
-  In the Minnesota Beef Update, American National CattleWomen’s President-Elect Debbie Chute from Aitkin, Minnesota offers information on the 
-  https://www.rrfn.com/2026/12/19/mn-beef-update-264/
-[NEW] MFU Minute
-  2026-12-19 10:06Z | Red River Farm Network (Not rated)
-  In this midweek message from Minnesota Farmers Union President Gary Wertish, we get an upate on the farm bill process.[more] The post MFU Mi
-  https://www.rrfn.com/2026/12/19/mfu-minute-201/
-[NEW] MN Corn Matters
-  2026-12-19 10:03Z | Red River Farm Network (Not rated)
-  MAIZALL is a collaboration between corn grower organizations from the U.S., Brazil and Argentina. MAIZALL President Chad Willis, who farms[m
-  https://www.rrfn.com/2026/12/19/mn-corn-matters-208/
+[NEW] Corn Comments
+  2026-12-21 09:45Z | Red River Farm Network (Not rated)
+  In the South Dakota Corn Comments, Jim Wooster offers a special Christmas message. Listen. The post Corn Comments first appeared on Red Rive
+  https://www.rrfn.com/2026/12/21/corn-comments-58/
+[NEW] Belchim USA Expands Portfolio
+  2026-12-20 14:31Z | Red River Farm Network (Not rated)
+  Belchim USA is adding BELTHOS XB to its portfolio. Sourced from FMC, this insecticide/fungicide for corn and soybeans is an[more] The post B
+  https://www.rrfn.com/2026/12/20/belchim-usa-expands-portfolio/
+[NEW] Ibach Returns to USDA
+  2026-12-20 12:38Z | Red River Farm Network (Not rated)
+  The Senate unanimously confirmed Greg Ibach as USDA’s undersecretary of trade and foreign agricultural affairs. Ibach served as undersecreta
+  https://www.rrfn.com/2026/12/20/ibach-returns-to-usda/
