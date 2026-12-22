@@ -1,50 +1,46 @@
-Untold digest file: letters. Built 2026-12-21 10:16Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-22 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] A Short History of Feminist Biography
-  2026-12-21 08:50Z | Literary Hub (Not rated)
-  I thought I was late to the party when the biography of three reform-minded sisters I began writing in 1985, at the height of the women’s bi
-  https://lithub.com/a-short-history-of-feminist-biography/
-[NEW] Searching for Ernest Hemingway and Richard Brautigan in Idaho’s Lakes
-  2026-12-21 08:40Z | Literary Hub (Not rated)
-  The West is so damn big that sometimes I feel I can never see and experience enough of it. But one must try. So, I loaded the pickup, and we
-  https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/
-[NEW] Ukrainian Writers on Navigating Language in Times of War
-  2026-12-21 08:30Z | Literary Hub (Not rated)
-  In this time of war and horror, we invite you to join us in listening to work by writers from Ukraine and, in doing so, to honor our shared 
-  https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/
+[NEW] The Most Popular Lit Hub Stories of 2026
+  2026-12-22 08:50Z | Literary Hub (Not rated)
+  Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, an
+  https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
+[NEW] James Hannaham has won the 2026 John Dos Passos Prize.
+  2026-12-21 14:00Z | Literary Hub (Not rated)
+  Novelist James Hannaham (Didn’t Nobody Give a Shit What Happened to Carlotta, Delicious Foods) has been named the winner of the 45th John Do
+  https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/
+[NEW] Why America Stopped Being Able to Build Things
+  2026-12-22 08:40Z | Literary Hub (Not rated)
+  Building infrastructure is hard, even under the best of circumstances. Land and labor are expensive. Taking on debt to fund projects is cont
+  https://lithub.com/why-america-stopped-being-able-to-build-things/
 
-## deepdives (6)
+## deepdives (5)
+[NEW] Lost and found
+  2026-12-21 11:01Z | Aeon (Not rated)
+  Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Wat
+  https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp
+[NEW] The hominin in the mirror
+  2026-12-21 11:00Z | Aeon (Not rated)
+  Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlin
+  https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us
 [SEEN SINCE 2026-12-16] Structural limits
   2026-12-15 11:00Z | Aeon (Not rated)
   AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Gresl
   https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
-[SEEN SINCE 2026-12-14] Do forests feel?
-  2026-12-14 11:01Z | Aeon (Not rated)
-  From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watc
-  https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious
-[SEEN SINCE 2026-12-14] Liberal absolutism
-  2026-12-14 11:00Z | Aeon (Not rated)
-  The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Ne
-  https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america
 [SEEN SINCE 2026-12-18] The End Of Empathy
   2026-12-17 15:40Z | Noema (Not rated)
   The post The End Of Empathy appeared first on NOEMA .
   https://www.noemamag.com/the-end-of-empathy
 - [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
-- [S] 2027 Is Our Last Chance To Control AI | Noema | 12-14 | https://www.noemamag.com/2027-is-our-last-chance-to-control-ai
 
-## latin (3)
-[NEW] RC Bulletin ~ December 20, 2026
-  2026-12-20 17:19Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Vandal decapitates statues at Rome’s Villa Albani Torlonia in €11 mill Rare Roman Inscription Extends the Known Reach of the M
+## latin (2)
+[NEW] RC Bulletin ~ December 21, 2026
+  2026-12-21 17:09Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … This is the spectacular mosaic that decorated the school where Aristotle taught Alexander the Great: three times larger than t
+  https://rogueclassicism.com/2026/12/21/rc-bulletin-december-21-2026/
   https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
-  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
-[NEW] This Day in Ancient History:ante diem xiii kalendas januarias
-  2026-12-20 15:47Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Saturnalia continues (day 4) – major, popular festival in honour of Saturn with banquets, the wearing of soft caps (pilei), and general good
+[NEW] This Day in Ancient History: ante diem xii kalendas januarias
+  2026-12-21 14:37Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Saturnalia continues (day 5) Divalia Angeronae — Angerona was a goddess named for the disease angina (she apparently had remedies for it) wh
+  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
   https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/
-[SEEN SINCE 2026-12-19] This Day in Ancient History: ante diem iv idus decembres
-  2026-12-18 14:38Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  The tribunes of the plebs would enter their office on this day during the Roman Republic. ca 300 A.D. — martyrdom of Carpophorus
-  https://rogueclassicism.com/2026/12/18/this-day-in-ancient-history-ante-diem-iv-idus-decembres-5/

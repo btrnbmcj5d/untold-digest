@@ -1,4 +1,4 @@
-Pages watched for changes (2026-12-21 10:17Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
+Pages watched for changes (2026-12-22 10:05Z). CHANGED = page text changed since the last run, open it. BASELINE = first look. UNREACHABLE = fetch failed.
 
 [same] Dirt Freckles submissions (poetry) https://dirtfreckleslitmag.wixsite.com/dirt-freckles-1/submissions
 [same] NewPages calls for submissions (poetry) https://www.newpages.com/classifieds/calls-for-submissions/

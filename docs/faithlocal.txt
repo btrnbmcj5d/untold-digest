@@ -1,56 +1,69 @@
-Untold digest file: faithlocal. Built 2026-12-21 10:16Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-22 10:04Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (7)
-[NEW] A Poet’s Library
-  2026-12-21 10:00Z | First Things (Lean Right?)
-  In the latest installment of the ongoing interview series with contributing editor Mark Bauerlein, Dana Gioia joins in to discuss his essay 
-  https://firstthings.com/a-poets-library/
-[SEEN SINCE 2026-12-15] ‘Equally valued and necessary’: Welcoming children with special needs in worship
-  2026-12-14 15:30Z | LCMS Reporter (Not rated)
-  Over the last 12 months, the LCMS has held six listening sessions that included children with special needs and their families, along with c
-  https://reporter.lcms.org/2026/equally-valued-and-necessary-welcoming-children-with-special-needs-in-worship/
-[SEEN SINCE 2026-12-19] Church work student enrollment on the rise
-  2026-12-18 20:16Z | LCMS Reporter (Not rated)
-  After dropping to an all-time low in 2022–2023, enrollment in undergraduate church work programs across the Concordia University System is e
-  https://reporter.lcms.org/2026/church-work-student-enrollment-on-the-rise/
-[SEEN SINCE 2026-12-19] Boards hold last meetings of 2026
-  2026-12-18 19:04Z | LCMS Reporter (Not rated)
-  The LCMS Board for International Mission, Board for National Mission, Council of Presidents and Board of Directors held their regularly sche
-  https://reporter.lcms.org/2026/boards-hold-last-meetings-of-2026/
+## faith (9)
+[NEW] Rubio Authorizes Deportation of Somali Refugees, Sparking Outcry
+  2026-12-21 19:06Z | Christianity Today (Center?)
+  Early this year, in a snowy January, Arrive Ministries, a Christian refugee resettlement agency in Minnesota, had to spring into action when
+  https://www.christianitytoday.com/2026/12/rubio-ice-dhs-deportation-refugees-world-relief/
+[NEW] The Greco-Roman Origins of Christianity
+  2026-12-21 14:45Z | First Things (Lean Right?)
+  That early Christians lived under the Roman Empire is well known. However, the impact the political and cultural climate in the eastern Medi
+  https://firstthings.com/the-greco-roman-origins-of-christianity/
+[NEW] Fathers Who Don’t Grieve Raise Sons Who Can’t Grieve
+  2026-12-21 11:00Z | Christianity Today (Center?)
+  On February 5, 2025, our third son, Julian David, died in the womb. It was an awful time, full of overwhelming grief and questions about how
+  https://www.christianitytoday.com/2026/12/fathers-who-dont-grieve-raise-sons-who-cant-grieve/
+[NEW] AI Is Not Intelligent
+  2026-12-21 06:00Z | First Things (Lean Right?)
+  Are AI software applications genuinely intelligent? The question has been a matter of heated controversy for decades. But as large language 
+  https://firstthings.com/ai-is-not-intelligent/
+- [S] Church work student enrollment on the rise | LCMS Reporter | 12-18 | https://reporter.lcms.org/2026/church-work-student-enrollment-on-the-rise/
+- [S] Boards hold last meetings of 2026 | LCMS Reporter | 12-18 | https://reporter.lcms.org/2026/boards-hold-last-meetings-of-2026/
 - [S] Review: Reason, Feeling and Faith in ‘Sense and Sensibility’ | Lutheran Witness | 12-17 | https://witness.lcms.org/2026/reason-feeling-and-faith-in-sense-and-sensibility/
 - [S] Your Mom Gets Worried, Your Uncle Is Weird: Holiday Conflict and Matthew 18 | Lutheran Witness | 12-19 | https://witness.lcms.org/2026/holiday-conflict-and-matthew-18/
-- [S] Matthew’s Gospel: Jesus Brings the Reign of God | Lutheran Witness | 12-14 | https://witness.lcms.org/2026/matthews-gospel-jesus-brings-the-reign-of-god/
+- [S] A Poet’s Library | First Things | 12-21 | https://firstthings.com/a-poets-library/
 
-## local (6)
-[NEW] 5 lessons top school administrators taught us in 2026
-  2026-12-21 05:00Z | K-12 Dive (Center?)
-  This year’s conversations offered insights on positive culture, career-connected learning, ethical AI use and more.
-  https://www.k12dive.com/news/5-lessons-top-school-administrators-taught-us-in-2026/886377/
-[NEW] Week in Review: K-12 Dive announces its 2026 Dive Awards
-  2026-12-21 05:00Z | K-12 Dive (Center?)
-  We’re rounding up last week’s news, from school closures to hearings about the federal tax credit scholarship program.
-  https://www.k12dive.com/news/week-in-review-december-21-2026/886348/
-[NEW] Week in review: Purdue Global’s $680M exit from Kaplan deal
-  2026-12-21 05:00Z | Higher Ed Dive (Center?)
-  We’re rounding up last week’s most interesting stories, from Pennsylvania State University’s campus sales to The New School’s looming layoff
-  https://www.highereddive.com/news/week-in-review-purdue-globals-680m-exit-from-kaplan-deal/886367/
-[NEW] Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike
-  2026-12-21 10:07Z | KFGO (Fargo) (Not rated)
-  MOSCOW, Dec 21 (Reuters) - Russia's government said on Monday that train passengers between Crimea and southern Russia will be transported b
-  https://kfgo.com/2026/12/21/russia-says-it-will-ferry-passengers-to-and-from-crimea-by-boat-after-ukrainian-bridge-strike/
-- [N] Analysis-Bank of Japan’s rate-hike push faces political test in 2027 | KFGO (Fargo) | 12-21 | https://kfgo.com/2026/12/21/analysis-bank-of-japans-rate-hike-push-faces-political-test-in-2027/
-- [N] Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 | KFGO (Fargo) | 12-21 | https://kfgo.com/2026/12/21/egypts-iconic-singer-mohamed-mounir-who-brought-nubian-culture-to-centre-stage-dies-at-72/
+## local (10)
+[NEW] Seclusion banned in Missouri district after DOJ investigation
+  2026-12-21 17:33Z | K-12 Dive (Center?)
+  The Special School District of St. Louis County will offer student counseling and other remedies, under a settlement agreement.
+  https://www.k12dive.com/news/seclusion-banned-in-missouri-district-after-doj-investigation/886458/
+[NEW] 3 takeaways from a critical year in teacher staffing
+  2026-12-22 05:00Z | K-12 Dive (Center?)
+  Enrollment declines posed a challenge for state and district leaders looking for teacher recruitment and retention solutions.
+  https://www.k12dive.com/news/3-takeaways-from-a-critical-year-in-teacher-staffing/886490/
+[NEW] Appeals court reverses decision favoring University of Utah in retaliation lawsuit
+  2026-12-22 05:00Z | Higher Ed Dive (Center?)
+  The public institution argued it fired the plaintiff under a restructuring plan, but the court said the move came after he filed a series of
+  https://www.highereddive.com/news/appeals-court-reverses-decision-favoring-university-of-utah-in-retaliation/886516/
+[NEW] Top 25 roundup: No. 6 Duke tops No. 16 Texas Tech for 8th straight win
+  2026-12-22 09:09Z | KFGO (Fargo) (Not rated)
+  By Field Level Media Dec 22 (Field Level Media) - Cayden Boozer scored 17 points on 7-of-11 shooting and John Blackwell added 15 points as t
+  https://kfgo.com/2026/12/22/top-25-roundup-no-6-duke-tops-no-16-texas-tech-for-8th-straight-win/
+- [N] NBA roundup: Luka Doncic scores 39 as Lakers slip past Pacers | KFGO (Fargo) | 12-22 | https://kfgo.com/2026/12/22/nba-roundup-luka-doncic-scores-39-as-lakers-slip-past-pacers/
+- [N] Germany makes scant digital progress since 2021, trails EU peers, institute says | KFGO (Fargo) | 12-22 | https://kfgo.com/2026/12/22/germany-makes-scant-digital-progress-since-2021-trails-eu-peers-institute-says/
+- [N] Judge orders Energy Department to restore University of California grants | Higher Ed Dive | 12-21 | https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517/
+- [N] Protect College Sports Act beats the clock to clear the Senate | Higher Ed Dive | 12-21 | https://www.highereddive.com/news/protect-college-sports-act-beats-the-clock-to-clear-the-senate/886509/
+- [N] First-year applications on Common App up 5% this admissions cycle | K-12 Dive | 12-21 | https://www.k12dive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886424/
+- [N] NYC’s financial district needs less street parking, more pedestrian plazas, advocates say | Smart Cities Dive | 12-21 | https://www.smartcitiesdive.com/news/manhattan-nyc-financial-district-pedestrian-open-plans/886404/
 
-## health (3)
-[NEW] Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine
-  2026-12-21 10:00Z | KFF Health News (Not rated)
+## health (6)
+[NEW] Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.
+  2026-12-22 10:00Z | KFF Health News (Not rated); KFF Health News (Not rated)
   KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KF
-  https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/
-[NEW] Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived.
-  2026-12-21 10:00Z | KFF Health News (Not rated)
-  Hundreds of infants die each year from necrotizing enterocolitis. Tripp made it out of the NICU and is now a lively toddler. His mom cares f
+  https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/
   https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/
-[NEW] Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery
-  2026-12-21 10:00Z | KFF Health News (Not rated)
-  Anthem Blue Cross and Blue Shield of New Hampshire, part of the giant company Elevance Health, agreed to cover a member’s operation only aft
-  https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/
+[NEW] Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars
+  2026-12-22 10:00Z | KFF Health News (Not rated)
+  KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KF
+  https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/
+[NEW] Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs
+  2026-12-22 10:00Z | KFF Health News (Not rated)
+  More than half of Americans under 65 get health coverage through their jobs. High healthcare costs are forcing employees and employers to ma
+  https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/
+[NEW] Trump administration revives proposal to expand association health plans
+  2026-12-21 11:19Z | Healthcare Dive (Center?)
+  The Department of Labor is taking another swing at expanding AHPs, controversial coverage that allows small businesses to pool resources and
+  https://www.healthcaredive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886448/
+- [N] UnitedHealth hit with $2M fine for overcharging MA patients | Healthcare Dive | 12-21 | https://www.healthcaredive.com/news/unitedhealth-hit-with-2m-fine-for-overcharging-ma-patients/886435/
+- [N] CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks | Healthcare Dive | 12-21 | https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/

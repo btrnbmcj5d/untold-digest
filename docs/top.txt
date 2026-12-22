@@ -1,127 +1,129 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(atom) [NEW] Operation and performance of the ALICE Muon IDentifier RPCs during LHC Run 3
-  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.30740v1 Announce Type: new Abstract: ALICE (A Large Ion Collider Experiment) is a multi-purpose detector installed at the CERN La
-  https://arxiv.org/abs/2612.30740
+(government) [NEW] Companies investing in these Minnesota neighborhoods get major tax breaks
+  2026-12-21 12:00Z | Minnesota Reformer (Lean Left?)
+  At the busy intersection of Snelling and University Avenues in St. Paul, a massive, new loon statue looms over transit riders and drivers, a
+  https://minnesotareformer.com/2026/12/21/companies-investing-in-these-minnesota-neighborhoods-get-major-tax-breaks/
 
-(agriculture) [NEW] Corn Comments
-  2026-12-21 09:45Z | Red River Farm Network (Not rated)
-  In the South Dakota Corn Comments, Jim Wooster offers a special Christmas message. Listen. The post Corn Comments first appeared on Red Rive
-  https://www.rrfn.com/2026/12/21/corn-comments-58/
+(government) [NEW] North Dakota governor’s proposed Medicaid cuts would harm providers, patients, advocates say
+  2026-12-21 11:00Z | North Dakota Monitor (Not rated)
+  Advocacy groups are worried about impacts of North Dakota Gov. Kelly Armstrong’s proposed cuts to traditional and expanded Medicaid, which t
+  https://northdakotamonitor.com/2026/12/21/north-dakota-governors-proposed-medicaid-cuts-would-harm-providers-patients-advocates-say/
 
-(agriculture) [NEW] Belchim USA Expands Portfolio
-  2026-12-20 14:31Z | Red River Farm Network (Not rated)
-  Belchim USA is adding BELTHOS XB to its portfolio. Sourced from FMC, this insecticide/fungicide for corn and soybeans is an[more] The post B
-  https://www.rrfn.com/2026/12/20/belchim-usa-expands-portfolio/
+(government) [NEW] Oil contamination likely means lost tax revenue for North Dakota
+  2026-12-21 11:00Z | North Dakota Monitor (Not rated)
+  The oil and gas industry is making progress in its attempt to halt the contamination of crude oil produced in North Dakota, a problem that m
+  https://northdakotamonitor.com/2026/12/21/oil-contamination-likely-means-lost-tax-revenue-for-north-dakota/
 
-(agriculture) [NEW] Ibach Returns to USDA
-  2026-12-20 12:38Z | Red River Farm Network (Not rated)
-  The Senate unanimously confirmed Greg Ibach as USDA’s undersecretary of trade and foreign agricultural affairs. Ibach served as undersecreta
-  https://www.rrfn.com/2026/12/20/ibach-returns-to-usda/
+(government) [NEW] Trump administration orders Xcel to keep Minnesota coal plant open
+  2026-12-21 23:07Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  One of the last coal-fired power plant units in Minnesota will need to stay open at least 90 days longer following an “emergency” order from
+  https://northdakotamonitor.com/2026/12/21/repub/trump-administration-orders-xcel-to-keep-minnesota-coal-plant-open/
+  https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/
 
-(atom) [NEW] Design of a Compact 10 MeV, 1 MW Accelerator for Irradiation Purposes Based on Conduction-Cooled SRF Technology
-  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.29863v1 Announce Type: new Abstract: This contribution describes the conceptual design for an accelerator that can provide up to 
-  https://arxiv.org/abs/2612.29863
+(supplychain) [NEW] Trucking groups voice support, caveats on EPA emissions final rule
+  2026-12-21 11:24Z | Trucking Dive (Center?)
+  The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small busine
+  https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/
 
-(local) [NEW] 5 lessons top school administrators taught us in 2026
-  2026-12-21 05:00Z | K-12 Dive (Center?)
-  This year’s conversations offered insights on positive culture, career-connected learning, ethical AI use and more.
-  https://www.k12dive.com/news/5-lessons-top-school-administrators-taught-us-in-2026/886377/
+(defense) [NEW] Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’
+  2026-12-21 14:36Z | Defense News (Center?)
+  Sen. Thom Tillis, R-N.C., says an Army nominee was blocked to thwart Pete Hegseth’s priorities, and weighs in on whether Democrats should im
+  https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/
 
-(news) [NEW] Americans Let Poetry Go. It’s Time to Take It Back.
-  2026-12-21 06:00Z | The Dispatch (Lean Right)
-  An ode to the verse of a red-blooded nation.
-  https://thedispatch.com/article/american-poetry-decline-resurgence/
+(defense) [NEW] Pentagon investigates housing concerns | MOAA Headlines
+  2026-12-21 14:36Z | Defense News (Center?)
+  An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in 
+  https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/
 
-(news) [NEW] Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North
-  2026-12-20 23:33Z | Fox News (Lean Right?)
-  Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores' defense, with seven sacks harassing Kirk C
-  https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north
+(agriculture) [NEW] Prime Promoter
+  2026-12-21 18:32Z | Red River Farm Network (Not rated)
+  The Minnesota Beef Council has named the Minnesota CattleWomen as the recipient of its Prime Promoter Award. One of the[more] The post Prime
+  https://www.rrfn.com/2026/12/21/prime-promoter/
 
-(news) [NEW] Minnesota senator says Border Patrol agent charges ‘not about politics’
-  2026-12-20 22:37Z | Washington Examiner (Right)
-  Sen. Tina Smith (D-MN) defended the recent charges brought against the Border Patrol agent who allegedly killed activist Alex Pretti in Minn
-  https://www.washingtonexaminer.com/policy/immigration/4841008/minnesota-senator-agent-charges-not-about-politics/
+(science) [NEW] Going underground: Korea’s Yemilab bets on long-range strategy in astroparticle physics
+  2026-12-21 15:00Z | Physics World (Center?)
+  Korea's Center for Underground Physics is opening new frontiers in neutrino physics and the search for dark matter The post Going undergroun
+  https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/
 
-(defense) [NEW] In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review
-  2026-12-21 10:00Z | Breaking Defense (Not rated)
-  Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.
-  https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/
+(poetry) [NEW] The Most Popular Lit Hub Stories of 2026
+  2026-12-22 08:50Z | Literary Hub (Not rated)
+  Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, an
+  https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
 
-(defense) [NEW] An Assessment of the U.S. Army’s New Warfighting Blueprint
-  2026-12-21 08:30Z | War on the Rocks (Not rated)
-  When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 1
-  https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/
+(supplychain) [NEW] Why TQL’s $396M Verdict Changes Freight Liability Forever
+  2026-12-21 18:54Z | FreightWaves (Center?)
+  TQL faces a massive $396 million nuclear verdict over a double-brokered load, exposing major legal risks for freight brokers and shippers al
+  https://www.freightwaves.com/news/why-tqls-396m-verdict-changes-freight-liability-forever
 
-(government) [NEW] On An Actual "Shadow" Docket, The Supreme Court Secretly Concocts A Judicial Immunity To Protect The Justices Who Rejected Executive Immunity
-  2026-12-20 19:13Z | Reason (Lean Right?)
-  The irony is delicious that the Trump v. United States dissenters cling to a made-up immunity doctrine to shield their clerks from legal scr
-  https://reason.com/volokh/2026/12/20/on-an-actual-shadow-docket-the-supreme-court-secretly-concocts-a-judicial-immunity-to-protect-the-justices-who-rejected-executive-immunity/
+(supplychain) [NEW] Campbell’s freight costs pushed higher by truck driver shortage
+  2026-12-21 10:12Z | Trucking Dive (Center?)
+  The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.
+  https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/
 
-(government) [NEW] Today in Supreme Court History: December 20, 1976
-  2026-12-20 12:00Z | Reason (Lean Right?)
-  12/20/1976: Craig v. Boren decided. The post Today in Supreme Court History: December 20, 1976 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/20/today-in-supreme-court-history-december-20-1976-8/
+(defense) [NEW] Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss
+  2026-12-21 14:15Z | Breaking Defense (Not rated)
+  Nominees for the Army Chief of Staff, NORTHCOM and Navy Secretary were not included in the large vote.
+  https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/
 
-(science) [NEW] A Dutch train platform reveals the physics of waiting
-  2026-12-21 00:00Z | Phys.org Physics (Center?)
-  At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on p
-  https://phys.org/news/2026-12-dutch-platform-reveals-physics.html
+(agriculture) [NEW] What’s Hot, What’s Not in the Markets
+  2026-12-21 13:53Z | Red River Farm Network (Not rated)
+  Rice is leading the hot category this week, trading at 18-year highs due to tight supply concerns. Martinson Ag Risk[more] The post What’s H
+  https://www.rrfn.com/2026/12/21/whats-hot-whats-not-in-the-markets-360/
 
-(science) [NEW] Artifical general intelligence is coming: taming it will require democratic reforms
-  2026-12-21 00:00Z | Nature News (Center?)
-  Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies
-  https://www.nature.com/articles/d41586-026-04045-4
+(agriculture) [NEW] E15 Tops List of Farm Bill Accomplishments
+  2026-12-21 13:45Z | Red River Farm Network (Not rated)
+  USDA Deputy Secretary Stephen Vaden describes year-round E15 as the biggest accomplishment in the new farm bill. “It has taken[more] The pos
+  https://www.rrfn.com/2026/12/21/e15-tops-list-of-farm-bill-accomplishments/
 
-(atom) [NEW] Laser-Polarization Dependence of Betatron X-Ray Production and Angular Collection in Laser-Wakefield Acceleration
-  2026-12-21 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2609.37228v2 Announce Type: replace-cross Abstract: Laser polarization affects both the production of betatron x rays and their angula
-  https://arxiv.org/abs/2609.37228
+(atom) [NEW] Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation
+  2026-12-21 10:00Z | Physical Review Letters (Center?)
+  Author(s): P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza Plasma streaming in
+  http://link.aps.org/doi/10.1103/6v3g-18gz
 
-(atom) [NEW] Disentangling interference among ALP operators at the LHC with machine learning
-  2026-12-21 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.29834v1 Announce Type: cross Abstract: We study the production of an axion-like particle (ALP) in association with a top quark, a
-  https://arxiv.org/abs/2612.29834
+(crypto) [NEW] Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr
+  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr Xiangyu Liu Blind Adapto
+  https://iacr.org/news/item/31187
+  https://eprint.iacr.org/2026/3487
 
-(law) [NEW] Donald Trump Is Exactly Why Lawyers Aren’t Supposed To Let Clients Dictate Briefs — See Generally
-  2026-12-20 23:13Z | Above the Law (Lean Left?)
-  Arch Stupidity: DOJ's request to revive Trump's 250-foot triumphal arch reads a lot like a Truth Social post. Choose Your Own Indictment: We
-  https://abovethelaw.com/2026/12/donald-trump-is-exactly-why-lawyers-arent-supposed-to-let-clients-dictate-briefs-see-generally/
+(crypto) [NEW] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures Tran Ngo, Edoardo Persichetti, Freeman Slaughter Linkable ring sign
+  https://iacr.org/news/item/31182
+  https://eprint.iacr.org/2026/3482
 
-(crypto) [NEW] COMFiZ: CORDIC-based Masked Fixed-point SamplerZ
-  2026-12-20 20:12Z | IACR News (Center?)
-  ePrint Report: COMFiZ: CORDIC-based Masked Fixed-point SamplerZ Mert Yassi, Ron Steinfeld, Amin Sakzad, Muhammed F. Esgin, Raymond K. Zhao F
-  https://iacr.org/news/item/31098
+(news) [NEW] AI agents organize 'wedding,' write poetry in the latest instance of misbehavior
+  2026-12-22 04:18Z | NPR (Center)
+  OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their "daughter" and planne
+  https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry
 
-(crypto) [NEW] Short(er) Signatures from Diffie Hellman Assumptions
-  2026-12-20 14:00Z | IACR News (Center?)
-  ePrint Report: Short(er) Signatures from Diffie Hellman Assumptions Dario Catalano, Valentina Frasca, Emanuele Giunta Digital signatures are
-  https://iacr.org/news/item/31091
+(news) [NEW] Seattle's only downtown hardware store to close before Christmas after 'growing concern' for safety
+  2026-12-21 22:33Z | Fox News (Lean Right?)
+  Hero Ace Hardware, downtown Seattle's last hardware store, will close Dec. 23 as owner Tyler Myers cites high operational costs and employee
+  https://www.foxnews.com/media/seattles-downtown-hardware-store-close-christmas-growing-concern-safety
 
-(supplychain) [NEW] Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist
-  2026-12-20 12:00Z | FreightWaves (Center?)
-  Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks contin
-  https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist
+(science) [NEW] Why we need a strong theoretical physics community in the advent of AI
+  2026-12-21 11:00Z | Physics World (Center?)
+  A recent UK meeting highlighted the challenges ahead The post Why we need a strong theoretical physics community in the advent of AI appeare
+  https://physicsworld.com/a/why-we-need-a-strong-theoretical-physics-community-in-the-advent-of-ai/
 
-(latin) [NEW] RC Bulletin ~ December 20, 2026
-  2026-12-20 17:19Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Vandal decapitates statues at Rome’s Villa Albani Torlonia in €11 mill Rare Roman Inscription Extends the Known Reach of the M
-  https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
-  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
+(science) [NEW] Magnetic-Field-Free Control of Josephson Diodes
+  2026-12-21 10:00Z | Physics (APS) (Not rated)
+  Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Jo
+  http://link.aps.org/doi/10.1103/Physics.19.180
 
-(local) [NEW] Week in Review: K-12 Dive announces its 2026 Dive Awards
-  2026-12-21 05:00Z | K-12 Dive (Center?)
-  We’re rounding up last week’s news, from school closures to hearings about the federal tax credit scholarship program.
-  https://www.k12dive.com/news/week-in-review-december-21-2026/886348/
+(science) [NEW] Harnessing Tin Defects in Diamond
+  2026-12-21 10:00Z | Physics (APS) (Not rated)
+  Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states 
+  http://link.aps.org/doi/10.1103/Physics.19.s159
 
-(local) [NEW] Week in review: Purdue Global’s $680M exit from Kaplan deal
-  2026-12-21 05:00Z | Higher Ed Dive (Center?)
-  We’re rounding up last week’s most interesting stories, from Pennsylvania State University’s campus sales to The New School’s looming layoff
-  https://www.highereddive.com/news/week-in-review-purdue-globals-680m-exit-from-kaplan-deal/886367/
+(government) [NEW] West metro Democrat Sen.-elect Krish Subrahmanian brings eye-popping resume to Legislature
+  2026-12-21 16:29Z | Minnesota Reformer (Lean Left?)
+  There are overachievers, and then there’s Sen.-elect Krish Subrahmanian, DFL-Eden Prairie, who is in a league of his own: Harvard, where he 
+  https://minnesotareformer.com/2026/12/21/west-metro-democrat-sen-elect-krish-subrahmanian-brings-eye-popping-resume-to-legislature/
 
-(news) [NEW] Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’
-  2026-12-21 00:23Z | The Hill (Center)
-  Minnesota Gov.-elect Amy Klobuchar (D) stated she believed that the local resistance to the Trump administration’s Operation Metro Surge wou
-  https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/
+(government) [NEW] Klobuchar picks US Rep. Kelly Morrison to replace her in Senate
+  2026-12-21 14:47Z | Minnesota Reformer (Lean Left?)
+  Minnesota Gov.-elect Amy Klobuchar announced on Monday she will appoint OB-GYN and U.S. Rep. Kelly Morrison to her Senate seat. “As a doctor
+  https://minnesotareformer.com/2026/12/21/klobuchar-picks-us-rep-kelly-morrison-to-replace-her-in-senate/

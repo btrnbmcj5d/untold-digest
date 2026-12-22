@@ -1,19 +1,61 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] Open Thread
-  2026-12-21 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/21/open-thread-425/
-  https://reason.com/volokh/2026/12/20/open-thread-424/
+[NEW] Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.
+  2026-12-22 10:00Z | KFF Health News (Not rated); KFF Health News (Not rated)
+  KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KF
+  https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/
+  https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/
 
-[NEW] RC Bulletin ~ December 20, 2026
-  2026-12-20 17:19Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Vandal decapitates statues at Rome’s Villa Albani Torlonia in €11 mill Rare Roman Inscription Extends the Known Reach of the M
-  https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
-  https://rogueclassicism.com/2026/12/18/rc-bulletin-december-28-2026/
+[NEW] Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr
+  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr Xiangyu Liu Blind Adapto
+  https://iacr.org/news/item/31187
+  https://eprint.iacr.org/2026/3487
 
-[SEEN SINCE 2026-12-16] Double Maths First Thing: Issue 77
-  2026-12-16 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
-  Double Maths First Thing should probably do some wrapping Hello! My name is Colin and I am a mathematician on a mission to spread the joy an
-  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
-  https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/
+[NEW] CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon
+  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon Vijay Dahiphale Large langu
+  https://iacr.org/news/item/31186
+  https://eprint.iacr.org/2026/3486
+
+[NEW] One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP
+  2026-12-22 06:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP Jing Kong, Yuezhou Zheng, Heng Zhang, Rending Ouy
+  https://iacr.org/news/item/31185
+  https://eprint.iacr.org/2026/3485
+
+[NEW] Covering Radii of RM(1,11) = 1,000 and RM(1,13) = 4,048
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Covering Radii of RM(1,11) = 1,000 and RM(1,13) = 4,048 Freeman Slaughter We give two explicit Boolean functions that attain 
+  https://iacr.org/news/item/31184
+  https://eprint.iacr.org/2026/3484
+
+[NEW] Oblivious Transfer via Interventional Four-Card Cyclic Shuffles
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Oblivious Transfer via Interventional Four-Card Cyclic Shuffles Donald Beaver We present a two-player protocol to derive obli
+  https://iacr.org/news/item/31183
+  https://eprint.iacr.org/2026/3483
+
+[NEW] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures Tran Ngo, Edoardo Persichetti, Freeman Slaughter Linkable ring sign
+  https://iacr.org/news/item/31182
+  https://eprint.iacr.org/2026/3482
+
+[NEW] Torsion-Sensitive Lower Bounds for Homomorphic Secret Sharing: The Fano–Non-Fano Union
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Torsion-Sensitive Lower Bounds for Homomorphic Secret Sharing: The Fano–Non-Fano Union Shahram Khazaei, Sajjad Nasirzadeh, Ma
+  https://iacr.org/news/item/31181
+  https://eprint.iacr.org/2026/3481
+
+[NEW] Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes
+  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes Shweta Agrawal, Changrui Mu, Prashant Nalini V
+  https://iacr.org/news/item/31180
+  https://eprint.iacr.org/2026/3480
+
+[NEW] Trump administration orders Xcel to keep Minnesota coal plant open
+  2026-12-21 23:07Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
+  One of the last coal-fired power plant units in Minnesota will need to stay open at least 90 days longer following an “emergency” order from
+  https://northdakotamonitor.com/2026/12/21/repub/trump-administration-orders-xcel-to-keep-minnesota-coal-plant-open/
+  https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/
