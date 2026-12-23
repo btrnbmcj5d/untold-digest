@@ -1,61 +1,63 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.
-  2026-12-22 10:00Z | KFF Health News (Not rated); KFF Health News (Not rated)
-  KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KF
-  https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/
-  https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/
+[NEW] Trump reshuffle of National Park Service draws promise of Dem scrutiny
+  2026-12-22 21:45Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated); Stateline (Not rated)
+  A key U.S. House Democrat vowed Congress would have a role in advancing the Trump administration’s plans to close several offices across Int
+  https://minnesotareformer.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
+  https://northdakotamonitor.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
+  https://stateline.org/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
 
-[NEW] Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr
-  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr Xiangyu Liu Blind Adapto
-  https://iacr.org/news/item/31187
-  https://eprint.iacr.org/2026/3487
+[NEW] This Day in Ancient History: ante diem xi kalendas januarias
+  2026-12-22 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Saturnalia continues (day 6) 179 B.C. — dedication of a Temple of the Lares Permarini (and associated rites thereafter); these Lares protect
+  https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/
+  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
+  https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/
 
-[NEW] CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon
-  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon Vijay Dahiphale Large langu
-  https://iacr.org/news/item/31186
-  https://eprint.iacr.org/2026/3486
+[NEW] Double Maths First Thing: Issue 78
+  2026-12-23 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing is hanging up its stocking on the wall Hello! My name is Colin and I am a mathematician on a mission to spread the 
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
 
-[NEW] One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP
-  2026-12-22 06:00Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: One Shuffler for the Price of Two: Practical PIR in the Shuffle Model of DP Jing Kong, Yuezhou Zheng, Heng Zhang, Rending Ouy
-  https://iacr.org/news/item/31185
-  https://eprint.iacr.org/2026/3485
+[NEW] Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung
+  2026-12-23 02:39Z | Fox News (Lean Right?); Washington Examiner (Right)
+  President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly 
+  https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung
+  https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/
 
-[NEW] Covering Radii of RM(1,11) = 1,000 and RM(1,13) = 4,048
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Covering Radii of RM(1,11) = 1,000 and RM(1,13) = 4,048 Freeman Slaughter We give two explicit Boolean functions that attain 
-  https://iacr.org/news/item/31184
-  https://eprint.iacr.org/2026/3484
+[NEW] Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions Mustafa Khairallah In the
+  https://iacr.org/news/item/31253
+  https://eprint.iacr.org/2026/3553
 
-[NEW] Oblivious Transfer via Interventional Four-Card Cyclic Shuffles
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Oblivious Transfer via Interventional Four-Card Cyclic Shuffles Donald Beaver We present a two-player protocol to derive obli
-  https://iacr.org/news/item/31183
-  https://eprint.iacr.org/2026/3483
+[NEW] Incrementally Verifiable Computation in the Random Oracle Model
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Incrementally Verifiable Computation in the Random Oracle Model Ziyi Guan Incrementally verifiable computation (IVC), introdu
+  https://iacr.org/news/item/31252
+  https://eprint.iacr.org/2026/3552
 
-[NEW] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures Tran Ngo, Edoardo Persichetti, Freeman Slaughter Linkable ring sign
-  https://iacr.org/news/item/31182
-  https://eprint.iacr.org/2026/3482
+[NEW] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors Dario Catalano, V
+  https://iacr.org/news/item/31251
+  https://eprint.iacr.org/2026/3551
 
-[NEW] Torsion-Sensitive Lower Bounds for Homomorphic Secret Sharing: The Fano–Non-Fano Union
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Torsion-Sensitive Lower Bounds for Homomorphic Secret Sharing: The Fano–Non-Fano Union Shahram Khazaei, Sajjad Nasirzadeh, Ma
-  https://iacr.org/news/item/31181
-  https://eprint.iacr.org/2026/3481
+[NEW] BofA sharpens scam-fighting strategy
+  2026-12-22 17:29Z | Payments Dive (Center?); Banking Dive (Center?)
+  “What we’ve learned is that we have to keep reminding clients to take advantage of the tools that are available” as scam tactics become more
+  https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/
+  https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/
 
-[NEW] Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes Shweta Agrawal, Changrui Mu, Prashant Nalini V
-  https://iacr.org/news/item/31180
-  https://eprint.iacr.org/2026/3480
+[NEW] Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt
+  2026-12-22 20:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt João Diogo Duarte We prove black-box separations in Eas
+  https://iacr.org/news/item/31248
+  https://eprint.iacr.org/2026/3548
 
-[NEW] Trump administration orders Xcel to keep Minnesota coal plant open
-  2026-12-21 23:07Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  One of the last coal-fired power plant units in Minnesota will need to stay open at least 90 days longer following an “emergency” order from
-  https://northdakotamonitor.com/2026/12/21/repub/trump-administration-orders-xcel-to-keep-minnesota-coal-plant-open/
-  https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/
+[NEW] Trump administration revives proposal to expand association health plans
+  2026-12-22 15:19Z | HR Dive (Center?); Healthcare Dive (Center?)
+  The U.S. Department of Labor is taking another swing at expanding AHPs, controversial coverage that allows small businesses to pool resource
+  https://www.hrdive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886524/
+  https://www.healthcaredive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886448/

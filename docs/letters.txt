@@ -1,32 +1,32 @@
-Untold digest file: letters. Built 2026-12-22 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-23 10:06Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
-[NEW] The Most Popular Lit Hub Stories of 2026
-  2026-12-22 08:50Z | Literary Hub (Not rated)
-  Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, an
-  https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
-[NEW] James Hannaham has won the 2026 John Dos Passos Prize.
-  2026-12-21 14:00Z | Literary Hub (Not rated)
-  Novelist James Hannaham (Didn’t Nobody Give a Shit What Happened to Carlotta, Delicious Foods) has been named the winner of the 45th John Do
-  https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/
-[NEW] Why America Stopped Being Able to Build Things
-  2026-12-22 08:40Z | Literary Hub (Not rated)
-  Building infrastructure is hard, even under the best of circumstances. Land and labor are expensive. Taking on debt to fund projects is cont
-  https://lithub.com/why-america-stopped-being-able-to-build-things/
+[NEW] Our Favorite Lit Hub Stories from 2026
+  2026-12-23 08:55Z | Literary Hub (Not rated)
+  From essays to interviews, excerpts to blog posts, reading lists to poems, we publish a lot of good stuff at Lit Hub (if we do say so oursel
+  https://lithub.com/our-favorite-lit-hub-stories-from-2026/
+[NEW] Bringing the Mind to Life: Mrs Dalloway on Screen
+  2026-12-23 08:55Z | Literary Hub (Not rated)
+  In 1962, Hollywood ran with the tagline, “How did they ever make a movie of Lolita?” for Stanley Kubrick’s adaptation of Vladimir Nabokov’s 
+  https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/
+[NEW] What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process
+  2026-12-23 08:30Z | Literary Hub (Not rated)
+  When Nathaniel Hawthorne graduated college in 1825, he bypassed the traditional career paths of law and politics chosen by his college frien
+  https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/
 
 ## deepdives (5)
-[NEW] Lost and found
+[NEW] Mapping our dynamic minds
+  2026-12-22 11:00Z | Aeon (Not rated)
+  Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kring
+  https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness
+[SEEN SINCE 2026-12-22] Lost and found
   2026-12-21 11:01Z | Aeon (Not rated)
   Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Wat
   https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp
-[NEW] The hominin in the mirror
+[SEEN SINCE 2026-12-22] The hominin in the mirror
   2026-12-21 11:00Z | Aeon (Not rated)
   Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlin
   https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us
-[SEEN SINCE 2026-12-16] Structural limits
-  2026-12-15 11:00Z | Aeon (Not rated)
-  AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Gresl
-  https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less
 [SEEN SINCE 2026-12-18] The End Of Empathy
   2026-12-17 15:40Z | Noema (Not rated)
   The post The End Of Empathy appeared first on NOEMA .
@@ -34,13 +34,14 @@ Untold digest file: letters. Built 2026-12-22 10:04Z. Sections: poetry, deepdive
 - [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 21, 2026
+[NEW] This Day in Ancient History: ante diem xi kalendas januarias
+  2026-12-22 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Saturnalia continues (day 6) 179 B.C. — dedication of a Temple of the Lares Permarini (and associated rites thereafter); these Lares protect
+  https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/
+  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
+  https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/
+[SEEN SINCE 2026-12-22] RC Bulletin ~ December 21, 2026
   2026-12-21 17:09Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … This is the spectacular mosaic that decorated the school where Aristotle taught Alexander the Great: three times larger than t
   https://rogueclassicism.com/2026/12/21/rc-bulletin-december-21-2026/
   https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
-[NEW] This Day in Ancient History: ante diem xii kalendas januarias
-  2026-12-21 14:37Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Saturnalia continues (day 5) Divalia Angeronae — Angerona was a goddess named for the disease angina (she apparently had remedies for it) wh
-  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
-  https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/

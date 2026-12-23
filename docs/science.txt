@@ -1,58 +1,71 @@
-Untold digest file: science. Built 2026-12-22 10:04Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-23 10:06Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Going underground: Korea’s Yemilab bets on long-range strategy in astroparticle physics
-  2026-12-21 15:00Z | Physics World (Center?)
-  Korea's Center for Underground Physics is opening new frontiers in neutrino physics and the search for dark matter The post Going undergroun
-  https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/
-[NEW] Why we need a strong theoretical physics community in the advent of AI
-  2026-12-21 11:00Z | Physics World (Center?)
-  A recent UK meeting highlighted the challenges ahead The post Why we need a strong theoretical physics community in the advent of AI appeare
-  https://physicsworld.com/a/why-we-need-a-strong-theoretical-physics-community-in-the-advent-of-ai/
-[NEW] Magnetic-Field-Free Control of Josephson Diodes
-  2026-12-21 10:00Z | Physics (APS) (Not rated)
-  Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Jo
-  http://link.aps.org/doi/10.1103/Physics.19.180
-[NEW] Harnessing Tin Defects in Diamond
-  2026-12-21 10:00Z | Physics (APS) (Not rated)
-  Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states 
-  http://link.aps.org/doi/10.1103/Physics.19.s159
-- [N] The Hidden Debt of Writing with AI | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.178
-- [N] Bicycle Provides Power for Thresher | Hackaday | 12-22 | https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/
-- [N] No gel required: dry and stretchy material enables long-lasting wearable ultrasound | Physics World | 12-22 | https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/
-- [N] Used Motor Oil Is not an Ideal Fuel, But It Works | Hackaday | 12-22 | https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/
-- [N] Making a Sub-250 Gram Long-Range Flying Wing Drone | Hackaday | 12-22 | https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/
-- [N] Mixing two elements activates the idle surface of an atomically thin catalyst | Phys.org Physics | 12-21 | https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html
-- [N] The anatomy of color: Researchers decode the responses of individual retinal cells | Phys.org Physics | 12-21 | https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html
-- [N] Noise is the hidden ingredient that makes living crystals ripple | Phys.org Physics | 12-21 | https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html
-- [N] IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs | IEEE Spectrum | 12-21 | https://spectrum.ieee.org/career
-- [N] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine | 12-21 | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
-- [N] China’s Memory-Chip Makers Will Take on the World in 2027 | IEEE Spectrum | 12-21 | https://spectrum.ieee.org/chinese-memory-industry
-- [N] Companies Race to Make Their Cochlear Implants Invisible | IEEE Spectrum | 12-21 | https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
-- [N] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
-- [N] Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes | Nature News | 12-21 | https://www.nature.com/articles/s41586-026-11555-8
-- [N] Rest Ye Merry, Scientists: a song for this year's science news | Nature News | 12-21 | https://www.nature.com/articles/d41586-026-04166-w
-- [N] US NSF pushes for fast-track PhDs for science students | Nature News | 12-21 | https://www.nature.com/articles/d41586-026-04133-5
+[NEW] Laser light permanently changes diamond surfaces to tune tiny quantum defects
+  2026-12-22 16:10Z | Phys.org Physics (Center?)
+  Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanentl
+  https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html
+[NEW] Sodium superoxide: A new window into quantum magnetism
+  2026-12-22 21:00Z | Phys.org Physics (Center?)
+  Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamental
+  https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html
+[NEW] A phase of matter discovered more than a century ago could help make computers more energy efficient
+  2026-12-22 17:00Z | Phys.org Physics (Center?)
+  The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make comp
+  https://phys.org/news/2026-12-phase-century-energy-efficient.html
+[NEW] Life-and-death meteorology: the true science behind the movie Pressure
+  2026-12-22 12:00Z | Physics World (Center?)
+  Mike Follows delves into the history and science behind the events portrayed in the film Pressure The post Life-and-death meteorology: the t
+  https://physicsworld.com/a/life-and-death-meteorology-the-true-science-behind-the-movie-pressure/
+- [N] How Current Destroys Superconductivity | Physics (APS) | 12-22 | http://link.aps.org/doi/10.1103/Physics.19.s161
+- [N] Crashing the Bird Feeder Party | Hackaday | 12-23 | https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/
+- [N] Writing to MiniDiscs From Your Browser in 2026 | Hackaday | 12-23 | https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/
+- [N] Chemical Identification by ATR-FTIR | Hackaday | 12-23 | https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/
+- [N] ‘Everybody could become a PI’: Google research chief on how AI is changing science | Nature News | 12-23 | https://www.nature.com/articles/d41586-026-04157-x
+- [N] AI’s Next New Thing Could Be an Old Idea | IEEE Spectrum | 12-22 | https://spectrum.ieee.org/recurrent-neural-network
+- [N] A Possible Hint of a Mighty WIMP | Physics (APS) | 12-22 | http://link.aps.org/doi/10.1103/Physics.19.177
+- [N] Job satisfaction trends need a closer look | Nature News | 12-22 | https://www.nature.com/articles/d41586-026-04182-w
+- [N] What is the function of consciousness? The answer could shape AI | Nature News | 12-22 | https://www.nature.com/articles/d41586-026-04185-7
+- [S] Seven neutrino detectors deployed | Fermilab news | 12-10 | https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465
+- [S] Fermilab to expand quantum education program for students across Illinois | Fermilab news | 12-10 | https://news.fnal.gov/2026/12/fermilab-to-expand-quantum-education-program-for-students-across-illinois/
+- [S] Fermilab’s 2026: Building toward big discoveries and leading innovation | Fermilab news | 12-13 | https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/
+- [S] Going underground: Korea’s Yemilab bets on long-range strategy in astroparticle physics | Physics World | 12-21 | https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/
+- [S] Why we need a strong theoretical physics community in the advent of AI | Physics World | 12-21 | https://physicsworld.com/a/why-we-need-a-strong-theoretical-physics-community-in-the-advent-of-ai/
+- [S] Magnetic-Field-Free Control of Josephson Diodes | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.180
+- [S] Why Does Nature Rhyme? | Quanta Magazine | 12-18 | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 
-## atom (3)
-[NEW] Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation
-  2026-12-21 10:00Z | Physical Review Letters (Center?)
-  Author(s): P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza Plasma streaming in
-  http://link.aps.org/doi/10.1103/6v3g-18gz
-[NEW] Dissipation-Induced Threshold on Integrability Footprints
-  2026-12-21 10:00Z | Physical Review Letters (Center?)
-  Author(s): Rodrigo M. C. Pereira, Nadir Samos Sáenz de Buruaga, Kristian Wold, Heine Olsson Aabø, Lucas Sá, Sergey Denisov, and Pedro Ribeir
-  http://link.aps.org/doi/10.1103/hmvf-syqq
-[NEW] First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data
-  2026-12-21 10:00Z | Physical Review Letters (Center?)
-  Author(s): Peiyuan Chen et al. (PandaX Collaboration) A 2.2 σ indication of solar neutrino–electron scattering below Borexino’s 165 keV thre
-  http://link.aps.org/doi/10.1103/smcg-h16w
+## atom (9)
+[NEW] Performance of a SHiP calorimeter system prototype with CERN SPS test beams
+  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.37098v1 Announce Type: new Abstract: The SHiP calorimeter system is designed for particle identification and shower directionalit
+  https://arxiv.org/abs/2612.37098
+[NEW] Improving searches for off-axis beam-produced dark matter at ICARUS
+  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.35603v1 Announce Type: cross Abstract: We study the production and detection of light, sub-GeV dark matter in neutrino facilities
+  https://arxiv.org/abs/2612.35603
+[NEW] Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread
+  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.37129v1 Announce Type: new Abstract: We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility us
+  https://arxiv.org/abs/2612.37129
+[NEW] Numerical accuracy and GPU acceleration in multi-slice strong-strong beam-beam simulations
+  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.37500v1 Announce Type: new Abstract: Beam-beam interactions are a major factor limiting luminosity in circular colliders. Strong-
+  https://arxiv.org/abs/2612.37500
+- [N] Search for True Muonium and Precision Study of Muon $g\!-\!2$ at a Dedicated Electron--Positron Collider | arXiv hep-ex | 12-23 | https://arxiv.org/abs/2612.37499
+- [N] Evidence of Different ${\mathrm{Λ}}_{\mathrm{c}}^{+}$-Baryon and D-Meson Elliptic Flow in $\mathrm{Pb}+\mathrm{Pb}$ Collisions at $\sqrt{{s}_{\mathrm{NN}}}=5.36\text{ }\text{ }\mathrm{TeV}$ with ALICE at the LHC | Physical Review Letters | 12-22 | http://link.aps.org/doi/10.1103/kvk5-1h1r
+- [N] Mode-zero instability driven by the main cavity with PI feedback in double-rf systems | arXiv physics.acc-ph | 12-23 | https://arxiv.org/abs/2612.34019
+- [N] Nonstabilizerness without Entanglement: Exact Revivals and Their Fisher Information Origin | Physical Review Letters | 12-22 | http://link.aps.org/doi/10.1103/c98q-fhbn
+- [N] Search for Light-Mass Fractionally Charged Particles in Space with the DAMPE Experiment | Physical Review Letters | 12-22 | http://link.aps.org/doi/10.1103/jrp2-wcgm
 
 ## chemistry (9)
-[NEW] Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex
-  2026-12-21 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 21 December 2026; doi:10.1038/s41557-026-02335-y Retraction Note: Janus-type emission from a cyclometala
-  https://www.nature.com/articles/s41557-026-02335-y
+[NEW] Boosting near-infrared emission by strategic donor placement
+  2026-12-22 00:00Z | Nature Chemistry (Center?)
+  Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02309-0 Near-infrared fluorophores readily lose excited-state e
+  https://www.nature.com/articles/s41557-026-02309-0
+[NEW] A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores
+  2026-12-22 00:00Z | Nature Chemistry (Center?)
+  Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02289-1 Near-infrared fluorescent dyes are valuable imaging too
+  https://www.nature.com/articles/s41557-026-02289-1
 [SEEN SINCE 2026-12-11] Stereoselective radical polymerization mediated by organocobalt complexes
   2026-12-11 00:00Z | Nature Chemistry (Center?)
   Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02295-3 Controlling polymer tacticity through radical polymeriz
@@ -61,69 +74,66 @@ Untold digest file: science. Built 2026-12-22 10:04Z. Sections: science, atom, c
   2026-12-10 00:00Z | Cell Press (Chem) (Center?)
   Copper rarely carries CO2 past two carbons. In a recent publication in Nature Catalysis, Kim et al. place a non-thermal plasma upstream of a
   https://www.cell.com/chem/fulltext/S2451-9294(26)00367-0?rss=yes
-[SEEN SINCE 2026-12-04] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16
-  2026-11-25 19:10Z | ACS Organic Chemistry Division (Center?)
-  Applications for the 2027 Summer Undergraduate Research Fellowships (SURF) ($6,000) are now being accepted. The Division of Organic Chemistr
-  https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
+- [S] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16 | ACS Organic Chemistry Division | 11-25 | https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
 - [S] Nominations for the 2027 TAOC Awards-Due Feb 2, 2027 | ACS Organic Chemistry Division | 11-23 | https://www.organicdivision.org/blog/news/nominations-for-the-2027-taoc-awards-due-feb-2-2027/
 - [S] Early- and Mid-Career Investigator Award Nominations due Feb. 2, 2027 | ACS Organic Chemistry Division | 11-23 | https://www.organicdivision.org/blog/news/early-and-mid-career-investigator-award-nominations-due-feb-2-2027/
-- [S] Desymmetrization of N -heterocycles enabled by N -oxoammoniums | Nature Chemistry | 12-16 | https://www.nature.com/articles/s41557-026-02305-4
 - [S] Chem at 10: Daniele Leonori | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00434-1?rss=yes
 - [S] Chem at 10: Nuno Maulide | Cell Press (Chem) | 12-10 | https://www.cell.com/chem/fulltext/S2451-9294(26)00435-3?rss=yes
 
 ## math (14)
-[NEW] Frankenstein; or, What Not To Do When Creating New Gods
-  2026-12-21 21:14Z | Terence Tao (Center?)
-  [This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia. It is not directly about mathematics, but may still 
-  https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/
+[NEW] Double Maths First Thing: Issue 78
+  2026-12-23 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing is hanging up its stocking on the wall Hello! My name is Colin and I am a mathematician on a mission to spread the 
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
+[NEW] MathBase: Making Advanced Mathematics Accessible to High Schoolers
+  2026-12-22 14:00Z | MAA (Center?)
+  By Ahaan Pathak, Anirudh Dusi, Ayaan Saini For many students, mathematics is a subject defined by assignments, exams, and the pressure to fi
+  https://maa.org/math-values/mathbase-making-advanced-mathematics-accessible-to-high-schoolers/
+[NEW] The Langlands Lab
+  2026-12-22 10:24Z | Xena Project (Center?)
+  The PhD system in mathematics So it’s an open secret that the PhD system in pure mathematics is going to have to be seriously re-thought. Fu
+  https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
 [SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
   https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
-[SEEN SINCE 2026-12-20] Lean kernel challenge – stage 1 report
-  2026-12-20 03:44Z | Terence Tao (Center?)
-  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
-  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
-[SEEN SINCE 2026-12-04] Lean for the working mathematician
-  2026-11-21 17:16Z | Xena Project (Center?)
-  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
-  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
+- [S] Lean kernel challenge – stage 1 report | Terence Tao | 12-20 | https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+- [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 - [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
-- [S] Double Maths First Thing: Issue 77 | The Aperiodical +1 | 12-16 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/
+- [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 - [S] Out of Touch, Out of Times Tables | MAA | 12-16 | https://maa.org/math-values/out-of-touch-out-of-times-tables/
 - [S] Computing an inverse modulo a power of two | Math N Programming | 12-15 | https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
 - [S] Undergraduate Mathematics: The Curriculum Foundations Project | MAA | 12-15 | https://maa.org/math-values/undergraduate-mathematics-the-curriculum-foundations-project/
-- [S] How African American Vernacular English Can Help Us Understand the Logic Behind Variable Naming in Rhetorical Algebra | MAA | 12-10 | https://maa.org/math-values/how-african-american-vernacular-english-can-help-us-understand-the-logic-behind-variable-naming-in-rhetorical-algebra/
 - [S] Mathematical Monomatching | The Aperiodical | 12-09 | https://aperiodical.com/2026/12/mathematical-monomatching/
 - [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
-- [S] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
 
-## crypto (12)
-[NEW] Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr
-  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr Xiangyu Liu Blind Adapto
-  https://iacr.org/news/item/31187
-  https://eprint.iacr.org/2026/3487
-[NEW] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures Tran Ngo, Edoardo Persichetti, Freeman Slaughter Linkable ring sign
-  https://iacr.org/news/item/31182
-  https://eprint.iacr.org/2026/3482
-[NEW] CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon
-  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon Vijay Dahiphale Large langu
-  https://iacr.org/news/item/31186
-  https://eprint.iacr.org/2026/3486
-[NEW] Meta Spies on Muse Conversations
-  2026-12-21 12:02Z | Schneier on Security (Center?)
-  Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called
-  https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
-- [S] Friday Squid Blogging: Two Hours of Squid | Schneier on Security | 12-18 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
-- [S] AI Used to Recover Shredded Documents | Schneier on Security | 12-18 | https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
+## crypto (13)
+[NEW] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors Dario Catalano, V
+  https://iacr.org/news/item/31251
+  https://eprint.iacr.org/2026/3551
+[NEW] EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era
+  2026-12-22 20:36Z | IACR News (Center?)
+  ePrint Report: EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era Lev Soukh
+  https://iacr.org/news/item/31247
+[NEW] Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions Mustafa Khairallah In the
+  https://iacr.org/news/item/31253
+  https://eprint.iacr.org/2026/3553
+[NEW] EvolveMul-0: High-Speed Cryptographic Arithmetic across Arm Microarchitectures, An Engineering Report
+  2026-12-22 14:05Z | IACR ePrint (Center?)
+  EvolveMul-0 provides AArch64 and Thumb-2 routines for integer and finite-field arithmetic. A large language model rewrites symbolic assembly
+  https://eprint.iacr.org/2026/3539
+- [N] Escaping the Lean web editor's sandbox | Trail of Bits | 12-22 | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
+- [N] Lowering Depth for Large Substitution Boxes: Depth-9 Record for AES over {AND, XOR, XNOR} | IACR ePrint | 12-21 | https://eprint.iacr.org/2026/3520
+- [N] Cryptanalysis of Rotom | IACR ePrint | 12-21 | https://eprint.iacr.org/2026/3517
+- [S] Meta Spies on Muse Conversations | Schneier on Security | 12-21 | https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
 - [S] NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Cryptography | 12-18 | https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida
 - [S] NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST Cryptography | 12-17 | https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence
 - [S] Stop the STOP CSAM Act | Cryptographic Engineering (Green) | 12-11 | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 - [S] Unpatched critical vulnerabilities in orjson | Trail of Bits | 12-10 | https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 - [S] NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST Cryptography | 12-09 | https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
-- [S] A patching playbook built from 500+ merged fixes | Trail of Bits | 12-08 | https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/

@@ -1,129 +1,127 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] Companies investing in these Minnesota neighborhoods get major tax breaks
-  2026-12-21 12:00Z | Minnesota Reformer (Lean Left?)
-  At the busy intersection of Snelling and University Avenues in St. Paul, a massive, new loon statue looms over transit riders and drivers, a
-  https://minnesotareformer.com/2026/12/21/companies-investing-in-these-minnesota-neighborhoods-get-major-tax-breaks/
+(faith) [NEW] Official notice: LCMS districts (Jan. 2027)
+  2026-12-22 16:41Z | LCMS Reporter (Not rated)
+  Updates from districts of The Lutheran Church—Missouri Synod.
+  https://reporter.lcms.org/2026/official-notice-lcms-districts-jan-2027/
 
-(government) [NEW] North Dakota governor’s proposed Medicaid cuts would harm providers, patients, advocates say
-  2026-12-21 11:00Z | North Dakota Monitor (Not rated)
-  Advocacy groups are worried about impacts of North Dakota Gov. Kelly Armstrong’s proposed cuts to traditional and expanded Medicaid, which t
-  https://northdakotamonitor.com/2026/12/21/north-dakota-governors-proposed-medicaid-cuts-would-harm-providers-patients-advocates-say/
+(atom) [NEW] Performance of a SHiP calorimeter system prototype with CERN SPS test beams
+  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.37098v1 Announce Type: new Abstract: The SHiP calorimeter system is designed for particle identification and shower directionalit
+  https://arxiv.org/abs/2612.37098
 
-(government) [NEW] Oil contamination likely means lost tax revenue for North Dakota
-  2026-12-21 11:00Z | North Dakota Monitor (Not rated)
-  The oil and gas industry is making progress in its attempt to halt the contamination of crude oil produced in North Dakota, a problem that m
-  https://northdakotamonitor.com/2026/12/21/oil-contamination-likely-means-lost-tax-revenue-for-north-dakota/
+(agriculture) [NEW] Soil Fertility Minute
+  2026-12-22 17:49Z | Red River Farm Network (Not rated)
+  In the latest Soil Fertility Minute from the Agricultural Fertilizer Research and Education Council features University of Minnesota Extensi
+  https://www.rrfn.com/2026/12/22/soil-fertility-minute-28/
 
-(government) [NEW] Trump administration orders Xcel to keep Minnesota coal plant open
-  2026-12-21 23:07Z | North Dakota Monitor (Not rated); Minnesota Reformer (Lean Left?)
-  One of the last coal-fired power plant units in Minnesota will need to stay open at least 90 days longer following an “emergency” order from
-  https://northdakotamonitor.com/2026/12/21/repub/trump-administration-orders-xcel-to-keep-minnesota-coal-plant-open/
-  https://minnesotareformer.com/2026/12/21/trump-administration-orders-xcel-to-keep-coal-plant-open/
+(crypto) [NEW] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors
+  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors Dario Catalano, V
+  https://iacr.org/news/item/31251
+  https://eprint.iacr.org/2026/3551
 
-(supplychain) [NEW] Trucking groups voice support, caveats on EPA emissions final rule
-  2026-12-21 11:24Z | Trucking Dive (Center?)
-  The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small busine
-  https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/
+(supplychain) [NEW] Experts debate impact of tariffs on US manufacturing in 2026
+  2026-12-22 10:25Z | Manufacturing Dive (Center?)
+  Trade protections have boosted some sectors but hurt others. Other factors have contributed to the domestic manufacturing resurgence, analys
+  https://www.manufacturingdive.com/news/experts-dispute-impact-tariffs-us-manufacturing-reshoring-pmi/886412/
 
-(defense) [NEW] Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’
-  2026-12-21 14:36Z | Defense News (Center?)
-  Sen. Thom Tillis, R-N.C., says an Army nominee was blocked to thwart Pete Hegseth’s priorities, and weighs in on whether Democrats should im
-  https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/
+(science) [NEW] Laser light permanently changes diamond surfaces to tune tiny quantum defects
+  2026-12-22 16:10Z | Phys.org Physics (Center?)
+  Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanentl
+  https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html
 
-(defense) [NEW] Pentagon investigates housing concerns | MOAA Headlines
-  2026-12-21 14:36Z | Defense News (Center?)
-  An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in 
-  https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/
+(government) [NEW] North Dakota’s 2nd domestic violence court seeks to increase accountability, victim safety
+  2026-12-22 11:00Z | North Dakota Monitor (Not rated)
+  Judges and violence prevention advocates have high hopes for North Dakota’s second domestic violence court that opened recently in the state
+  https://northdakotamonitor.com/2026/12/22/north-dakotas-2nd-domestic-violence-court-seeks-to-increase-accountability-victim-safety/
 
-(agriculture) [NEW] Prime Promoter
-  2026-12-21 18:32Z | Red River Farm Network (Not rated)
-  The Minnesota Beef Council has named the Minnesota CattleWomen as the recipient of its Prime Promoter Award. One of the[more] The post Prime
-  https://www.rrfn.com/2026/12/21/prime-promoter/
+(faith) [NEW] Free conference on Scripture and its interpretation set for June 2027
+  2026-12-22 19:44Z | LCMS Reporter (Not rated)
+  Pastors and laypeople of the Evangelical Lutheran Synod, The Lutheran Church—Missouri Synod and the Wisconsin Evangelical Lutheran Synod are
+  https://reporter.lcms.org/2026/free-conference-on-scripture-and-its-interpretation-set-for-june-2027/
 
-(science) [NEW] Going underground: Korea’s Yemilab bets on long-range strategy in astroparticle physics
-  2026-12-21 15:00Z | Physics World (Center?)
-  Korea's Center for Underground Physics is opening new frontiers in neutrino physics and the search for dark matter The post Going undergroun
-  https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/
+(atom) [NEW] Improving searches for off-axis beam-produced dark matter at ICARUS
+  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.35603v1 Announce Type: cross Abstract: We study the production and detection of light, sub-GeV dark matter in neutrino facilities
+  https://arxiv.org/abs/2612.35603
 
-(poetry) [NEW] The Most Popular Lit Hub Stories of 2026
-  2026-12-22 08:50Z | Literary Hub (Not rated)
-  Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, an
-  https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
+(supplychain) [NEW] Texas port sets November container record as imports surge 28%
+  2026-12-22 19:33Z | FreightWaves (Center?)
+  Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports sur
+  https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28
 
-(supplychain) [NEW] Why TQL’s $396M Verdict Changes Freight Liability Forever
-  2026-12-21 18:54Z | FreightWaves (Center?)
-  TQL faces a massive $396 million nuclear verdict over a double-brokered load, exposing major legal risks for freight brokers and shippers al
-  https://www.freightwaves.com/news/why-tqls-396m-verdict-changes-freight-liability-forever
+(defense) [NEW] Can the US leash Elon Musk before SpaceX eats the Pentagon?
+  2026-12-22 13:59Z | Defense One (Not rated)
+  The rocket/satellite/AI company aims to become the hub of American drone warfare, even as lawmakers try to rein it in.
+  https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/
 
-(supplychain) [NEW] Campbell’s freight costs pushed higher by truck driver shortage
-  2026-12-21 10:12Z | Trucking Dive (Center?)
-  The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.
-  https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/
+(faith) [NEW] Official notice: Requests for reinstatement (Jan. 2027)
+  2026-12-22 16:36Z | LCMS Reporter (Not rated)
+  Official notice regarding requests for reinstatement to the ordained or commissioned roster of The Lutheran Church—Missouri Synod.
+  https://reporter.lcms.org/2026/official-notice-requests-for-reinstatement-jan-2027/
 
-(defense) [NEW] Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss
-  2026-12-21 14:15Z | Breaking Defense (Not rated)
-  Nominees for the Army Chief of Staff, NORTHCOM and Navy Secretary were not included in the large vote.
-  https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/
+(atom) [NEW] Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread
+  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.37129v1 Announce Type: new Abstract: We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility us
+  https://arxiv.org/abs/2612.37129
 
-(agriculture) [NEW] What’s Hot, What’s Not in the Markets
-  2026-12-21 13:53Z | Red River Farm Network (Not rated)
-  Rice is leading the hot category this week, trading at 18-year highs due to tight supply concerns. Martinson Ag Risk[more] The post What’s H
-  https://www.rrfn.com/2026/12/21/whats-hot-whats-not-in-the-markets-360/
+(atom) [NEW] Numerical accuracy and GPU acceleration in multi-slice strong-strong beam-beam simulations
+  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.37500v1 Announce Type: new Abstract: Beam-beam interactions are a major factor limiting luminosity in circular colliders. Strong-
+  https://arxiv.org/abs/2612.37500
 
-(agriculture) [NEW] E15 Tops List of Farm Bill Accomplishments
-  2026-12-21 13:45Z | Red River Farm Network (Not rated)
-  USDA Deputy Secretary Stephen Vaden describes year-round E15 as the biggest accomplishment in the new farm bill. “It has taken[more] The pos
-  https://www.rrfn.com/2026/12/21/e15-tops-list-of-farm-bill-accomplishments/
+(agriculture) [NEW] Farm Bill Addresses Unfinished Business
+  2026-12-22 19:38Z | Red River Farm Network (Not rated)
+  Minnesota Soybean Growers Association Vice President Kyle Jore says the new five-year farm bill addresses policy priorities that could not[m
+  https://www.rrfn.com/2026/12/22/farm-bill-addresses-unfinished-business/
 
-(atom) [NEW] Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation
-  2026-12-21 10:00Z | Physical Review Letters (Center?)
-  Author(s): P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza Plasma streaming in
-  http://link.aps.org/doi/10.1103/6v3g-18gz
+(agriculture) [NEW] Building New Markets Through the Farm Bill
+  2026-12-22 14:36Z | Red River Farm Network (Not rated)
+  Minnesota corn farmers could see expanded domestic marketing opportunities under the new farm bill. Minnesota Corn Growers Association Presi
+  https://www.rrfn.com/2026/12/22/building-new-markets-through-the-farm-bill/
 
-(crypto) [NEW] Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr
-  2026-12-22 06:12Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Blind Adaptor Signatures: Formalization, (Im)possibilities, and Efficient Constructions from Schnorr Xiangyu Liu Blind Adapto
-  https://iacr.org/news/item/31187
-  https://eprint.iacr.org/2026/3487
+(local) [NEW] School closures roundup: 4 more districts plan to shutter buildings
+  2026-12-23 05:00Z | K-12 Dive (Center?)
+  School closures and consolidations did not let up in December as enrollment declines persist. Here’s where the trend continued to unfold in 
+  https://www.k12dive.com/news/school-closures-roundup-4-more-districts-plan-to-shutter-buildings/886644/
 
-(crypto) [NEW] CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures
-  2026-12-22 04:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures Tran Ngo, Edoardo Persichetti, Freeman Slaughter Linkable ring sign
-  https://iacr.org/news/item/31182
-  https://eprint.iacr.org/2026/3482
+(local) [NEW] MagicSchool AI’s ‘security incident’ and what it means for ed tech ahead
+  2026-12-22 17:56Z | K-12 Dive (Center?)
+  A K-12 cybersecurity expert says data breaches at ed tech firms are likely to grow as cyberattacks driven by artificial intelligence become 
+  https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631/
 
-(news) [NEW] AI agents organize 'wedding,' write poetry in the latest instance of misbehavior
-  2026-12-22 04:18Z | NPR (Center)
-  OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their "daughter" and planne
-  https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry
+(supplychain) [NEW] UniUni Shutdown Strands 1M+ Parcels | FreightWaves Today
+  2026-12-22 19:03Z | FreightWaves (Center?)
+  UniUni’s abrupt suspension of US operations has left over 1 million parcels stranded in warehouses right before Christmas. Eric Kulisch brea
+  https://www.freightwaves.com/news/uniuni-shutdown-strands-1m-parcels-freightwaves-today
 
-(news) [NEW] Seattle's only downtown hardware store to close before Christmas after 'growing concern' for safety
-  2026-12-21 22:33Z | Fox News (Lean Right?)
-  Hero Ace Hardware, downtown Seattle's last hardware store, will close Dec. 23 as owner Tyler Myers cites high operational costs and employee
-  https://www.foxnews.com/media/seattles-downtown-hardware-store-close-christmas-growing-concern-safety
+(supplychain) [NEW] Wave of Russian attacks on Black Sea cargo ships escalate trade crisis
+  2026-12-22 18:30Z | FreightWaves (Center?)
+  Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Se
+  https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis
 
-(science) [NEW] Why we need a strong theoretical physics community in the advent of AI
-  2026-12-21 11:00Z | Physics World (Center?)
-  A recent UK meeting highlighted the challenges ahead The post Why we need a strong theoretical physics community in the advent of AI appeare
-  https://physicsworld.com/a/why-we-need-a-strong-theoretical-physics-community-in-the-advent-of-ai/
+(supplychain) [NEW] Congress passes bill that tightens chip export controls
+  2026-12-22 12:00Z | Manufacturing Dive (Center?)
+  House lawmakers approved the Export Controls Modernization Act of 2026 in a 331-0 vote, sending it to President Donald Trump’s desk for his 
+  https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/
 
-(science) [NEW] Magnetic-Field-Free Control of Josephson Diodes
-  2026-12-21 10:00Z | Physics (APS) (Not rated)
-  Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Jo
-  http://link.aps.org/doi/10.1103/Physics.19.180
+(supplychain) [NEW] CMA CGM wants to up Los Angeles port capacity by 30%
+  2026-12-22 10:49Z | Supply Chain Dive (Center?)
+  The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.
+  https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/
 
-(science) [NEW] Harnessing Tin Defects in Diamond
-  2026-12-21 10:00Z | Physics (APS) (Not rated)
-  Author(s): Marric Stephens A tin-bearing diamond film hosts robust quantum states. Placing the film in an optical cavity makes those states 
-  http://link.aps.org/doi/10.1103/Physics.19.s159
+(supplychain) [NEW] Senator calls on retailers to keep tariff refunds out of executive pay packages
+  2026-12-22 10:20Z | Supply Chain Dive (Center?)
+  Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Ta
+  https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/
 
-(government) [NEW] West metro Democrat Sen.-elect Krish Subrahmanian brings eye-popping resume to Legislature
-  2026-12-21 16:29Z | Minnesota Reformer (Lean Left?)
-  There are overachievers, and then there’s Sen.-elect Krish Subrahmanian, DFL-Eden Prairie, who is in a league of his own: Harvard, where he 
-  https://minnesotareformer.com/2026/12/21/west-metro-democrat-sen-elect-krish-subrahmanian-brings-eye-popping-resume-to-legislature/
+(supplychain) [NEW] Port of Los Angeles: Cargo momentum expected through February
+  2026-12-22 10:12Z | Supply Chain Dive (Center?)
+  Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.
+  https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/
 
-(government) [NEW] Klobuchar picks US Rep. Kelly Morrison to replace her in Senate
-  2026-12-21 14:47Z | Minnesota Reformer (Lean Left?)
-  Minnesota Gov.-elect Amy Klobuchar announced on Monday she will appoint OB-GYN and U.S. Rep. Kelly Morrison to her Senate seat. “As a doctor
-  https://minnesotareformer.com/2026/12/21/klobuchar-picks-us-rep-kelly-morrison-to-replace-her-in-senate/
+(defense) [NEW] Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
+  2026-12-23 09:00Z | War on the Rocks (Not rated)
+  A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squad
+  https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
