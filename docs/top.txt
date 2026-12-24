@@ -1,127 +1,128 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(faith) [NEW] Official notice: LCMS districts (Jan. 2027)
-  2026-12-22 16:41Z | LCMS Reporter (Not rated)
-  Updates from districts of The Lutheran Church—Missouri Synod.
-  https://reporter.lcms.org/2026/official-notice-lcms-districts-jan-2027/
+(government) [NEW] North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions
+  2026-12-23 11:00Z | North Dakota Monitor (Not rated)
+  The North Dakota Supreme Court has confirmed a judge’s decision to dismiss a lawsuit filed by a group of mineral owners locked in a royalty 
+  https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/
 
-(atom) [NEW] Performance of a SHiP calorimeter system prototype with CERN SPS test beams
-  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.37098v1 Announce Type: new Abstract: The SHiP calorimeter system is designed for particle identification and shower directionalit
-  https://arxiv.org/abs/2612.37098
+(atom) [NEW] Intrabeam scattering of chirped electron bunches with non-Gaussian longitudinal distributions and slice mismatch
+  2026-12-24 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2610.38268v2 Announce Type: replace Abstract: Intrabeam scattering (IBS) can significantly increase the uncorrelated energy spread of 
+  https://arxiv.org/abs/2610.38268
 
-(agriculture) [NEW] Soil Fertility Minute
-  2026-12-22 17:49Z | Red River Farm Network (Not rated)
-  In the latest Soil Fertility Minute from the Agricultural Fertilizer Research and Education Council features University of Minnesota Extensi
-  https://www.rrfn.com/2026/12/22/soil-fertility-minute-28/
+(supplychain) [NEW] Tariffs, war and automation: A visual look at 2026 supply chains
+  2026-12-23 13:56Z | Supply Chain Dive (Center?)
+  Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.
+  https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/
 
-(crypto) [NEW] One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors
-  2026-12-23 02:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors Dario Catalano, V
-  https://iacr.org/news/item/31251
-  https://eprint.iacr.org/2026/3551
+(supplychain) [NEW] Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support
+  2026-12-23 16:22Z | FreightWaves (Center?)
+  Freightos shareholders voted against four measures backed by founder and former CEO Zvi Schreiber, keeping Chairman Udo Lange and the compan
+  https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support
 
-(supplychain) [NEW] Experts debate impact of tariffs on US manufacturing in 2026
-  2026-12-22 10:25Z | Manufacturing Dive (Center?)
-  Trade protections have boosted some sectors but hurt others. Other factors have contributed to the domestic manufacturing resurgence, analys
-  https://www.manufacturingdive.com/news/experts-dispute-impact-tariffs-us-manufacturing-reshoring-pmi/886412/
+(crypto) [NEW] RaCSS: A Rank-CVE Signature Scheme
+  2026-12-23 21:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: RaCSS: A Rank-CVE Signature Scheme Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter The rank metric represents a 
+  https://iacr.org/news/item/31256
+  https://eprint.iacr.org/2026/3556
 
-(science) [NEW] Laser light permanently changes diamond surfaces to tune tiny quantum defects
-  2026-12-22 16:10Z | Phys.org Physics (Center?)
-  Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanentl
-  https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html
+(faith) [NEW] Christianity Today’s Top News Stories of 2026
+  2026-12-23 11:00Z | Christianity Today (Center?); Christianity Today (Center?)
+  This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-groun
+  https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/
+  https://www.christianitytoday.com/2026/12/christianity-today-in-2026-list/
 
-(government) [NEW] North Dakota’s 2nd domestic violence court seeks to increase accountability, victim safety
-  2026-12-22 11:00Z | North Dakota Monitor (Not rated)
-  Judges and violence prevention advocates have high hopes for North Dakota’s second domestic violence court that opened recently in the state
-  https://northdakotamonitor.com/2026/12/22/north-dakotas-2nd-domestic-violence-court-seeks-to-increase-accountability-victim-safety/
+(defense) [NEW] The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.
+  2026-12-23 12:18Z | Defense One (Not rated)
+  Hegseth has been an announcement machine, but follow-through has been spotty.
+  https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/
 
-(faith) [NEW] Free conference on Scripture and its interpretation set for June 2027
-  2026-12-22 19:44Z | LCMS Reporter (Not rated)
-  Pastors and laypeople of the Evangelical Lutheran Synod, The Lutheran Church—Missouri Synod and the Wisconsin Evangelical Lutheran Synod are
-  https://reporter.lcms.org/2026/free-conference-on-scripture-and-its-interpretation-set-for-june-2027/
+(faith) [NEW] Are Race Relations in the Church Getting Better or Worse?
+  2026-12-23 17:07Z | Christianity Today (Center?)
+  Martin Luther King Jr. famously called Sunday at 11 a.m. the most segregated hour in Christian America. Over the years, pockets of believers
+  https://www.christianitytoday.com/2026/12/race-relations/
 
-(atom) [NEW] Improving searches for off-axis beam-produced dark matter at ICARUS
-  2026-12-23 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.35603v1 Announce Type: cross Abstract: We study the production and detection of light, sub-GeV dark matter in neutrino facilities
-  https://arxiv.org/abs/2612.35603
+(supplychain) [NEW] By the numbers: 2026 manufacturing trends
+  2026-12-23 10:45Z | Manufacturing Dive (Center?)
+  Look back on the year via key data points about domestic investments, the manufacturing workforce, AI, defense, semiconductors, steel and mo
+  https://www.manufacturingdive.com/news/by-the-numbers-2026-manufacturing-trends/886678/
 
-(supplychain) [NEW] Texas port sets November container record as imports surge 28%
-  2026-12-22 19:33Z | FreightWaves (Center?)
-  Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports sur
-  https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28
+(supplychain) [NEW] Court paves path for $30B of additional tariff refunds
+  2026-12-23 10:29Z | Supply Chain Dive (Center?)
+  The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-actio
+  https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/
 
-(defense) [NEW] Can the US leash Elon Musk before SpaceX eats the Pentagon?
-  2026-12-22 13:59Z | Defense One (Not rated)
-  The rocket/satellite/AI company aims to become the hub of American drone warfare, even as lawmakers try to rein it in.
-  https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/
+(agriculture) [NEW] Get a Head Start on ’27
+  2026-12-23 13:39Z | Red River Farm Network (Not rated)
+  WestBred Wheat Technical Product Manager Justin Berg is encouraging growers to sit down with their agricultural retailers and make plans[mor
+  https://www.rrfn.com/2026/12/23/get-a-head-start-on-27/
 
-(faith) [NEW] Official notice: Requests for reinstatement (Jan. 2027)
-  2026-12-22 16:36Z | LCMS Reporter (Not rated)
-  Official notice regarding requests for reinstatement to the ordained or commissioned roster of The Lutheran Church—Missouri Synod.
-  https://reporter.lcms.org/2026/official-notice-requests-for-reinstatement-jan-2027/
+(poetry) [NEW] 90+ Magazines That Pay For Visuals
+  2026-12-18 16:37Z | Sub Club (new calls) (Center?)
+  and don’t charge submission fee! AND are always open!
+  https://www.submityourwriting.com/p/90-magazines-that-pay-for-visuals
 
-(atom) [NEW] Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread
-  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.37129v1 Announce Type: new Abstract: We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility us
-  https://arxiv.org/abs/2612.37129
+(economics) [NEW] Minnesota credit union to expand Milwaukee-area presence
+  2026-12-23 08:31Z | Banking Dive (Center?)
+  TruStone’s acquisition of First Federal Bank of Wisconsin is the seventh proposed purchase of a bank by a credit union in 38 days, capping a
+  https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/
 
-(atom) [NEW] Numerical accuracy and GPU acceleration in multi-slice strong-strong beam-beam simulations
-  2026-12-23 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.37500v1 Announce Type: new Abstract: Beam-beam interactions are a major factor limiting luminosity in circular colliders. Strong-
-  https://arxiv.org/abs/2612.37500
+(science) [NEW] Physics World’s podcasts: highlights of 2026 include public trust in science and sci-fi films
+  2026-12-24 10:00Z | Physics World (Center?)
+  Static electricity and Stephen Hawking’s life are also explored The post <em>Physics World</em>’s podcasts: highlights of 2026 include publi
+  https://physicsworld.com/a/physics-worlds-podcasts-highlights-of-2026-include-static-electricity-and-sci-fi-films/
 
-(agriculture) [NEW] Farm Bill Addresses Unfinished Business
-  2026-12-22 19:38Z | Red River Farm Network (Not rated)
-  Minnesota Soybean Growers Association Vice President Kyle Jore says the new five-year farm bill addresses policy priorities that could not[m
-  https://www.rrfn.com/2026/12/22/farm-bill-addresses-unfinished-business/
+(science) [NEW] Overengineering a Router to Show off to Friends
+  2026-12-24 00:00Z | Hackaday (Not rated)
+  Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [M
+  https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/
 
-(agriculture) [NEW] Building New Markets Through the Farm Bill
-  2026-12-22 14:36Z | Red River Farm Network (Not rated)
-  Minnesota corn farmers could see expanded domestic marketing opportunities under the new farm bill. Minnesota Corn Growers Association Presi
-  https://www.rrfn.com/2026/12/22/building-new-markets-through-the-farm-bill/
+(science) [NEW] Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible
+  2026-12-23 14:00Z | Phys.org Physics (Center?)
+  Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. 
+  https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html
 
-(local) [NEW] School closures roundup: 4 more districts plan to shutter buildings
-  2026-12-23 05:00Z | K-12 Dive (Center?)
-  School closures and consolidations did not let up in December as enrollment declines persist. Here’s where the trend continued to unfold in 
-  https://www.k12dive.com/news/school-closures-roundup-4-more-districts-plan-to-shutter-buildings/886644/
+(science) [NEW] Tiny quantum device turns hidden shifts in light into visible images
+  2026-12-23 11:40Z | Phys.org Physics (Center?)
+  Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot d
+  https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html
 
-(local) [NEW] MagicSchool AI’s ‘security incident’ and what it means for ed tech ahead
-  2026-12-22 17:56Z | K-12 Dive (Center?)
-  A K-12 cybersecurity expert says data breaches at ed tech firms are likely to grow as cyberattacks driven by artificial intelligence become 
-  https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631/
+(science) [NEW] Detector that misses almost half its photons is all it takes to prove quantum spookiness
+  2026-12-23 11:00Z | Phys.org Physics (Center?)
+  Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that cha
+  https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html
 
-(supplychain) [NEW] UniUni Shutdown Strands 1M+ Parcels | FreightWaves Today
-  2026-12-22 19:03Z | FreightWaves (Center?)
-  UniUni’s abrupt suspension of US operations has left over 1 million parcels stranded in warehouses right before Christmas. Eric Kulisch brea
-  https://www.freightwaves.com/news/uniuni-shutdown-strands-1m-parcels-freightwaves-today
+(news) [NEW] DOJ to seek unredacted Texas voter roll over midterm registration concerns
+  2026-12-24 03:05Z | Washington Examiner (Right)
+  The Department of Justice plans to ask Texas for a copy of its unredacted voter roll next week over concerns that more than 500,000 voter re
+  https://www.washingtonexaminer.com/news/justice/4844200/doj-texas-voter-rolls-midterm-registration/
 
-(supplychain) [NEW] Wave of Russian attacks on Black Sea cargo ships escalate trade crisis
-  2026-12-22 18:30Z | FreightWaves (Center?)
-  Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Se
-  https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis
+(news) [NEW] Rep.-elect calls on Trump to unfreeze Minnesota disaster aid
+  2026-12-23 18:35Z | PBS NewsHour (Center?)
+  Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It cam
+  https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid
 
-(supplychain) [NEW] Congress passes bill that tightens chip export controls
-  2026-12-22 12:00Z | Manufacturing Dive (Center?)
-  House lawmakers approved the Export Controls Modernization Act of 2026 in a 331-0 vote, sending it to President Donald Trump’s desk for his 
-  https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/
+(defense) [NEW] All I Want for Christmas Is Fungible Counter Drone Systems
+  2026-12-24 09:00Z | War on the Rocks (Not rated)
+  As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s 
+  https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/
 
-(supplychain) [NEW] CMA CGM wants to up Los Angeles port capacity by 30%
-  2026-12-22 10:49Z | Supply Chain Dive (Center?)
-  The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.
-  https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/
+(defense) [NEW] SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use
+  2026-12-23 19:12Z | Defense News (Center?)
+  Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.
+  https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/
 
-(supplychain) [NEW] Senator calls on retailers to keep tariff refunds out of executive pay packages
-  2026-12-22 10:20Z | Supply Chain Dive (Center?)
-  Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Ta
-  https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/
+(defense) [NEW] New counter-drone handbook lays out lessons—and unsolved problems
+  2026-12-23 13:19Z | Defense One (Not rated)
+  JIATF 401’s guide is meant to give practical advice for fighting off small drones.
+  https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/
 
-(supplychain) [NEW] Port of Los Angeles: Cargo momentum expected through February
-  2026-12-22 10:12Z | Supply Chain Dive (Center?)
-  Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.
-  https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/
+(defense) [NEW] The US military just released a new counter-drone handbook. Here are the highlights.
+  2026-12-23 17:43Z | Defense News (Center?)
+  The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare.
+  https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/
 
-(defense) [NEW] Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
-  2026-12-23 09:00Z | War on the Rocks (Not rated)
-  A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squad
-  https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
+(government) [NEW] City Ordinance Limiting Unrelated Cohabitation Exceeds Scope of Police Power, Ohio Supreme Court Rules
+  2026-12-23 22:00Z | Reason (Lean Right?)
+  An important victory for private property rights in the State of Ohio
+  https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/

@@ -1,132 +1,129 @@
-Untold digest file: front. Built 2026-12-23 10:06Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-24 10:06Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Morning news brief
-  2026-12-23 04:42Z | NPR (Center)
-  Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten ho
-  https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief
-[NEW] A new generation of Black voters leans into its political power
-  2026-12-22 13:26Z | Christian Science Monitor (Center)
-  Black voters made a difference with their midterm turnout, fueled by voting rights concerns, economic challenges, and a new generation’s ene
-  https://www.csmonitor.com/Perspectives/2026/1222/black-voters-midterm-election-politics-democrat?icid=rss
-[NEW] Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung
-  2026-12-23 02:39Z | Fox News (Lean Right?); Washington Examiner (Right)
-  President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly 
-  https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung
-  https://www.washingtonexaminer.com/news/white-house/4842837/jarrod-agen-white-house-communications-director/
-[NEW] Somali refugees are the Trump administration’s next deportation target. Here’s why.
-  2026-12-23 05:00Z | Christian Science Monitor (Center)
-  The Trump administration cites foreign policy, terrorism, and fraud in making the case to deport thousands of Somali refugees without green 
-  https://www.csmonitor.com/USA/2026/1223/somalia-refugees-trump-deportation?icid=rss
-- [N] The U.S. is deporting detainees despite serious health risks | CBS News | 12-23 | https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/
-- [N] Why Mark Anthony Neal wrote a book on Black fatherhood | Christian Science Monitor | 12-23 | https://www.csmonitor.com/Arts-Culture/Books/2026/1223/mark-anthony-neal-fatherhood-book-african-americans?icid=rss
-- [N] Before patients can get psychedelics, the DEA has to relax its regulations | NPR | 12-23 | https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule
-- [N] Trump upended education in America. What can a new Congress do about it? | NPR | 12-23 | https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress
-- [N] America’s demographic future is red | Washington Examiner | 12-23 | https://www.washingtonexaminer.com/opinion/editorials/4841669/america-demographic-future-is-red/
-- [N] Defense supply chain not ready for Pentagon’s looming rare earth product import ban | Washington Examiner | 12-23 | https://www.washingtonexaminer.com/policy/energy-and-environment/4841957/defense-supply-chain-not-ready-pentagon-looming-rare-earths-import-ban/
-- [N] Inside Scoop: Vance-Rubio contest, Israel’s new government, conservatives we lost in 2026 | Washington Examiner | 12-23 | https://www.washingtonexaminer.com/videos/4842204/inside-scoop-jim-antle-vance-rubio-contest-israel-new-government-conservatives-lost-2026/
-- [N] Rep. Raskin puts MAGA insiders on notice ahead of Dem probes | CBS News | 12-23 | https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/
-- [N] Raskin launches probe into Trump allies over 'cottage industry of corruption' | The Hill | 12-23 | https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/
-- [N] 2 killed in strike on alleged drug trafficking boat, Pentagon says | CBS News | 12-23 | https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/
-- [N] DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop | Fox News | 12-23 | https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop
-- [N] ‘LFG’ | Interview: Sarah Isgur | The Dispatch | 12-23 | https://thedispatch.com/podcast/remnant/lfg-interview-sarah-isgur/
-- [N] Don’t Bet on Democrats Making Nice With MAHA | The Dispatch | 12-23 | https://thedispatch.com/article/maha-rfk-jr-democrats-coalition-vaccines/
-- [N] Jesus Wasn’t Like Modern Refugees. Welcome Them Anyway. | The Dispatch | 12-23 | https://thedispatch.com/article/jesus-refugee-christmas-trump-persecuted-christians/
-- [N] Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor | Fox News | 12-23 | https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor
-- [N] Mullin sets mid-February 2027 self-deportation deadline for Somali refugees | The Hill | 12-23 | https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/
+[NEW] DOJ to seek unredacted Texas voter roll over midterm registration concerns
+  2026-12-24 03:05Z | Washington Examiner (Right)
+  The Department of Justice plans to ask Texas for a copy of its unredacted voter roll next week over concerns that more than 500,000 voter re
+  https://www.washingtonexaminer.com/news/justice/4844200/doj-texas-voter-rolls-midterm-registration/
+[NEW] Rep.-elect calls on Trump to unfreeze Minnesota disaster aid
+  2026-12-23 18:35Z | PBS NewsHour (Center?)
+  Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It cam
+  https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid
+[NEW] DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations
+  2026-12-24 00:39Z | The Hill (Center)
+  The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New
+  https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/
+[NEW] Trump signs sweeping farm bill
+  2026-12-23 20:20Z | CBS News (Lean Left?); The Hill (Center)
+  It's the first farm bill to be signed into law since 2018.
+  https://www.cbsnews.com/news/trump-signs-farm-bill/
+  https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/
+- [N] What's open and closed on Christmas Eve 2026? | CBS News | 12-24 | https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/
+- [N] Climate change legislation will never look the same after BAAJA | Washington Examiner | 12-24 | https://www.washingtonexaminer.com/policy/energy-and-environment/4840016/climate-change-legislation-never-the-same-baaja/
+- [N] Red states are taking back America’s highways | Washington Examiner | 12-24 | https://www.washingtonexaminer.com/opinion/editorials/4842357/red-states-taking-back-america-highways/
+- [N] After six combat tours, every Christmas by the firepit is a gift | Fox News | 12-24 | https://www.foxnews.com/opinion/six-combat-tours-every-christmas-firepit-gift
+- [N] Morning news brief | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief
+- [N] Diesel falls below $5 a gallon for the first time in months | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars
+- [N] Federal judge tosses lawsuit seeking to block Trump's Miami presidential library | Fox News | 12-24 | https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed
+- [N] Live From Houston: Football, Originalism, and Expanding the Supreme Court | The Dispatch | 12-24 | https://thedispatch.com/podcast/advisoryopinions/live-from-houston-football-originalism-and-expanding-the-supreme-court/
+- [N] U.S. and China agree to extend their trade truce for 6 months | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
+- [N] George MacDonald’s Christmas Gift | The Dispatch | 12-24 | https://thedispatch.com/article/george-macdonald-gifts-child-christ/
+- [N] Born to Raise the Sons of Earth | The Dispatch | 12-24 | https://thedispatch.com/article/christmas-religion-music-pageants-jesus/
+- [N] Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job' | Fox News | 12-24 | https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot
+- [N] ICE fires officer who fatally shot man in Maine | CBS News | 12-24 | https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/
+- [N] Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire | The Hill | 12-24 | https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/
+- [N] Trump calls the Fed the ‘Biggest Problem' | The Hill | 12-24 | https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/
+- [N] Exclusive — ‘True Hypocrisy’: Education Dept. Calls Out Democrat Hysteria over Costs After Turning Blind Eye to Biden Admin’s ‘Wasteful Spending’ | Breitbart | 12-24 | https://www.breitbart.com/politics/2026/12/23/exclusive-true-hypocrisy-education-department-democrat-hysteria-furniture-costs/
 
-## government (18)
-[NEW] North Dakota’s 2nd domestic violence court seeks to increase accountability, victim safety
-  2026-12-22 11:00Z | North Dakota Monitor (Not rated)
-  Judges and violence prevention advocates have high hopes for North Dakota’s second domestic violence court that opened recently in the state
-  https://northdakotamonitor.com/2026/12/22/north-dakotas-2nd-domestic-violence-court-seeks-to-increase-accountability-victim-safety/
-[NEW] Why Supreme Court Term Limits and Age Limits Require a Constitutional Amendment
-  2026-12-22 23:59Z | Reason (Lean Right?)
-  I support term limits, like those recently proposed by Democratic Sen. Elissa Slotkin. But they cannot be enacted by legislation alone.
-  https://reason.com/volokh/2026/12/22/why-supreme-court-term-limits-and-age-limits-require-a-constitutional-amendment/
-[NEW] Great Plains Food Bank announces $3.1 million share of ‘historic’ donation
-  2026-12-22 21:30Z | North Dakota Monitor (Not rated)
-  FARGO — A major gift to the Great Plains Food Bank will help feed people for “decades to come,” Marcia Paulson, chief philanthropy officer f
-  https://northdakotamonitor.com/2026/12/22/great-plains-food-bank-announces-3-1-million-share-of-historic-donation/
-[NEW] Should the Supreme Court be expanded?
-  2026-12-22 15:00Z | SCOTUSblog (Not rated)
+## government (17)
+[NEW] North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions
+  2026-12-23 11:00Z | North Dakota Monitor (Not rated)
+  The North Dakota Supreme Court has confirmed a judge’s decision to dismiss a lawsuit filed by a group of mineral owners locked in a royalty 
+  https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/
+[NEW] City Ordinance Limiting Unrelated Cohabitation Exceeds Scope of Police Power, Ohio Supreme Court Rules
+  2026-12-23 22:00Z | Reason (Lean Right?)
+  An important victory for private property rights in the State of Ohio
+  https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/
+[NEW] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients
+  2026-12-23 16:37Z | Stateline (Not rated)
+  The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medica
+  https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+[NEW] Machines versus humans in forecasting the Supreme Court
+  2026-12-23 15:30Z | SCOTUSblog (Not rated)
   
-  https://www.scotusblog.com/2026/12/should-the-supreme-court-be-expanded/
-- [N] The intensely competitive Supreme Court bar | SCOTUSblog | 12-22 | https://www.scotusblog.com/2026/12/the-intensely-competitive-supreme-court-bar/
-- [N] Trump reshuffle of National Park Service draws promise of Dem scrutiny | Minnesota Reformer +2 | 12-22 | https://minnesotareformer.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
-- [N] The Qualified Judicial Deliberative Privilege Invoked By Judge Alcee Hastings (Updated) | Reason | 12-22 | https://reason.com/volokh/2026/12/22/the-qualified-judicial-deliberative-privilege-invoked-by-judge-alcee-hastings/
-- [N] Confusion reigns as some states try to protect hemp following federal ban | Minnesota Reformer +1 | 12-22 | https://minnesotareformer.com/2026/12/22/repub/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/
-- [N] Democrats’ 2027 democracy agenda in Congress heads for collision with resistant GOP | Minnesota Reformer +1 | 12-22 | https://minnesotareformer.com/2026/12/22/repub/democrats-2027-democracy-agenda-in-congress-heads-for-collision-with-resistant-gop/
-- [N] Trump admin proposes childcare subsidies for married stay-at-home parents | North Dakota Monitor +1 | 12-22 | https://northdakotamonitor.com/2026/12/22/repub/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/
-- [N] Brickbat: Check, Double Check, Still Mess Up | Reason | 12-23 | https://reason.com/2026/12/23/brickbat-check-double-check-still-mess-up/
-- [N] The electoral weakness Buttigieg is working to shore up | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483
-- [N] When the Democrats refused to pack the court | SCOTUSblog | 12-22 | https://www.scotusblog.com/2026/12/when-the-democrats-refused-to-pack-the-court/
-- [N] Far-right allies push McEntee toward a 2028 presidential bid | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758
-- [N] John McEntee enters the chat | Politico Politics | 12-22 | https://www.politico.com/video/2026/12/22/john-mcentee-enters-the-chat-2260217
-- [S] Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules | Stateline | 12-21 | https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/
-- [S] Senate declines to confirm EEOC nominee who wouldn’t answer queries on pregnancy protections | Stateline | 12-21 | https://stateline.org/2026/12/21/senate-declines-to-confirm-eeoc-nominee-who-wouldnt-answer-queries-on-pregnancy-protections/
-- [S] Nearly every state saw naturalized citizenship numbers fall this year | Stateline | 12-21 | https://stateline.org/2026/12/21/nearly-every-state-saw-naturalized-citizenship-numbers-fall-this-year/
+  https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/
+- [N] Walz’s education legacy: spending up, scores down | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/walzs-education-legacy-spending-up-scores-down/
+- [N] Senator proposes new limits on Supreme Court service | SCOTUSblog | 12-23 | https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/
+- [N] Meet Sen.-elect Austin Peterson, the only Republican to flip a DFL seat in the midterms | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/meet-sen-elect-austin-peterson-the-only-republican-to-flip-a-dfl-seat-in-the-midterms/
+- [N] Commentary: The loneliness epidemic on campus — and what can be done about it | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/the-loneliness-epidemic-on-campus-and-what-can-be-done-about-it/
+- [N] FERC taking public comments for Bakken East natural gas pipeline | North Dakota Monitor | 12-23 | https://northdakotamonitor.com/2026/12/23/ferc-taking-public-comments-for-bakken-east-natural-gas-pipeline/
+- [N] Brickbat: Professional Perks | Reason | 12-24 | https://reason.com/2026/12/24/brickbat-professional-perks/
+- [N] Open Thread | Reason | 12-24 | https://reason.com/volokh/2026/12/24/open-thread-428/
+- [N] The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts | SCOTUSblog | 12-23 | https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/
+- [N] As federal disaster support wanes, emergency managers seek more state money | Stateline | 12-23 | https://stateline.org/2026/12/23/as-federal-disaster-support-wanes-emergency-managers-seek-more-state-money/
+- [N] Commentary: Why expect holiday traditions to stay the same, even as life continually changes? | North Dakota Monitor | 12-23 | https://northdakotamonitor.com/2026/12/23/why-expect-holiday-traditions-to-stay-the-same-even-as-life-continually-changes/
+- [N] ‘Lawfare’ is coming | Politico Politics | 12-23 | https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005
+- [S] The electoral weakness Buttigieg is working to shore up | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483
+- [S] Far-right allies push McEntee toward a 2028 presidential bid | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758
 
-## economics (10)
-[NEW] Stripe’s Bridge lands bank charter
-  2026-12-22 10:33Z | Banking Dive (Center?); Payments Dive (Center?)
-  The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency t
-  https://www.bankingdive.com/news/stripes-bridge-lands-bank-charter/886595/
-  https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/
-[NEW] A bank exec who’s also a Super Bowl champion
-  2026-12-22 12:00Z | Banking Dive (Center?)
-  Tory Nixon won the National Football League’s biggest game. Now, he calls winning commercial business for Columbia Bank “as good as it gets.
-  https://www.bankingdive.com/news/a-bank-exec-whos-also-a-super-bowl-champion/886590/
-[SEEN SINCE 2026-12-22] Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect
-  2026-12-21 21:00Z | Federal Reserve press releases (Not rated)
-  Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 le
-  https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
-[SEEN SINCE 2026-12-18] Effective Tax Rates Have Moved Closer to Statutory Rates
-  2026-12-17 22:38Z | Tax Foundation (Not rated)
-  Backward-looking effective tax rates, as measured in country-by-country data, have increased in recent years, and the gap between statutory 
-  https://taxfoundation.org/blog/global-effective-tax-rates-statutory/
+## economics (8)
+[NEW] Minnesota credit union to expand Milwaukee-area presence
+  2026-12-23 08:31Z | Banking Dive (Center?)
+  TruStone’s acquisition of First Federal Bank of Wisconsin is the seventh proposed purchase of a bank by a credit union in 38 days, capping a
+  https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/
+[NEW] Who Pays, Who Gains: Our Top Five Posts of 2026
+  2026-12-23 12:00Z | Liberty Street Economics (Not rated)
+  In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changin
+  https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/
+[NEW] FIS, PayPal make C-suite hires
+  2026-12-23 12:51Z | Banking Dive (Center?)
+  The companies are among those that have changed up top executives as they wrap up the year and eye strategic goals for 2027.
+  https://www.bankingdive.com/news/fis-paypal-make-c-suite-hires/886753/
+[NEW] Wisconsin bank lays out 4-year succession plan
+  2026-12-23 12:14Z | Banking Dive (Center?)
+  The move “reflects the Board's commitment to long-term succession planning” and maintaining “leadership continuity,” $7.5 billion-asset Bank
+  https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/
+- [S] Effective Tax Rates Have Moved Closer to Statutory Rates | Tax Foundation | 12-17 | https://taxfoundation.org/blog/global-effective-tax-rates-statutory/
 - [S] The New York Fed DSGE Model Forecast— December 2026 | Liberty Street Economics | 12-11 | https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
 - [S] Illustrating the Fiscal Costs of Waiting to Address the Debt | Tax Foundation | 12-18 | https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/
 - [S] When Flood Insurance Prices Reflect Risk, Who Stays Covered? | Liberty Street Economics | 12-14 | https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/
-- [S] Truist HR chief to exit | Banking Dive | 12-21 | https://www.bankingdive.com/news/truist-hr-chief-to-exit/886460/
-- [S] Stablecoins, Tokenized Deposits, or Both? | Liberty Street Economics | 12-18 | https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
-- [S] After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework | Tax Foundation | 12-17 | https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a/
 
-## defense (11)
-[NEW] Can the US leash Elon Musk before SpaceX eats the Pentagon?
-  2026-12-22 13:59Z | Defense One (Not rated)
-  The rocket/satellite/AI company aims to become the hub of American drone warfare, even as lawmakers try to rein it in.
-  https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/
-[NEW] Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
-  2026-12-23 09:00Z | War on the Rocks (Not rated)
-  A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squad
-  https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
-[NEW] The First U.S. Army Christmas: Washington and the Hessians
-  2026-12-23 08:00Z | War on the Rocks (Not rated)
-  Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross 
-  https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/
-[NEW] US Navy’s Virginia-class submarines are 3 years behind schedule
-  2026-12-22 15:31Z | Defense News (Center?)
-  The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.
-  https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/
-- [N] A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26 | Defense News | 12-22 | https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/
-- [N] Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race | Defense News | 12-22 | https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/
-- [N] 2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters | War on the Rocks | 12-23 | https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/
-- [N] White House tells agencies to enforce existing laws on AI | Defense One | 12-22 | https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/
-- [N] AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review | Breaking Defense | 12-22 | https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/
-- [N] The changing landscape of military space | Breaking Defense | 12-22 | https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/
-- [N] State clears potential arms sales for Saudi Arabia, Canada, UK | Breaking Defense | 12-22 | https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/
+## defense (12)
+[NEW] The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.
+  2026-12-23 12:18Z | Defense One (Not rated)
+  Hegseth has been an announcement machine, but follow-through has been spotty.
+  https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/
+[NEW] All I Want for Christmas Is Fungible Counter Drone Systems
+  2026-12-24 09:00Z | War on the Rocks (Not rated)
+  As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s 
+  https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/
+[NEW] SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use
+  2026-12-23 19:12Z | Defense News (Center?)
+  Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.
+  https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/
+[NEW] New counter-drone handbook lays out lessons—and unsolved problems
+  2026-12-23 13:19Z | Defense One (Not rated)
+  JIATF 401’s guide is meant to give practical advice for fighting off small drones.
+  https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/
+- [N] The US military just released a new counter-drone handbook. Here are the highlights. | Defense News | 12-23 | https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/
+- [N] Japan to fortify Iwo Jima with new military base | Defense News | 12-23 | https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/
+- [N] “NUTS!” — McAuliffe’s 1944 Christmas Letter | War on the Rocks | 12-24 | https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/
+- [N] SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/
+- [N] A major weapons buildup and a blue wave: 2026 in review | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/
+- [N] A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/
+- [S] Can the US leash Elon Musk before SpaceX eats the Pentagon? | Defense One | 12-22 | https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/
+- [S] Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming | War on the Rocks | 12-23 | https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
 
 ## law (3)
-[NEW] Are You A ‘Survivorman’ Lawyer? 5 Survival Skills For Building A Book Of Business
-  2026-12-22 22:35Z | Above the Law (Lean Left?)
-  Building a book of business works like survival in the wild: use what you already have, then double down on what brings in clients. The post
-  https://abovethelaw.com/2026/12/are-you-a-survivorman-lawyer-5-survival-skills-for-building-a-book-of-business/
-[NEW] Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built With Tech From August
-  2026-12-22 21:04Z | Above the Law (Lean Left?)
-  A lawyer reviews every step, Presidio says, and its attorneys check the work before anything reaches a client. The post Law Firm Presidio Le
-  https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html
-[NEW] Blanche Blanked — See Also
-  2026-12-23 00:32Z | Above the Law (Lean Left?)
-  Todd Blanche Got Past The Senate, The Metropolitan Club Was Another Story: Turns out 50-49 doesn't cut it everywhere. The Weil Diaspora Has 
-  https://abovethelaw.com/2026/12/blanche-blanked-see-also/
+[NEW] The Anti-Antitrust Division
+  2026-12-23 21:32Z | Above the Law (Lean Left?)
+  DOJ pulls lawyers off policing monopolies to clean up immigration messes. The post The Anti-Antitrust Division appeared first on Above the L
+  https://abovethelaw.com/2026/12/the-anti-antitrust-division/
+[NEW] ’Tis The Season For Thomas And Alito’s Self-Importance To Cost Conservatives Their Supreme Court Majority
+  2026-12-23 18:16Z | Above the Law (Lean Left?)
+  The incoming Democratic Senate majority would have to pull a total Fetterman not to hold open any Supreme Court seats that are vacated durin
+  https://abovethelaw.com/2026/12/tis-the-season-for-thomas-and-alitos-self-importance-to-cost-conservatives-their-supreme-court-majority/
+[NEW] Render Unto Caesar: When Religious Duty Collides With Secular Law
+  2026-12-23 19:52Z | Above the Law (Lean Left?)
+  Try to be pragmatic when you counsel clients. The post Render Unto Caesar: When Religious Duty Collides With Secular Law appeared first on A
+  https://abovethelaw.com/2026/12/render-unto-caesar-when-religious-duty-collides-with-secular-law/

@@ -1,21 +1,32 @@
-Untold digest file: letters. Built 2026-12-23 10:06Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-24 10:06Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (3)
-[NEW] Our Favorite Lit Hub Stories from 2026
-  2026-12-23 08:55Z | Literary Hub (Not rated)
-  From essays to interviews, excerpts to blog posts, reading lists to poems, we publish a lot of good stuff at Lit Hub (if we do say so oursel
-  https://lithub.com/our-favorite-lit-hub-stories-from-2026/
-[NEW] Bringing the Mind to Life: Mrs Dalloway on Screen
-  2026-12-23 08:55Z | Literary Hub (Not rated)
-  In 1962, Hollywood ran with the tagline, “How did they ever make a movie of Lolita?” for Stanley Kubrick’s adaptation of Vladimir Nabokov’s 
-  https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/
-[NEW] What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process
-  2026-12-23 08:30Z | Literary Hub (Not rated)
-  When Nathaniel Hawthorne graduated college in 1825, he bypassed the traditional career paths of law and politics chosen by his college frien
-  https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/
+## poetry (6)
+[NEW] 90+ Magazines That Pay For Visuals
+  2026-12-18 16:37Z | Sub Club (new calls) (Center?)
+  and don’t charge submission fee! AND are always open!
+  https://www.submityourwriting.com/p/90-magazines-that-pay-for-visuals
+[NEW] Best Magazines of 2026, According to You
+  2026-12-22 16:01Z | Sub Club (new calls) (Center?)
+  Chill Subs 4th Annual Community Favorites results are in!
+  https://www.submityourwriting.com/p/best-magazines-of-2026-according
+[NEW] 7 Magazines You Gotta Submit To Right Now!
+  2026-12-21 19:35Z | Sub Club (new calls) (Center?)
+  Detailed Personalized Notes + 33 More Opportunities Recently Opened & Closing Soon
+  https://www.submityourwriting.com/p/7-magazines-you-gotta-submit-to-right-bec
+[NEW] Lit Hub Daily: December 23, 2026
+  2026-12-23 11:30Z | Literary Hub (Not rated); Literary Hub (Not rated)
+  “Most of the notebooks come from a period in Hawthorne’s life when he thought of himself as a misfit and a failure.” What Nathaniel Hawthorn
+  https://lithub.com/lit-hub-daily-december-23-2026/
+  https://lithub.com/lit-hub-daily-december-22-2026/
+- [S] The Most Popular Lit Hub Stories of 2026 | Literary Hub | 12-22 | https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
+- [S] Our Favorite Lit Hub Stories from 2026 | Literary Hub | 12-23 | https://lithub.com/our-favorite-lit-hub-stories-from-2026/
 
-## deepdives (5)
-[NEW] Mapping our dynamic minds
+## deepdives (4)
+[NEW] Penny, here
+  2026-12-23 11:01Z | Aeon (Not rated)
+  On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Ae
+  https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny
+[SEEN SINCE 2026-12-23] Mapping our dynamic minds
   2026-12-22 11:00Z | Aeon (Not rated)
   Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kring
   https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness
@@ -23,25 +34,20 @@ Untold digest file: letters. Built 2026-12-23 10:06Z. Sections: poetry, deepdive
   2026-12-21 11:01Z | Aeon (Not rated)
   Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Wat
   https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp
-[SEEN SINCE 2026-12-22] The hominin in the mirror
-  2026-12-21 11:00Z | Aeon (Not rated)
-  Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlin
-  https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us
 [SEEN SINCE 2026-12-18] The End Of Empathy
   2026-12-17 15:40Z | Noema (Not rated)
   The post The End Of Empathy appeared first on NOEMA .
   https://www.noemamag.com/the-end-of-empathy
-- [S] Don’t Draft Me Into The War On Cancer | Noema | 12-16 | https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer
 
 ## latin (2)
-[NEW] This Day in Ancient History: ante diem xi kalendas januarias
-  2026-12-22 14:29Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Saturnalia continues (day 6) 179 B.C. — dedication of a Temple of the Lares Permarini (and associated rites thereafter); these Lares protect
+[NEW] This Day in Ancient History: ante diem x kalendas januarias
+  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  Saturnalia continues (day 7) Larentalia — a funerary ritual at the purported tomb of Acca Larentia, who was the wife of the shepherd who fou
+  https://rogueclassicism.com/2026/12/23/this-day-in-ancient-history-ante-diem-x-kalendas-januarias-4/
   https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/
   https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
-  https://rogueclassicism.com/2026/12/20/this-day-in-ancient-historyante-diem-xiii-kalendas-januarias-2/
-[SEEN SINCE 2026-12-22] RC Bulletin ~ December 21, 2026
-  2026-12-21 17:09Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … This is the spectacular mosaic that decorated the school where Aristotle taught Alexander the Great: three times larger than t
+[NEW] RC Bulletin ~ December 23, 2026
+  2026-12-23 17:08Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony | Euronews Sunken Remains o
+  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
   https://rogueclassicism.com/2026/12/21/rc-bulletin-december-21-2026/
-  https://rogueclassicism.com/2026/12/20/rc-bulletin-december-20-2026/
