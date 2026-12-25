@@ -1,53 +1,42 @@
-Untold digest file: letters. Built 2026-12-24 10:06Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-25 10:02Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (6)
-[NEW] 90+ Magazines That Pay For Visuals
-  2026-12-18 16:37Z | Sub Club (new calls) (Center?)
-  and don’t charge submission fee! AND are always open!
-  https://www.submityourwriting.com/p/90-magazines-that-pay-for-visuals
-[NEW] Best Magazines of 2026, According to You
-  2026-12-22 16:01Z | Sub Club (new calls) (Center?)
-  Chill Subs 4th Annual Community Favorites results are in!
-  https://www.submityourwriting.com/p/best-magazines-of-2026-according
-[NEW] 7 Magazines You Gotta Submit To Right Now!
-  2026-12-21 19:35Z | Sub Club (new calls) (Center?)
-  Detailed Personalized Notes + 33 More Opportunities Recently Opened & Closing Soon
-  https://www.submityourwriting.com/p/7-magazines-you-gotta-submit-to-right-bec
-[NEW] Lit Hub Daily: December 23, 2026
+## poetry (3)
+[SEEN SINCE 2026-12-22] The Most Popular Lit Hub Stories of 2026
+  2026-12-22 08:50Z | Literary Hub (Not rated)
+  Every year, Literary Hub publishes thousands of free articles—features, blog posts, reading lists, excerpts, essays, fiction, nonfiction, an
+  https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
+[SEEN SINCE 2026-12-23] Our Favorite Lit Hub Stories from 2026
+  2026-12-23 08:55Z | Literary Hub (Not rated)
+  From essays to interviews, excerpts to blog posts, reading lists to poems, we publish a lot of good stuff at Lit Hub (if we do say so oursel
+  https://lithub.com/our-favorite-lit-hub-stories-from-2026/
+[SEEN SINCE 2026-12-24] Lit Hub Daily: December 23, 2026
   2026-12-23 11:30Z | Literary Hub (Not rated); Literary Hub (Not rated)
   “Most of the notebooks come from a period in Hawthorne’s life when he thought of himself as a misfit and a failure.” What Nathaniel Hawthorn
   https://lithub.com/lit-hub-daily-december-23-2026/
   https://lithub.com/lit-hub-daily-december-22-2026/
-- [S] The Most Popular Lit Hub Stories of 2026 | Literary Hub | 12-22 | https://lithub.com/the-most-popular-lit-hub-stories-of-2026/
-- [S] Our Favorite Lit Hub Stories from 2026 | Literary Hub | 12-23 | https://lithub.com/our-favorite-lit-hub-stories-from-2026/
 
-## deepdives (4)
-[NEW] Penny, here
+## deepdives (3)
+[NEW] Gatorville
+  2026-12-24 11:01Z | Aeon (Not rated)
+  As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video
+  https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up
+[NEW] What is a non-foolish risk?
+  2026-12-24 11:00Z | Aeon (Not rated)
+  Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard 
+  https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
+[SEEN SINCE 2026-12-24] Penny, here
   2026-12-23 11:01Z | Aeon (Not rated)
   On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Ae
   https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny
-[SEEN SINCE 2026-12-23] Mapping our dynamic minds
-  2026-12-22 11:00Z | Aeon (Not rated)
-  Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kring
-  https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness
-[SEEN SINCE 2026-12-22] Lost and found
-  2026-12-21 11:01Z | Aeon (Not rated)
-  Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Wat
-  https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp
-[SEEN SINCE 2026-12-18] The End Of Empathy
-  2026-12-17 15:40Z | Noema (Not rated)
-  The post The End Of Empathy appeared first on NOEMA .
-  https://www.noemamag.com/the-end-of-empathy
 
 ## latin (2)
-[NEW] This Day in Ancient History: ante diem x kalendas januarias
-  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+[NEW] RC Bulletin ~ December 24, 2026
+  2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
+  https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
+  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
+[SEEN SINCE 2026-12-24] This Day in Ancient History: ante diem x kalendas januarias
+  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   Saturnalia continues (day 7) Larentalia — a funerary ritual at the purported tomb of Acca Larentia, who was the wife of the shepherd who fou
   https://rogueclassicism.com/2026/12/23/this-day-in-ancient-history-ante-diem-x-kalendas-januarias-4/
   https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/
-  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
-[NEW] RC Bulletin ~ December 23, 2026
-  2026-12-23 17:08Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony | Euronews Sunken Remains o
-  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
-  https://rogueclassicism.com/2026/12/21/rc-bulletin-december-21-2026/

@@ -1,129 +1,129 @@
-Untold digest file: front. Built 2026-12-24 10:06Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-25 10:02Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] DOJ to seek unredacted Texas voter roll over midterm registration concerns
-  2026-12-24 03:05Z | Washington Examiner (Right)
-  The Department of Justice plans to ask Texas for a copy of its unredacted voter roll next week over concerns that more than 500,000 voter re
-  https://www.washingtonexaminer.com/news/justice/4844200/doj-texas-voter-rolls-midterm-registration/
-[NEW] Rep.-elect calls on Trump to unfreeze Minnesota disaster aid
-  2026-12-23 18:35Z | PBS NewsHour (Center?)
-  Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It cam
-  https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid
-[NEW] DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations
-  2026-12-24 00:39Z | The Hill (Center)
-  The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New
-  https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/
-[NEW] Trump signs sweeping farm bill
-  2026-12-23 20:20Z | CBS News (Lean Left?); The Hill (Center)
-  It's the first farm bill to be signed into law since 2018.
-  https://www.cbsnews.com/news/trump-signs-farm-bill/
-  https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/
-- [N] What's open and closed on Christmas Eve 2026? | CBS News | 12-24 | https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/
-- [N] Climate change legislation will never look the same after BAAJA | Washington Examiner | 12-24 | https://www.washingtonexaminer.com/policy/energy-and-environment/4840016/climate-change-legislation-never-the-same-baaja/
-- [N] Red states are taking back America’s highways | Washington Examiner | 12-24 | https://www.washingtonexaminer.com/opinion/editorials/4842357/red-states-taking-back-america-highways/
-- [N] After six combat tours, every Christmas by the firepit is a gift | Fox News | 12-24 | https://www.foxnews.com/opinion/six-combat-tours-every-christmas-firepit-gift
-- [N] Morning news brief | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief
-- [N] Diesel falls below $5 a gallon for the first time in months | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars
-- [N] Federal judge tosses lawsuit seeking to block Trump's Miami presidential library | Fox News | 12-24 | https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed
-- [N] Live From Houston: Football, Originalism, and Expanding the Supreme Court | The Dispatch | 12-24 | https://thedispatch.com/podcast/advisoryopinions/live-from-houston-football-originalism-and-expanding-the-supreme-court/
-- [N] U.S. and China agree to extend their trade truce for 6 months | NPR | 12-24 | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
-- [N] George MacDonald’s Christmas Gift | The Dispatch | 12-24 | https://thedispatch.com/article/george-macdonald-gifts-child-christ/
-- [N] Born to Raise the Sons of Earth | The Dispatch | 12-24 | https://thedispatch.com/article/christmas-religion-music-pageants-jesus/
-- [N] Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job' | Fox News | 12-24 | https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot
-- [N] ICE fires officer who fatally shot man in Maine | CBS News | 12-24 | https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/
-- [N] Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire | The Hill | 12-24 | https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/
-- [N] Trump calls the Fed the ‘Biggest Problem' | The Hill | 12-24 | https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/
-- [N] Exclusive — ‘True Hypocrisy’: Education Dept. Calls Out Democrat Hysteria over Costs After Turning Blind Eye to Biden Admin’s ‘Wasteful Spending’ | Breitbart | 12-24 | https://www.breitbart.com/politics/2026/12/23/exclusive-true-hypocrisy-education-department-democrat-hysteria-furniture-costs/
+[NEW] What's open and closed on Christmas Day?
+  2026-12-25 05:00Z | CBS News (Lean Left?)
+  Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.
+  https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/
+[NEW] How 'love thy neighbor' became a political rallying cry
+  2026-12-25 05:00Z | NPR (Center)
+  The message is known as Jesus' "greatest commandment," in which he tells Christians to "love your neighbor as yourself." In 2026, the idea o
+  https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry
+[NEW] ‘How do you make the king come back?’ European monarchism persists in long-democratized republics
+  2026-12-25 10:00Z | Washington Examiner (Right)
+  A few blue-blooded men with impressive family trees are emerging amid perennial political chaos around the world with a radical proposal. Th
+  https://www.washingtonexaminer.com/news/world/4839822/european-monarchism-democratized-republics/
+[NEW] Every birth is an act of hope
+  2026-12-25 10:00Z | Washington Examiner (Right)
+  When Caesar Augustus issued a decree that all the world should be taxed, his empire stretched from the Atlantic Ocean to the Middle East. Fe
+  https://www.washingtonexaminer.com/opinion/editorials/4842383/every-birth-act-of-hope-jesus-christ-christmas/
+- [N] Morning news brief | NPR | 12-25 | https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief
+- [N] The Dispatch Podcast’s Favorites of 2026 | The Dispatch | 12-25 | https://thedispatch.com/podcast/dispatch-podcast/the-dispatch-podcasts-favorites-of-2026/
+- [N] Clint Eastwood's son breaks silence following legendary actor's death | Fox News | 12-25 | https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death
+- [N] California encourages Colorado River states to follow its lead | NPR | 12-25 | https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis
+- [N] Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve | Fox News | 12-24 | https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve
+- [N] Judge rules ICE agents who arrested man at airport violated his rights | CBS News | 12-24 | https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/
+- [N] Musk calls Democrat a ‘traitor’ over inquiry into Starlink slowdown in Ukraine | Washington Examiner | 12-25 | https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/
+- [N] Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time | Fox News | 12-24 | https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time
+- [N] Epstein survivor calls DOJ exposure of victims' information a 'secondary crime' | The Hill | 12-25 | https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/
+- [N] Trump directs administration to explore ways to curb white-collar job offshoring | The Hill | 12-25 | https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/
+- [N] Trump says he will sign export controls bill into law | CBS News | 12-24 | https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/
+- [N] Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long' | The Hill | 12-25 | https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/
+- [N] House Armed Services Chair: 'We Are in a Dangerous Place' on Producing Munitions | Breitbart | 12-25 | https://www.breitbart.com/clips/2026/12/24/house-armed-services-chair-we-are-in-a-dangerous-place-on-producing-munitions/
+- [N] Hegseth Helps DHS Mullin Accelerate Deportations | Breitbart | 12-25 | https://www.breitbart.com/economy/2026/12/24/hegseth-helps-mullin-expand-deportations/
+- [N] Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35% | Breitbart | 12-25 | https://www.breitbart.com/politics/2026/12/24/poll-gop-primary-voters-pick-vance-over-rubio-51-to-35/
+- [N] News Wrap: Suicide bomber kills 27 at funeral in Pakistan | PBS NewsHour | 12-24 | https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan
 
 ## government (17)
-[NEW] North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions
-  2026-12-23 11:00Z | North Dakota Monitor (Not rated)
-  The North Dakota Supreme Court has confirmed a judge’s decision to dismiss a lawsuit filed by a group of mineral owners locked in a royalty 
-  https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/
-[NEW] City Ordinance Limiting Unrelated Cohabitation Exceeds Scope of Police Power, Ohio Supreme Court Rules
-  2026-12-23 22:00Z | Reason (Lean Right?)
-  An important victory for private property rights in the State of Ohio
-  https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/
 [NEW] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients
-  2026-12-23 16:37Z | Stateline (Not rated)
+  2026-12-24 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
   The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medica
+  https://northdakotamonitor.com/2026/12/24/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
   https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
-[NEW] Machines versus humans in forecasting the Supreme Court
-  2026-12-23 15:30Z | SCOTUSblog (Not rated)
+[NEW] Today in Supreme Court History: December 25, 2009
+  2026-12-25 06:30Z | Reason (Lean Right?)
+  12/25/2009: Justice Elena Kagan "was probably at a Chinese restaurant." The post Today in Supreme Court History: December 25, 2009 appeared 
+  https://reason.com/volokh/2026/12/25/today-in-supreme-court-history-december-25-2009-10/
+[NEW] A history of the Supreme Court’s surprisingly controversial Christmas party
+  2026-12-24 14:30Z | SCOTUSblog (Not rated)
   
-  https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/
-- [N] Walz’s education legacy: spending up, scores down | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/walzs-education-legacy-spending-up-scores-down/
-- [N] Senator proposes new limits on Supreme Court service | SCOTUSblog | 12-23 | https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/
-- [N] Meet Sen.-elect Austin Peterson, the only Republican to flip a DFL seat in the midterms | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/meet-sen-elect-austin-peterson-the-only-republican-to-flip-a-dfl-seat-in-the-midterms/
-- [N] Commentary: The loneliness epidemic on campus — and what can be done about it | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/the-loneliness-epidemic-on-campus-and-what-can-be-done-about-it/
-- [N] FERC taking public comments for Bakken East natural gas pipeline | North Dakota Monitor | 12-23 | https://northdakotamonitor.com/2026/12/23/ferc-taking-public-comments-for-bakken-east-natural-gas-pipeline/
-- [N] Brickbat: Professional Perks | Reason | 12-24 | https://reason.com/2026/12/24/brickbat-professional-perks/
-- [N] Open Thread | Reason | 12-24 | https://reason.com/volokh/2026/12/24/open-thread-428/
-- [N] The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts | SCOTUSblog | 12-23 | https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/
-- [N] As federal disaster support wanes, emergency managers seek more state money | Stateline | 12-23 | https://stateline.org/2026/12/23/as-federal-disaster-support-wanes-emergency-managers-seek-more-state-money/
-- [N] Commentary: Why expect holiday traditions to stay the same, even as life continually changes? | North Dakota Monitor | 12-23 | https://northdakotamonitor.com/2026/12/23/why-expect-holiday-traditions-to-stay-the-same-even-as-life-continually-changes/
-- [N] ‘Lawfare’ is coming | Politico Politics | 12-23 | https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005
-- [S] The electoral weakness Buttigieg is working to shore up | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483
-- [S] Far-right allies push McEntee toward a 2028 presidential bid | Politico Politics | 12-22 | https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758
+  https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/
+[NEW] Not Tortious to Post YouTube Video That Includes Conversation with Homeless Man
+  2026-12-24 23:43Z | Reason (Lean Right?)
+  From Doe v. DeLuca, decided today by the Vermont Supreme Court, in an opinion by Justice Michael Drescher (affirming an… The post Not Tortio
+  https://reason.com/volokh/2026/12/24/not-tortious-to-post-youtube-video-that-includes-conversation-with-homeless-man-2/
+- [N] The nation’s cartoonists on the week in politics | Politico Politics | 12-25 | https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303
+- [N] Brickbat: Snitch Line | Reason | 12-25 | https://reason.com/2026/12/25/brickbat-snitch-line/
+- [N] Weather service tests drone program with eye to national expansion | Stateline | 12-24 | https://stateline.org/2026/12/24/repub/weather-service-tests-drone-program-with-eye-to-national-expansion/
+- [N] Heading into Christmas break | SCOTUSblog | 12-24 | https://www.scotusblog.com/2026/12/heading-into-christmas-break/
+- [N] The human connections behind our reporting: 2026 year in review | Minnesota Reformer | 12-24 | https://minnesotareformer.com/2026/12/24/2026-year-in-review-the-human-connections-behind-our-reporting/
+- [N] School screen time laws are evolving from ‘how much?’ to ‘what kind of content?’ | North Dakota Monitor | 12-24 | https://northdakotamonitor.com/2026/12/24/repub/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/
+- [N] Poll: Americans are all over the place on who should run in 2028 | Politico Politics | 12-24 | https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066
+- [S] North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions | North Dakota Monitor | 12-23 | https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/
+- [S] Machines versus humans in forecasting the Supreme Court | SCOTUSblog | 12-23 | https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/
+- [S] Walz’s education legacy: spending up, scores down | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/walzs-education-legacy-spending-up-scores-down/
+- [S] Meet Sen.-elect Austin Peterson, the only Republican to flip a DFL seat in the midterms | Minnesota Reformer | 12-23 | https://minnesotareformer.com/2026/12/23/meet-sen-elect-austin-peterson-the-only-republican-to-flip-a-dfl-seat-in-the-midterms/
+- [S] As federal disaster support wanes, emergency managers seek more state money | Stateline | 12-23 | https://stateline.org/2026/12/23/as-federal-disaster-support-wanes-emergency-managers-seek-more-state-money/
+- [S] ‘Lawfare’ is coming | Politico Politics | 12-23 | https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005
 
-## economics (8)
-[NEW] Minnesota credit union to expand Milwaukee-area presence
+## economics (7)
+[SEEN SINCE 2026-12-24] Minnesota credit union to expand Milwaukee-area presence
   2026-12-23 08:31Z | Banking Dive (Center?)
   TruStone’s acquisition of First Federal Bank of Wisconsin is the seventh proposed purchase of a bank by a credit union in 38 days, capping a
   https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/
-[NEW] Who Pays, Who Gains: Our Top Five Posts of 2026
+[SEEN SINCE 2026-12-12] The New York Fed DSGE Model Forecast— December 2026
+  2026-12-11 14:00Z | Liberty Street Economics (Not rated)
+  This post presents an update of the economic forecasts generated by the Federal Reserve Bank of New York’s dynamic stochastic general equili
+  https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
+[SEEN SINCE 2026-12-24] Who Pays, Who Gains: Our Top Five Posts of 2026
   2026-12-23 12:00Z | Liberty Street Economics (Not rated)
   In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changin
   https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/
-[NEW] FIS, PayPal make C-suite hires
-  2026-12-23 12:51Z | Banking Dive (Center?)
-  The companies are among those that have changed up top executives as they wrap up the year and eye strategic goals for 2027.
-  https://www.bankingdive.com/news/fis-paypal-make-c-suite-hires/886753/
-[NEW] Wisconsin bank lays out 4-year succession plan
-  2026-12-23 12:14Z | Banking Dive (Center?)
-  The move “reflects the Board's commitment to long-term succession planning” and maintaining “leadership continuity,” $7.5 billion-asset Bank
-  https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/
-- [S] Effective Tax Rates Have Moved Closer to Statutory Rates | Tax Foundation | 12-17 | https://taxfoundation.org/blog/global-effective-tax-rates-statutory/
-- [S] The New York Fed DSGE Model Forecast— December 2026 | Liberty Street Economics | 12-11 | https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/
-- [S] Illustrating the Fiscal Costs of Waiting to Address the Debt | Tax Foundation | 12-18 | https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/
+[SEEN SINCE 2026-12-19] Illustrating the Fiscal Costs of Waiting to Address the Debt
+  2026-12-18 17:09Z | Tax Foundation (Not rated)
+  Rising US federal debt and the projected insolvency of the major trust funds for Social Security and Medicare in 2032 make large tax increas
+  https://taxfoundation.org/blog/delaying-deficit-reduction-national-debt/
 - [S] When Flood Insurance Prices Reflect Risk, Who Stays Covered? | Liberty Street Economics | 12-14 | https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/
+- [S] FIS, PayPal make C-suite hires | Banking Dive | 12-23 | https://www.bankingdive.com/news/fis-paypal-make-c-suite-hires/886753/
+- [S] Wisconsin bank lays out 4-year succession plan | Banking Dive | 12-23 | https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/
 
 ## defense (12)
-[NEW] The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.
-  2026-12-23 12:18Z | Defense One (Not rated)
-  Hegseth has been an announcement machine, but follow-through has been spotty.
-  https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/
-[NEW] All I Want for Christmas Is Fungible Counter Drone Systems
-  2026-12-24 09:00Z | War on the Rocks (Not rated)
-  As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s 
-  https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/
-[NEW] SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use
-  2026-12-23 19:12Z | Defense News (Center?)
-  Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.
-  https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/
-[NEW] New counter-drone handbook lays out lessons—and unsolved problems
-  2026-12-23 13:19Z | Defense One (Not rated)
-  JIATF 401’s guide is meant to give practical advice for fighting off small drones.
-  https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/
-- [N] The US military just released a new counter-drone handbook. Here are the highlights. | Defense News | 12-23 | https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/
-- [N] Japan to fortify Iwo Jima with new military base | Defense News | 12-23 | https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/
-- [N] “NUTS!” — McAuliffe’s 1944 Christmas Letter | War on the Rocks | 12-24 | https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/
-- [N] SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/
-- [N] A major weapons buildup and a blue wave: 2026 in review | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/
-- [N] A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review | Breaking Defense | 12-23 | https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/
-- [S] Can the US leash Elon Musk before SpaceX eats the Pentagon? | Defense One | 12-22 | https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/
-- [S] Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming | War on the Rocks | 12-23 | https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
+[NEW] Hegseth authorizes more military flights for ICE deportations
+  2026-12-24 18:20Z | Defense News (Center?)
+  The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. a
+  https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/
+[NEW] Pentagon will hire firms to help execute cyber operations, new strategy says
+  2026-12-24 10:00Z | Defense One (Not rated)
+  An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.
+  https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/
+[NEW] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
+  2026-12-24 17:00Z | Breaking Defense (Not rated); Breaking Defense (Not rated)
+  A look at the stories that caught the eyes of our European audience.
+  https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
+  https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
+[NEW] The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
+  2026-12-25 08:30Z | War on the Rocks (Not rated)
+  Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” espe
+  https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/
+- [N] Five videos, and video programs, of note: 2026 in review | Breaking Defense | 12-24 | https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/
+- [N] DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans | Breaking Defense | 12-24 | https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/
+- [N] Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A | Defense News | 12-24 | https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/
+- [S] The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible. | Defense One | 12-23 | https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/
+- [S] All I Want for Christmas Is Fungible Counter Drone Systems | War on the Rocks | 12-24 | https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/
+- [S] SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use | Defense News | 12-23 | https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/
+- [S] New counter-drone handbook lays out lessons—and unsolved problems | Defense One | 12-23 | https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/
+- [S] “NUTS!” — McAuliffe’s 1944 Christmas Letter | War on the Rocks | 12-24 | https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/
 
 ## law (3)
-[NEW] The Anti-Antitrust Division
-  2026-12-23 21:32Z | Above the Law (Lean Left?)
-  DOJ pulls lawyers off policing monopolies to clean up immigration messes. The post The Anti-Antitrust Division appeared first on Above the L
-  https://abovethelaw.com/2026/12/the-anti-antitrust-division/
-[NEW] ’Tis The Season For Thomas And Alito’s Self-Importance To Cost Conservatives Their Supreme Court Majority
-  2026-12-23 18:16Z | Above the Law (Lean Left?)
-  The incoming Democratic Senate majority would have to pull a total Fetterman not to hold open any Supreme Court seats that are vacated durin
-  https://abovethelaw.com/2026/12/tis-the-season-for-thomas-and-alitos-self-importance-to-cost-conservatives-their-supreme-court-majority/
-[NEW] Render Unto Caesar: When Religious Duty Collides With Secular Law
-  2026-12-23 19:52Z | Above the Law (Lean Left?)
-  Try to be pragmatic when you counsel clients. The post Render Unto Caesar: When Religious Duty Collides With Secular Law appeared first on A
-  https://abovethelaw.com/2026/12/render-unto-caesar-when-religious-duty-collides-with-secular-law/
+[NEW] Deck The Halls With Stacks Of Money — See Also
+  2026-12-24 21:44Z | Above the Law (Lean Left?)
+  Counting Cash On Christmas : Check out which firms have been naughty or nice when it comes to salary and bonus news. Bonuses In April? Assoc
+  https://abovethelaw.com/2026/12/deck-the-halls-with-stacks-of-money-see-also/
+[NEW] The One About Prompt Portability When Lawyers Depart A Firm
+  2026-12-24 21:04Z | Above the Law (Lean Left?)
+  Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The pos
+  https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/
+[NEW] Law Firms And AI Hallucinations: We’re Insured, Right?
+  2026-12-24 20:18Z | Above the Law (Lean Left?)
+  If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made. The post Law Firms 
+  https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/

@@ -1,64 +1,62 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] Trump signs farm bill, along with order weakening food assistance provision
+[SEEN SINCE 2026-12-24] Trump signs farm bill, along with order weakening food assistance provision
   2026-12-24 04:22Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
   WASHINGTON — President Donald Trump signed a farm policy bill Wednesday that allows year-round sales of 15% ethanol fuel and changes or reva
   https://minnesotareformer.com/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
   https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
   https://northdakotamonitor.com/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
 
-[NEW] This Day in Ancient History: ante diem x kalendas januarias
-  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  Saturnalia continues (day 7) Larentalia — a funerary ritual at the purported tomb of Acca Larentia, who was the wife of the shepherd who fou
-  https://rogueclassicism.com/2026/12/23/this-day-in-ancient-history-ante-diem-x-kalendas-januarias-4/
-  https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/
-  https://rogueclassicism.com/2026/12/21/this-day-in-ancient-history-ante-diem-xii-kalendas-januarias-3/
+[NEW] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
+  2026-12-24 17:00Z | Breaking Defense (Not rated); Breaking Defense (Not rated)
+  A look at the stories that caught the eyes of our European audience.
+  https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
+  https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
 
-[SEEN SINCE 2026-12-23] Trump reshuffle of National Park Service draws promise of Dem scrutiny
-  2026-12-22 21:45Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated); Stateline (Not rated)
-  A key U.S. House Democrat vowed Congress would have a role in advancing the Trump administration’s plans to close several offices across Int
-  https://minnesotareformer.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
-  https://northdakotamonitor.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
-  https://stateline.org/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny/
+[NEW] RC Bulletin ~ December 24, 2026
+  2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
+  https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
+  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
 
-[NEW] One-Wayness of the Sponge in the Quantum Advice Model
+[NEW] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients
+  2026-12-24 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
+  The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medica
+  https://northdakotamonitor.com/2026/12/24/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+  https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+
+[SEEN SINCE 2026-12-24] One-Wayness of the Sponge in the Quantum Advice Model
   2026-12-24 07:48Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: One-Wayness of the Sponge in the Quantum Advice Model Wentao Li, Chun Guo, Yu Yu, Tairong Shi, Hongwei Li The sponge construc
   https://iacr.org/news/item/31259
   https://eprint.iacr.org/2026/3559
 
-[NEW] Proving Integral Divisibility from Cipher Structure
+[SEEN SINCE 2026-12-24] Proving Integral Divisibility from Cipher Structure
   2026-12-24 07:48Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: Proving Integral Divisibility from Cipher Structure Hosein Hadipour, Gregor Leander In integral cryptanalysis, a zero-sum pro
   https://iacr.org/news/item/31258
   https://eprint.iacr.org/2026/3558
 
-[NEW] Fully Homomorphic Encryption from Product Reed–Muller LPN
+[SEEN SINCE 2026-12-24] Fully Homomorphic Encryption from Product Reed–Muller LPN
   2026-12-24 07:36Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: Fully Homomorphic Encryption from Product Reed–Muller LPN Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu In this paper, we fo
   https://iacr.org/news/item/31257
   https://eprint.iacr.org/2026/3557
 
-[NEW] Trump signs sweeping farm bill
-  2026-12-23 20:20Z | CBS News (Lean Left?); The Hill (Center)
-  It's the first farm bill to be signed into law since 2018.
-  https://www.cbsnews.com/news/trump-signs-farm-bill/
-  https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/
-
-[NEW] RaCSS: A Rank-CVE Signature Scheme
+[SEEN SINCE 2026-12-24] RaCSS: A Rank-CVE Signature Scheme
   2026-12-23 21:36Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: RaCSS: A Rank-CVE Signature Scheme Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter The rank metric represents a 
   https://iacr.org/news/item/31256
   https://eprint.iacr.org/2026/3556
 
-[NEW] Trump administration policy targeting Somali refugees blocked in federal court
-  2026-12-23 17:57Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
-  WASHINGTON — A federal judge Wednesday temporarily blocked a State Department policy that targeted more than 4,400 Somali refugees for rapid
-  https://minnesotareformer.com/2026/12/23/repub/trump-administration-policy-targeting-somali-refugees-blocked-in-federal-court/
-  https://northdakotamonitor.com/2026/12/23/repub/trump-administration-sued-over-policy-targeting-somali-refugees/
+[SEEN SINCE 2026-12-24] Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption
+  2026-12-23 21:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption Shafik Nassar 
+  https://iacr.org/news/item/31255
+  https://eprint.iacr.org/2026/3555
 
-[NEW] RC Bulletin ~ December 23, 2026
-  2026-12-23 17:08Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony | Euronews Sunken Remains o
-  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
-  https://rogueclassicism.com/2026/12/21/rc-bulletin-december-21-2026/
+[SEEN SINCE 2026-12-24] Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds
+  2026-12-23 21:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds Agni Datta Can public-key encryp
+  https://iacr.org/news/item/31254
+  https://eprint.iacr.org/2026/3554
