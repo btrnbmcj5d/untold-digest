@@ -1,62 +1,61 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[SEEN SINCE 2026-12-24] Trump signs farm bill, along with order weakening food assistance provision
-  2026-12-24 04:22Z | Minnesota Reformer (Lean Left?); Stateline (Not rated); North Dakota Monitor (Not rated)
-  WASHINGTON — President Donald Trump signed a farm policy bill Wednesday that allows year-round sales of 15% ethanol fuel and changes or reva
-  https://minnesotareformer.com/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
-  https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
-  https://northdakotamonitor.com/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/
+[NEW] Open Thread
+  2026-12-26 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/26/open-thread-430/
+  https://reason.com/volokh/2026/12/25/open-thread-429/
 
-[NEW] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
+[NEW] PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers
+  2026-12-26 07:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers Kai Plaketti PLAQU
+  https://iacr.org/news/item/31321
+  https://eprint.iacr.org/2026/3621
+
+[NEW] zk8: Efficient zero-knowledge proofs for byte circuits
+  2026-12-26 07:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: zk8: Efficient zero-knowledge proofs for byte circuits Zile Huang, Zachary DeStefano, Michael Walfish Succinct proofs (such a
+  https://iacr.org/news/item/31320
+  https://eprint.iacr.org/2026/3620
+
+[NEW] SPAE: Communication-Efficient Single-Server PIR with Sublinear Computation
+  2026-12-26 06:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: SPAE: Communication-Efficient Single-Server PIR with Sublinear Computation Xukun Wang, Hu Tan, Ying Zhang Low communication a
+  https://iacr.org/news/item/31319
+  https://eprint.iacr.org/2026/3619
+
+[NEW] Fully Homomorphic Encryption without Rings: Plain LWE with a Practical Error Refresh
+  2026-12-26 06:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Fully Homomorphic Encryption without Rings: Plain LWE with a Practical Error Refresh Philippe Chartier, Mohammed Lemou Practi
+  https://iacr.org/news/item/31318
+  https://eprint.iacr.org/2026/3618
+
+[SEEN SINCE 2026-12-25] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
   2026-12-24 17:00Z | Breaking Defense (Not rated); Breaking Defense (Not rated)
   A look at the stories that caught the eyes of our European audience.
   https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
   https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
 
-[NEW] RC Bulletin ~ December 24, 2026
+[SEEN SINCE 2026-12-25] RC Bulletin ~ December 24, 2026
   2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
   https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
   https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
 
-[NEW] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients
-  2026-12-24 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
-  The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medica
-  https://northdakotamonitor.com/2026/12/24/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
-  https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+[SEEN SINCE 2026-12-24] The Year Mathematics Changed Forever
+  2026-12-23 15:18Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
+  This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proo
+  https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+  https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
 
-[SEEN SINCE 2026-12-24] One-Wayness of the Sponge in the Quantum Advice Model
-  2026-12-24 07:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: One-Wayness of the Sponge in the Quantum Advice Model Wentao Li, Chun Guo, Yu Yu, Tairong Shi, Hongwei Li The sponge construc
-  https://iacr.org/news/item/31259
-  https://eprint.iacr.org/2026/3559
+[SEEN SINCE 2026-12-24] Lit Hub Daily: December 23, 2026
+  2026-12-23 11:30Z | Literary Hub (Not rated); Literary Hub (Not rated)
+  “Most of the notebooks come from a period in Hawthorne’s life when he thought of himself as a misfit and a failure.” What Nathaniel Hawthorn
+  https://lithub.com/lit-hub-daily-december-23-2026/
+  https://lithub.com/lit-hub-daily-december-22-2026/
 
-[SEEN SINCE 2026-12-24] Proving Integral Divisibility from Cipher Structure
-  2026-12-24 07:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Proving Integral Divisibility from Cipher Structure Hosein Hadipour, Gregor Leander In integral cryptanalysis, a zero-sum pro
-  https://iacr.org/news/item/31258
-  https://eprint.iacr.org/2026/3558
-
-[SEEN SINCE 2026-12-24] Fully Homomorphic Encryption from Product Reed–Muller LPN
-  2026-12-24 07:36Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Fully Homomorphic Encryption from Product Reed–Muller LPN Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu In this paper, we fo
-  https://iacr.org/news/item/31257
-  https://eprint.iacr.org/2026/3557
-
-[SEEN SINCE 2026-12-24] RaCSS: A Rank-CVE Signature Scheme
-  2026-12-23 21:36Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: RaCSS: A Rank-CVE Signature Scheme Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter The rank metric represents a 
-  https://iacr.org/news/item/31256
-  https://eprint.iacr.org/2026/3556
-
-[SEEN SINCE 2026-12-24] Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption
-  2026-12-23 21:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption Shafik Nassar 
-  https://iacr.org/news/item/31255
-  https://eprint.iacr.org/2026/3555
-
-[SEEN SINCE 2026-12-24] Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds
-  2026-12-23 21:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Public-Key Cryptography in $\mathsf{AC}^0$ against $\mathsf{AC}^0$ from Circuit Lower Bounds Agni Datta Can public-key encryp
-  https://iacr.org/news/item/31254
-  https://eprint.iacr.org/2026/3554
+[SEEN SINCE 2026-12-23] Double Maths First Thing: Issue 78
+  2026-12-23 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing is hanging up its stocking on the wall Hello! My name is Colin and I am a mathematician on a mission to spread the 
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/

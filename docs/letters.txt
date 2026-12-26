@@ -1,4 +1,4 @@
-Untold digest file: letters. Built 2026-12-25 10:02Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-26 09:54Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (3)
 [SEEN SINCE 2026-12-22] The Most Popular Lit Hub Stories of 2026
@@ -16,27 +16,26 @@ Untold digest file: letters. Built 2026-12-25 10:02Z. Sections: poetry, deepdive
   https://lithub.com/lit-hub-daily-december-22-2026/
 
 ## deepdives (3)
-[NEW] Gatorville
-  2026-12-24 11:01Z | Aeon (Not rated)
-  As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video
-  https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up
-[NEW] What is a non-foolish risk?
-  2026-12-24 11:00Z | Aeon (Not rated)
-  Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard 
-  https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
 [SEEN SINCE 2026-12-24] Penny, here
   2026-12-23 11:01Z | Aeon (Not rated)
   On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Ae
   https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny
+[SEEN SINCE 2026-12-25] Gatorville
+  2026-12-24 11:01Z | Aeon (Not rated)
+  As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video
+  https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up
+[SEEN SINCE 2026-12-25] What is a non-foolish risk?
+  2026-12-24 11:00Z | Aeon (Not rated)
+  Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard 
+  https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 24, 2026
+[SEEN SINCE 2026-12-25] RC Bulletin ~ December 24, 2026
   2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
   https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
   https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
 [SEEN SINCE 2026-12-24] This Day in Ancient History: ante diem x kalendas januarias
-  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  2026-12-23 15:06Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
   Saturnalia continues (day 7) Larentalia — a funerary ritual at the purported tomb of Acca Larentia, who was the wife of the shepherd who fou
   https://rogueclassicism.com/2026/12/23/this-day-in-ancient-history-ante-diem-x-kalendas-januarias-4/
-  https://rogueclassicism.com/2026/12/22/this-day-in-ancient-history-ante-diem-xi-kalendas-januarias-7/

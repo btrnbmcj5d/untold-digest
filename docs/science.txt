@@ -1,67 +1,54 @@
-Untold digest file: science. Built 2026-12-25 10:02Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-26 09:54Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (20)
-[NEW] Changing laser color redirects electrons from a single molecule without moving the beam
-  2026-12-24 12:20Z | Phys.org Physics (Center?)
-  Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule usin
-  https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
-[NEW] Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet
-  2026-12-24 11:20Z | Phys.org Physics (Center?)
-  An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultr
-  https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
-[NEW] Researchers calculate how flying-focus laser pulses can increase gamma-ray yield
-  2026-12-24 10:40Z | Phys.org Physics (Center?)
-  Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The n
-  https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html
-[NEW] Climbing a Molecule’s Vibrational Ladder
-  2026-12-23 10:00Z | Physics (APS) (Not rated)
-  Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect 
-  http://link.aps.org/doi/10.1103/Physics.19.s164
-- [N] A Faster Way to Model the Gravitational-Wave Background | Physics (APS) | 12-23 | http://link.aps.org/doi/10.1103/Physics.19.s168
-- [N] Experimental Demonstration of Electron–Photon Entanglement | Hackaday | 12-25 | https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/
-- [N] Clamshell iBook G3 Gets Display Upgrade | Hackaday | 12-25 | https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/
-- [N] Extracting Time From Broadcast TV | Hackaday | 12-25 | https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/
-- [N] Humanoid Robots Take a Step Back From Legs | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/wheeled-humanoid-robot
+[NEW] Investigating the Purpose of Vertical Pupils in Nocturnal Mammals
+  2026-12-26 09:00Z | Hackaday (Not rated)
+  Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particula
+  https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/
+[NEW] Sunset Vibes with a Camper Van Night Light
+  2026-12-26 06:00Z | Hackaday (Not rated)
+  We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful
+  https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/
+[NEW] WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need
+  2026-12-26 03:00Z | Hackaday (Not rated)
+  Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty tri
+  https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/
+[NEW] Which molecular properties allow us to detect smells? It depends on the smell
+  2026-12-25 07:00Z | Phys.org Physics (Center?)
+  Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of 
+  https://phys.org/news/2026-12-molecular-properties.html
+- [N] IEEE Commemorates 150 Years of the Telephone | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/ieee-150-years-telephone
 - [S] Fermilab’s 2026: Building toward big discoveries and leading innovation | Fermilab news | 12-13 | https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/
 - [S] CU physicists help build the next big particle physics experiment as construction begins on DUNE | Fermilab news | 12-15 | https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
-- [S] Illinois quantum workforce expected to expand thanks to $3M Google investment | Fermilab news | 12-11 | https://wgntv.com/news/chicago-news/illinois-quantum-workforce-expected-to-expand-thanks-to-3m-google-investment/
+- [S] Changing laser color redirects electrons from a single molecule without moving the beam | Phys.org Physics | 12-24 | https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
+- [S] Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet | Phys.org Physics | 12-24 | https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
 - [S] Physics World’s podcasts: highlights of 2026 include public trust in science and sci-fi films | Physics World | 12-24 | https://physicsworld.com/a/physics-worlds-podcasts-highlights-of-2026-include-static-electricity-and-sci-fi-films/
 - [S] Magnetic-Field-Free Control of Josephson Diodes | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.180
-- [S] Why Does Nature Rhyme? | Quanta Magazine | 12-18 | https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
+- [S] Harnessing Tin Defects in Diamond | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.s159
+- [S] Climbing a Molecule’s Vibrational Ladder | Physics (APS) | 12-23 | http://link.aps.org/doi/10.1103/Physics.19.s164
 - [S] The Year Mathematics Changed Forever | Quanta Magazine +1 | 12-23 | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+- [S] Humanoid Robots Take a Step Back From Legs | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/wheeled-humanoid-robot
 - [S] Guarding the Planet from Solar Storms | IEEE Spectrum | 12-23 | https://spectrum.ieee.org/guarding-from-solar-storms
-- [S] Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | IEEE Spectrum | 12-23 | https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
-- [S] Ask me anything: Tabbetha Dobbins – ‘Resilience comes from finding a successful way to approach uncertainty’ | Physics World | 12-23 | https://physicsworld.com/a/ask-me-anything-tabbetha-dobbins-resilience-comes-from-finding-a-successful-way-to-approach-uncertainty/
 - [S] Return of the little brown bat? | Knowable Magazine | 12-23 | https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome
+- [S] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine | 12-21 | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
+- [S] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
+- [S] Could environmental DNA — in air, in dust — help identify those who were at crime scenes? | Knowable Magazine | 12-17 | https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes
 
-## atom (9)
-[NEW] Particle Accelerator Scattering Calculations Through a Location-of-Loss Surrogate Model
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.40378v1 Announce Type: new Abstract: Calculation of scattering losses, particularly Touschek scattering and Coulomb and Bremsstra
-  https://arxiv.org/abs/2612.40378
-[NEW] GUINEA-PIG X: GPU-Accelerated Beam-Beam Simulation for Future Colliders
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.41377v1 Announce Type: new Abstract: Accurate beam-beam simulations are essential for predicting the luminosity and beam-induced 
-  https://arxiv.org/abs/2612.41377
-[NEW] Quasistatic modeling of ultrarelativistic beam-plasma instabilities
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2607.24234v2 Announce Type: replace-cross Abstract: Relativistic particle beams propagating through dense plasmas are susceptible to s
-  https://arxiv.org/abs/2607.24234
-[NEW] Connecting Nuclear Tomography to Jet Transport
-  2026-12-25 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.39785v1 Announce Type: cross Abstract: How the jet transport coefficient $\hat q$ varies across nuclear matter remains an open qu
-  https://arxiv.org/abs/2612.39785
-- [N] Study of $N \Omega$ dibaryons using a quantum-computing method | arXiv hep-ex | 12-25 | https://arxiv.org/abs/2612.38289
-- [N] A Low Radioactive Background Design Implementation Framework | arXiv hep-ex | 12-25 | https://arxiv.org/abs/2612.39909
-- [N] Emergent Self-Similar Quantum Revivals in Spiral Drives | Physical Review Letters | 12-24 | http://link.aps.org/doi/10.1103/j166-s7hc
-- [N] Robustness-Run-Time Trade-Off for Quantum State Transfer | Physical Review Letters | 12-24 | http://link.aps.org/doi/10.1103/15lg-dl56
-- [N] Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas | Physical Review Letters | 12-24 | http://link.aps.org/doi/10.1103/54z6-2brt
+## atom (3)
+[SEEN SINCE 2026-12-25] Emergent Self-Similar Quantum Revivals in Spiral Drives
+  2026-12-24 10:00Z | Physical Review Letters (Center?)
+  Author(s): Xin-Chi Zhou, Liang-Hong Mo, Hongzheng Zhao, and Bastien Lapierre We uncover a distinct form of nonequilibrium temporal order: se
+  http://link.aps.org/doi/10.1103/j166-s7hc
+[SEEN SINCE 2026-12-25] Robustness-Run-Time Trade-Off for Quantum State Transfer
+  2026-12-24 10:00Z | Physical Review Letters (Center?)
+  Author(s): Twesh Upadhyaya, Yifan Hong, T. C. Mooney, and Alexey V. Gorshkov Quantum state transfer is the primitive of transporting an unkn
+  http://link.aps.org/doi/10.1103/15lg-dl56
+[SEEN SINCE 2026-12-25] Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas
+  2026-12-24 10:00Z | Physical Review Letters (Center?)
+  Author(s): O. Farion, M. Pourzand, and J. M. McGuirk Domain walls are carriers of spin transport whose controlled manipulation underlies a w
+  http://link.aps.org/doi/10.1103/54z6-2brt
 
-## chemistry (2)
-[SEEN SINCE 2026-12-04] Call for Nominations for the 2027 SURF Fellowships – Due Feb 16
-  2026-11-25 19:10Z | ACS Organic Chemistry Division (Center?)
-  Applications for the 2027 Summer Undergraduate Research Fellowships (SURF) ($6,000) are now being accepted. The Division of Organic Chemistr
-  https://www.organicdivision.org/blog/news/call-for-nominations-for-the-2027-surf-fellowships-due-feb-16/
+## chemistry (1)
 [SEEN SINCE 2026-12-12] DOC Virtual Symposium: Richard Liu and Lara Zetzsche (PharmaBlock)
   2026-12-11 20:34Z | ACS Organic Chemistry Division (Center?)
   Join us for the next DOC Virtual Symposium on Wednesday, January 13, 2027 · 12:00 – 1:30 PM ET. Featuring: Richard Liu Harvard University Al
@@ -94,30 +81,32 @@ Untold digest file: science. Built 2026-12-25 10:02Z. Sections: science, atom, c
 - [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
 
-## crypto (14)
-[NEW] Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt
-  2026-12-22 17:52Z | IACR ePrint (Center?)
-  Black-box separations concerning collision resistance are proved relative to a collision finder, an oracle that searches the whole table for
-  https://eprint.iacr.org/2026/3548
-[NEW] A requiem for cryptography research
-  2026-12-24 18:32Z | Cryptographic Engineering (Green) (Center?)
-  I remember the first time I discovered something surprising about the universe. It was seventeen years ago, almost exactly to the day, and i
-  https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
-[NEW] Anthropic’s 222 Cryptography Research Results
-  2026-12-24 12:07Z | Schneier on Security (Center?)
-  Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very po
-  https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
-[NEW] When to Sieve and What to Guess: Automated Differential Key Recovery on SPN Ciphers
-  2026-12-22 11:39Z | IACR ePrint (Center?)
-  In a differential attack, the cost of key recovery depends on the order in which key bits are guessed and candidate pairs are filtered. We a
-  https://eprint.iacr.org/2026/3535
-- [S] RaCSS: A Rank-CVE Signature Scheme | IACR News +1 | 12-23 | https://iacr.org/news/item/31256
+## crypto (15)
+[NEW] zk8: Efficient zero-knowledge proofs for byte circuits
+  2026-12-26 07:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: zk8: Efficient zero-knowledge proofs for byte circuits Zile Huang, Zachary DeStefano, Michael Walfish Succinct proofs (such a
+  https://iacr.org/news/item/31320
+  https://eprint.iacr.org/2026/3620
+[NEW] A QROM security proof of (a variant of) SQIsign
+  2026-12-26 06:24Z | IACR News (Center?)
+  ePrint Report: A QROM security proof of (a variant of) SQIsign Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis 
+  https://iacr.org/news/item/31314
+[NEW] Fixed-Depth Lucas Primality Testing with Near-MR Soundness
+  2026-12-23 15:53Z | IACR ePrint (Center?)
+  Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. I
+  https://eprint.iacr.org/2026/3590
+[NEW] Birds of a Feather Fold Together
+  2026-12-23 13:39Z | IACR ePrint (Center?)
+  Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive v
+  https://eprint.iacr.org/2026/3585
+- [N] PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers | IACR News +1 | 12-26 | https://iacr.org/news/item/31321
+- [N] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security | 12-25 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
+- [N] Practical Semi-Free-Start Collisions on Step-Reduced SHA-2 (Preliminary Version) | IACR ePrint | 12-23 | https://eprint.iacr.org/2026/3586
 - [S] Build a cryptographic inventory with Cryptogrep | Trail of Bits | 12-23 | https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
-- [S] One-Wayness of the Sponge in the Quantum Advice Model | IACR News +1 | 12-24 | https://iacr.org/news/item/31259
-- [S] Proving Integral Divisibility from Cipher Structure | IACR News +1 | 12-24 | https://iacr.org/news/item/31258
+- [S] A requiem for cryptography research | Cryptographic Engineering (Green) | 12-24 | https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
+- [S] Anthropic’s 222 Cryptography Research Results | Schneier on Security | 12-24 | https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
 - [S] Anthropic’s Offer to Fund Biology Research | Schneier on Security | 12-23 | https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
 - [S] Escaping the Lean web editor's sandbox | Trail of Bits | 12-22 | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
-- [S] Meta Spies on Muse Conversations | Schneier on Security | 12-21 | https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
 - [S] NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Cryptography | 12-18 | https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida
 - [S] NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST Cryptography | 12-17 | https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence
 - [S] Stop the STOP CSAM Act | Cryptographic Engineering (Green) | 12-11 | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/

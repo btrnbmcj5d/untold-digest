@@ -1,129 +1,129 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] MN Corn Matters
-  2026-12-24 14:25Z | Red River Farm Network (Not rated)
-  The Minnesota Corn Growers Association sponsor the weekly Corn Matters Report. Minnesota Corn Research Manager Luke Haggerty highlights farm
-  https://www.rrfn.com/2026/12/24/mn-corn-matters-209/
+(government) [NEW] Medicaid, hospital mergers and ICE data: 2026 year in review
+  2026-12-25 13:00Z | Minnesota Reformer (Lean Left?)
+  I spent part of New Year’s Eve last year at the Minnesota State Capitol, where childcare center owners and Minnesota Democratic leaders orga
+  https://minnesotareformer.com/2026/12/25/medicaid-hospital-mergers-and-ice-data-2026-year-in-review/
 
-(atom) [NEW] Particle Accelerator Scattering Calculations Through a Location-of-Loss Surrogate Model
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.40378v1 Announce Type: new Abstract: Calculation of scattering losses, particularly Touschek scattering and Coulomb and Bremsstra
-  https://arxiv.org/abs/2612.40378
+(government) [NEW] North Dakota Monitor’s top photos of 2026
+  2026-12-25 11:00Z | North Dakota Monitor (Not rated)
+  As we near the end of 2026, here’s a look back at the North Dakota Monitor’s best and most newsworthy images published this year. Click an i
+  https://northdakotamonitor.com/2026/12/25/north-dakota-monitors-top-photos-of-2026/
 
-(atom) [NEW] GUINEA-PIG X: GPU-Accelerated Beam-Beam Simulation for Future Colliders
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.41377v1 Announce Type: new Abstract: Accurate beam-beam simulations are essential for predicting the luminosity and beam-induced 
-  https://arxiv.org/abs/2612.41377
+(crypto) [NEW] zk8: Efficient zero-knowledge proofs for byte circuits
+  2026-12-26 07:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: zk8: Efficient zero-knowledge proofs for byte circuits Zile Huang, Zachary DeStefano, Michael Walfish Succinct proofs (such a
+  https://iacr.org/news/item/31320
+  https://eprint.iacr.org/2026/3620
 
-(atom) [NEW] Quasistatic modeling of ultrarelativistic beam-plasma instabilities
-  2026-12-25 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2607.24234v2 Announce Type: replace-cross Abstract: Relativistic particle beams propagating through dense plasmas are susceptible to s
-  https://arxiv.org/abs/2607.24234
+(news) [NEW] Retailers are closing out 2026 with big price cuts — here's what's worth buying
+  2026-12-26 04:00Z | Fox News (Lean Right?)
+  Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%.
+  https://www.foxnews.com/deals/end-of-year-sales
 
-(agriculture) [NEW] Farming for the Future
-  2026-12-24 14:28Z | Red River Farm Network (Not rated)
-  The Minnesota Department of Agriculture is partnering with the Red River Farm Network and the Linder Farm Network to provide[more] The post 
-  https://www.rrfn.com/2026/12/24/farming-for-the-future-146/
+(news) [NEW] US Navy warship spotted off the coast of Cuba
+  2026-12-26 04:09Z | The Hill (Center)
+  A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military oper
+  https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/
 
-(agriculture) [NEW] Dry Bean Scene
-  2026-12-24 14:22Z | Red River Farm Network (Not rated)
-  The International Sugarbeet and Dry Bean Expo will be held January 13-14 in Fargo. Northarvest Bean Growers Association Executive Director[m
-  https://www.rrfn.com/2026/12/24/dry-bean-scene-445/
+(local) [NEW] Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory
+  2026-12-26 07:58Z | KFGO (Fargo) (Not rated)
+  Addis Ababa, Dec 26 (Reuters) - Ethiopia said on Saturday that it was concerned by the escalating conflict along its western border between 
+  https://kfgo.com/2026/12/26/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory/
 
-(defense) [NEW] Hegseth authorizes more military flights for ICE deportations
-  2026-12-24 18:20Z | Defense News (Center?)
-  The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. a
-  https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/
+(crypto) [NEW] A QROM security proof of (a variant of) SQIsign
+  2026-12-26 06:24Z | IACR News (Center?)
+  ePrint Report: A QROM security proof of (a variant of) SQIsign Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis 
+  https://iacr.org/news/item/31314
 
-(government) [NEW] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients
-  2026-12-24 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
-  The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medica
-  https://northdakotamonitor.com/2026/12/24/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
-  https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+(crypto) [NEW] Fixed-Depth Lucas Primality Testing with Near-MR Soundness
+  2026-12-23 15:53Z | IACR ePrint (Center?)
+  Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. I
+  https://eprint.iacr.org/2026/3590
 
-(government) [NEW] Today in Supreme Court History: December 25, 2009
-  2026-12-25 06:30Z | Reason (Lean Right?)
-  12/25/2009: Justice Elena Kagan "was probably at a Chinese restaurant." The post Today in Supreme Court History: December 25, 2009 appeared 
-  https://reason.com/volokh/2026/12/25/today-in-supreme-court-history-december-25-2009-10/
+(crypto) [NEW] Birds of a Feather Fold Together
+  2026-12-23 13:39Z | IACR ePrint (Center?)
+  Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive v
+  https://eprint.iacr.org/2026/3585
 
-(government) [NEW] A history of the Supreme Court’s surprisingly controversial Christmas party
-  2026-12-24 14:30Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/
+(government) [NEW] Open Thread
+  2026-12-26 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2026/12/26/open-thread-430/
+  https://reason.com/volokh/2026/12/25/open-thread-429/
 
-(science) [NEW] Changing laser color redirects electrons from a single molecule without moving the beam
-  2026-12-24 12:20Z | Phys.org Physics (Center?)
-  Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule usin
-  https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
+(crypto) [NEW] PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers
+  2026-12-26 07:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers Kai Plaketti PLAQU
+  https://iacr.org/news/item/31321
+  https://eprint.iacr.org/2026/3621
 
-(science) [NEW] Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet
-  2026-12-24 11:20Z | Phys.org Physics (Center?)
-  An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultr
-  https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
+(news) [NEW] Russia hits Kyiv with missiles after Christmas truce ends
+  2026-12-26 04:09Z | NPR (Center)
+  Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
+  https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
 
-(science) [NEW] Researchers calculate how flying-focus laser pulses can increase gamma-ray yield
-  2026-12-24 10:40Z | Phys.org Physics (Center?)
-  Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The n
-  https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html
+(news) [NEW] Body of missing 5-year-old boy recovered in water near Staten Island home, police say
+  2026-12-26 04:09Z | Fox News (Lean Right?)
+  Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day
+  https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say
 
-(defense) [NEW] Pentagon will hire firms to help execute cyber operations, new strategy says
-  2026-12-24 10:00Z | Defense One (Not rated)
-  An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.
-  https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/
+(news) [NEW] Of Actors and Movie Stars | Ruminant
+  2026-12-26 08:00Z | The Dispatch (Lean Right)
+  Libertarians can be jerks.
+  https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
 
-(government) [NEW] Not Tortious to Post YouTube Video That Includes Conversation with Homeless Man
-  2026-12-24 23:43Z | Reason (Lean Right?)
-  From Doe v. DeLuca, decided today by the Vermont Supreme Court, in an opinion by Justice Michael Drescher (affirming an… The post Not Tortio
-  https://reason.com/volokh/2026/12/24/not-tortious-to-post-youtube-video-that-includes-conversation-with-homeless-man-2/
+(news) [NEW] Russia attacks Kyiv with missiles after ceasefire ends, mayor says
+  2026-12-26 02:46Z | CBS News (Lean Left?)
+  Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's ma
+  https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/
 
-(science) [NEW] Climbing a Molecule’s Vibrational Ladder
-  2026-12-23 10:00Z | Physics (APS) (Not rated)
-  Author(s): Tianhan Liu The tip of a scanning tunneling microscope drives molecules into highly excited vibrational states with the prospect 
-  http://link.aps.org/doi/10.1103/Physics.19.s164
+(news) [NEW] Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas
+  2026-12-26 02:30Z | Fox News (Lean Right?)
+  A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charg
+  https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas
 
-(science) [NEW] A Faster Way to Model the Gravitational-Wave Background
-  2026-12-23 10:00Z | Physics (APS) (Not rated)
-  Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that produce the low-frequency background 
-  http://link.aps.org/doi/10.1103/Physics.19.s168
+(news) [NEW] Russia launches strikes on Kyiv shortly after Christmas ceasefire ends
+  2026-12-26 06:07Z | Washington Examiner (Right)
+  Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morn
+  https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/
 
-(atom) [NEW] Connecting Nuclear Tomography to Jet Transport
-  2026-12-25 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.39785v1 Announce Type: cross Abstract: How the jet transport coefficient $\hat q$ varies across nuclear matter remains an open qu
-  https://arxiv.org/abs/2612.39785
+(news) [NEW] To Be a Mainer Is to Go Into the Woods
+  2026-12-26 06:00Z | The Dispatch (Lean Right)
+  The forests of the northern state beckon.
+  https://thedispatch.com/article/maine-woods-identity-north/
 
-(crypto) [NEW] Swap, Then Count: Machine-Checking Black-Box Separations in EasyCrypt
-  2026-12-22 17:52Z | IACR ePrint (Center?)
-  Black-box separations concerning collision resistance are proved relative to a collision finder, an oracle that searches the whole table for
-  https://eprint.iacr.org/2026/3548
+(news) [NEW] This Winter, Let ‘War and Peace’ Win You Over
+  2026-12-26 06:00Z | The Dispatch (Lean Right)
+  Tolstoy’s brick of a novel shows us how relationships can bring out the best in us.
+  https://thedispatch.com/article/war-and-peace-human-relationships/
 
-(concrete) [NEW] Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania
-  2026-12-23 10:34Z | Utility Dive (Center?)
-  The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1
-  https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/
+(news) [NEW] Ukrainian mother determined to keep holiday spirit despite war
+  2026-12-26 00:15Z | CBS News (Lean Left?)
+  "There is no light here," Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas f
+  https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/
 
-(defense) [NEW] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
-  2026-12-24 17:00Z | Breaking Defense (Not rated); Breaking Defense (Not rated)
-  A look at the stories that caught the eyes of our European audience.
-  https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
-  https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
+(news) [NEW] Winter storm leaves damage, floods and a "bumpy ride" for travelers
+  2026-12-26 00:07Z | CBS News (Lean Left?)
+  The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees 
+  https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/
 
-(latin) [NEW] RC Bulletin ~ December 24, 2026
-  2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
-  https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
-  https://rogueclassicism.com/2026/12/23/rc-bulletin-december-23-2026/
+(news) [NEW] US gas prices hit a record high for Christmas Day pricing
+  2026-12-26 02:41Z | Washington Examiner (Right)
+  The national average price for regular gas this Christmas Day is $3.35 per gallon, according to AAA. This is approximately 24 cents per gall
+  https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/
 
-(news) [NEW] What's open and closed on Christmas Day?
-  2026-12-25 05:00Z | CBS News (Lean Left?)
-  Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.
-  https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/
+(news) [NEW] Joe Concha touts Trump accounts as entrepreneur pledges $1 million match
+  2026-12-26 02:18Z | Washington Examiner (Right)
+  Washington Examiner columnist Joe Concha praised the effectiveness of Trump accounts as one entrepreneur pledged to match Christmas deposits
+  https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/
 
-(news) [NEW] How 'love thy neighbor' became a political rallying cry
-  2026-12-25 05:00Z | NPR (Center)
-  The message is known as Jesus' "greatest commandment," in which he tells Christians to "love your neighbor as yourself." In 2026, the idea o
-  https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry
+(news) [NEW] Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want
+  2026-12-26 01:50Z | The Hill (Center)
+  Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans a
+  https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/
 
-(news) [NEW] ‘How do you make the king come back?’ European monarchism persists in long-democratized republics
-  2026-12-25 10:00Z | Washington Examiner (Right)
-  A few blue-blooded men with impressive family trees are emerging amid perennial political chaos around the world with a radical proposal. Th
-  https://www.washingtonexaminer.com/news/world/4839822/european-monarchism-democratized-republics/
+(news) [NEW] Fmr. Trump Deputy NSA Coates: Should Try to Get Internet to Cuban People
+  2026-12-26 01:32Z | Breitbart (Right?)
+  On Thursday’s broadcast of the Fox Business Network’s “Big Money in the Morning,” former Trump Deputy National Security Adviser Victoria Coa
+  https://www.breitbart.com/clips/2026/12/25/fmr-trump-deputy-nsa-coates-should-try-to-get-internet-to-cuban-people/
