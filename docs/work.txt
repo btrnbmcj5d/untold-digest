@@ -1,14 +1,10 @@
-Untold digest file: work. Built 2026-12-26 09:54Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-27 09:55Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (5)
+## concrete (4)
 [SEEN SINCE 2026-12-17] Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order
   2026-12-17 05:00Z | Federal Register: cement (Not rated)
   As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revoc
   https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order
-[SEEN SINCE 2026-12-25] DOE foreign grid equipment draft rules avoid blanket bans but lack detail
-  2026-12-24 09:52Z | Utility Dive (Center?)
-  One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really ma
-  https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/
 [SEEN SINCE 2026-12-23] Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers
   2026-12-22 05:00Z | Federal Register: cement (Not rated)
   FRA proposes to amend the Federal railroad safety glazing standards to exclude Rail Equipment Movers when used at only low speeds for short 
@@ -17,13 +13,16 @@ Untold digest file: work. Built 2026-12-26 09:54Z. Sections: concrete, supplycha
   2026-12-18 15:34Z | Dodge Construction Network (Center?)
   Total construction starts improved 34.1% in May to a seasonally adjusted annual rate of $1.78 trillion, according to Dodge Construction Netw
   https://www.construction.com/construction-starts-rise-0-8-in-november/
-- [S] Interstate Transport Plan Review for the 2015 Ozone NAAQS | Federal Register: cement | 12-18 | https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
+[SEEN SINCE 2026-12-18] Interstate Transport Plan Review for the 2015 Ozone NAAQS
+  2026-12-18 05:00Z | Federal Register: cement (Not rated)
+  Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions
+  https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 
 ## supplychain (1)
-[SEEN SINCE 2026-12-25] Anti-trafficking push by CVSA on passengers open for FMCSA comments
-  2026-12-24 12:00Z | FreightWaves (Center?)
-  An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehic
-  https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments
+[NEW] Parcel carrier UniUni ceases Canada operations, completing collapse
+  2026-12-26 18:37Z | FreightWaves (Center?)
+  UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market 
+  https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse
 
 ## business (0)
 

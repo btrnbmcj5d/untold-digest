@@ -1,129 +1,130 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] Medicaid, hospital mergers and ICE data: 2026 year in review
-  2026-12-25 13:00Z | Minnesota Reformer (Lean Left?)
-  I spent part of New Year’s Eve last year at the Minnesota State Capitol, where childcare center owners and Minnesota Democratic leaders orga
-  https://minnesotareformer.com/2026/12/25/medicaid-hospital-mergers-and-ice-data-2026-year-in-review/
+(math) [NEW] “…and the proof is checked in Lean”
+  2026-11-12 00:50Z | Xena Project (Center?)
+  This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
+  https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 
-(government) [NEW] North Dakota Monitor’s top photos of 2026
-  2026-12-25 11:00Z | North Dakota Monitor (Not rated)
-  As we near the end of 2026, here’s a look back at the North Dakota Monitor’s best and most newsworthy images published this year. Click an i
-  https://northdakotamonitor.com/2026/12/25/north-dakota-monitors-top-photos-of-2026/
+(crypto) [NEW] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication Nibesh Shrestha, Dahlia Malkhi Post-quantum signatures
+  https://iacr.org/news/item/31340
+  https://eprint.iacr.org/2026/3640
 
-(crypto) [NEW] zk8: Efficient zero-knowledge proofs for byte circuits
-  2026-12-26 07:00Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: zk8: Efficient zero-knowledge proofs for byte circuits Zile Huang, Zachary DeStefano, Michael Walfish Succinct proofs (such a
-  https://iacr.org/news/item/31320
-  https://eprint.iacr.org/2026/3620
+(crypto) [NEW] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition Zihan Liu In the standardization and
+  https://iacr.org/news/item/31337
+  https://eprint.iacr.org/2026/3637
 
-(news) [NEW] Retailers are closing out 2026 with big price cuts — here's what's worth buying
-  2026-12-26 04:00Z | Fox News (Lean Right?)
-  Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%.
-  https://www.foxnews.com/deals/end-of-year-sales
+(crypto) [NEW] Two-Scalar Signatures from DDH in the Standard Model
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Two-Scalar Signatures from DDH in the Standard Model Renas Bacho, Eike Kiltz, Aysan Nishaburi We construct a stateless signat
+  https://iacr.org/news/item/31336
+  https://eprint.iacr.org/2026/3636
 
-(news) [NEW] US Navy warship spotted off the coast of Cuba
-  2026-12-26 04:09Z | The Hill (Center)
-  A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military oper
-  https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/
+(science) [NEW] Power-Hungry Data Centers Welcome Analog Chips in 2027
+  2026-12-26 15:00Z | IEEE Spectrum (Not rated)
+  In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI a
+  https://spectrum.ieee.org/analog-ai-chips
 
-(local) [NEW] Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory
-  2026-12-26 07:58Z | KFGO (Fargo) (Not rated)
-  Addis Ababa, Dec 26 (Reuters) - Ethiopia said on Saturday that it was concerned by the escalating conflict along its western border between 
-  https://kfgo.com/2026/12/26/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory/
+(government) [NEW] Today in Supreme Court History: December 26, 1907
+  2026-12-26 12:00Z | Reason (Lean Right?)
+  12/26/1907: Lonzo Bailey entered into written labor contract with the Riverside Corporation. This contract gave rise to Bailey v. Alabama… T
+  https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
 
-(crypto) [NEW] A QROM security proof of (a variant of) SQIsign
-  2026-12-26 06:24Z | IACR News (Center?)
-  ePrint Report: A QROM security proof of (a variant of) SQIsign Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis 
-  https://iacr.org/news/item/31314
+(defense) [NEW] US Navy ship spotted off Cuba as fears of military strike mount
+  2026-12-26 18:58Z | Defense News (Center?)
+  The expeditionary mobile base USS Hershel "Woody" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a c
+  https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/
 
-(crypto) [NEW] Fixed-Depth Lucas Primality Testing with Near-MR Soundness
-  2026-12-23 15:53Z | IACR ePrint (Center?)
-  Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. I
-  https://eprint.iacr.org/2026/3590
+(math) [NEW] Lean for the working mathematician
+  2026-11-21 17:16Z | Xena Project (Center?)
+  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
+  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 
-(crypto) [NEW] Birds of a Feather Fold Together
-  2026-12-23 13:39Z | IACR ePrint (Center?)
-  Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive v
-  https://eprint.iacr.org/2026/3585
+(news) [NEW] December meditations
+  2026-12-27 04:55Z | Christian Science Monitor (Center)
+  Poetry from the Weekly magazine for Dec. 14, 2026.
+  https://www.csmonitor.com/The-Home-Forum/2026/1227/poetry-december-meditations?icid=rss
+
+(news) [NEW] Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive
+  2026-12-26 23:55Z | Fox News (Lean Right?)
+  Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with 
+  https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive
+
+(news) [NEW] Cornyn launches a Substack as he prepares to exit Senate
+  2026-12-26 22:00Z | The Hill (Center)
+  Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as 
+  https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/
+
+(news) [NEW] Warm day in December
+  2026-12-26 04:55Z | Christian Science Monitor (Center)
+  Poetry from the Weekly magazine for Dec. 7, 2026.
+  https://www.csmonitor.com/The-Home-Forum/2026/1226/warm-day-december?icid=rss
 
 (government) [NEW] Open Thread
-  2026-12-26 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  2026-12-27 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
   What’s on your mind?
+  https://reason.com/volokh/2026/12/27/open-thread-431/
   https://reason.com/volokh/2026/12/26/open-thread-430/
-  https://reason.com/volokh/2026/12/25/open-thread-429/
 
-(crypto) [NEW] PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers
-  2026-12-26 07:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers Kai Plaketti PLAQU
-  https://iacr.org/news/item/31321
-  https://eprint.iacr.org/2026/3621
+(news) [NEW] Serbia votes in presidential election in the wake of deadly factory blasts
+  2026-12-27 02:31Z | NPR (Center)
+  The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppl
+  https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts
 
-(news) [NEW] Russia hits Kyiv with missiles after Christmas truce ends
-  2026-12-26 04:09Z | NPR (Center)
-  Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
-  https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
+(news) [NEW] Teen's sister looks to TikTok to help solve 25-year-old murder mystery
+  2026-12-27 02:05Z | CBS News (Lean Left?)
+  With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts 
+  https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/
 
-(news) [NEW] Body of missing 5-year-old boy recovered in water near Staten Island home, police say
-  2026-12-26 04:09Z | Fox News (Lean Right?)
-  Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day
-  https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say
+(news) [NEW] Notable Deaths in 2026
+  2026-12-27 02:02Z | CBS News (Lean Left?)
+  A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.
+  https://www.cbsnews.com/pictures/notable-deaths-in-2026/
 
-(news) [NEW] Of Actors and Movie Stars | Ruminant
-  2026-12-26 08:00Z | The Dispatch (Lean Right)
-  Libertarians can be jerks.
-  https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
+(news) [NEW] Help Find Molly Bish's Killer
+  2026-12-27 02:00Z | CBS News (Lean Left?)
+  With her sister's murder long unsolved, a woman turns to TikTok pleading for leads. Can you help? "48 Hours" correspondent Erin Moriarty rep
+  https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/
 
-(news) [NEW] Russia attacks Kyiv with missiles after ceasefire ends, mayor says
-  2026-12-26 02:46Z | CBS News (Lean Left?)
-  Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's ma
-  https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/
+(news) [NEW] John Milton’s Answer to Helen Andrews: Don’t Blame Women
+  2026-12-27 06:01Z | The Dispatch (Lean Right)
+  Paradise Lost holds men responsible for the world they lead.
+  https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/
 
-(news) [NEW] Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas
-  2026-12-26 02:30Z | Fox News (Lean Right?)
-  A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charg
-  https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas
+(news) [NEW] Blanche re-ups offer to send federal agents to NYC after another subway homicide: ‘Offer still stands’
+  2026-12-27 04:47Z | Washington Examiner (Right)
+  Attorney General Todd Blanche told New York City Mayor Zohran Mamdani on Saturday that the federal government’s offer to assist with crime r
+  https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/
 
-(news) [NEW] Russia launches strikes on Kyiv shortly after Christmas ceasefire ends
-  2026-12-26 06:07Z | Washington Examiner (Right)
-  Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morn
-  https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/
+(news) [NEW] Israeli protest against new government turns violent as Eisenkot warns against incitement
+  2026-12-26 23:25Z | NPR (Center)
+  The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies h
+  https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement
 
-(news) [NEW] To Be a Mainer Is to Go Into the Woods
-  2026-12-26 06:00Z | The Dispatch (Lean Right)
-  The forests of the northern state beckon.
-  https://thedispatch.com/article/maine-woods-identity-north/
+(news) [NEW] Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away
+  2026-12-26 22:45Z | Fox News (Lean Right?)
+  Pitt defensive tackle Josh Pittman delivered a bizarre Superman-style punch during a scuffle in the final seconds of the Fenway Bowl at Fenw
+  https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away
 
-(news) [NEW] This Winter, Let ‘War and Peace’ Win You Over
-  2026-12-26 06:00Z | The Dispatch (Lean Right)
-  Tolstoy’s brick of a novel shows us how relationships can bring out the best in us.
-  https://thedispatch.com/article/war-and-peace-human-relationships/
+(news) [NEW] US raises pressure on Cuba amid signs of possible military action
+  2026-12-27 03:34Z | The Hill (Center)
+  The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible 
+  https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/
 
-(news) [NEW] Ukrainian mother determined to keep holiday spirit despite war
-  2026-12-26 00:15Z | CBS News (Lean Left?)
-  "There is no light here," Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas f
-  https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/
+(news) [NEW] Chris Christie continues to tease 2028 run
+  2026-12-27 03:14Z | Washington Examiner (Right)
+  Former New Jersey governor Chris Christie continued to tease a 2028 presidential run in an interview released on Saturday. While speaking wi
+  https://www.washingtonexaminer.com/news/campaigns/presidential/4844972/chris-christie-continues-to-tease-2028-run/
 
-(news) [NEW] Winter storm leaves damage, floods and a "bumpy ride" for travelers
-  2026-12-26 00:07Z | CBS News (Lean Left?)
-  The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees 
-  https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/
+(news) [NEW] Israeli military targets Hezbollah's chief of staff in major strike south of Beirut
+  2026-12-26 21:42Z | Fox News (Lean Right?)
+  The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became 
+  https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut
 
-(news) [NEW] US gas prices hit a record high for Christmas Day pricing
-  2026-12-26 02:41Z | Washington Examiner (Right)
-  The national average price for regular gas this Christmas Day is $3.35 per gallon, according to AAA. This is approximately 24 cents per gall
-  https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/
-
-(news) [NEW] Joe Concha touts Trump accounts as entrepreneur pledges $1 million match
-  2026-12-26 02:18Z | Washington Examiner (Right)
-  Washington Examiner columnist Joe Concha praised the effectiveness of Trump accounts as one entrepreneur pledged to match Christmas deposits
-  https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/
-
-(news) [NEW] Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want
-  2026-12-26 01:50Z | The Hill (Center)
-  Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans a
-  https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/
-
-(news) [NEW] Fmr. Trump Deputy NSA Coates: Should Try to Get Internet to Cuban People
-  2026-12-26 01:32Z | Breitbart (Right?)
-  On Thursday’s broadcast of the Fox Business Network’s “Big Money in the Morning,” former Trump Deputy National Security Adviser Victoria Coa
-  https://www.breitbart.com/clips/2026/12/25/fmr-trump-deputy-nsa-coates-should-try-to-get-internet-to-cuban-people/
+(news) [NEW] Trump Says He Will Decide on Cuba Strike in 'Next Couple of Weeks'
+  2026-12-27 01:42Z | Breitbart (Right?)
+  The United States will decide in the "next couple of weeks" whether military operations against Cuba are necessary, President Donald Trump t
+  https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/

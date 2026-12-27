@@ -1,34 +1,32 @@
-Untold digest file: science. Built 2026-12-26 09:54Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-27 09:55Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## science (20)
-[NEW] Investigating the Purpose of Vertical Pupils in Nocturnal Mammals
-  2026-12-26 09:00Z | Hackaday (Not rated)
-  Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particula
-  https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/
-[NEW] Sunset Vibes with a Camper Van Night Light
-  2026-12-26 06:00Z | Hackaday (Not rated)
-  We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful
-  https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/
-[NEW] WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need
-  2026-12-26 03:00Z | Hackaday (Not rated)
-  Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty tri
-  https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/
-[NEW] Which molecular properties allow us to detect smells? It depends on the smell
-  2026-12-25 07:00Z | Phys.org Physics (Center?)
-  Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of 
-  https://phys.org/news/2026-12-molecular-properties.html
-- [N] IEEE Commemorates 150 Years of the Telephone | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/ieee-150-years-telephone
+## science (18)
+[NEW] Power-Hungry Data Centers Welcome Analog Chips in 2027
+  2026-12-26 15:00Z | IEEE Spectrum (Not rated)
+  In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI a
+  https://spectrum.ieee.org/analog-ai-chips
+[NEW] Emulating the Fairchild F8 processor with an AVR
+  2026-12-27 09:10Z | Hackaday (Not rated)
+  After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had
+  https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/
+[NEW] Portable 64 is Getting Real Hardware
+  2026-12-27 06:00Z | Hackaday (Not rated)
+  About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1
+  https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/
+[NEW] Almighty Magnet Leads The Field
+  2026-12-27 03:00Z | Hackaday (Not rated)
+  Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of or
+  https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/
+- [N] Computer simulations challenge the idea that the womb is completely dark | Phys.org Physics | 12-26 | https://phys.org/news/2026-12-simulations-idea-womb-dark.html
 - [S] Fermilab’s 2026: Building toward big discoveries and leading innovation | Fermilab news | 12-13 | https://news.fnal.gov/2026/12/fermilabs-2026-building-toward-big-discoveries-and-leading-innovation/
 - [S] CU physicists help build the next big particle physics experiment as construction begins on DUNE | Fermilab news | 12-15 | https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
-- [S] Changing laser color redirects electrons from a single molecule without moving the beam | Phys.org Physics | 12-24 | https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
-- [S] Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet | Phys.org Physics | 12-24 | https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
-- [S] Physics World’s podcasts: highlights of 2026 include public trust in science and sci-fi films | Physics World | 12-24 | https://physicsworld.com/a/physics-worlds-podcasts-highlights-of-2026-include-static-electricity-and-sci-fi-films/
 - [S] Magnetic-Field-Free Control of Josephson Diodes | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.180
 - [S] Harnessing Tin Defects in Diamond | Physics (APS) | 12-21 | http://link.aps.org/doi/10.1103/Physics.19.s159
 - [S] Climbing a Molecule’s Vibrational Ladder | Physics (APS) | 12-23 | http://link.aps.org/doi/10.1103/Physics.19.s164
 - [S] The Year Mathematics Changed Forever | Quanta Magazine +1 | 12-23 | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+- [S] Which molecular properties allow us to detect smells? It depends on the smell | Phys.org Physics | 12-25 | https://phys.org/news/2026-12-molecular-properties.html
+- [S] IEEE Commemorates 150 Years of the Telephone | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/ieee-150-years-telephone
 - [S] Humanoid Robots Take a Step Back From Legs | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/wheeled-humanoid-robot
-- [S] Guarding the Planet from Solar Storms | IEEE Spectrum | 12-23 | https://spectrum.ieee.org/guarding-from-solar-storms
 - [S] Return of the little brown bat? | Knowable Magazine | 12-23 | https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome
 - [S] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine | 12-21 | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
 - [S] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
@@ -55,54 +53,53 @@ Untold digest file: science. Built 2026-12-26 09:54Z. Sections: science, atom, c
   https://www.organicdivision.org/blog/news/doc-virtual-symposium-richard-liu-and-lara-zetzsche-pharmablock/
 
 ## math (13)
-[SEEN SINCE 2026-12-04] “…and the proof is checked in Lean”
+[NEW] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
   https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
-[SEEN SINCE 2026-12-20] Lean kernel challenge – stage 1 report
-  2026-12-20 03:44Z | Terence Tao (Center?)
-  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
-  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
-[SEEN SINCE 2026-12-04] Lean for the working mathematician
+[NEW] Lean for the working mathematician
   2026-11-21 17:16Z | Xena Project (Center?)
   [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
   https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
-[SEEN SINCE 2026-12-14] More posts, repositories, interviews
-  2026-12-13 22:07Z | Terence Tao (Center?)
-  Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof comment
-  https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
+[NEW] MAA’s Mathic Gamelet: Call for Puzzle Submissions
+  2026-12-26 14:00Z | MAA (Center?)
+  If you are interested in publishing an original puzzle illustrating some mathematical idea, submissions are encouraged to be emailed to blog
+  https://maa.org/math-values/maamg-call-for-puzzle-submissions/
+[NEW] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE
+  2026-11-30 15:08Z | Math N Programming (Center?)
+  It’s my turn to cover breaking math news: Anthropic published a quasipolynomial time quantum algorithm for ring learning with errors (RLWE).
+  https://www.jeremykun.com/shortform/2026-11-30-1600/
+- [N] Homomorphically Encrypted Llama3-8B at 2 tokens/sec | Math N Programming | 11-30 | https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/
+- [N] Daring theory to care about the real world | Math N Programming | 11-23 | https://www.jeremykun.com/shortform/2026-11-23-2007/
+- [N] A Modern Reorganization of Mathematics | Xena Project | 11-11 | https://xenaproject.wordpress.com/2026/11/11/a-modern-reorganization-of-mathematics/
+- [S] Lean kernel challenge – stage 1 report | Terence Tao | 12-20 | https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+- [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
 - [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 - [S] Double Maths First Thing: Issue 78 | The Aperiodical +1 | 12-23 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
 - [S] MathBase: Making Advanced Mathematics Accessible to High Schoolers | MAA | 12-22 | https://maa.org/math-values/mathbase-making-advanced-mathematics-accessible-to-high-schoolers/
-- [S] The Langlands Lab | Xena Project | 12-22 | https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
 - [S] Out of Touch, Out of Times Tables | MAA | 12-16 | https://maa.org/math-values/out-of-touch-out-of-times-tables/
-- [S] Computing an inverse modulo a power of two | Math N Programming | 12-15 | https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
-- [S] Undergraduate Mathematics: The Curriculum Foundations Project | MAA | 12-15 | https://maa.org/math-values/undergraduate-mathematics-the-curriculum-foundations-project/
-- [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
-- [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
 
-## crypto (15)
-[NEW] zk8: Efficient zero-knowledge proofs for byte circuits
-  2026-12-26 07:00Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: zk8: Efficient zero-knowledge proofs for byte circuits Zile Huang, Zachary DeStefano, Michael Walfish Succinct proofs (such a
-  https://iacr.org/news/item/31320
-  https://eprint.iacr.org/2026/3620
-[NEW] A QROM security proof of (a variant of) SQIsign
-  2026-12-26 06:24Z | IACR News (Center?)
-  ePrint Report: A QROM security proof of (a variant of) SQIsign Marius A. Aardal, Andrea Basso, Luca De Feo, Aparna Gupte, Sikhar Patranabis 
-  https://iacr.org/news/item/31314
-[NEW] Fixed-Depth Lucas Primality Testing with Near-MR Soundness
-  2026-12-23 15:53Z | IACR ePrint (Center?)
-  Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. I
-  https://eprint.iacr.org/2026/3590
-[NEW] Birds of a Feather Fold Together
-  2026-12-23 13:39Z | IACR ePrint (Center?)
-  Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive v
-  https://eprint.iacr.org/2026/3585
-- [N] PLAQUE-256: A Dual-Profile Authenticated Encryption Construction for Resource-Constrained Microcontrollers | IACR News +1 | 12-26 | https://iacr.org/news/item/31321
-- [N] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security | 12-25 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
-- [N] Practical Semi-Free-Start Collisions on Step-Reduced SHA-2 (Preliminary Version) | IACR ePrint | 12-23 | https://eprint.iacr.org/2026/3586
-- [S] Build a cryptographic inventory with Cryptogrep | Trail of Bits | 12-23 | https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+## crypto (12)
+[NEW] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication Nibesh Shrestha, Dahlia Malkhi Post-quantum signatures
+  https://iacr.org/news/item/31340
+  https://eprint.iacr.org/2026/3640
+[NEW] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition Zihan Liu In the standardization and
+  https://iacr.org/news/item/31337
+  https://eprint.iacr.org/2026/3637
+[NEW] Two-Scalar Signatures from DDH in the Standard Model
+  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Two-Scalar Signatures from DDH in the Standard Model Renas Bacho, Eike Kiltz, Aysan Nishaburi We construct a stateless signat
+  https://iacr.org/news/item/31336
+  https://eprint.iacr.org/2026/3636
+[SEEN SINCE 2026-12-24] Build a cryptographic inventory with Cryptogrep
+  2026-12-23 07:00Z | Trail of Bits (Center?)
+  Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing C
+  https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+- [S] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security | 12-25 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
 - [S] A requiem for cryptography research | Cryptographic Engineering (Green) | 12-24 | https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 - [S] Anthropic’s 222 Cryptography Research Results | Schneier on Security | 12-24 | https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
 - [S] Anthropic’s Offer to Fund Biology Research | Schneier on Security | 12-23 | https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html

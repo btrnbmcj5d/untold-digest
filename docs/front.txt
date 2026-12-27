@@ -1,67 +1,61 @@
-Untold digest file: front. Built 2026-12-26 09:54Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-27 09:55Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Retailers are closing out 2026 with big price cuts — here's what's worth buying
-  2026-12-26 04:00Z | Fox News (Lean Right?)
-  Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%.
-  https://www.foxnews.com/deals/end-of-year-sales
-[NEW] US Navy warship spotted off the coast of Cuba
-  2026-12-26 04:09Z | The Hill (Center)
-  A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military oper
-  https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/
-[NEW] Russia hits Kyiv with missiles after Christmas truce ends
-  2026-12-26 04:09Z | NPR (Center)
-  Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.
-  https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
-[NEW] Body of missing 5-year-old boy recovered in water near Staten Island home, police say
-  2026-12-26 04:09Z | Fox News (Lean Right?)
-  Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day
-  https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say
-- [N] Of Actors and Movie Stars | Ruminant | The Dispatch | 12-26 | https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
-- [N] Russia attacks Kyiv with missiles after ceasefire ends, mayor says | CBS News | 12-26 | https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/
-- [N] Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas | Fox News | 12-26 | https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas
-- [N] Russia launches strikes on Kyiv shortly after Christmas ceasefire ends | Washington Examiner | 12-26 | https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/
-- [N] To Be a Mainer Is to Go Into the Woods | The Dispatch | 12-26 | https://thedispatch.com/article/maine-woods-identity-north/
-- [N] This Winter, Let ‘War and Peace’ Win You Over | The Dispatch | 12-26 | https://thedispatch.com/article/war-and-peace-human-relationships/
-- [N] Ukrainian mother determined to keep holiday spirit despite war | CBS News | 12-26 | https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/
-- [N] Winter storm leaves damage, floods and a "bumpy ride" for travelers | CBS News | 12-26 | https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/
-- [N] US gas prices hit a record high for Christmas Day pricing | Washington Examiner | 12-26 | https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/
-- [N] Joe Concha touts Trump accounts as entrepreneur pledges $1 million match | Washington Examiner | 12-26 | https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/
-- [N] Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want | The Hill | 12-26 | https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/
-- [N] Fmr. Trump Deputy NSA Coates: Should Try to Get Internet to Cuban People | Breitbart | 12-26 | https://www.breitbart.com/clips/2026/12/25/fmr-trump-deputy-nsa-coates-should-try-to-get-internet-to-cuban-people/
-- [N] Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety' | The Hill | 12-26 | https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/
-- [N] Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow | PBS NewsHour | 12-25 | https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow
-- [N] West Bank Christians celebrate Christmas amid attacks on homes and churches | PBS NewsHour | 12-25 | https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches
-- [N] Brooks and Capehart on what to expect from Congress, Trump and AI in 2027 | PBS NewsHour | 12-25 | https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027
+[NEW] December meditations
+  2026-12-27 04:55Z | Christian Science Monitor (Center)
+  Poetry from the Weekly magazine for Dec. 14, 2026.
+  https://www.csmonitor.com/The-Home-Forum/2026/1227/poetry-december-meditations?icid=rss
+[NEW] Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive
+  2026-12-26 23:55Z | Fox News (Lean Right?)
+  Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with 
+  https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive
+[NEW] Cornyn launches a Substack as he prepares to exit Senate
+  2026-12-26 22:00Z | The Hill (Center)
+  Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as 
+  https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/
+[NEW] Warm day in December
+  2026-12-26 04:55Z | Christian Science Monitor (Center)
+  Poetry from the Weekly magazine for Dec. 7, 2026.
+  https://www.csmonitor.com/The-Home-Forum/2026/1226/warm-day-december?icid=rss
+- [N] Serbia votes in presidential election in the wake of deadly factory blasts | NPR | 12-27 | https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts
+- [N] Teen's sister looks to TikTok to help solve 25-year-old murder mystery | CBS News | 12-27 | https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/
+- [N] Notable Deaths in 2026 | CBS News | 12-27 | https://www.cbsnews.com/pictures/notable-deaths-in-2026/
+- [N] Help Find Molly Bish's Killer | CBS News | 12-27 | https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/
+- [N] John Milton’s Answer to Helen Andrews: Don’t Blame Women | The Dispatch | 12-27 | https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/
+- [N] Blanche re-ups offer to send federal agents to NYC after another subway homicide: ‘Offer still stands’ | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/
+- [N] Israeli protest against new government turns violent as Eisenkot warns against incitement | NPR | 12-26 | https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement
+- [N] Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away | Fox News | 12-26 | https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away
+- [N] US raises pressure on Cuba amid signs of possible military action | The Hill | 12-27 | https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/
+- [N] Chris Christie continues to tease 2028 run | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/campaigns/presidential/4844972/chris-christie-continues-to-tease-2028-run/
+- [N] Israeli military targets Hezbollah's chief of staff in major strike south of Beirut | Fox News | 12-26 | https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut
+- [N] Trump Says He Will Decide on Cuba Strike in 'Next Couple of Weeks' | Breitbart | 12-27 | https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/
+- [N] Sarah Huckabee Sanders says Republicans must return to ‘conservative roots’ in 2028 | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/campaigns/presidential/4844965/sarah-huckabee-sanders-republicans-return-conservative-roots-2028/
+- [N] Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike | The Hill | 12-27 | https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/
+- [N] Chinese Foreign Ministry Magazine Crowns Canada's Mark Carney for New World Order Call | Breitbart | 12-26 | https://www.breitbart.com/politics/2026/12/26/chinese-foreign-ministry-magazine-crowns-canadas-mark-carney-for-new-world-order-call/
+- [N] Nor'easter could disrupt travel as millions head home after Christmas | NPR | 12-26 | https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm
 
-## government (14)
-[NEW] Medicaid, hospital mergers and ICE data: 2026 year in review
-  2026-12-25 13:00Z | Minnesota Reformer (Lean Left?)
-  I spent part of New Year’s Eve last year at the Minnesota State Capitol, where childcare center owners and Minnesota Democratic leaders orga
-  https://minnesotareformer.com/2026/12/25/medicaid-hospital-mergers-and-ice-data-2026-year-in-review/
-[NEW] North Dakota Monitor’s top photos of 2026
-  2026-12-25 11:00Z | North Dakota Monitor (Not rated)
-  As we near the end of 2026, here’s a look back at the North Dakota Monitor’s best and most newsworthy images published this year. Click an i
-  https://northdakotamonitor.com/2026/12/25/north-dakota-monitors-top-photos-of-2026/
+## government (8)
+[NEW] Today in Supreme Court History: December 26, 1907
+  2026-12-26 12:00Z | Reason (Lean Right?)
+  12/26/1907: Lonzo Bailey entered into written labor contract with the Riverside Corporation. This contract gave rise to Bailey v. Alabama… T
+  https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
 [NEW] Open Thread
-  2026-12-26 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  2026-12-27 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
   What’s on your mind?
+  https://reason.com/volokh/2026/12/27/open-thread-431/
   https://reason.com/volokh/2026/12/26/open-thread-430/
-  https://reason.com/volokh/2026/12/25/open-thread-429/
-[NEW] Forget the donor calls. The big 2028 conversations are happening at home.
-  2026-12-25 09:00Z | Politico Politics (Lean Left?)
-  The holidays mark a key window for these family members to make their closing arguments.
-  https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079
-- [N] Ban on Chinese Cars Is Driven by Protectionism, Not National Security | Reason | 12-25 | https://reason.com/2026/12/25/ban-on-chinese-cars-is-driven-by-protectionism-not-national-security/
-- [N] Review: The Virginia Retreat Where Herbert Hoover Worked Out His Disastrous Tariff Agenda | Reason | 12-25 | https://reason.com/2026/12/25/rapidan-camp/
-- [S] A history of the Supreme Court’s surprisingly controversial Christmas party | SCOTUSblog | 12-24 | https://www.scotusblog.com/2026/12/a-history-of-the-supreme-courts-surprisingly-controversial-christmas-party/
-- [S] Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients | North Dakota Monitor | 12-24 | https://northdakotamonitor.com/2026/12/24/repub/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/
+[NEW] Incoming Democratic Congress raises hopes for bipartisan immigration package
+  2026-12-26 13:00Z | North Dakota Monitor (Not rated)
+  WASHINGTON — A bipartisan pair of House members plan to reintroduce their comprehensive immigration package at the dawn of the new Congress 
+  https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/
+[NEW] The 1st Amendment Right To Record Police Had 1 of Its Most Significant Years Ever in 2026
+  2026-12-26 12:30Z | Reason (Lean Right?)
+  Americans exercised their right to film the police like never before in 2026, despite threats, intimidation, and violence from the federal g
+  https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/
+- [S] Medicaid, hospital mergers and ICE data: 2026 year in review | Minnesota Reformer | 12-25 | https://minnesotareformer.com/2026/12/25/medicaid-hospital-mergers-and-ice-data-2026-year-in-review/
+- [S] North Dakota Monitor’s top photos of 2026 | North Dakota Monitor | 12-25 | https://northdakotamonitor.com/2026/12/25/north-dakota-monitors-top-photos-of-2026/
+- [S] Forget the donor calls. The big 2028 conversations are happening at home. | Politico Politics | 12-25 | https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079
 - [S] The nation’s cartoonists on the week in politics | Politico Politics | 12-25 | https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303
-- [S] Weather service tests drone program with eye to national expansion | Stateline | 12-24 | https://stateline.org/2026/12/24/repub/weather-service-tests-drone-program-with-eye-to-national-expansion/
-- [S] Heading into Christmas break | SCOTUSblog | 12-24 | https://www.scotusblog.com/2026/12/heading-into-christmas-break/
-- [S] The human connections behind our reporting: 2026 year in review | Minnesota Reformer | 12-24 | https://minnesotareformer.com/2026/12/24/2026-year-in-review-the-human-connections-behind-our-reporting/
-- [S] School screen time laws are evolving from ‘how much?’ to ‘what kind of content?’ | North Dakota Monitor | 12-24 | https://northdakotamonitor.com/2026/12/24/repub/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/
-- [S] Poll: Americans are all over the place on who should run in 2028 | Politico Politics | 12-24 | https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066
 
 ## economics (3)
 [SEEN SINCE 2026-12-24] Who Pays, Who Gains: Our Top Five Posts of 2026
@@ -77,39 +71,14 @@ Untold digest file: front. Built 2026-12-26 09:54Z. Sections: news, government, 
   The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in differen
   https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
 
-## defense (8)
-[NEW] Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!
+## defense (2)
+[NEW] US Navy ship spotted off Cuba as fears of military strike mount
+  2026-12-26 18:58Z | Defense News (Center?)
+  The expeditionary mobile base USS Hershel "Woody" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a c
+  https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/
+[SEEN SINCE 2026-12-26] Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!
   2026-12-26 03:36Z | Defense One (Not rated)
   
   https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/
-[SEEN SINCE 2026-12-25] Hegseth authorizes more military flights for ICE deportations
-  2026-12-24 18:20Z | Defense News (Center?)
-  The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. a
-  https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/
-[SEEN SINCE 2026-12-25] Pentagon will hire firms to help execute cyber operations, new strategy says
-  2026-12-24 10:00Z | Defense One (Not rated)
-  An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.
-  https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/
-[SEEN SINCE 2026-12-25] Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
-  2026-12-24 17:00Z | Breaking Defense (Not rated); Breaking Defense (Not rated)
-  A look at the stories that caught the eyes of our European audience.
-  https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
-  https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
-- [S] The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms | War on the Rocks | 12-25 | https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/
-- [S] Five videos, and video programs, of note: 2026 in review | Breaking Defense | 12-24 | https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/
-- [S] DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans | Breaking Defense | 12-24 | https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/
-- [S] Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A | Defense News | 12-24 | https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/
 
-## law (3)
-[SEEN SINCE 2026-12-25] Deck The Halls With Stacks Of Money — See Also
-  2026-12-24 21:44Z | Above the Law (Lean Left?)
-  Counting Cash On Christmas : Check out which firms have been naughty or nice when it comes to salary and bonus news. Bonuses In April? Assoc
-  https://abovethelaw.com/2026/12/deck-the-halls-with-stacks-of-money-see-also/
-[SEEN SINCE 2026-12-25] The One About Prompt Portability When Lawyers Depart A Firm
-  2026-12-24 21:04Z | Above the Law (Lean Left?)
-  Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The pos
-  https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/
-[SEEN SINCE 2026-12-25] Law Firms And AI Hallucinations: We’re Insured, Right?
-  2026-12-24 20:18Z | Above the Law (Lean Left?)
-  If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made. The post Law Firms 
-  https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/
+## law (0)
