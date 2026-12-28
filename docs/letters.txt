@@ -1,24 +1,19 @@
-Untold digest file: letters. Built 2026-12-27 09:55Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-28 10:19Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (6)
-[NEW] Lit Hub Weekly: December 21 – 25, 2026
+## poetry (3)
+[SEEN SINCE 2026-12-23] Our Favorite Lit Hub Stories from 2026
+  2026-12-23 08:55Z | Literary Hub (Not rated)
+  From essays to interviews, excerpts to blog posts, reading lists to poems, we publish a lot of good stuff at Lit Hub (if we do say so oursel
+  https://lithub.com/our-favorite-lit-hub-stories-from-2026/
+[SEEN SINCE 2026-12-24] Lit Hub Daily: December 23, 2026
+  2026-12-23 11:30Z | Literary Hub (Not rated); Literary Hub (Not rated)
+  “Most of the notebooks come from a period in Hawthorne’s life when he thought of himself as a misfit and a failure.” What Nathaniel Hawthorn
+  https://lithub.com/lit-hub-daily-december-23-2026/
+  https://lithub.com/lit-hub-daily-december-22-2026/
+[SEEN SINCE 2026-12-27] Lit Hub Weekly: December 21 – 25, 2026
   2026-12-26 11:30Z | Literary Hub (Not rated)
   Megan Marshall explores the history of women biographers (who write biographies of women). | Lit Hub Criticism Ed Simon in praise of writing
   https://lithub.com/lit-hub-weekly-december-21-25-2026/
-[NEW] Get Paid up to $1500/piece and $1.50/word + Jobs for Writers Paying Up to $127k/yr
-  2026-12-25 18:25Z | Sub Club (new calls) (Center?)
-  Work with Associated Press, People Inc., City Cast, Deep Vellum, & more | Jobs for Writers 12.25
-  https://www.submityourwriting.com/p/get-paid-up-to-1500piece-and-150word
-[SEEN SINCE 2026-12-24] 90+ Magazines That Pay For Visuals
-  2026-12-18 16:37Z | Sub Club (new calls) (Center?)
-  and don’t charge submission fee! AND are always open!
-  https://www.submityourwriting.com/p/90-magazines-that-pay-for-visuals
-[SEEN SINCE 2026-12-24] Best Magazines of 2026, According to You
-  2026-12-22 16:01Z | Sub Club (new calls) (Center?)
-  Chill Subs 4th Annual Community Favorites results are in!
-  https://www.submityourwriting.com/p/best-magazines-of-2026-according
-- [S] Our Favorite Lit Hub Stories from 2026 | Literary Hub | 12-23 | https://lithub.com/our-favorite-lit-hub-stories-from-2026/
-- [S] Lit Hub Daily: December 23, 2026 | Literary Hub +1 | 12-23 | https://lithub.com/lit-hub-daily-december-23-2026/
 
 ## deepdives (3)
 [SEEN SINCE 2026-12-24] Penny, here
@@ -35,7 +30,7 @@ Untold digest file: letters. Built 2026-12-27 09:55Z. Sections: poetry, deepdive
   https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
 
 ## latin (1)
-[SEEN SINCE 2026-12-25] RC Bulletin ~ December 24, 2026
-  2026-12-24 16:53Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries How ancient Mesopotamians built t
-  https://rogueclassicism.com/2026/12/24/rc-bulletin-december-24-2026/
+[NEW] RC Bulletin ~ December 27, 2026
+  2026-12-27 18:59Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Statue With Greek Inscriptions Found in Afghanistan The Roman amphitheater in Limoges is being unearthed: the ruins beneath th
+  https://rogueclassicism.com/2026/12/27/rc-bulletin-december-27-2026/

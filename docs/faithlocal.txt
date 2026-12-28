@@ -1,6 +1,6 @@
-Untold digest file: faithlocal. Built 2026-12-27 09:55Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-28 10:19Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (4)
+## faith (5)
 [SEEN SINCE 2026-12-23] Official notice: LCMS districts (Jan. 2027)
   2026-12-22 16:41Z | LCMS Reporter (Not rated)
   Updates from districts of The Lutheran Church—Missouri Synod.
@@ -13,23 +13,24 @@ Untold digest file: faithlocal. Built 2026-12-27 09:55Z. Sections: faith, local,
   2026-12-22 16:36Z | LCMS Reporter (Not rated)
   Official notice regarding requests for reinstatement to the ordained or commissioned roster of The Lutheran Church—Missouri Synod.
   https://reporter.lcms.org/2026/official-notice-requests-for-reinstatement-jan-2027/
-[SEEN SINCE 2026-12-23] Review: Ebenezer Scrooge and the Road to Repentance
-  2026-12-22 14:00Z | Lutheran Witness (Not rated)
-  At its heart, Charles Dickens's 'A Christmas Carol' is a tale of repentance and redemption.
-  https://witness.lcms.org/2026/review-ebenezer-scrooge-and-the-road-to-repentance/
+[SEEN SINCE 2026-12-25] A Civilization of Envy and Enterprise
+  2026-12-28 10:00Z | First Things (Lean Right?)
+  In the ​latest installment of the ongoing interview series with contributing editor Mark Bauerlein, Samuel Gregg joins in to discuss his rec
+  https://firstthings.com/a-civilization-of-envy-and-enterprise/
+- [S] Review: Ebenezer Scrooge and the Road to Repentance | Lutheran Witness | 12-22 | https://witness.lcms.org/2026/review-ebenezer-scrooge-and-the-road-to-repentance/
 
 ## local (3)
-[NEW] Israeli shelling damages water pumping station in southern Syria
-  2026-12-27 09:42Z | KFGO (Fargo) (Not rated)
-  By Feras Dalatey DAMASCUS, Dec 27 - Israeli artillery shelling damaged a water pumping station in Syria's southern Quneitra province on Sund
-  https://kfgo.com/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria/
-[NEW] Doug’s Dime: Parity In Sports?
-  2026-12-27 09:07Z | KFGO (Fargo) (Not rated)
-  In many sports leagues, there are just a couple of teams that racked up most of the wins during that early time period before these leagues 
-  https://kfgo.com/2026/12/27/dougs-dime-parity-in-sports/
-[NEW] Israeli airstrikes hit Lebanon’s eastern Bekaa Valley, security sources say
-  2026-12-27 09:04Z | KFGO (Fargo) (Not rated)
-  Dec 27 (Reuters) - Israel struck a building in Lebanon's eastern Bekaa Valley, a Hezbollah stronghold, with two airstrikes on Sunday, three 
-  https://kfgo.com/2026/12/27/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say/
+[NEW] Cuban envoy to Spain condemns US strike, says Cuba will defend itself
+  2026-12-28 09:52Z | KFGO (Fargo) (Not rated)
+  MADRID, Dec 28 (Reuters) - Cuba's ambassador to Spain on Monday described the US military strike against the island announced by President D
+  https://kfgo.com/2026/12/28/cuban-envoy-to-spain-condemns-us-strike-says-cuba-will-defend-itself/
+[NEW] Thai court suspends 25 senators in vote manipulation case
+  2026-12-28 09:47Z | KFGO (Fargo) (Not rated)
+  BANGKOK, Dec 28 (Reuters) - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of
+  https://kfgo.com/2026/12/28/thai-court-suspends-25-senators-in-vote-manipulation-case/
+[NEW] Italy set to approve Ukraine aid decree, may hold off military supplies
+  2026-12-28 09:39Z | KFGO (Fargo) (Not rated)
+  ROME, Dec 28 (Reuters) - Italy's cabinet is set to approve a decree allowing it to continue sending aid to Ukraine through 2027, the leader 
+  https://kfgo.com/2026/12/28/italy-set-to-approve-ukraine-aid-decree-may-hold-off-military-supplies/
 
 ## health (0)

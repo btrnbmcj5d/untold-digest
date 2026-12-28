@@ -1,61 +1,31 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
+[NEW] Trump says US hit military targets in Cuba
+  2026-12-28 10:10Z | Defense News (Center?); KFGO (Fargo) (Not rated)
+  President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long
+  https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/
+  https://kfgo.com/2026/12/28/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons/
+
 [NEW] Open Thread
-  2026-12-27 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  2026-12-28 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
   What’s on your mind?
+  https://reason.com/volokh/2026/12/28/open-thread-432/
   https://reason.com/volokh/2026/12/27/open-thread-431/
-  https://reason.com/volokh/2026/12/26/open-thread-430/
-
-[NEW] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication Nibesh Shrestha, Dahlia Malkhi Post-quantum signatures
-  https://iacr.org/news/item/31340
-  https://eprint.iacr.org/2026/3640
-
-[NEW] Side-Channel Analysis of Exclusive-OR (Featuring CHASKEY)
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Side-Channel Analysis of Exclusive-OR (Featuring CHASKEY) Anubhab Baksi An Add-Rotate-Xor cipher places its only non-linearit
-  https://iacr.org/news/item/31339
-  https://eprint.iacr.org/2026/3639
-
-[NEW] Lost in Translation: Bypassing Local Network Protections through NAT64
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Lost in Translation: Bypassing Local Network Protections through NAT64 Suraj Sharma, Adityavir SIngh, Mahabir Prasad Jhanwar 
-  https://iacr.org/news/item/31338
-  https://eprint.iacr.org/2026/3638
-
-[NEW] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition Zihan Liu In the standardization and
-  https://iacr.org/news/item/31337
-  https://eprint.iacr.org/2026/3637
-
-[NEW] Two-Scalar Signatures from DDH in the Standard Model
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Two-Scalar Signatures from DDH in the Standard Model Renas Bacho, Eike Kiltz, Aysan Nishaburi We construct a stateless signat
-  https://iacr.org/news/item/31336
-  https://eprint.iacr.org/2026/3636
-
-[NEW] Improved Preimage Attacks on 4- and 5-Round SHA-3: Combining Internal Differentials with Linear Structures
-  2026-12-27 00:48Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Improved Preimage Attacks on 4- and 5-Round SHA-3: Combining Internal Differentials with Linear Structures Xiaoen Lin, Haorui
-  https://iacr.org/news/item/31335
-  https://eprint.iacr.org/2026/3635
-
-[NEW] Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms
-  2026-12-27 00:36Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms Kaixian Tang, Wei Yu, Kunpeng Wang, Xiuyu Qiu Solvin
-  https://iacr.org/news/item/31334
-  https://eprint.iacr.org/2026/3634
-
-[NEW] How to Guess in Key-Recovery Attacks
-  2026-12-27 00:36Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: How to Guess in Key-Recovery Attacks Hosein Hadipour Key-recovery attacks prepend or append rounds to a distinguisher, and th
-  https://iacr.org/news/item/31333
-  https://eprint.iacr.org/2026/3633
 
 [SEEN SINCE 2026-12-24] The Year Mathematics Changed Forever
   2026-12-23 15:18Z | Quanta Magazine (Not rated); Quanta (math) (Center?)
   This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proo
   https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
   https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+
+[SEEN SINCE 2026-12-24] Lit Hub Daily: December 23, 2026
+  2026-12-23 11:30Z | Literary Hub (Not rated); Literary Hub (Not rated)
+  “Most of the notebooks come from a period in Hawthorne’s life when he thought of himself as a misfit and a failure.” What Nathaniel Hawthorn
+  https://lithub.com/lit-hub-daily-december-23-2026/
+  https://lithub.com/lit-hub-daily-december-22-2026/
+
+[SEEN SINCE 2026-12-23] Double Maths First Thing: Issue 78
+  2026-12-23 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing is hanging up its stocking on the wall Hello! My name is Colin and I am a mathematician on a mission to spread the 
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/

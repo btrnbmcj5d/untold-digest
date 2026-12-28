@@ -1,4 +1,4 @@
-Untold digest file: work. Built 2026-12-27 09:55Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-28 10:19Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## concrete (4)
 [SEEN SINCE 2026-12-17] Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order
@@ -18,8 +18,12 @@ Untold digest file: work. Built 2026-12-27 09:55Z. Sections: concrete, supplycha
   Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions
   https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 
-## supplychain (1)
-[NEW] Parcel carrier UniUni ceases Canada operations, completing collapse
+## supplychain (2)
+[NEW] Borderlands Mexico: US risks alienating key trade partners
+  2026-12-27 12:00Z | FreightWaves (Center?)
+  Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in
+  https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners
+[SEEN SINCE 2026-12-27] Parcel carrier UniUni ceases Canada operations, completing collapse
   2026-12-26 18:37Z | FreightWaves (Center?)
   UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market 
   https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse
@@ -27,15 +31,15 @@ Untold digest file: work. Built 2026-12-27 09:55Z. Sections: concrete, supplycha
 ## business (0)
 
 ## agriculture (3)
+[NEW] Fedorchak Hosts Farm Bill Roundtable Today
+  2026-12-28 07:27Z | Red River Farm Network (Not rated)
+  North Dakota Representative Julie Fedorchak is hosting a farm bill roundtable event this afternoon in Fargo. In addition to farm[more] The p
+  https://www.rrfn.com/2026/12/28/fedorchak-hosts-farm-bill-roundtable-today/
+[NEW] SD Corn Comments
+  2026-12-28 09:41Z | Red River Farm Network (Not rated)
+  In the final edition of South Dakota Corn Comments for the year, we hear from South Dakota Corn Growers Association[more] The post SD Corn C
+  https://www.rrfn.com/2026/12/28/sd-corn-comments-347/
 [SEEN SINCE 2026-12-25] MN Corn Matters
   2026-12-24 14:25Z | Red River Farm Network (Not rated)
   The Minnesota Corn Growers Association sponsor the weekly Corn Matters Report. Minnesota Corn Research Manager Luke Haggerty highlights farm
   https://www.rrfn.com/2026/12/24/mn-corn-matters-209/
-[SEEN SINCE 2026-12-25] Farming for the Future
-  2026-12-24 14:28Z | Red River Farm Network (Not rated)
-  The Minnesota Department of Agriculture is partnering with the Red River Farm Network and the Linder Farm Network to provide[more] The post 
-  https://www.rrfn.com/2026/12/24/farming-for-the-future-146/
-[SEEN SINCE 2026-12-25] Dry Bean Scene
-  2026-12-24 14:22Z | Red River Farm Network (Not rated)
-  The International Sugarbeet and Dry Bean Expo will be held January 13-14 in Fargo. Northarvest Bean Growers Association Executive Director[m
-  https://www.rrfn.com/2026/12/24/dry-bean-scene-445/

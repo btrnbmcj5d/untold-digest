@@ -1,61 +1,58 @@
-Untold digest file: front. Built 2026-12-27 09:55Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-28 10:19Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] December meditations
-  2026-12-27 04:55Z | Christian Science Monitor (Center)
-  Poetry from the Weekly magazine for Dec. 14, 2026.
-  https://www.csmonitor.com/The-Home-Forum/2026/1227/poetry-december-meditations?icid=rss
-[NEW] Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive
-  2026-12-26 23:55Z | Fox News (Lean Right?)
-  Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with 
-  https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive
-[NEW] Cornyn launches a Substack as he prepares to exit Senate
-  2026-12-26 22:00Z | The Hill (Center)
-  Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as 
-  https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/
-[NEW] Warm day in December
-  2026-12-26 04:55Z | Christian Science Monitor (Center)
-  Poetry from the Weekly magazine for Dec. 7, 2026.
-  https://www.csmonitor.com/The-Home-Forum/2026/1226/warm-day-december?icid=rss
-- [N] Serbia votes in presidential election in the wake of deadly factory blasts | NPR | 12-27 | https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts
-- [N] Teen's sister looks to TikTok to help solve 25-year-old murder mystery | CBS News | 12-27 | https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/
-- [N] Notable Deaths in 2026 | CBS News | 12-27 | https://www.cbsnews.com/pictures/notable-deaths-in-2026/
-- [N] Help Find Molly Bish's Killer | CBS News | 12-27 | https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/
-- [N] John Milton’s Answer to Helen Andrews: Don’t Blame Women | The Dispatch | 12-27 | https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/
-- [N] Blanche re-ups offer to send federal agents to NYC after another subway homicide: ‘Offer still stands’ | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/
-- [N] Israeli protest against new government turns violent as Eisenkot warns against incitement | NPR | 12-26 | https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement
-- [N] Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away | Fox News | 12-26 | https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away
-- [N] US raises pressure on Cuba amid signs of possible military action | The Hill | 12-27 | https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/
-- [N] Chris Christie continues to tease 2028 run | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/campaigns/presidential/4844972/chris-christie-continues-to-tease-2028-run/
-- [N] Israeli military targets Hezbollah's chief of staff in major strike south of Beirut | Fox News | 12-26 | https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut
-- [N] Trump Says He Will Decide on Cuba Strike in 'Next Couple of Weeks' | Breitbart | 12-27 | https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/
-- [N] Sarah Huckabee Sanders says Republicans must return to ‘conservative roots’ in 2028 | Washington Examiner | 12-27 | https://www.washingtonexaminer.com/news/campaigns/presidential/4844965/sarah-huckabee-sanders-republicans-return-conservative-roots-2028/
-- [N] Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike | The Hill | 12-27 | https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/
-- [N] Chinese Foreign Ministry Magazine Crowns Canada's Mark Carney for New World Order Call | Breitbart | 12-26 | https://www.breitbart.com/politics/2026/12/26/chinese-foreign-ministry-magazine-crowns-canadas-mark-carney-for-new-world-order-call/
-- [N] Nor'easter could disrupt travel as millions head home after Christmas | NPR | 12-26 | https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm
+[NEW] Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign
+  2026-12-28 03:56Z | The Hill (Center)
+  Former White House press secretary Karoline Leavitt stated she believed President Trump is aware of the fact that Americans don't want to se
+  https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/
+[NEW] Americans make tons of time for Harry Potter. But what about the Bible?
+  2026-12-28 05:00Z | Fox News (Lean Right?)
+  Only 17% of Americans surveyed have read the entire Bible, the American Bible Society found, even though Harry Potter fans finish more books
+  https://www.foxnews.com/opinion/americans-make-tons-time-harry-potter-bible
+[NEW] The five most important words in American politics in 2026 will lead us into 2027
+  2026-12-28 05:00Z | Fox News (Lean Right?)
+  A Fox News poll found just 11% of voters felt they were getting ahead financially, as words like "rigged" and "enough" redefined American po
+  https://www.foxnews.com/opinion/five-most-important-words-american-politics-2026-lead-us-2027
+[NEW] School choice movement must learn some huge lessons from Texas defeat
+  2026-12-28 05:00Z | Fox News (Lean Right?)
+  Texas' $1 billion Texas Education Freedom voucher program faces outright repeal bills and a veto threat after Democrats won the Texas House.
+  https://www.foxnews.com/opinion/school-choice-movement-must-learn-huge-lessons-texas-defeat
+- [N] Hospitals race to reach patients who could lose Medicaid coverage | CBS News | 12-28 | https://www.cbsnews.com/news/medicaid-work-requirements-hospitals-health-coverage/
+- [N] Doctors describe their own distress trying to treat immigrant patients fearful of ICE | NPR | 12-28 | https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury
+- [N] How botched executions and a firing squad defined the death penalty in 2026 | NPR | 12-28 | https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions
+- [N] Crime keeps falling. Researchers are studying ways to keep it that way | NPR | 12-28 | https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines
+- [N] AI dominates news headlines in 2026 | Washington Examiner | 12-28 | https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/
+- [N] High schools are for children, not immigrant men | Washington Examiner | 12-28 | https://www.washingtonexaminer.com/opinion/editorials/4843540/high-schools-for-children-not-immigrant-men/
+- [N] Our World: The week of Dec. 28, 2026 | Christian Science Monitor | 12-28 | https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain?icid=rss
+- [N] A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade | PBS NewsHour | 12-28 | https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade
+- [N] Nor'easter could cause another holiday travel headache | CBS News | 12-28 | https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/
+- [N] J.D. Vance sent Iran fresh talks proposal, reports say | CBS News | 12-28 | https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/
+- [N] Trump says U.S. has launched strikes on Cuba after months of rising tensions | PBS NewsHour | 12-28 | https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions
+- [N] Trump Announces Precision U.S. Missile Strike on Cuba | Breitbart | 12-28 | https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/
+- [N] Trump announces ‘precision strike’ against Cuban military targets | Washington Examiner | 12-28 | https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/
+- [N] The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke | The Dispatch | 12-28 | https://thedispatch.com/podcast/remnant/the-czars-were-very-lenient-actually-interview-charles-c-w-cooke/
+- [N] What Mattered in National Security in 2026 | The Dispatch | 12-28 | https://thedispatch.com/article/national-security-2026-year-in-review/
+- [N] Can Gen Z Fall in Love? | The Dispatch | 12-28 | https://thedispatch.com/article/gen-z-love-marriage/
 
-## government (8)
-[NEW] Today in Supreme Court History: December 26, 1907
-  2026-12-26 12:00Z | Reason (Lean Right?)
-  12/26/1907: Lonzo Bailey entered into written labor contract with the Riverside Corporation. This contract gave rise to Bailey v. Alabama… T
-  https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
+## government (5)
+[NEW] Today in Supreme Court History: December 27, 1771
+  2026-12-27 12:00Z | Reason (Lean Right?)
+  12/27/1771: Justice William Johnson's birthday. The post Today in Supreme Court History: December 27, 1771 appeared first on Reason.com.
+  https://reason.com/volokh/2026/12/27/today-in-supreme-court-history-december-27-1771-9/
+[NEW] 5 Unexpected Ways Nationalism Made Your Life Worse This Year
+  2026-12-27 12:00Z | Reason (Lean Right?)
+  The government has used alleged foreign threats to ban everyday goods, impose hidden taxes, and scare away tourism.
+  https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/
 [NEW] Open Thread
-  2026-12-27 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
+  2026-12-28 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
   What’s on your mind?
+  https://reason.com/volokh/2026/12/28/open-thread-432/
   https://reason.com/volokh/2026/12/27/open-thread-431/
-  https://reason.com/volokh/2026/12/26/open-thread-430/
-[NEW] Incoming Democratic Congress raises hopes for bipartisan immigration package
-  2026-12-26 13:00Z | North Dakota Monitor (Not rated)
-  WASHINGTON — A bipartisan pair of House members plan to reintroduce their comprehensive immigration package at the dawn of the new Congress 
-  https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/
-[NEW] The 1st Amendment Right To Record Police Had 1 of Its Most Significant Years Ever in 2026
-  2026-12-26 12:30Z | Reason (Lean Right?)
-  Americans exercised their right to film the police like never before in 2026, despite threats, intimidation, and violence from the federal g
-  https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/
-- [S] Medicaid, hospital mergers and ICE data: 2026 year in review | Minnesota Reformer | 12-25 | https://minnesotareformer.com/2026/12/25/medicaid-hospital-mergers-and-ice-data-2026-year-in-review/
-- [S] North Dakota Monitor’s top photos of 2026 | North Dakota Monitor | 12-25 | https://northdakotamonitor.com/2026/12/25/north-dakota-monitors-top-photos-of-2026/
-- [S] Forget the donor calls. The big 2028 conversations are happening at home. | Politico Politics | 12-25 | https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079
-- [S] The nation’s cartoonists on the week in politics | Politico Politics | 12-25 | https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303
+[NEW] As federal disaster support wanes, emergency managers seek more state money
+  2026-12-27 13:00Z | North Dakota Monitor (Not rated)
+  As the Trump administration pulls back federal support for disaster response, some emergency managers are pushing for more funding in state 
+  https://northdakotamonitor.com/2026/12/27/repub/as-federal-disaster-support-wanes-emergency-managers-seek-more-state-money/
+- [S] Incoming Democratic Congress raises hopes for bipartisan immigration package | North Dakota Monitor | 12-26 | https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/
 
 ## economics (3)
 [SEEN SINCE 2026-12-24] Who Pays, Who Gains: Our Top Five Posts of 2026
@@ -71,14 +68,28 @@ Untold digest file: front. Built 2026-12-27 09:55Z. Sections: news, government, 
   The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in differen
   https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
 
-## defense (2)
-[NEW] US Navy ship spotted off Cuba as fears of military strike mount
-  2026-12-26 18:58Z | Defense News (Center?)
-  The expeditionary mobile base USS Hershel "Woody" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a c
-  https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/
-[SEEN SINCE 2026-12-26] Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!
-  2026-12-26 03:36Z | Defense One (Not rated)
+## defense (5)
+[NEW] 2026 in review: Army
+  2026-12-27 06:00Z | Defense One (Not rated)
   
-  https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/
+  https://www.defenseone.com/policy/2026/12/2026-review-army/417991/
+[NEW] Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action
+  2026-12-28 08:30Z | War on the Rocks (Not rated)
+  Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school
+  https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/
+[NEW] Trump says US hit military targets in Cuba
+  2026-12-28 10:10Z | Defense News (Center?); KFGO (Fargo) (Not rated)
+  President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long
+  https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/
+  https://kfgo.com/2026/12/28/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons/
+[NEW] 2026 in review: Tech
+  2026-12-26 06:00Z | Defense One (Not rated)
+  
+  https://www.defenseone.com/technology/2026/12/2026-review-tech/417990/
+- [S] US Navy ship spotted off Cuba as fears of military strike mount | Defense News | 12-26 | https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/
 
-## law (0)
+## law (1)
+[NEW] Rewarding Bad Behavior — See Generally
+  2026-12-27 23:00Z | Above the Law (Lean Left?)
+  Contempt Pay: Acting Deputy Attorney General Trent McCotter announces bonuses for DOJ lawyers whose actions get them chewed out by judges. B
+  https://abovethelaw.com/2026/12/rewarding-bad-behavior-see-generally/
