@@ -1,50 +1,50 @@
-Untold digest file: science. Built 2026-12-28 10:19Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-29 10:08Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## science (18)
-[NEW] Quantum science and technology: highlights of 2026
-  2026-12-28 10:00Z | Physics World (Center?)
-  How are things looking in the quantum world? Margaret Harris casts an eye over a few of the year's most interesting developments The post Qu
-  https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/
-[NEW] Particle and nuclear physics: highlights of 2026
-  2026-12-27 10:00Z | Physics World (Center?)
-  New type of radioactive decay and antimatter spectroscopy are amongst our favourites The post Particle and nuclear physics: highlights of 20
-  https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/
-[NEW] Reverse-Engineering an Ultra-Optimized Panel Voltage Meter
-  2026-12-28 09:00Z | Hackaday (Not rated)
-  Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had 
-  https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/
-[NEW] Floptini: USB Floppy Controller on a Pico 2
-  2026-12-28 06:00Z | Hackaday (Not rated)
-  The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as 
-  https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/
-- [N] Hackaday Links: December 27, 2026 | Hackaday | 12-28 | https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/
+[NEW] Medical physics and biotechnology: highlights of 2026
+  2026-12-29 10:00Z | Physics World (Center?)
+  A look back at some of the year’s physics-based healthcare innovations The post Medical physics and biotechnology: highlights of 2026 appear
+  https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/
+[NEW] Windows on ARM? Try ’98 on Apple Silicon
+  2026-12-29 09:00Z | Hackaday (Not rated)
+  Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– bu
+  https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/
+[NEW] Firing a Marx Generator with a Laser-Triggered Spark Gap
+  2026-12-28 21:00Z | Hackaday (Not rated)
+  To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses lase
+  https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/
+[NEW] Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials
+  2026-12-28 14:10Z | Phys.org Physics (Center?)
+  Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite
+  https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html
+- [N] Open-Source Laser Powder Bed Fusion Machine | Hackaday | 12-28 | https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/
+- [N] Researchers propose a new method for detecting quantum coherence | Phys.org Physics | 12-28 | https://phys.org/news/2026-12-method-quantum-coherence.html
+- [N] Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion | Phys.org Physics | 12-28 | https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html
+- [N] Brain-Like Computing Is Coming to Consumers in 2027 | IEEE Spectrum | 12-28 | https://spectrum.ieee.org/neuromorphic-gadgets
+- [N] A Flying Wing Jet Speeds Toward a 2027 First Flight | IEEE Spectrum | 12-27 | https://spectrum.ieee.org/jetzero-blended-wing-body
 - [S] CU physicists help build the next big particle physics experiment as construction begins on DUNE | Fermilab news | 12-15 | https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune
+- [S] Quantum science and technology: highlights of 2026 | Physics World | 12-28 | https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/
 - [S] Power-Hungry Data Centers Welcome Analog Chips in 2027 | IEEE Spectrum | 12-26 | https://spectrum.ieee.org/analog-ai-chips
 - [S] Climbing a Molecule’s Vibrational Ladder | Physics (APS) | 12-23 | http://link.aps.org/doi/10.1103/Physics.19.s164
 - [S] A Faster Way to Model the Gravitational-Wave Background | Physics (APS) | 12-23 | http://link.aps.org/doi/10.1103/Physics.19.s168
-- [S] How Current Destroys Superconductivity | Physics (APS) | 12-22 | http://link.aps.org/doi/10.1103/Physics.19.s161
 - [S] The Year Mathematics Changed Forever | Quanta Magazine +1 | 12-23 | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
-- [S] Computer simulations challenge the idea that the womb is completely dark | Phys.org Physics | 12-26 | https://phys.org/news/2026-12-simulations-idea-womb-dark.html
-- [S] IEEE Commemorates 150 Years of the Telephone | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/ieee-150-years-telephone
-- [S] Humanoid Robots Take a Step Back From Legs | IEEE Spectrum | 12-24 | https://spectrum.ieee.org/wheeled-humanoid-robot
 - [S] Return of the little brown bat? | Knowable Magazine | 12-23 | https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome
-- [S] Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling | Quanta Magazine | 12-21 | https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
 - [S] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
 - [S] Could environmental DNA — in air, in dust — help identify those who were at crime scenes? | Knowable Magazine | 12-17 | https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes
 
 ## atom (3)
-[SEEN SINCE 2026-12-25] Emergent Self-Similar Quantum Revivals in Spiral Drives
-  2026-12-24 10:00Z | Physical Review Letters (Center?)
-  Author(s): Xin-Chi Zhou, Liang-Hong Mo, Hongzheng Zhao, and Bastien Lapierre We uncover a distinct form of nonequilibrium temporal order: se
-  http://link.aps.org/doi/10.1103/j166-s7hc
-[SEEN SINCE 2026-12-25] Robustness-Run-Time Trade-Off for Quantum State Transfer
-  2026-12-24 10:00Z | Physical Review Letters (Center?)
-  Author(s): Twesh Upadhyaya, Yifan Hong, T. C. Mooney, and Alexey V. Gorshkov Quantum state transfer is the primitive of transporting an unkn
-  http://link.aps.org/doi/10.1103/15lg-dl56
-[SEEN SINCE 2026-12-25] Coherent Control of Domain-Wall Transport in an Ultracold Bose Gas
-  2026-12-24 10:00Z | Physical Review Letters (Center?)
-  Author(s): O. Farion, M. Pourzand, and J. M. McGuirk Domain walls are carriers of spin transport whose controlled manipulation underlies a w
-  http://link.aps.org/doi/10.1103/54z6-2brt
+[NEW] Novel Approach to Short Baseline Oscillation Searches Using Neutrino Tagging with nuSCOPE
+  2026-12-28 10:00Z | Physical Review Letters (Center?)
+  Author(s): Adrien Blanchet, César Jesús-Valls, Animesh Chatterjee, Stephen Dolan, Pierre Granger, and Laura Munteanu We present the first st
+  http://link.aps.org/doi/10.1103/b11r-j369
+[NEW] Quasibound Rings in the Continuum with Photonic Time Crystals
+  2026-12-28 10:00Z | Physical Review Letters (Center?)
+  Author(s): Haoyu Qin, Weixuan Zhang, Lei Huang, and Xiangdong Zhang Trapping electromagnetic waves in open systems plays an important role i
+  http://link.aps.org/doi/10.1103/vfnr-8rh4
+[NEW] High Fidelity Photon-Photon Gates by Scattering off a Two-Level Quantum Emitter
+  2026-12-28 10:00Z | Physical Review Letters (Center?)
+  Author(s): Love A. Pettersson, Victor R. Christiansen, Klaus Mølmer, and Anders S. Sørensen We present a scheme for implementing a high-fide
+  http://link.aps.org/doi/10.1103/szts-rbjy
 
 ## chemistry (1)
 [SEEN SINCE 2026-12-12] DOC Virtual Symposium: Richard Liu and Lara Zetzsche (PharmaBlock)
@@ -53,10 +53,10 @@ Untold digest file: science. Built 2026-12-28 10:19Z. Sections: science, atom, c
   https://www.organicdivision.org/blog/news/doc-virtual-symposium-richard-liu-and-lara-zetzsche-pharmablock/
 
 ## math (13)
-[NEW] New SAIR competition: the Understanding challenge
-  2026-12-04 22:12Z | Terence Tao (Center?)
-  As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December
-  https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/
+[NEW] More posts, letters, talks, petitions, resources
+  2026-12-05 23:00Z | Terence Tao (Center?)
+  Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Asses
+  https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 [SEEN SINCE 2026-12-27] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
@@ -79,26 +79,23 @@ Untold digest file: science. Built 2026-12-28 10:19Z. Sections: science, atom, c
 - [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
 
-## crypto (11)
-[NEW] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
-  2026-12-26 00:17Z | IACR ePrint (Center?)
-  Post-quantum signatures can make quorum certificates expensive to transmit. QUASI is a recently introduced family of post-quantum aggregate 
-  https://eprint.iacr.org/2026/3640
-[NEW] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
-  2026-12-25 17:20Z | IACR ePrint (Center?)
-  In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner'
-  https://eprint.iacr.org/2026/3637
-[NEW] Two-Scalar Signatures from DDH in the Standard Model
-  2026-12-25 15:58Z | IACR ePrint (Center?)
-  We construct a stateless signature scheme whose signatures consist of only two scalars, based on the Decisional Diffie--Hellman (DDH) assump
-  https://eprint.iacr.org/2026/3636
+## crypto (8)
+[NEW] Backdoor in Debian Linux
+  2026-12-28 12:03Z | Schneier on Security (Center?)
+  Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting version
+  https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
 [SEEN SINCE 2026-12-24] Build a cryptographic inventory with Cryptogrep
   2026-12-23 07:00Z | Trail of Bits (Center?)
   Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing C
   https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
-- [S] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California | Schneier on Security | 12-25 | https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
-- [S] A requiem for cryptography research | Cryptographic Engineering (Green) | 12-24 | https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
-- [S] Anthropic’s 222 Cryptography Research Results | Schneier on Security | 12-24 | https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
+[SEEN SINCE 2026-12-26] Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California
+  2026-12-25 22:01Z | Schneier on Security (Center?)
+  Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.
+  https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
+[SEEN SINCE 2026-12-25] A requiem for cryptography research
+  2026-12-24 18:32Z | Cryptographic Engineering (Green) (Center?)
+  I remember the first time I discovered something surprising about the universe. It was seventeen years ago, almost exactly to the day, and i
+  https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 - [S] Escaping the Lean web editor's sandbox | Trail of Bits | 12-22 | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
 - [S] NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Cryptography | 12-18 | https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida
 - [S] NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST Cryptography | 12-17 | https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence

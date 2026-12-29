@@ -1,6 +1,6 @@
-Untold digest file: faithlocal. Built 2026-12-28 10:19Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-29 10:08Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (5)
+## faith (7)
 [SEEN SINCE 2026-12-23] Official notice: LCMS districts (Jan. 2027)
   2026-12-22 16:41Z | LCMS Reporter (Not rated)
   Updates from districts of The Lutheran Church—Missouri Synod.
@@ -17,20 +17,22 @@ Untold digest file: faithlocal. Built 2026-12-28 10:19Z. Sections: faith, local,
   2026-12-28 10:00Z | First Things (Lean Right?)
   In the ​latest installment of the ongoing interview series with contributing editor Mark Bauerlein, Samuel Gregg joins in to discuss his rec
   https://firstthings.com/a-civilization-of-envy-and-enterprise/
+- [S] The Perfect Babe | First Things | 12-28 | https://firstthings.com/the-perfect-babe/
+- [S] The Good Life Requires Children | First Things | 12-28 | https://firstthings.com/the-good-life-requires-children/
 - [S] Review: Ebenezer Scrooge and the Road to Repentance | Lutheran Witness | 12-22 | https://witness.lcms.org/2026/review-ebenezer-scrooge-and-the-road-to-repentance/
 
 ## local (3)
-[NEW] Cuban envoy to Spain condemns US strike, says Cuba will defend itself
-  2026-12-28 09:52Z | KFGO (Fargo) (Not rated)
-  MADRID, Dec 28 (Reuters) - Cuba's ambassador to Spain on Monday described the US military strike against the island announced by President D
-  https://kfgo.com/2026/12/28/cuban-envoy-to-spain-condemns-us-strike-says-cuba-will-defend-itself/
-[NEW] Thai court suspends 25 senators in vote manipulation case
-  2026-12-28 09:47Z | KFGO (Fargo) (Not rated)
-  BANGKOK, Dec 28 (Reuters) - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of
-  https://kfgo.com/2026/12/28/thai-court-suspends-25-senators-in-vote-manipulation-case/
-[NEW] Italy set to approve Ukraine aid decree, may hold off military supplies
-  2026-12-28 09:39Z | KFGO (Fargo) (Not rated)
-  ROME, Dec 28 (Reuters) - Italy's cabinet is set to approve a decree allowing it to continue sending aid to Ukraine through 2027, the leader 
-  https://kfgo.com/2026/12/28/italy-set-to-approve-ukraine-aid-decree-may-hold-off-military-supplies/
+[NEW] South Korea says 398,000 foreigners’ personal information leaked in website hacks
+  2026-12-29 09:59Z | KFGO (Fargo) (Not rated)
+  SEOUL, Dec 29 (Reuters) - South Korea's Ministry of Justice said on Tuesday that personal information from roughly 398,000 foreign nationals
+  https://kfgo.com/2026/12/29/south-korea-says-398000-foreigners-personal-information-leaked-in-website-hacks/
+[NEW] US regulator expands Tesla door handle probe to 3.7 million vehicles
+  2026-12-29 09:48Z | KFGO (Fargo) (Not rated)
+  Dec 29 (Reuters) - The US auto safety regulator has escalated a probe into Tesla door handles that can trap occupants, covering an estimated
+  https://kfgo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/
+[NEW] Finland buys $85 million anti-drone radar system after airspace incursions
+  2026-12-29 09:25Z | KFGO (Fargo) (Not rated)
+  OSLO, Dec 29 (Reuters) - Finland is buying an anti-drone radar system for about 80 million ($85.34 million) from Dutch supplier Robin Radar 
+  https://kfgo.com/2026/12/29/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions/
 
 ## health (0)

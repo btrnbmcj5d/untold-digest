@@ -1,128 +1,126 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] Fedorchak Hosts Farm Bill Roundtable Today
-  2026-12-28 07:27Z | Red River Farm Network (Not rated)
-  North Dakota Representative Julie Fedorchak is hosting a farm bill roundtable event this afternoon in Fargo. In addition to farm[more] The p
-  https://www.rrfn.com/2026/12/28/fedorchak-hosts-farm-bill-roundtable-today/
+(government) [NEW] North Dakota Public Service Commissioner Christmann injured in ranch accident
+  2026-12-28 22:53Z | North Dakota Monitor (Not rated)
+  The chair of North Dakota’s public utilities commission is recovering from injuries he sustained more than a week ago in a ranch accident re
+  https://northdakotamonitor.com/2026/12/28/north-dakota-public-service-commissioner-christmann-injured-in-ranch-accident/
 
-(agriculture) [NEW] SD Corn Comments
-  2026-12-28 09:41Z | Red River Farm Network (Not rated)
-  In the final edition of South Dakota Corn Comments for the year, we hear from South Dakota Corn Growers Association[more] The post SD Corn C
-  https://www.rrfn.com/2026/12/28/sd-corn-comments-347/
+(government) [NEW] North Dakota township enacts data center moratorium but proposed project still alive
+  2026-12-28 20:38Z | North Dakota Monitor (Not rated)
+  MAPLETON, N.D. — A Cass County township on Monday passed a moratorium on data centers. However, the permitting process will proceed on one p
+  https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/
 
-(science) [NEW] Quantum science and technology: highlights of 2026
-  2026-12-28 10:00Z | Physics World (Center?)
-  How are things looking in the quantum world? Margaret Harris casts an eye over a few of the year's most interesting developments The post Qu
-  https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/
+(defense) [NEW] Pentagon offers $300K prize for interceptors to destroy jet-powered drones
+  2026-12-28 21:02Z | Defense News (Center?)
+  The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.
+  https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/
 
-(crypto) [NEW] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
-  2026-12-26 00:17Z | IACR ePrint (Center?)
-  Post-quantum signatures can make quorum certificates expensive to transmit. QUASI is a recently introduced family of post-quantum aggregate 
-  https://eprint.iacr.org/2026/3640
+(supplychain) [NEW] Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027
+  2026-12-28 19:37Z | FreightWaves (Center?)
+  Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and
+  https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027
 
-(defense) [NEW] 2026 in review: Army
-  2026-12-27 06:00Z | Defense One (Not rated)
+(supplychain) [NEW] Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom
+  2026-12-28 19:00Z | FreightWaves (Center?)
+  Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexi
+  https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom
+
+(agriculture) [NEW] A New Tool for Tough-to-Control Weeds
+  2026-12-28 14:48Z | Red River Farm Network (Not rated)
+  Bayer is introducing a new Group 12 herbicide for corn and soybeans called Convintro. Bayer Field Agronomist Monica Pennewitt says[more] The
+  https://www.rrfn.com/2026/12/28/a-new-tool-for-tough-to-control-weeds/
+
+(government) [NEW] A legislative session and the governor’s race: 2026 year in review
+  2026-12-28 12:00Z | Minnesota Reformer (Lean Left?)
+  The Minnesota Reformer primarily covers statewide policy and politics and covering the Minnesota Legislature is routine for us. Editor Patri
+  https://minnesotareformer.com/2026/12/28/a-legislative-session-and-the-governors-race-2026-year-in-review/
+
+(agriculture) [NEW] Beet Stock Values
+  2026-12-28 15:05Z | Red River Farm Network (Not rated)
+  American Crystal Sugar Company beet stock prices trended higher in the week before Christmas on lower volume. Acres & Shares[more] The post 
+  https://www.rrfn.com/2026/12/28/beet-stock-values-105/
+
+(science) [NEW] Medical physics and biotechnology: highlights of 2026
+  2026-12-29 10:00Z | Physics World (Center?)
+  A look back at some of the year’s physics-based healthcare innovations The post Medical physics and biotechnology: highlights of 2026 appear
+  https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/
+
+(science) [NEW] Windows on ARM? Try ’98 on Apple Silicon
+  2026-12-29 09:00Z | Hackaday (Not rated)
+  Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– bu
+  https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/
+
+(science) [NEW] Firing a Marx Generator with a Laser-Triggered Spark Gap
+  2026-12-28 21:00Z | Hackaday (Not rated)
+  To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses lase
+  https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/
+
+(science) [NEW] Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials
+  2026-12-28 14:10Z | Phys.org Physics (Center?)
+  Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite
+  https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html
+
+(science) [NEW] Open-Source Laser Powder Bed Fusion Machine
+  2026-12-28 18:00Z | Hackaday (Not rated)
+  Although research teams in various labs had been building proprietary 3D printers for commercial applications since the ’80s, it wasn’t unti
+  https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/
+
+(science) [NEW] Researchers propose a new method for detecting quantum coherence
+  2026-12-28 10:40Z | Phys.org Physics (Center?)
+  Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a supe
+  https://phys.org/news/2026-12-method-quantum-coherence.html
+
+(news) [NEW] John Quincy Adams Saw Cuba as an Apple. Trump Is Shaking the Tree.
+  2026-12-29 06:01Z | The Dispatch (Lean Right)
+  Monday’s attack revives an American ambition that dates to Thomas Jefferson.
+  https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/
+
+(government) [NEW] Trump administration asks Supreme Court to intervene in homelessness funding dispute
+  2026-12-28 17:58Z | SCOTUSblog (Not rated)
   
-  https://www.defenseone.com/policy/2026/12/2026-review-army/417991/
+  https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/
 
-(science) [NEW] Particle and nuclear physics: highlights of 2026
-  2026-12-27 10:00Z | Physics World (Center?)
-  New type of radioactive decay and antimatter spectroscopy are amongst our favourites The post Particle and nuclear physics: highlights of 20
-  https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/
-
-(government) [NEW] Today in Supreme Court History: December 27, 1771
-  2026-12-27 12:00Z | Reason (Lean Right?)
-  12/27/1771: Justice William Johnson's birthday. The post Today in Supreme Court History: December 27, 1771 appeared first on Reason.com.
-  https://reason.com/volokh/2026/12/27/today-in-supreme-court-history-december-27-1771-9/
-
-(crypto) [NEW] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
-  2026-12-25 17:20Z | IACR ePrint (Center?)
-  In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner'
-  https://eprint.iacr.org/2026/3637
-
-(crypto) [NEW] Two-Scalar Signatures from DDH in the Standard Model
-  2026-12-25 15:58Z | IACR ePrint (Center?)
-  We construct a stateless signature scheme whose signatures consist of only two scalars, based on the Decisional Diffie--Hellman (DDH) assump
-  https://eprint.iacr.org/2026/3636
-
-(defense) [NEW] Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action
-  2026-12-28 08:30Z | War on the Rocks (Not rated)
-  Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school
-  https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/
-
-(news) [NEW] Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign
-  2026-12-28 03:56Z | The Hill (Center)
-  Former White House press secretary Karoline Leavitt stated she believed President Trump is aware of the fact that Americans don't want to se
-  https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/
-
-(government) [NEW] 5 Unexpected Ways Nationalism Made Your Life Worse This Year
-  2026-12-27 12:00Z | Reason (Lean Right?)
-  The government has used alleged foreign threats to ban everyday goods, impose hidden taxes, and scare away tourism.
-  https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/
-
-(latin) [NEW] RC Bulletin ~ December 27, 2026
-  2026-12-27 18:59Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Statue With Greek Inscriptions Found in Afghanistan The Roman amphitheater in Limoges is being unearthed: the ruins beneath th
-  https://rogueclassicism.com/2026/12/27/rc-bulletin-december-27-2026/
-
-(supplychain) [NEW] Borderlands Mexico: US risks alienating key trade partners
-  2026-12-27 12:00Z | FreightWaves (Center?)
-  Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in
-  https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners
-
-(defense) [NEW] Trump says US hit military targets in Cuba
-  2026-12-28 10:10Z | Defense News (Center?); KFGO (Fargo) (Not rated)
-  President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long
-  https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/
-  https://kfgo.com/2026/12/28/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons/
-
-(government) [NEW] Open Thread
-  2026-12-28 08:00Z | Reason (Lean Right?); Reason (Lean Right?)
-  What’s on your mind?
-  https://reason.com/volokh/2026/12/28/open-thread-432/
-  https://reason.com/volokh/2026/12/27/open-thread-431/
-
-(defense) [NEW] 2026 in review: Tech
-  2026-12-26 06:00Z | Defense One (Not rated)
+(government) [NEW] The Supreme Court’s year of deferring dangerously
+  2026-12-28 15:00Z | SCOTUSblog (Not rated)
   
-  https://www.defenseone.com/technology/2026/12/2026-review-tech/417990/
+  https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/
 
-(news) [NEW] Americans make tons of time for Harry Potter. But what about the Bible?
-  2026-12-28 05:00Z | Fox News (Lean Right?)
-  Only 17% of Americans surveyed have read the entire Bible, the American Bible Society found, even though Harry Potter fans finish more books
-  https://www.foxnews.com/opinion/americans-make-tons-time-harry-potter-bible
+(government) [NEW] Trust in numbers (and in the Supreme Court)
+  2026-12-28 14:30Z | SCOTUSblog (Not rated)
+  
+  https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/
 
-(news) [NEW] The five most important words in American politics in 2026 will lead us into 2027
-  2026-12-28 05:00Z | Fox News (Lean Right?)
-  A Fox News poll found just 11% of voters felt they were getting ahead financially, as words like "rigged" and "enough" redefined American po
-  https://www.foxnews.com/opinion/five-most-important-words-american-politics-2026-lead-us-2027
+(defense) [NEW] Can Trump bomb away Cuba’s drone ambitions?
+  2026-12-28 19:57Z | Defense One (Not rated)
+  Or were Monday’s strikes the first step toward a long, difficult occupation?
+  https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/
 
-(news) [NEW] School choice movement must learn some huge lessons from Texas defeat
-  2026-12-28 05:00Z | Fox News (Lean Right?)
-  Texas' $1 billion Texas Education Freedom voucher program faces outright repeal bills and a veto threat after Democrats won the Texas House.
-  https://www.foxnews.com/opinion/school-choice-movement-must-learn-huge-lessons-texas-defeat
+(defense) [NEW] Army leadership changes, autonomous warfare and the XM30: 2027 preview
+  2026-12-28 20:00Z | Breaking Defense (Not rated)
+  Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 com
+  https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/
 
-(news) [NEW] Hospitals race to reach patients who could lose Medicaid coverage
-  2026-12-28 05:00Z | CBS News (Lean Left?)
-  As more patients are unable to pay their medical bills, hospitals are absorbing the costs. They're worried it'll get a lot worse when Medica
-  https://www.cbsnews.com/news/medicaid-work-requirements-hospitals-health-coverage/
+(defense) [NEW] Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba
+  2026-12-28 18:29Z | Defense News (Center?)
+  The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed 
+  https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/
 
-(news) [NEW] Doctors describe their own distress trying to treat immigrant patients fearful of ICE
-  2026-12-28 05:00Z | NPR (Center)
-  ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed w
-  https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury
+(defense) [NEW] US intelligence flagged Cuba’s drone program before Havana strike, DNI says
+  2026-12-28 11:46Z | Defense One (Not rated)
+  A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.
+  https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/
 
-(news) [NEW] How botched executions and a firing squad defined the death penalty in 2026
-  2026-12-28 05:00Z | NPR (Center)
-  Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public supp
-  https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions
+(defense) [NEW] Trump, Hegseth post about Cuba strikes
+  2026-12-28 14:49Z | Defense News (Center?)
+  U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.
+  https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/
 
-(news) [NEW] Crime keeps falling. Researchers are studying ways to keep it that way
-  2026-12-28 05:00Z | NPR (Center)
-  It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand ho
-  https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines
+(defense) [NEW] From congressional investigations to a new drone command: 2027 preview
+  2026-12-28 14:00Z | Breaking Defense (Not rated)
+  The Department of Defense will also weigh options for a new homeland base in 2027.
+  https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/
 
-(news) [NEW] AI dominates news headlines in 2026
-  2026-12-28 10:00Z | Washington Examiner (Right)
-  It is no secret that artificial intelligence has frequently been at the top of the news cycle this past year, ranging from the expansion of 
-  https://www.washingtonexaminer.com/policy/technology/4834027/ai-dominates-headlines-2026/
+(defense) [NEW] 2026 in review: Navy
+  2026-12-28 06:00Z | Defense One (Not rated)
+  
+  https://www.defenseone.com/policy/2026/12/2026-review-navy/417992/
