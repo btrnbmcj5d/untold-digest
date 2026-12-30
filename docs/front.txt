@@ -1,68 +1,74 @@
-Untold digest file: front. Built 2026-12-29 10:08Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2026-12-30 10:03Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] John Quincy Adams Saw Cuba as an Apple. Trump Is Shaking the Tree.
-  2026-12-29 06:01Z | The Dispatch (Lean Right)
-  Monday’s attack revives an American ambition that dates to Thomas Jefferson.
-  https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/
-[NEW] Sanders worries Trump’s Cuba strikes gave ‘green light’ to Russia and China
-  2026-12-29 04:09Z | Washington Examiner (Right)
-  Sen. Bernie Sanders (I-VT) expressed concern that President Donald Trump may have emboldened Russia and China to invade Poland and Taiwan, r
-  https://www.washingtonexaminer.com/news/senate/4846375/bernie-sanders-trump-cuba-strikes-russia-china/
-[NEW] The US saw bonds of community tested – and strengthened – in 2026
-  2026-12-29 05:00Z | Christian Science Monitor (Center)
-  As Americans were navigating political and technological frictions, our news pages also highlighted friendship, shared values, and collectiv
-  https://www.csmonitor.com/USA/Society/2026/1229/2026-news-community-progress?icid=rss
-[NEW] Red Cross deal renews scrutiny over Trump's presidential library foundation donations
-  2026-12-29 05:00Z | NPR (Center)
-  Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs an
-  https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny
-- [N] What the first Muslim U.S. senator will mean to these American Muslims | NPR | 12-29 | https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims
-- [N] In Memoriam 2026: The Musicians We Lost | NPR | 12-29 | https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost
-- [N] The Cold War didn’t end | Washington Examiner | 12-29 | https://www.washingtonexaminer.com/op-eds/4845678/cold-war-never-ended-us-fight-communism/
-- [N] Public deserves to know what Trump’s Cuba strategy is | Washington Examiner | 12-29 | https://www.washingtonexaminer.com/opinion/editorials/4845748/americans-deserve-to-know-trump-cuba-strategy/
-- [N] Inside the $200 million Texas facility helping NASA prepare to build a home on the moon | Fox News | 12-29 | https://www.foxnews.com/science/inside-200-million-texas-facility-helping-nasa-prepare-build-home-moon
-- [N] Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana | Fox News | 12-29 | https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana
-- [N] WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats | Fox News | 12-29 | https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats
-- [N] Trump claims "new and deadly threat" led to U.S. strikes on Cuba | CBS News | 12-29 | https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/
-- [N] Putin says Russian missile crossed into Finland unintentionally | CBS News | 12-29 | https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/
-- [N] Is the Roberts Court Really Overturning Precedent? | The Dispatch | 12-29 | https://thedispatch.com/podcast/advisoryopinions/is-the-roberts-court-really-overturning-precedent/
-- [N] What Mattered in Politics in 2026 | The Dispatch | 12-29 | https://thedispatch.com/article/politics-2026-year-in-review/
-- [N] South Florida reactions to U.S. military strike in Cuba | CBS News | 12-28 | https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/
-- [N] Greene says Trump has 'blown it' for future of GOP, calls him 'complete narcissist' | The Hill | 12-29 | https://thehill.com/homenews/administration/6305256-marjorie-taylor-greene-donald-trump-cuba-2028/
-- [N] White House Says Iran Used Cuba for ‘Hostile Activity’ Against U.S. — Cites Reports of Iranian Attack Drones | Breitbart | 12-29 | https://www.breitbart.com/politics/2026/12/28/white-house-iran-used-cuba-hostile-activity-u-s/
-- [N] Bruner: Cuba Is Beijing's Closest Outpost | Breitbart | 12-29 | https://www.breitbart.com/clips/2026/12/28/bruner-cuba-is-beijings-closest-outpost/
-- [N] Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee | The Hill | 12-29 | https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/
+[NEW] Trump’s deference to China puts American security at risk
+  2026-12-30 10:00Z | Washington Examiner (Right)
+  President Donald Trump may view his recent comments on Taiwan as a harmless acknowledgment of geographic reality or an olive branch to Chine
+  https://www.washingtonexaminer.com/opinion/editorials/4846538/trump-deference-china-american-security-risk/
+[NEW] Here are the four big items on the Democrats’ healthcare agenda for 2027
+  2026-12-30 10:00Z | Washington Examiner (Right)
+  The incoming Democratic leadership in Congress has made a sweeping set of promises on healthcare reform for the first days of the new legisl
+  https://www.washingtonexaminer.com/policy/healthcare/4846778/four-big-items-democrats-healthcare-agenda-2027/
+[NEW] Trump’s Cuba strikes raise the stakes for Vance, Rubio, and DeSantis in 2028
+  2026-12-30 10:00Z | Washington Examiner (Right)
+  President Donald Trump‘s decision to strike Cuban military targets this week has injected a new foreign policy question into the emerging 20
+  https://www.washingtonexaminer.com/news/white-house/4847006/trump-cuba-strikes-vance-rubio-desantis-2028/
+[NEW] Trump says U.S. is having "extremely good talks" with Cuba
+  2026-12-30 04:59Z | CBS News (Lean Left?)
+  President Trump said Cuban weapons presented a "new and deadly threat" to the U.S., although he later said intelligence did not indicate an 
+  https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/
+- [N] Morning news brief | NPR | 12-30 | https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief
+- [N] Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare | Fox News | 12-30 | https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare
+- [N] Why Can’t We Have Nice Things? | Interview: Nicholas Bagley | The Dispatch | 12-30 | https://thedispatch.com/podcast/remnant/why-cant-we-have-nice-things-interview-nicholas-bagley/
+- [N] The Dispatch Podcast’s Favorites of 2026 | The Dispatch | 12-30 | https://thedispatch.com/podcast/dispatch-podcast/the-dispatch-podcasts-favorites-of-2026-2/
+- [N] Monster storms take aim at California with huge amounts of rain and snow possible | NPR | 12-30 | https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california
+- [N] What Mattered in Economics in 2026 | The Dispatch | 12-30 | https://thedispatch.com/article/economics-2026-year-in-review/
+- [N] Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional | Fox News | 12-30 | https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional
+- [N] Officials say storm could force decision on whether to postpone Rose Parade | CBS News | 12-30 | https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/
+- [N] Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants | Fox News | 12-29 | https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants
+- [N] Elizabeth Holmes's new legal team has past ties to Trump | The Hill | 12-30 | https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/
+- [N] ICE Arrests Six Illegal Alien Child Sex Offenders over Christmas Weekend | Breitbart | 12-30 | https://www.breitbart.com/immigration/2026/12/29/ice-arrests-child-rapists-molesters-six-states-christmas-weekend/
+- [N] North Carolina Public School District Accused of 'Coup-Like Tactics' in Audit | Breitbart | 12-30 | https://www.breitbart.com/education/2026/12/29/north-carolina-public-school-district-accused-of-coup-like-tactics-in-audit/
+- [N] Haley criticizes President Trump for military strikes against Cuba | The Hill | 12-30 | https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/
+- [N] Voters said no to data centers. Now SpaceX is launching them into space. | The Hill | 12-30 | https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/
+- [N] Report: Trump Was Briefed on Israeli Intelligence Warning Iranian Drones in Cuba Could Target Mar-a-Lago | Breitbart | 12-30 | https://www.breitbart.com/politics/2026/12/29/report-trump-was-briefed-on-israeli-intelligence-warning-iranian-drones-in-cuba-could-target-mar-a-lago/
+- [N] Paid early access to Trump posts likely unconstitutional, judge says | CBS News | 12-29 | https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/
 
-## government (14)
-[NEW] North Dakota Public Service Commissioner Christmann injured in ranch accident
-  2026-12-28 22:53Z | North Dakota Monitor (Not rated)
-  The chair of North Dakota’s public utilities commission is recovering from injuries he sustained more than a week ago in a ranch accident re
-  https://northdakotamonitor.com/2026/12/28/north-dakota-public-service-commissioner-christmann-injured-in-ranch-accident/
-[NEW] North Dakota township enacts data center moratorium but proposed project still alive
-  2026-12-28 20:38Z | North Dakota Monitor (Not rated)
-  MAPLETON, N.D. — A Cass County township on Monday passed a moratorium on data centers. However, the permitting process will proceed on one p
-  https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/
-[NEW] A legislative session and the governor’s race: 2026 year in review
-  2026-12-28 12:00Z | Minnesota Reformer (Lean Left?)
-  The Minnesota Reformer primarily covers statewide policy and politics and covering the Minnesota Legislature is routine for us. Editor Patri
-  https://minnesotareformer.com/2026/12/28/a-legislative-session-and-the-governors-race-2026-year-in-review/
-[NEW] Trump administration asks Supreme Court to intervene in homelessness funding dispute
-  2026-12-28 17:58Z | SCOTUSblog (Not rated)
+## government (16)
+[NEW] More Theodore Roosevelt artifacts to come to North Dakota – a suit is first
+  2026-12-29 21:34Z | North Dakota Monitor (Not rated)
+  U.S. Sen. John Hoeven and other officials on Tuesday unveiled a suit worn by Theodore Roosevelt, the first of various artifacts set to be di
+  https://northdakotamonitor.com/2026/12/29/more-theodore-roosevelt-artifacts-to-come-to-north-dakota-a-suit-is-first/
+[NEW] The Supreme Court and Indian country criminal jurisdiction: Part 1 of 3
+  2026-12-29 15:00Z | SCOTUSblog (Not rated)
   
-  https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/
-- [N] The Supreme Court’s year of deferring dangerously | SCOTUSblog | 12-28 | https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/
-- [N] Trust in numbers (and in the Supreme Court) | SCOTUSblog | 12-28 | https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/
-- [N] Trump threatens more US strikes against Cuba as Dems slam overnight attack | North Dakota Monitor +1 | 12-28 | https://northdakotamonitor.com/2026/12/28/repub/trump-announces-us-strike-against-cuba-to-eliminate-drone-and-missile-program/
-- [N] Brickbat: False Report | Reason | 12-29 | https://reason.com/2026/12/29/brickbat-false-report/
-- [N] Open Thread | Reason | 12-29 | https://reason.com/volokh/2026/12/29/open-thread-433/
-- [N] Potential 2028 Democrats seize on Trump’s Cuba strikes | Politico Politics | 12-28 | https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993
-- [N] ‘A very large wager’: Rubio places a political bet on Cuba | Politico Politics | 12-28 | https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963
-- [N] Misreading Orwell Is Hardly Just a Trumpian Problem | Reason | 12-28 | https://reason.com/2026/12/28/misreading-orwell-is-hardly-just-a-trumpian-problem/
-- [N] Alaska is a mixing zone for potentially dangerous strains of avian influenza | Stateline | 12-28 | https://stateline.org/2026/12/28/repub/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/
-- [N] Meet the 2028 holiday power brokers | Politico Politics | 12-28 | https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222
+  https://www.scotusblog.com/2026/12/the-supreme-court-and-indian-country-criminal-jurisdiction-part-1-of-3/
+[NEW] More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027
+  2026-12-29 20:00Z | Reason (Lean Right?)
+  From minimum wage hikes to mandatory workplace accommodations, a slew of new employment regulations will impose costs on businesses, workers
+  https://reason.com/2026/12/29/more-labor-mandates-fewer-job-opportunities-whats-coming-in-2027/
+[NEW] Brickbat: Better Take the Bus
+  2026-12-30 09:00Z | Reason (Lean Right?)
+  Authorities in San Francisco indicted retired Municipal Transportation Commission employee Sui Gee Tan on numerous charges, including misapp
+  https://reason.com/2026/12/30/brickbat-better-take-the-bus/
+- [N] Open Thread | Reason | 12-30 | https://reason.com/volokh/2026/12/30/open-thread-434/
+- [N] The hard line on softwood lumber: How New Hampshire and Canada arrived at a timber divide | Stateline | 12-29 | https://stateline.org/2026/12/29/repub/the-hard-line-on-softwood-lumber-how-new-hampshire-and-canada-arrived-at-a-timber-divide/
+- [N] Kagan’s and Roberts’ competing visions of presidential power | SCOTUSblog | 12-29 | https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/
+- [N] Trump administration brings battle over homelessness funding to SCOTUS | SCOTUSblog | 12-29 | https://www.scotusblog.com/2026/12/trump-administration-brings-battle-over-homelessness-funding-to-scotus/
+- [N] My early exit from journalism: 2026 year in review | Minnesota Reformer | 12-29 | https://minnesotareformer.com/2026/12/29/my-early-exit-from-journalism-2026-year-in-review/
+- [N] Nearly every state saw naturalized citizenship numbers fall this year | North Dakota Monitor | 12-29 | https://northdakotamonitor.com/2026/12/29/repub/nearly-every-state-saw-naturalized-citizenship-numbers-fall-this-year/
+- [N] What’s next after the Cuba strikes | Politico Politics | 12-29 | https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478
+- [S] North Dakota Public Service Commissioner Christmann injured in ranch accident | North Dakota Monitor | 12-28 | https://northdakotamonitor.com/2026/12/28/north-dakota-public-service-commissioner-christmann-injured-in-ranch-accident/
+- [S] A legislative session and the governor’s race: 2026 year in review | Minnesota Reformer | 12-28 | https://minnesotareformer.com/2026/12/28/a-legislative-session-and-the-governors-race-2026-year-in-review/
+- [S] Potential 2028 Democrats seize on Trump’s Cuba strikes | Politico Politics | 12-28 | https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993
+- [S] ‘A very large wager’: Rubio places a political bet on Cuba | Politico Politics | 12-28 | https://www.politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963
+- [S] Alaska is a mixing zone for potentially dangerous strains of avian influenza | Stateline | 12-28 | https://stateline.org/2026/12/28/repub/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/
 
-## economics (3)
+## economics (4)
+[NEW] Agencies release annual asset-size thresholds under Community Reinvestment Act regulations
+  2026-12-29 19:00Z | Federal Reserve press releases (Not rated)
+  Agencies release annual asset-size thresholds under Community Reinvestment Act regulations
+  https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 [SEEN SINCE 2026-12-24] Who Pays, Who Gains: Our Top Five Posts of 2026
   2026-12-23 12:00Z | Liberty Street Economics (Not rated)
   In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changin
@@ -77,40 +83,40 @@ Untold digest file: front. Built 2026-12-29 10:08Z. Sections: news, government, 
   https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
 
 ## defense (11)
-[NEW] Pentagon offers $300K prize for interceptors to destroy jet-powered drones
-  2026-12-28 21:02Z | Defense News (Center?)
-  The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.
-  https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/
-[NEW] Can Trump bomb away Cuba’s drone ambitions?
-  2026-12-28 19:57Z | Defense One (Not rated)
-  Or were Monday’s strikes the first step toward a long, difficult occupation?
-  https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/
-[NEW] Army leadership changes, autonomous warfare and the XM30: 2027 preview
-  2026-12-28 20:00Z | Breaking Defense (Not rated)
-  Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 com
-  https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/
-[NEW] Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba
-  2026-12-28 18:29Z | Defense News (Center?)
-  The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed 
-  https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/
-- [N] US intelligence flagged Cuba’s drone program before Havana strike, DNI says | Defense One | 12-28 | https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/
-- [N] Trump, Hegseth post about Cuba strikes | Defense News | 12-28 | https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/
-- [N] From congressional investigations to a new drone command: 2027 preview | Breaking Defense | 12-28 | https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/
-- [N] 2026 in review: Navy | Defense One | 12-28 | https://www.defenseone.com/policy/2026/12/2026-review-navy/417992/
-- [N] Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview | Breaking Defense | 12-28 | https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/
-- [N] Most Read Cogs of War Articles of 2026 | War on the Rocks | 12-29 | https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/
-- [S] Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action | War on the Rocks | 12-28 | https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/
+[NEW] DoD wants swarms of X-ray drones to detect nuclear bombs
+  2026-12-29 20:32Z | Defense News (Center?)
+  The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.
+  https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
+[NEW] When the Army’s Next Generation C2 will go big: 2027 preview
+  2026-12-29 20:00Z | Breaking Defense (Not rated)
+  The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.
+  https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/
+[NEW] Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.
+  2026-12-29 17:56Z | Defense News (Center?)
+  Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.
+  https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/
+[NEW] European navies expand drone fleets and autonomous units: 2027 preview
+  2026-12-29 17:00Z | Breaking Defense (Not rated)
+  Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones
+  https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/
+- [N] Bangladesh turns to China for fighter jets to modernize its Air Force | Defense News | 12-29 | https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/
+- [N] Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview | Breaking Defense | 12-29 | https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/
+- [N] 2026 in review: Air Force | Defense One | 12-29 | https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/
+- [N] Launch and funding uncertainty loom over new White House space security strategy | Defense One | 12-30 | https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/
+- [N] From Taboo to Talking Point: The Nordic Nuclear Debate | War on the Rocks | 12-29 | https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/
+- [S] Can Trump bomb away Cuba’s drone ambitions? | Defense One | 12-28 | https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/
+- [S] Most Read Cogs of War Articles of 2026 | War on the Rocks | 12-29 | https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/
 
 ## law (3)
-[NEW] Did Biglaw Ruin Your Christmas? — See Also
-  2026-12-28 23:10Z | Above the Law (Lean Left?)
-  All I Got For Christmas Was This Lousy Doc Review: Did work wreck your three-day weekend? Take our survey. Judge VanDyke Suggests A Workarou
-  https://abovethelaw.com/2026/12/did-biglaw-ruin-your-christmas-see-also/
-[NEW] Even Republicans Have Some Pointed Questions About Cuba Attack
-  2026-12-28 21:58Z | Above the Law (Lean Left?)
-  Questions? They have a few. The post Even Republicans Have Some Pointed Questions About Cuba Attack appeared first on Above the Law .
-  https://abovethelaw.com/2026/12/even-republicans-have-some-pointed-questions-about-cuba-attack/
-[NEW] Hans Gruber Has No Respect For A T14 Law Degree
-  2026-12-28 21:13Z | Above the Law (Lean Left?)
-  The Christmas classic has a shout out to a top law school. The post Hans Gruber Has No Respect For A T14 Law Degree appeared first on Above 
-  https://abovethelaw.com/2026/12/hans-gruber-has-no-respect-for-a-t14-law-degree/
+[NEW] The Legal World’s Naughty And Nice List — See Also
+  2026-12-29 23:06Z | Above the Law (Lean Left?)
+  It’s Time To Choose ATL’s 2026 Lawyer Of The Year: From distinguished to despicable, you choose. Vote here! Don’t Forget To Vote For Your Fa
+  https://abovethelaw.com/2026/12/the-legal-worlds-naughty-and-nice-list-see-also/
+[NEW] Ham On ‘Wry’ And Other Inedible Morsels
+  2026-12-29 22:05Z | Above the Law (Lean Left?)
+  Yes, it has been quite a year. The post Ham On ‘Wry’ And Other Inedible Morsels appeared first on Above the Law .
+  https://abovethelaw.com/2026/12/ham-on-wry-and-other-inedible-morsels-2/
+[NEW] Why 2026 Was The Most Disruptive Year Ever In Legal Tech
+  2026-12-29 21:04Z | Above the Law (Lean Left?)
+  The bulk of that change came in just the last six months, raising the question: What will the next six months bring? The post Why 2026 Was T
+  https://www.lawnext.com/2026/12/why-2026-was-the-most-disruptive-year-ever-in-legal-tech.html

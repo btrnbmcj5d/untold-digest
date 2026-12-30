@@ -1,38 +1,39 @@
-Untold digest file: faithlocal. Built 2026-12-29 10:08Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-30 10:03Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (7)
-[SEEN SINCE 2026-12-23] Official notice: LCMS districts (Jan. 2027)
-  2026-12-22 16:41Z | LCMS Reporter (Not rated)
-  Updates from districts of The Lutheran Church—Missouri Synod.
-  https://reporter.lcms.org/2026/official-notice-lcms-districts-jan-2027/
-[SEEN SINCE 2026-12-23] Free conference on Scripture and its interpretation set for June 2027
-  2026-12-22 19:44Z | LCMS Reporter (Not rated)
-  Pastors and laypeople of the Evangelical Lutheran Synod, The Lutheran Church—Missouri Synod and the Wisconsin Evangelical Lutheran Synod are
-  https://reporter.lcms.org/2026/free-conference-on-scripture-and-its-interpretation-set-for-june-2027/
-[SEEN SINCE 2026-12-23] Official notice: Requests for reinstatement (Jan. 2027)
-  2026-12-22 16:36Z | LCMS Reporter (Not rated)
-  Official notice regarding requests for reinstatement to the ordained or commissioned roster of The Lutheran Church—Missouri Synod.
-  https://reporter.lcms.org/2026/official-notice-requests-for-reinstatement-jan-2027/
-[SEEN SINCE 2026-12-25] A Civilization of Envy and Enterprise
-  2026-12-28 10:00Z | First Things (Lean Right?)
-  In the ​latest installment of the ongoing interview series with contributing editor Mark Bauerlein, Samuel Gregg joins in to discuss his rec
-  https://firstthings.com/a-civilization-of-envy-and-enterprise/
-- [S] The Perfect Babe | First Things | 12-28 | https://firstthings.com/the-perfect-babe/
-- [S] The Good Life Requires Children | First Things | 12-28 | https://firstthings.com/the-good-life-requires-children/
-- [S] Review: Ebenezer Scrooge and the Road to Repentance | Lutheran Witness | 12-22 | https://witness.lcms.org/2026/review-ebenezer-scrooge-and-the-road-to-repentance/
+## faith (8)
+[NEW] The Mission Hospital Love Boat
+  2026-12-30 09:00Z | Christianity Today (Center?)
+  Kate Pitchford was in Senegal—4,000 miles from home—and someone had taken her phone. Fortunately, she was accompanied by a small team while 
+  https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/
+[NEW] Evangelist to Furries and Frat Bros Alike
+  2026-12-30 09:00Z | Christianity Today (Center?)
+  What do furries, frat bros, Mormons, and Satanists have in common? Bryce Crawford is sharing the gospel with them. The strategy is simple: T
+  https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
+[NEW] Fragments of the Year Just Past
+  2026-12-30 06:00Z | First Things (Lean Right?)
+  This being my last weekly column of 2026, a few previously unremarked matters require attention. Mourning two great churchmen. Catholicism l
+  https://firstthings.com/fragments-of-the-year-just-past/
+[NEW] The Disappearance of Dorothy Arnold
+  2026-12-30 09:00Z | Christianity Today (Center?)
+  In the winter of 1910, two weeks before Christmas, a New York socialite named Dorothy Arnold went missing. The 25-year-old heiress had gone 
+  https://www.christianitytoday.com/2026/12/disappearance-dorothy-arnold/
+- [N] Our Most Popular Articles of 2026 | First Things | 12-29 | https://firstthings.com/our-most-popular-articles-of-2026/
+- [N] Death by Organ Donation | First Things | 12-29 | https://firstthings.com/death-by-organ-donation/
+- [S] CONGREGATIONAL ANNIVERSARIES (January 2027) | LCMS Reporter | 12-23 | https://reporter.lcms.org/2026/congregational-anniversaries-january-2027/
+- [S] In Memoriam (January 2027) | LCMS Reporter | 12-23 | https://reporter.lcms.org/2026/in-memoriam-january-2027/
 
 ## local (3)
-[NEW] South Korea says 398,000 foreigners’ personal information leaked in website hacks
-  2026-12-29 09:59Z | KFGO (Fargo) (Not rated)
-  SEOUL, Dec 29 (Reuters) - South Korea's Ministry of Justice said on Tuesday that personal information from roughly 398,000 foreign nationals
-  https://kfgo.com/2026/12/29/south-korea-says-398000-foreigners-personal-information-leaked-in-website-hacks/
-[NEW] US regulator expands Tesla door handle probe to 3.7 million vehicles
-  2026-12-29 09:48Z | KFGO (Fargo) (Not rated)
-  Dec 29 (Reuters) - The US auto safety regulator has escalated a probe into Tesla door handles that can trap occupants, covering an estimated
-  https://kfgo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/
-[NEW] Finland buys $85 million anti-drone radar system after airspace incursions
-  2026-12-29 09:25Z | KFGO (Fargo) (Not rated)
-  OSLO, Dec 29 (Reuters) - Finland is buying an anti-drone radar system for about 80 million ($85.34 million) from Dutch supplier Robin Radar 
-  https://kfgo.com/2026/12/29/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions/
+[NEW] UND on the International Stage: December 29, 2026
+  2026-12-30 09:56Z | KFGO (Fargo) (Not rated)
+  GRAND FORKS, N.D. (UND Athletics)- It was the penultimate day of group play for the tetrad of current and future Fighting Hawks at the 2027 
+  https://kfgo.com/2026/12/30/und-on-the-international-stage-december-29-2026/
+[NEW] Belgian and Dutch banks continue to limit services due to cyber threats
+  2026-12-30 09:33Z | KFGO (Fargo) (Not rated)
+  AMSTERDAM, Dec 30 (Reuters) - Belgian bank Degroof Petercam and Dutch lender NIBC kept access to online services suspended for a second day 
+  https://kfgo.com/2026/12/30/belgian-and-dutch-banks-continue-to-limit-services-due-to-cyber-threats/
+[NEW] Italy business confidence rises in December, consumer morale unexpectedly falls
+  2026-12-30 09:32Z | KFGO (Fargo) (Not rated)
+  ROME, Dec 30 (Reuters) - Italian business confidence rose in December but consumer morale declined unexpectedly, national statistics bureau 
+  https://kfgo.com/2026/12/30/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls/
 
 ## health (0)

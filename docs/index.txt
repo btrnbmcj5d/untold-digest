@@ -1,10 +1,10 @@
-Untold digest 2026-12-29. Read top.txt first (best items from every desk), then only the group files a desk needs; status.txt shows broken or stale feeds.
+Untold digest 2026-12-30. Read top.txt first (best items from every desk), then only the group files a desk needs; status.txt shows broken or stale feeds.
 top.txt
-front.txt  news 20, government 14, economics 3, defense 11, law 3
-science.txt  science 18, atom 3, chemistry 1, math 13, crypto 8
-work.txt  concrete 4, supplychain 3, business 1, agriculture 3
-faithlocal.txt  faith 7, local 3, health 0
-letters.txt  poetry 3, deepdives 3, latin 1
+front.txt  news 20, government 16, economics 4, defense 11, law 3
+science.txt  science 14, atom 8, chemistry 4, math 13, crypto 11
+work.txt  concrete 4, supplychain 4, business 2, agriculture 3
+faithlocal.txt  faith 8, local 3, health 0
+letters.txt  poetry 5, deepdives 3, latin 2
 blindspots.txt
 status.txt
 watch.txt (changed watched pages)

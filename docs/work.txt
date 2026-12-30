@@ -1,4 +1,4 @@
-Untold digest file: work. Built 2026-12-29 10:08Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-30 10:03Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## concrete (4)
 [SEEN SINCE 2026-12-17] Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order
@@ -18,36 +18,44 @@ Untold digest file: work. Built 2026-12-29 10:08Z. Sections: concrete, supplycha
   Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions
   https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 
-## supplychain (3)
-[NEW] Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027
-  2026-12-28 19:37Z | FreightWaves (Center?)
-  Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and
-  https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027
-[NEW] Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom
-  2026-12-28 19:00Z | FreightWaves (Center?)
-  Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexi
-  https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom
-[NEW] Police link truck driver to $1.27M in cargo theft reports across six states
-  2026-12-28 19:42Z | FreightWaves (Center?)
-  A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police
-  https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states
+## supplychain (4)
+[NEW] Battery boom drives overhaul of US hazmat transport rules
+  2026-12-29 20:02Z | FreightWaves (Center?)
+  Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating proce
+  https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules
+[NEW] FAA fines freighter operator 21 Air for lax drug and alcohol testing
+  2026-12-29 20:04Z | FreightWaves (Center?)
+  The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five 
+  https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing
+[NEW] Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard
+  2026-12-29 21:55Z | FreightWaves (Center?)
+  Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovere
+  https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard
+[NEW] UniUni winding down business, owes Gofo over $34M
+  2026-12-29 13:06Z | Supply Chain Dive (Center?)
+  The parcel carrier has already ceased U.S. operations as competitor Gofo works to retrieve and deliver stranded packages.
+  https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/
 
-## business (1)
-[NEW] DOL finalizes rule restricting joint employment liability
+## business (2)
+[NEW] Sweetgreen steps up customization with celeb-backed marketing
+  2026-12-29 09:00Z | Marketing Dive (Center?)
+  Tie-ups with Tinashe and Law Roach are an opportunity to broaden awareness with younger audiences, says Chief Commercial Officer Zipporah Al
+  https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/
+[SEEN SINCE 2026-12-29] DOL finalizes rule restricting joint employment liability
   2026-12-28 10:26Z | HR Dive (Center?)
   The rule revives an ill-fated regulatory effort from the first Trump administration.
   https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/
 
 ## agriculture (3)
-[NEW] A New Tool for Tough-to-Control Weeds
-  2026-12-28 14:48Z | Red River Farm Network (Not rated)
-  Bayer is introducing a new Group 12 herbicide for corn and soybeans called Convintro. Bayer Field Agronomist Monica Pennewitt says[more] The
-  https://www.rrfn.com/2026/12/28/a-new-tool-for-tough-to-control-weeds/
-[NEW] Beet Stock Values
-  2026-12-28 15:05Z | Red River Farm Network (Not rated)
-  American Crystal Sugar Company beet stock prices trended higher in the week before Christmas on lower volume. Acres & Shares[more] The post 
-  https://www.rrfn.com/2026/12/28/beet-stock-values-105/
-[NEW] Dairy Demand Drives High-Oleic Soybean Expansion
-  2026-12-28 14:55Z | Red River Farm Network (Not rated)
-  Pioneer Plenish high-oleic soybeans were introduced in 2010, delivering a healthier oil profile for the consumer market. A new market[more] 
-  https://www.rrfn.com/2026/12/28/dairy-demand-drives-high-oleic-soybean-expansion/
+[NEW] Alemadi Moves to ND Corn Council
+  2026-12-29 19:29Z | Red River Farm Network (Not rated)
+  Shireen Alemadi has joined the North Dakota Corn Utilization Council as our new education and engagement specialist. Alemadi spent five[more
+  https://www.rrfn.com/2026/12/29/alemadi-moves-to-nd-corn-council/
+[NEW] Brazilian Weather Takes Center Stage
+  2026-12-29 19:16Z | Red River Farm Network (Not rated)
+  Northern Brazil’s soybean production areas will likely face at least another week of hot, dry weather. Northern Ag President Jody[more] The 
+  https://www.rrfn.com/2026/12/29/brazilian-weather-takes-center-stage/
+[NEW] A Win for Specialty Crops
+  2026-12-29 19:19Z | Red River Farm Network (Not rated)
+  Northland Potato Growers Association Executive Director Gary Shields is pleased with the recognition specialty crops received in the new far
+  https://www.rrfn.com/2026/12/29/a-win-for-specialty-crops/

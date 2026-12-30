@@ -1,126 +1,129 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] North Dakota Public Service Commissioner Christmann injured in ranch accident
-  2026-12-28 22:53Z | North Dakota Monitor (Not rated)
-  The chair of North Dakota’s public utilities commission is recovering from injuries he sustained more than a week ago in a ranch accident re
-  https://northdakotamonitor.com/2026/12/28/north-dakota-public-service-commissioner-christmann-injured-in-ranch-accident/
+(agriculture) [NEW] Alemadi Moves to ND Corn Council
+  2026-12-29 19:29Z | Red River Farm Network (Not rated)
+  Shireen Alemadi has joined the North Dakota Corn Utilization Council as our new education and engagement specialist. Alemadi spent five[more
+  https://www.rrfn.com/2026/12/29/alemadi-moves-to-nd-corn-council/
 
-(government) [NEW] North Dakota township enacts data center moratorium but proposed project still alive
-  2026-12-28 20:38Z | North Dakota Monitor (Not rated)
-  MAPLETON, N.D. — A Cass County township on Monday passed a moratorium on data centers. However, the permitting process will proceed on one p
-  https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/
+(government) [NEW] More Theodore Roosevelt artifacts to come to North Dakota – a suit is first
+  2026-12-29 21:34Z | North Dakota Monitor (Not rated)
+  U.S. Sen. John Hoeven and other officials on Tuesday unveiled a suit worn by Theodore Roosevelt, the first of various artifacts set to be di
+  https://northdakotamonitor.com/2026/12/29/more-theodore-roosevelt-artifacts-to-come-to-north-dakota-a-suit-is-first/
 
-(defense) [NEW] Pentagon offers $300K prize for interceptors to destroy jet-powered drones
-  2026-12-28 21:02Z | Defense News (Center?)
-  The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.
-  https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/
+(supplychain) [NEW] Battery boom drives overhaul of US hazmat transport rules
+  2026-12-29 20:02Z | FreightWaves (Center?)
+  Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating proce
+  https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules
 
-(supplychain) [NEW] Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027
-  2026-12-28 19:37Z | FreightWaves (Center?)
-  Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and
-  https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027
+(atom) [NEW] Modeling Weak-Strong Beam-Beam Maps with Scaled Symplectic Neural Networks
+  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.45460v1 Announce Type: new Abstract: Weak-Strong (WS) Beam-Beam Simulations are essential for single particle dynamics and beam s
+  https://arxiv.org/abs/2612.45460
 
-(supplychain) [NEW] Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom
-  2026-12-28 19:00Z | FreightWaves (Center?)
-  Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexi
-  https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom
+(supplychain) [NEW] FAA fines freighter operator 21 Air for lax drug and alcohol testing
+  2026-12-29 20:04Z | FreightWaves (Center?)
+  The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five 
+  https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing
 
-(agriculture) [NEW] A New Tool for Tough-to-Control Weeds
-  2026-12-28 14:48Z | Red River Farm Network (Not rated)
-  Bayer is introducing a new Group 12 herbicide for corn and soybeans called Convintro. Bayer Field Agronomist Monica Pennewitt says[more] The
-  https://www.rrfn.com/2026/12/28/a-new-tool-for-tough-to-control-weeds/
+(agriculture) [NEW] Brazilian Weather Takes Center Stage
+  2026-12-29 19:16Z | Red River Farm Network (Not rated)
+  Northern Brazil’s soybean production areas will likely face at least another week of hot, dry weather. Northern Ag President Jody[more] The 
+  https://www.rrfn.com/2026/12/29/brazilian-weather-takes-center-stage/
 
-(government) [NEW] A legislative session and the governor’s race: 2026 year in review
-  2026-12-28 12:00Z | Minnesota Reformer (Lean Left?)
-  The Minnesota Reformer primarily covers statewide policy and politics and covering the Minnesota Legislature is routine for us. Editor Patri
-  https://minnesotareformer.com/2026/12/28/a-legislative-session-and-the-governors-race-2026-year-in-review/
+(poetry) [NEW] 10 Magazines You Gotta Submit To Right Now
+  2026-12-28 16:30Z | Sub Club (new calls) (Center?); Sub Club (new calls) (Center?)
+  Detailed Notes + More Opportunities Recently Opened & Closing Soon | Happy New Year!
+  https://www.submityourwriting.com/p/10-magazines-you-gotta-submit-to-672
+  https://www.submityourwriting.com/p/7-magazines-you-gotta-submit-to-right-bec
 
-(agriculture) [NEW] Beet Stock Values
-  2026-12-28 15:05Z | Red River Farm Network (Not rated)
-  American Crystal Sugar Company beet stock prices trended higher in the week before Christmas on lower volume. Acres & Shares[more] The post 
-  https://www.rrfn.com/2026/12/28/beet-stock-values-105/
+(defense) [NEW] DoD wants swarms of X-ray drones to detect nuclear bombs
+  2026-12-29 20:32Z | Defense News (Center?)
+  The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.
+  https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
 
-(science) [NEW] Medical physics and biotechnology: highlights of 2026
-  2026-12-29 10:00Z | Physics World (Center?)
-  A look back at some of the year’s physics-based healthcare innovations The post Medical physics and biotechnology: highlights of 2026 appear
-  https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/
+(defense) [NEW] When the Army’s Next Generation C2 will go big: 2027 preview
+  2026-12-29 20:00Z | Breaking Defense (Not rated)
+  The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.
+  https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/
 
-(science) [NEW] Windows on ARM? Try ’98 on Apple Silicon
-  2026-12-29 09:00Z | Hackaday (Not rated)
-  Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– bu
-  https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/
+(defense) [NEW] Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.
+  2026-12-29 17:56Z | Defense News (Center?)
+  Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.
+  https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/
 
-(science) [NEW] Firing a Marx Generator with a Laser-Triggered Spark Gap
-  2026-12-28 21:00Z | Hackaday (Not rated)
-  To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses lase
-  https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/
+(defense) [NEW] European navies expand drone fleets and autonomous units: 2027 preview
+  2026-12-29 17:00Z | Breaking Defense (Not rated)
+  Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones
+  https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/
 
-(science) [NEW] Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials
-  2026-12-28 14:10Z | Phys.org Physics (Center?)
-  Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite
-  https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html
+(defense) [NEW] Bangladesh turns to China for fighter jets to modernize its Air Force
+  2026-12-29 15:30Z | Defense News (Center?)
+  Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arm
+  https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/
 
-(science) [NEW] Open-Source Laser Powder Bed Fusion Machine
-  2026-12-28 18:00Z | Hackaday (Not rated)
-  Although research teams in various labs had been building proprietary 3D printers for commercial applications since the ’80s, it wasn’t unti
-  https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/
+(defense) [NEW] Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview
+  2026-12-29 14:00Z | Breaking Defense (Not rated)
+  Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.
+  https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/
 
-(science) [NEW] Researchers propose a new method for detecting quantum coherence
-  2026-12-28 10:40Z | Phys.org Physics (Center?)
-  Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a supe
-  https://phys.org/news/2026-12-method-quantum-coherence.html
-
-(news) [NEW] John Quincy Adams Saw Cuba as an Apple. Trump Is Shaking the Tree.
-  2026-12-29 06:01Z | The Dispatch (Lean Right)
-  Monday’s attack revives an American ambition that dates to Thomas Jefferson.
-  https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/
-
-(government) [NEW] Trump administration asks Supreme Court to intervene in homelessness funding dispute
-  2026-12-28 17:58Z | SCOTUSblog (Not rated)
+(defense) [NEW] 2026 in review: Air Force
+  2026-12-29 06:00Z | Defense One (Not rated)
   
-  https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/
+  https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/
 
-(government) [NEW] The Supreme Court’s year of deferring dangerously
-  2026-12-28 15:00Z | SCOTUSblog (Not rated)
+(science) [NEW] NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed
+  2026-12-30 09:00Z | Hackaday (Not rated)
+  The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks
+  https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/
+
+(government) [NEW] The Supreme Court and Indian country criminal jurisdiction: Part 1 of 3
+  2026-12-29 15:00Z | SCOTUSblog (Not rated)
   
-  https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/
+  https://www.scotusblog.com/2026/12/the-supreme-court-and-indian-country-criminal-jurisdiction-part-1-of-3/
 
-(government) [NEW] Trust in numbers (and in the Supreme Court)
-  2026-12-28 14:30Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/
+(atom) [NEW] Mode-locked hard x-ray pulse trains via energy-selective amplification in a self-seeded free-electron laser
+  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.46701v1 Announce Type: new Abstract: We propose a scheme for generating mode-locked hard x-ray pulse trains through energy-select
+  https://arxiv.org/abs/2612.46701
 
-(defense) [NEW] Can Trump bomb away Cuba’s drone ambitions?
-  2026-12-28 19:57Z | Defense One (Not rated)
-  Or were Monday’s strikes the first step toward a long, difficult occupation?
-  https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/
+(supplychain) [NEW] Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard
+  2026-12-29 21:55Z | FreightWaves (Center?)
+  Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovere
+  https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard
 
-(defense) [NEW] Army leadership changes, autonomous warfare and the XM30: 2027 preview
-  2026-12-28 20:00Z | Breaking Defense (Not rated)
-  Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 com
-  https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/
+(agriculture) [NEW] A Win for Specialty Crops
+  2026-12-29 19:19Z | Red River Farm Network (Not rated)
+  Northland Potato Growers Association Executive Director Gary Shields is pleased with the recognition specialty crops received in the new far
+  https://www.rrfn.com/2026/12/29/a-win-for-specialty-crops/
 
-(defense) [NEW] Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba
-  2026-12-28 18:29Z | Defense News (Center?)
-  The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed 
-  https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/
+(latin) [NEW] RC Bulletin ~ December 29, 2026
+  2026-12-29 16:01Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Roman-era tombstone bearing Homeric verse and ancient religious symbols found in Türkiye Ancient Anatolian women traded, finan
+  https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
+  https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
+  https://rogueclassicism.com/2026/12/27/rc-bulletin-december-27-2026/
 
-(defense) [NEW] US intelligence flagged Cuba’s drone program before Havana strike, DNI says
-  2026-12-28 11:46Z | Defense One (Not rated)
-  A Monday press conference left open whether U.S. Cyber Command played a role in early-morning operation.
-  https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/
+(government) [NEW] More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027
+  2026-12-29 20:00Z | Reason (Lean Right?)
+  From minimum wage hikes to mandatory workplace accommodations, a slew of new employment regulations will impose costs on businesses, workers
+  https://reason.com/2026/12/29/more-labor-mandates-fewer-job-opportunities-whats-coming-in-2027/
 
-(defense) [NEW] Trump, Hegseth post about Cuba strikes
-  2026-12-28 14:49Z | Defense News (Center?)
-  U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.
-  https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/
+(faith) [NEW] The Mission Hospital Love Boat
+  2026-12-30 09:00Z | Christianity Today (Center?)
+  Kate Pitchford was in Senegal—4,000 miles from home—and someone had taken her phone. Fortunately, she was accompanied by a small team while 
+  https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/
 
-(defense) [NEW] From congressional investigations to a new drone command: 2027 preview
-  2026-12-28 14:00Z | Breaking Defense (Not rated)
-  The Department of Defense will also weigh options for a new homeland base in 2027.
-  https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/
+(faith) [NEW] Evangelist to Furries and Frat Bros Alike
+  2026-12-30 09:00Z | Christianity Today (Center?)
+  What do furries, frat bros, Mormons, and Satanists have in common? Bryce Crawford is sharing the gospel with them. The strategy is simple: T
+  https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
 
-(defense) [NEW] 2026 in review: Navy
-  2026-12-28 06:00Z | Defense One (Not rated)
-  
-  https://www.defenseone.com/policy/2026/12/2026-review-navy/417992/
+(faith) [NEW] Fragments of the Year Just Past
+  2026-12-30 06:00Z | First Things (Lean Right?)
+  This being my last weekly column of 2026, a few previously unremarked matters require attention. Mourning two great churchmen. Catholicism l
+  https://firstthings.com/fragments-of-the-year-just-past/
+
+(atom) [NEW] Recent developments in Particle Flow Calorimetry - A snapshot
+  2026-12-30 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.46960v1 Announce Type: new Abstract: The Particle Flow Paradigm is a driver for most if not all detector concepts for current and
+  https://arxiv.org/abs/2612.46960
