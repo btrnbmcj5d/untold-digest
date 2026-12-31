@@ -1,54 +1,52 @@
-Untold digest file: science. Built 2026-12-30 10:03Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2026-12-31 10:04Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## science (14)
-[NEW] NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed
-  2026-12-30 09:00Z | Hackaday (Not rated)
-  The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks
-  https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/
-[NEW] Read Hackaday on RetroCampus BBS
-  2026-12-30 06:00Z | Hackaday (Not rated)
-  This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” sect
-  https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/
-[NEW] Analog Robot Tracks, Gathers Light
-  2026-12-30 03:00Z | Hackaday (Not rated)
-  Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge 
-  https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/
-[NEW] Teen Mentors Open the Door to STEM Research
-  2026-12-29 19:00Z | IEEE Spectrum (Not rated)
-  Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on 
-  https://spectrum.ieee.org/teen-mentors-stem-research
-- [N] Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics | Phys.org Physics | 12-29 | https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html
-- [N] A pulse of light reverses electron spin alignment without relying on a magnetic field | Phys.org Physics | 12-29 | https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html
-- [N] Who Gets the Moon’s Radio Spectrum? | IEEE Spectrum | 12-29 | https://spectrum.ieee.org/moon-radio-spectrum
-- [N] Corncob waste can produce valuable industrial chemicals | Phys.org Physics | 12-29 | https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html
-- [S] Medical physics and biotechnology: highlights of 2026 | Physics World | 12-29 | https://physicsworld.com/a/medical-physics-and-biotechnology-highlights-of-2026/
-- [S] Power-Hungry Data Centers Welcome Analog Chips in 2027 | IEEE Spectrum | 12-26 | https://spectrum.ieee.org/analog-ai-chips
-- [S] The Year Mathematics Changed Forever | Quanta Magazine +1 | 12-23 | https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/
+## science (12)
+[NEW] The quirkiest stories from the world of physics in 2026
+  2026-12-30 11:00Z | Physics World (Center?)
+  Michael Banks picks his favourite articles this year from the world of everyday physics The post The quirkiest stories from the world of phy
+  https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/
+[NEW] The Morris Worm Source Code Surfaces
+  2026-12-31 09:00Z | Hackaday (Not rated)
+  These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “wor
+  https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/
+[NEW] Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983
+  2026-12-31 06:00Z | Hackaday (Not rated)
+  [Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting u
+  https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/
+[NEW] FLOSS Weekly Episode 887: The Fractured Whiteboard
+  2026-12-31 03:00Z | Hackaday (Not rated)
+  This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a securi
+  https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/
+- [N] Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force | Phys.org Physics | 12-30 | https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
+- [N] A new family of exotic particles made entirely of charm quarks | Phys.org Physics | 12-30 | https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html
+- [N] 11 Engineering Milestones to Expect in 2027 | IEEE Spectrum | 12-30 | https://spectrum.ieee.org/engineering-milestones-in-2027
+- [N] Top Tech 2027 | IEEE Spectrum | 12-30 | https://spectrum.ieee.org/special-reports/top-tech-2027/
+- [N] The anatomy of a simple splash of liquid | Phys.org Physics | 12-30 | https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html
+- [N] AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | IEEE Spectrum | 12-29 | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
 - [S] Return of the little brown bat? | Knowable Magazine | 12-23 | https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome
 - [S] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
-- [S] Could environmental DNA — in air, in dust — help identify those who were at crime scenes? | Knowable Magazine | 12-17 | https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes
 
 ## atom (8)
-[NEW] Modeling Weak-Strong Beam-Beam Maps with Scaled Symplectic Neural Networks
-  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.45460v1 Announce Type: new Abstract: Weak-Strong (WS) Beam-Beam Simulations are essential for single particle dynamics and beam s
-  https://arxiv.org/abs/2612.45460
-[NEW] Mode-locked hard x-ray pulse trains via energy-selective amplification in a self-seeded free-electron laser
-  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.46701v1 Announce Type: new Abstract: We propose a scheme for generating mode-locked hard x-ray pulse trains through energy-select
-  https://arxiv.org/abs/2612.46701
-[NEW] Recent developments in Particle Flow Calorimetry - A snapshot
-  2026-12-30 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.46960v1 Announce Type: new Abstract: The Particle Flow Paradigm is a driver for most if not all detector concepts for current and
-  https://arxiv.org/abs/2612.46960
-[NEW] Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers
-  2026-12-30 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.45466v1 Announce Type: new Abstract: Space-charge effects in liquid argon time projection chambers (LArTPCs) distort the electric
-  https://arxiv.org/abs/2612.45466
-- [N] FIREFLY: An End-to-End Framework for Benchmarking Real-time Anomaly Detection in Particle Imaging Detectors and Example Application on LArTPC Open Data | arXiv hep-ex | 12-30 | https://arxiv.org/abs/2612.45551
-- [S] Novel Approach to Short Baseline Oscillation Searches Using Neutrino Tagging with nuSCOPE | Physical Review Letters | 12-28 | http://link.aps.org/doi/10.1103/b11r-j369
-- [S] Quasibound Rings in the Continuum with Photonic Time Crystals | Physical Review Letters | 12-28 | http://link.aps.org/doi/10.1103/vfnr-8rh4
-- [S] High Fidelity Photon-Photon Gates by Scattering off a Two-Level Quantum Emitter | Physical Review Letters | 12-28 | http://link.aps.org/doi/10.1103/szts-rbjy
+[NEW] Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration
+  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.48346v1 Announce Type: cross Abstract: Spin depolarization during injection poses a major challenge to generating highly polarize
+  https://arxiv.org/abs/2612.48346
+[NEW] All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration
+  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.48241v1 Announce Type: new Abstract: Controlling transverse wakefields and electron dynamics is essential for tailoring betatron 
+  https://arxiv.org/abs/2612.48241
+[NEW] Lepton Flavor Universality tests in tree-level b-hadron decays at LHCb
+  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.47298v1 Announce Type: new Abstract: In the Standard Model of particle physics, the three lepton flavors couple equally to the el
+  https://arxiv.org/abs/2612.47298
+[NEW] CEvNS in GeV-scale neutrino beams
+  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.47432v1 Announce Type: new Abstract: Coherent elastic neutrino-nucleus scattering (CEvNS) has been observed for neutrino energies
+  https://arxiv.org/abs/2612.47432
+- [N] Overview of rare heavy-flavour decays at CMS | arXiv hep-ex | 12-31 | https://arxiv.org/abs/2612.48173
+- [N] Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/5m48-dc9z
+- [N] Cosmological Hydrodynamical Simulations of Clustering Dark Energy with n efertiti | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/rgxz-pmrb
+- [N] Analytic Bootstrap of the Veneziano Amplitude | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/3fw8-s1ws
 
 ## chemistry (4)
 [SEEN SINCE 2026-12-23] Boosting near-infrared emission by strategic donor placement
@@ -69,14 +67,11 @@ Untold digest file: science. Built 2026-12-30 10:03Z. Sections: science, atom, c
   https://www.organicdivision.org/blog/news/doc-virtual-symposium-richard-liu-and-lara-zetzsche-pharmablock/
 
 ## math (13)
-[NEW] Slow Down and Enjoy the Craft
-  2026-12-29 14:00Z | MAA (Center?)
-  By Courtney Gibbons After reading Lew Ludwig’s thought-provoking column, “There and Back Again: The Act of Taste,” I wonder: From whom are L
-  https://maa.org/math-values/slow-down-and-enjoy-the-craft/
-[NEW] Circuitboard Quilts
-  2026-12-06 22:16Z | Math N Programming (Center?)
-  In the Portland art museum, the artist Wally Dion has a piece that is a quilt made of old circuitboards. It’s quite beautiful to see in pers
-  https://www.jeremykun.com/shortform/2026-12-06-2216/
+[NEW] Double Maths First Thing: Issue 79
+  2026-12-30 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
+  Double Maths First Thing is providing a valuable service Hello! My name is Colin and I am a mathematician on a mission to spread the joy of 
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-79/
+  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
 [SEEN SINCE 2026-12-27] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
@@ -85,34 +80,43 @@ Untold digest file: science. Built 2026-12-30 10:03Z. Sections: science, atom, c
   2026-12-20 03:44Z | Terence Tao (Center?)
   Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
   https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
-- [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
+[SEEN SINCE 2026-12-27] Lean for the working mathematician
+  2026-11-21 17:16Z | Xena Project (Center?)
+  [(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on 
+  https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
+- [S] Slow Down and Enjoy the Craft | MAA | 12-29 | https://maa.org/math-values/slow-down-and-enjoy-the-craft/
 - [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
 - [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 - [S] MAA’s Mathic Gamelet: Call for Puzzle Submissions | MAA | 12-26 | https://maa.org/math-values/maamg-call-for-puzzle-submissions/
-- [S] Double Maths First Thing: Issue 78 | The Aperiodical | 12-23 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/
 - [S] MathBase: Making Advanced Mathematics Accessible to High Schoolers | MAA | 12-22 | https://maa.org/math-values/mathbase-making-advanced-mathematics-accessible-to-high-schoolers/
 - [S] The Langlands Lab | Xena Project | 12-22 | https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
 - [S] Computing an inverse modulo a power of two | Math N Programming | 12-15 | https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
+- [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
 
-## crypto (11)
-[NEW] On the AI Cryptography “Crisis”
-  2026-12-29 12:04Z | Schneier on Security (Center?)
-  I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical res
-  https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html
-[SEEN SINCE 2026-12-27] Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication
-  2026-12-27 00:48Z | IACR News (Center?)
-  ePrint Report: Reed: Post-Quantum-Secure Byzantine Consensus via Coded Authentication Nibesh Shrestha, Dahlia Malkhi Post-quantum signatures
-  https://iacr.org/news/item/31340
-[SEEN SINCE 2026-12-27] A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition
-  2026-12-27 00:48Z | IACR News (Center?)
-  ePrint Report: A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition Zihan Liu In the standardization and
-  https://iacr.org/news/item/31337
-[SEEN SINCE 2026-12-27] Two-Scalar Signatures from DDH in the Standard Model
-  2026-12-27 00:48Z | IACR News (Center?)
-  ePrint Report: Two-Scalar Signatures from DDH in the Standard Model Renas Bacho, Eike Kiltz, Aysan Nishaburi We construct a stateless signat
-  https://iacr.org/news/item/31336
+## crypto (13)
+[NEW] Decoding-Enforced Verification in Code-Based Digital Signatures
+  2026-12-30 06:33Z | IACR ePrint (Center?)
+  Code-based cryptography is a well-established candidate for post-quantum security, with the McEliece cryptosystem offering decades of resist
+  https://eprint.iacr.org/2026/3677
+[NEW] How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK
+  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK Chris Peikert Given a lattice basis and a 
+  https://iacr.org/news/item/31412
+  https://eprint.iacr.org/2026/3712
+[NEW] Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint
+  2026-12-31 04:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint Bao Ninh Rewind and Replay let a FrodoPIR or SimplePIR cli
+  https://iacr.org/news/item/31417
+  https://eprint.iacr.org/2026/3717
+[NEW] LanePIR: Keyword PIR at the Cost of One Index PIR Query
+  2026-12-31 04:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: LanePIR: Keyword PIR at the Cost of One Index PIR Query Bao Ninh LanePIR looks up a key with one FrodoPIR or SimplePIR query,
+  https://iacr.org/news/item/31416
+  https://eprint.iacr.org/2026/3716
+- [N] USG Follow-Up Joint Statement on Post Quantum Cryptography | NIST Cryptography | 12-30 | https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
 - [S] Build a cryptographic inventory with Cryptogrep | Trail of Bits | 12-23 | https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+- [S] On the AI Cryptography “Crisis” | Schneier on Security | 12-29 | https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html
 - [S] Backdoor in Debian Linux | Schneier on Security | 12-28 | https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
 - [S] A requiem for cryptography research | Cryptographic Engineering (Green) | 12-24 | https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 - [S] Escaping the Lean web editor's sandbox | Trail of Bits | 12-22 | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/

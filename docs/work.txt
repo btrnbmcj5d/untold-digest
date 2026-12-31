@@ -1,10 +1,6 @@
-Untold digest file: work. Built 2026-12-30 10:03Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2026-12-31 10:04Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (4)
-[SEEN SINCE 2026-12-17] Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order
-  2026-12-17 05:00Z | Federal Register: cement (Not rated)
-  As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revoc
-  https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order
+## concrete (3)
 [SEEN SINCE 2026-12-23] Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers
   2026-12-22 05:00Z | Federal Register: cement (Not rated)
   FRA proposes to amend the Federal railroad safety glazing standards to exclude Rail Equipment Movers when used at only low speeds for short 
@@ -19,43 +15,43 @@ Untold digest file: work. Built 2026-12-30 10:03Z. Sections: concrete, supplycha
   https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 
 ## supplychain (4)
-[NEW] Battery boom drives overhaul of US hazmat transport rules
-  2026-12-29 20:02Z | FreightWaves (Center?)
-  Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating proce
-  https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules
-[NEW] FAA fines freighter operator 21 Air for lax drug and alcohol testing
-  2026-12-29 20:04Z | FreightWaves (Center?)
-  The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five 
-  https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing
-[NEW] Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard
-  2026-12-29 21:55Z | FreightWaves (Center?)
-  Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovere
-  https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard
-[NEW] UniUni winding down business, owes Gofo over $34M
+[NEW] FMC urged to modernize NVOCC rules for LCL shipping
+  2026-12-30 14:22Z | FreightWaves (Center?)
+  Leading NVOCCs are urging the Federal Maritime Commission to regulate volume incentive discounts and modernize rules that govern freight con
+  https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping
+[NEW] Over 1,700 transportation, logistics-related workers laid off as 2027 looms
+  2026-12-30 19:01Z | FreightWaves (Center?)
+  Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over
+  https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms
+[NEW] Small brands, individuals fear shipping losses as UniUni liquidation proceeds
+  2026-12-30 18:13Z | FreightWaves (Center?)
+  As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quick
+  https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds
+[SEEN SINCE 2026-12-30] UniUni winding down business, owes Gofo over $34M
   2026-12-29 13:06Z | Supply Chain Dive (Center?)
   The parcel carrier has already ceased U.S. operations as competitor Gofo works to retrieve and deliver stranded packages.
   https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/
 
 ## business (2)
-[NEW] Sweetgreen steps up customization with celeb-backed marketing
+[NEW] DXL calls off merger with plus-apparel conglomerate FullBeauty
+  2026-12-30 17:14Z | Retail Dive (Center?)
+  A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second though
+  https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/
+[SEEN SINCE 2026-12-30] Sweetgreen steps up customization with celeb-backed marketing
   2026-12-29 09:00Z | Marketing Dive (Center?)
   Tie-ups with Tinashe and Law Roach are an opportunity to broaden awareness with younger audiences, says Chief Commercial Officer Zipporah Al
   https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/
-[SEEN SINCE 2026-12-29] DOL finalizes rule restricting joint employment liability
-  2026-12-28 10:26Z | HR Dive (Center?)
-  The rule revives an ill-fated regulatory effort from the first Trump administration.
-  https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/
 
 ## agriculture (3)
-[NEW] Alemadi Moves to ND Corn Council
-  2026-12-29 19:29Z | Red River Farm Network (Not rated)
-  Shireen Alemadi has joined the North Dakota Corn Utilization Council as our new education and engagement specialist. Alemadi spent five[more
-  https://www.rrfn.com/2026/12/29/alemadi-moves-to-nd-corn-council/
-[NEW] Brazilian Weather Takes Center Stage
-  2026-12-29 19:16Z | Red River Farm Network (Not rated)
-  Northern Brazil’s soybean production areas will likely face at least another week of hot, dry weather. Northern Ag President Jody[more] The 
-  https://www.rrfn.com/2026/12/29/brazilian-weather-takes-center-stage/
-[NEW] A Win for Specialty Crops
-  2026-12-29 19:19Z | Red River Farm Network (Not rated)
-  Northland Potato Growers Association Executive Director Gary Shields is pleased with the recognition specialty crops received in the new far
-  https://www.rrfn.com/2026/12/29/a-win-for-specialty-crops/
+[NEW] Condolences
+  2026-12-30 18:01Z | Red River Farm Network (Not rated)
+  Ben Johnston, who was an announcer for KCAJ-Roseau, passed away on December 23. Johnston was 37. RRFN extends our condolences[more] The post
+  https://www.rrfn.com/2026/12/30/condolences-2/
+[NEW] Lamb Trade Decision Moves to the White House
+  2026-12-30 14:19Z | Red River Farm Network (Not rated)
+  The American Sheep Industry Association is seeking trade relief through a Section 201 investigation into lamb imports. ASI Region 4[more] Th
+  https://www.rrfn.com/2026/12/30/lamb-trade-decision-moves-to-the-white-house/
+[NEW] Every Growing Season is a Learning Opportunity
+  2026-12-30 14:17Z | Red River Farm Network (Not rated)
+  Mother Nature threw just about everything at the grower this year. Mustang Seeds Commercial Brand Lead Austin Horn says it[more] The post Ev
+  https://www.rrfn.com/2026/12/30/every-growing-season-is-a-learning-opportunity/

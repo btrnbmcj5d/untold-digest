@@ -1,129 +1,129 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(agriculture) [NEW] Alemadi Moves to ND Corn Council
-  2026-12-29 19:29Z | Red River Farm Network (Not rated)
-  Shireen Alemadi has joined the North Dakota Corn Utilization Council as our new education and engagement specialist. Alemadi spent five[more
-  https://www.rrfn.com/2026/12/29/alemadi-moves-to-nd-corn-council/
+(government) [NEW] Fargo Republicans name replacement for late Rep. Jared Hendrix
+  2026-12-30 16:50Z | North Dakota Monitor (Not rated)
+  Republicans in a Fargo legislative district have named a replacement for Jared Hendrix, who died earlier this month. Caleb Collado will take
+  https://northdakotamonitor.com/2026/12/30/fargo-republicans-name-replacement-for-late-rep-jared-hendrix/
 
-(government) [NEW] More Theodore Roosevelt artifacts to come to North Dakota – a suit is first
-  2026-12-29 21:34Z | North Dakota Monitor (Not rated)
-  U.S. Sen. John Hoeven and other officials on Tuesday unveiled a suit worn by Theodore Roosevelt, the first of various artifacts set to be di
-  https://northdakotamonitor.com/2026/12/29/more-theodore-roosevelt-artifacts-to-come-to-north-dakota-a-suit-is-first/
+(atom) [NEW] Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration
+  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.48346v1 Announce Type: cross Abstract: Spin depolarization during injection poses a major challenge to generating highly polarize
+  https://arxiv.org/abs/2612.48346
 
-(supplychain) [NEW] Battery boom drives overhaul of US hazmat transport rules
-  2026-12-29 20:02Z | FreightWaves (Center?)
-  Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating proce
-  https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules
+(crypto) [NEW] Decoding-Enforced Verification in Code-Based Digital Signatures
+  2026-12-30 06:33Z | IACR ePrint (Center?)
+  Code-based cryptography is a well-established candidate for post-quantum security, with the McEliece cryptosystem offering decades of resist
+  https://eprint.iacr.org/2026/3677
 
-(atom) [NEW] Modeling Weak-Strong Beam-Beam Maps with Scaled Symplectic Neural Networks
-  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.45460v1 Announce Type: new Abstract: Weak-Strong (WS) Beam-Beam Simulations are essential for single particle dynamics and beam s
-  https://arxiv.org/abs/2612.45460
+(defense) [NEW] SOCOM, Marines get autonomous drone killer that can take out Shaheds
+  2026-12-30 19:36Z | Defense News (Center?)
+  Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.
+  https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/
 
-(supplychain) [NEW] FAA fines freighter operator 21 Air for lax drug and alcohol testing
-  2026-12-29 20:04Z | FreightWaves (Center?)
-  The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five 
-  https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing
+(supplychain) [NEW] FMC urged to modernize NVOCC rules for LCL shipping
+  2026-12-30 14:22Z | FreightWaves (Center?)
+  Leading NVOCCs are urging the Federal Maritime Commission to regulate volume incentive discounts and modernize rules that govern freight con
+  https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping
 
-(agriculture) [NEW] Brazilian Weather Takes Center Stage
-  2026-12-29 19:16Z | Red River Farm Network (Not rated)
-  Northern Brazil’s soybean production areas will likely face at least another week of hot, dry weather. Northern Ag President Jody[more] The 
-  https://www.rrfn.com/2026/12/29/brazilian-weather-takes-center-stage/
+(crypto) [NEW] How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK
+  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK Chris Peikert Given a lattice basis and a 
+  https://iacr.org/news/item/31412
+  https://eprint.iacr.org/2026/3712
 
-(poetry) [NEW] 10 Magazines You Gotta Submit To Right Now
-  2026-12-28 16:30Z | Sub Club (new calls) (Center?); Sub Club (new calls) (Center?)
-  Detailed Notes + More Opportunities Recently Opened & Closing Soon | Happy New Year!
-  https://www.submityourwriting.com/p/10-magazines-you-gotta-submit-to-672
-  https://www.submityourwriting.com/p/7-magazines-you-gotta-submit-to-right-bec
+(government) [NEW] Commentary: Excavating a buried political identity: 2026 year in review
+  2026-12-30 15:00Z | Minnesota Reformer (Lean Left?)
+  I’ve lived in Minnesota for more than a decade, but I’ve always felt like a tourist, or maybe an anthropologist in a foreign land, with its 
+  https://minnesotareformer.com/2026/12/30/excavating-a-buried-political-identity-2026-year-in-review/
 
-(defense) [NEW] DoD wants swarms of X-ray drones to detect nuclear bombs
-  2026-12-29 20:32Z | Defense News (Center?)
-  The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.
-  https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
-
-(defense) [NEW] When the Army’s Next Generation C2 will go big: 2027 preview
-  2026-12-29 20:00Z | Breaking Defense (Not rated)
-  The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.
-  https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/
-
-(defense) [NEW] Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.
-  2026-12-29 17:56Z | Defense News (Center?)
-  Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.
-  https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/
-
-(defense) [NEW] European navies expand drone fleets and autonomous units: 2027 preview
-  2026-12-29 17:00Z | Breaking Defense (Not rated)
-  Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones
-  https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/
-
-(defense) [NEW] Bangladesh turns to China for fighter jets to modernize its Air Force
-  2026-12-29 15:30Z | Defense News (Center?)
-  Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, expanding Beijing's role as an arm
-  https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/
-
-(defense) [NEW] Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview
-  2026-12-29 14:00Z | Breaking Defense (Not rated)
-  Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.
-  https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/
-
-(defense) [NEW] 2026 in review: Air Force
-  2026-12-29 06:00Z | Defense One (Not rated)
+(government) [NEW] The Supreme Court, Christa Pike, and the death penalty in 2026
+  2026-12-30 15:00Z | SCOTUSblog (Not rated)
   
-  https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/
+  https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/
 
-(science) [NEW] NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed
-  2026-12-30 09:00Z | Hackaday (Not rated)
-  The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks
-  https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/
+(news) [NEW] Trump reinstates Minnesota mining leases canceled by Biden
+  2026-12-30 23:07Z | The Hill (Center)
+  The Trump administration reinstated two leases Wednesday to mine in Superior National Forest in Minnesota that were canceled by the Biden ad
+  https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/
 
-(government) [NEW] The Supreme Court and Indian country criminal jurisdiction: Part 1 of 3
-  2026-12-29 15:00Z | SCOTUSblog (Not rated)
+(science) [NEW] The quirkiest stories from the world of physics in 2026
+  2026-12-30 11:00Z | Physics World (Center?)
+  Michael Banks picks his favourite articles this year from the world of everyday physics The post The quirkiest stories from the world of phy
+  https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/
+
+(atom) [NEW] All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration
+  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.48241v1 Announce Type: new Abstract: Controlling transverse wakefields and electron dynamics is essential for tailoring betatron 
+  https://arxiv.org/abs/2612.48241
+
+(atom) [NEW] Lepton Flavor Universality tests in tree-level b-hadron decays at LHCb
+  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.47298v1 Announce Type: new Abstract: In the Standard Model of particle physics, the three lepton flavors couple equally to the el
+  https://arxiv.org/abs/2612.47298
+
+(atom) [NEW] CEvNS in GeV-scale neutrino beams
+  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.47432v1 Announce Type: new Abstract: Coherent elastic neutrino-nucleus scattering (CEvNS) has been observed for neutrino energies
+  https://arxiv.org/abs/2612.47432
+
+(defense) [NEW] Defense Business Brief: Pentagon investments + 2026 recap
+  2026-12-30 17:30Z | Defense One (Not rated)
   
-  https://www.scotusblog.com/2026/12/the-supreme-court-and-indian-country-criminal-jurisdiction-part-1-of-3/
+  https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/
 
-(atom) [NEW] Mode-locked hard x-ray pulse trains via energy-selective amplification in a self-seeded free-electron laser
-  2026-12-30 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.46701v1 Announce Type: new Abstract: We propose a scheme for generating mode-locked hard x-ray pulse trains through energy-select
-  https://arxiv.org/abs/2612.46701
+(defense) [NEW] US Army accepts first M1E3 Abrams prototype
+  2026-12-30 18:49Z | Defense News (Center?)
+  General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid prop
+  https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/
 
-(supplychain) [NEW] Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard
-  2026-12-29 21:55Z | FreightWaves (Center?)
-  Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovere
-  https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard
+(defense) [NEW] China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon
+  2026-12-30 18:09Z | Breaking Defense (Not rated)
+  The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” 
+  https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/
 
-(agriculture) [NEW] A Win for Specialty Crops
-  2026-12-29 19:19Z | Red River Farm Network (Not rated)
-  Northland Potato Growers Association Executive Director Gary Shields is pleased with the recognition specialty crops received in the new far
-  https://www.rrfn.com/2026/12/29/a-win-for-specialty-crops/
+(defense) [NEW] A critical year for Air Force pilot training: 2027 preview
+  2026-12-30 14:00Z | Breaking Defense (Not rated)
+  After a years-long pilot shortage, 2027 will show whether officials can keep up a pace for graduating new pilots, and whether a new training
+  https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/
 
-(latin) [NEW] RC Bulletin ~ December 29, 2026
-  2026-12-29 16:01Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Roman-era tombstone bearing Homeric verse and ancient religious symbols found in Türkiye Ancient Anatolian women traded, finan
+(law) [NEW] Supreme Court Moves To Shield Itself From Leak Investigation
+  2026-12-30 15:51Z | Above the Law (Lean Left?)
+  Nothing to see here. The post Supreme Court Moves To Shield Itself From Leak Investigation appeared first on Above the Law .
+  https://abovethelaw.com/2026/12/supreme-court-moves-to-shield-itself-from-leak-investigation/
+
+(supplychain) [NEW] Over 1,700 transportation, logistics-related workers laid off as 2027 looms
+  2026-12-30 19:01Z | FreightWaves (Center?)
+  Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over
+  https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms
+
+(supplychain) [NEW] Small brands, individuals fear shipping losses as UniUni liquidation proceeds
+  2026-12-30 18:13Z | FreightWaves (Center?)
+  As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quick
+  https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds
+
+(economics) [NEW] Minutes of the Federal Open Market Committee, December 8-9, 2026
+  2026-12-30 19:00Z | Federal Reserve press releases (Not rated)
+  Minutes of the Federal Open Market Committee, December 8-9, 2026
+  https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
+
+(agriculture) [NEW] Condolences
+  2026-12-30 18:01Z | Red River Farm Network (Not rated)
+  Ben Johnston, who was an announcer for KCAJ-Roseau, passed away on December 23. Johnston was 37. RRFN extends our condolences[more] The post
+  https://www.rrfn.com/2026/12/30/condolences-2/
+
+(agriculture) [NEW] Lamb Trade Decision Moves to the White House
+  2026-12-30 14:19Z | Red River Farm Network (Not rated)
+  The American Sheep Industry Association is seeking trade relief through a Section 201 investigation into lamb imports. ASI Region 4[more] Th
+  https://www.rrfn.com/2026/12/30/lamb-trade-decision-moves-to-the-white-house/
+
+(agriculture) [NEW] Every Growing Season is a Learning Opportunity
+  2026-12-30 14:17Z | Red River Farm Network (Not rated)
+  Mother Nature threw just about everything at the grower this year. Mustang Seeds Commercial Brand Lead Austin Horn says it[more] The post Ev
+  https://www.rrfn.com/2026/12/30/every-growing-season-is-a-learning-opportunity/
+
+(latin) [NEW] RC Bulletin ~ December 30, 2026
+  2026-12-30 16:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Ptolemaic and Roman tombs containing rare funerary artefacts unearthed in Alexandria Archaeologists uncover traces of lost cit
+  https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
   https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
   https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
-  https://rogueclassicism.com/2026/12/27/rc-bulletin-december-27-2026/
-
-(government) [NEW] More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027
-  2026-12-29 20:00Z | Reason (Lean Right?)
-  From minimum wage hikes to mandatory workplace accommodations, a slew of new employment regulations will impose costs on businesses, workers
-  https://reason.com/2026/12/29/more-labor-mandates-fewer-job-opportunities-whats-coming-in-2027/
-
-(faith) [NEW] The Mission Hospital Love Boat
-  2026-12-30 09:00Z | Christianity Today (Center?)
-  Kate Pitchford was in Senegal—4,000 miles from home—and someone had taken her phone. Fortunately, she was accompanied by a small team while 
-  https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/
-
-(faith) [NEW] Evangelist to Furries and Frat Bros Alike
-  2026-12-30 09:00Z | Christianity Today (Center?)
-  What do furries, frat bros, Mormons, and Satanists have in common? Bryce Crawford is sharing the gospel with them. The strategy is simple: T
-  https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
-
-(faith) [NEW] Fragments of the Year Just Past
-  2026-12-30 06:00Z | First Things (Lean Right?)
-  This being my last weekly column of 2026, a few previously unremarked matters require attention. Mourning two great churchmen. Catholicism l
-  https://firstthings.com/fragments-of-the-year-just-past/
-
-(atom) [NEW] Recent developments in Particle Flow Calorimetry - A snapshot
-  2026-12-30 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.46960v1 Announce Type: new Abstract: The Particle Flow Paradigm is a driver for most if not all detector concepts for current and
-  https://arxiv.org/abs/2612.46960

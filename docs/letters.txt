@@ -1,30 +1,12 @@
-Untold digest file: letters. Built 2026-12-30 10:03Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2026-12-31 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (5)
-[NEW] 10 Magazines You Gotta Submit To Right Now
-  2026-12-28 16:30Z | Sub Club (new calls) (Center?); Sub Club (new calls) (Center?)
-  Detailed Notes + More Opportunities Recently Opened & Closing Soon | Happy New Year!
-  https://www.submityourwriting.com/p/10-magazines-you-gotta-submit-to-672
-  https://www.submityourwriting.com/p/7-magazines-you-gotta-submit-to-right-bec
-[NEW] We've Been Keeping a Few Secrets From You
-  2026-12-29 19:01Z | Sub Club (new calls) (Center?)
-  + Exclusive magazine data, literary agent & publishing deep dives + personalized query help, fiction & essay clinics, even better lit mag li
-  https://www.submityourwriting.com/p/a-whole-lotta-good-sht-is-coming
-[NEW] 9 Wildly Good Fellowships, Residencies & Grants for Writers [closing soon!]
-  2026-12-28 19:01Z | Sub Club (new calls) (Center?)
-  Apply now and spend 2027 writing in Goa, Paris, Finland, or the Nevada desert.
-  https://www.submityourwriting.com/p/9-wildly-good-fellowships-residencies
+## poetry (1)
 [SEEN SINCE 2026-12-27] Lit Hub Weekly: December 21 – 25, 2026
   2026-12-26 11:30Z | Literary Hub (Not rated)
   Megan Marshall explores the history of women biographers (who write biographies of women). | Lit Hub Criticism Ed Simon in praise of writing
   https://lithub.com/lit-hub-weekly-december-21-25-2026/
-- [S] Lit Hub Daily: December 23, 2026 | Literary Hub | 12-23 | https://lithub.com/lit-hub-daily-december-23-2026/
 
-## deepdives (3)
-[SEEN SINCE 2026-12-24] Penny, here
-  2026-12-23 11:01Z | Aeon (Not rated)
-  On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Ae
-  https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny
+## deepdives (2)
 [SEEN SINCE 2026-12-25] Gatorville
   2026-12-24 11:01Z | Aeon (Not rated)
   As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video
@@ -35,13 +17,14 @@ Untold digest file: letters. Built 2026-12-30 10:03Z. Sections: poetry, deepdive
   https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 29, 2026
-  2026-12-29 16:01Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Roman-era tombstone bearing Homeric verse and ancient religious symbols found in Türkiye Ancient Anatolian women traded, finan
+[NEW] RC Bulletin ~ December 30, 2026
+  2026-12-30 16:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Ptolemaic and Roman tombs containing rare funerary artefacts unearthed in Alexandria Archaeologists uncover traces of lost cit
+  https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
   https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
   https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
-  https://rogueclassicism.com/2026/12/27/rc-bulletin-december-27-2026/
-[NEW] This Day in Ancient History: ante diem iv kalendas januarias
-  2026-12-29 14:33Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  280 A.D. — martyrdom of Trophimus of Arles
+[NEW] This Day in Ancient History: ante diem iii kalendas januarias
+  2026-12-30 14:43Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  39 A.D. (?) — birth of the future emperor Titus
+  https://rogueclassicism.com/2026/12/30/this-day-in-ancient-history-ante-diem-iii-kalendas-januarias-3/
   https://rogueclassicism.com/2026/12/29/this-day-in-ancient-history-ante-diem-iv-kalendas-januarias-3/

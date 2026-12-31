@@ -1,39 +1,37 @@
-Untold digest file: faithlocal. Built 2026-12-30 10:03Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2026-12-31 10:04Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (8)
-[NEW] The Mission Hospital Love Boat
+## faith (6)
+[NEW] The Pagan T. S. Eliot
+  2026-12-30 06:00Z | First Things (Lean Right?)
+  In the late 1960s, when I was studying at Yeshiva University, T. S. Eliot was seen as a prime example of the Christian literary renaissance 
+  https://firstthings.com/the-pagan-t-s-eliot/
+[NEW] Werwulf’s Director Needs a Priest
+  2026-12-31 06:00Z | First Things (Lean Right?)
+  In 1957, Screen Gems released a package of fifty-two classic horror movies to television stations across the country. I was nine at the time
+  https://firstthings.com/werwulfs-director-needs-a-priest/
+[NEW] Our Year in Film & Television—2026
+  2026-12-31 06:00Z | First Things (Lean Right?)
+  First Things editors and writers share the most memorable films and TV shows they watched this year... The post Our Year in Film & Televisio
+  https://firstthings.com/our-year-in-film-television-2026/
+[SEEN SINCE 2026-12-30] The Mission Hospital Love Boat
   2026-12-30 09:00Z | Christianity Today (Center?)
   Kate Pitchford was in Senegal—4,000 miles from home—and someone had taken her phone. Fortunately, she was accompanied by a small team while 
   https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/
-[NEW] Evangelist to Furries and Frat Bros Alike
-  2026-12-30 09:00Z | Christianity Today (Center?)
-  What do furries, frat bros, Mormons, and Satanists have in common? Bryce Crawford is sharing the gospel with them. The strategy is simple: T
-  https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
-[NEW] Fragments of the Year Just Past
-  2026-12-30 06:00Z | First Things (Lean Right?)
-  This being my last weekly column of 2026, a few previously unremarked matters require attention. Mourning two great churchmen. Catholicism l
-  https://firstthings.com/fragments-of-the-year-just-past/
-[NEW] The Disappearance of Dorothy Arnold
-  2026-12-30 09:00Z | Christianity Today (Center?)
-  In the winter of 1910, two weeks before Christmas, a New York socialite named Dorothy Arnold went missing. The 25-year-old heiress had gone 
-  https://www.christianitytoday.com/2026/12/disappearance-dorothy-arnold/
-- [N] Our Most Popular Articles of 2026 | First Things | 12-29 | https://firstthings.com/our-most-popular-articles-of-2026/
-- [N] Death by Organ Donation | First Things | 12-29 | https://firstthings.com/death-by-organ-donation/
-- [S] CONGREGATIONAL ANNIVERSARIES (January 2027) | LCMS Reporter | 12-23 | https://reporter.lcms.org/2026/congregational-anniversaries-january-2027/
-- [S] In Memoriam (January 2027) | LCMS Reporter | 12-23 | https://reporter.lcms.org/2026/in-memoriam-january-2027/
+- [S] Evangelist to Furries and Frat Bros Alike | Christianity Today | 12-30 | https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
+- [S] The Disappearance of Dorothy Arnold | Christianity Today | 12-30 | https://www.christianitytoday.com/2026/12/disappearance-dorothy-arnold/
 
 ## local (3)
-[NEW] UND on the International Stage: December 29, 2026
-  2026-12-30 09:56Z | KFGO (Fargo) (Not rated)
-  GRAND FORKS, N.D. (UND Athletics)- It was the penultimate day of group play for the tetrad of current and future Fighting Hawks at the 2027 
-  https://kfgo.com/2026/12/30/und-on-the-international-stage-december-29-2026/
-[NEW] Belgian and Dutch banks continue to limit services due to cyber threats
-  2026-12-30 09:33Z | KFGO (Fargo) (Not rated)
-  AMSTERDAM, Dec 30 (Reuters) - Belgian bank Degroof Petercam and Dutch lender NIBC kept access to online services suspended for a second day 
-  https://kfgo.com/2026/12/30/belgian-and-dutch-banks-continue-to-limit-services-due-to-cyber-threats/
-[NEW] Italy business confidence rises in December, consumer morale unexpectedly falls
-  2026-12-30 09:32Z | KFGO (Fargo) (Not rated)
-  ROME, Dec 30 (Reuters) - Italian business confidence rose in December but consumer morale declined unexpectedly, national statistics bureau 
-  https://kfgo.com/2026/12/30/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls/
+[NEW] Storm Eric set to disrupt New Year rail travel in France
+  2026-12-31 09:13Z | KFGO (Fargo) (Not rated)
+  PARIS, Dec 31 (Reuters) - Winter storm Eric, which will hit France in the early hours of New Year's Day, bringing strong winds and heavy rai
+  https://kfgo.com/2026/12/31/storm-eric-set-to-disrupt-new-year-rail-travel-in-france/
+[NEW] Ethiopia says Sudan shelling killed scores of civilians in border town
+  2026-12-31 09:08Z | KFGO (Fargo) (Not rated)
+  NAIROBI, Dec 31 (Reuters) - Ethiopia has accused Sudan's army of killing "scores of civilians" in shelling on the border town of Metema, the
+  https://kfgo.com/2026/12/31/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town/
+[NEW] Turkey says US must lift sanctions, restrictions after removal of S-400 systems
+  2026-12-31 09:06Z | KFGO (Fargo) (Not rated)
+  ANKARA, Dec 31 (Reuters) - Turkey expects the United States to carry out the necessary legal and administrative processes as soon as possibl
+  https://kfgo.com/2026/12/31/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems/
 
 ## health (0)
