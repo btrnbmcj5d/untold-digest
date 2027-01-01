@@ -1,4 +1,4 @@
-Untold digest file: letters. Built 2026-12-31 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2027-01-01 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## poetry (1)
 [SEEN SINCE 2026-12-27] Lit Hub Weekly: December 21 – 25, 2026
@@ -6,25 +6,18 @@ Untold digest file: letters. Built 2026-12-31 10:04Z. Sections: poetry, deepdive
   Megan Marshall explores the history of women biographers (who write biographies of women). | Lit Hub Criticism Ed Simon in praise of writing
   https://lithub.com/lit-hub-weekly-december-21-25-2026/
 
-## deepdives (2)
-[SEEN SINCE 2026-12-25] Gatorville
-  2026-12-24 11:01Z | Aeon (Not rated)
-  As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video
-  https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up
-[SEEN SINCE 2026-12-25] What is a non-foolish risk?
-  2026-12-24 11:00Z | Aeon (Not rated)
-  Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard 
-  https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk
+## deepdives (0)
 
 ## latin (2)
-[NEW] RC Bulletin ~ December 30, 2026
-  2026-12-30 16:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Ptolemaic and Roman tombs containing rare funerary artefacts unearthed in Alexandria Archaeologists uncover traces of lost cit
+[NEW] RC Bulletin ~ December 31, 2026
+  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Did Bronze Age Greeks Drink Beer? First Mycenaean-Era Malt Found a Few Kilometers from Nestor’s Palace Ancient Greek Scroll Ma
+  https://rogueclassicism.com/2026/12/31/rc-bulletin-december-31-2026/
   https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
   https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
-  https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
-[NEW] This Day in Ancient History: ante diem iii kalendas januarias
-  2026-12-30 14:43Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  39 A.D. (?) — birth of the future emperor Titus
+[NEW] This Day in Ancient History ~ pridie kalendas januarias
+  2026-12-31 14:47Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  192 A.D. — death of Commodus; dies imperii of Pertinax 1855 — death of Karl Friedrich Hermann (Classicist and antiquary) 1910 — birth of Jea
+  https://rogueclassicism.com/2026/12/31/this-day-in-ancient-history-pridie-kalendas-januarias-4/
   https://rogueclassicism.com/2026/12/30/this-day-in-ancient-history-ante-diem-iii-kalendas-januarias-3/
   https://rogueclassicism.com/2026/12/29/this-day-in-ancient-history-ante-diem-iv-kalendas-januarias-3/

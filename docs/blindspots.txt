@@ -1,62 +1,63 @@
 Stories covered by more than one outlet today (ratings are AllSides where known; '?' = guess; check before printing).
 
-[NEW] RC Bulletin ~ December 30, 2026
-  2026-12-30 16:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Ptolemaic and Roman tombs containing rare funerary artefacts unearthed in Alexandria Archaeologists uncover traces of lost cit
+[NEW] RC Bulletin ~ December 31, 2026
+  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Did Bronze Age Greeks Drink Beer? First Mycenaean-Era Malt Found a Few Kilometers from Nestor’s Palace Ancient Greek Scroll Ma
+  https://rogueclassicism.com/2026/12/31/rc-bulletin-december-31-2026/
   https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
   https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
-  https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
 
-[NEW] Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint
+[NEW] This Day in Ancient History ~ pridie kalendas januarias
+  2026-12-31 14:47Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  192 A.D. — death of Commodus; dies imperii of Pertinax 1855 — death of Karl Friedrich Hermann (Classicist and antiquary) 1910 — birth of Jea
+  https://rogueclassicism.com/2026/12/31/this-day-in-ancient-history-pridie-kalendas-januarias-4/
+  https://rogueclassicism.com/2026/12/30/this-day-in-ancient-history-ante-diem-iii-kalendas-januarias-3/
+  https://rogueclassicism.com/2026/12/29/this-day-in-ancient-history-ante-diem-iv-kalendas-januarias-3/
+
+[NEW] Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited
+  2027-01-01 04:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited Haoxiang Jin, Zhiheng Wang Leftover Hash Lemma (LHL) ha
+  https://iacr.org/news/item/31422
+  https://eprint.iacr.org/2026/3722
+
+[NEW] Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs
+  2027-01-01 04:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs Kaizhan Lin, Yunlei Zhao Ideal-to-isogeny translation is a fund
+  https://iacr.org/news/item/31421
+  https://eprint.iacr.org/2026/3721
+
+[NEW] Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis
+  2027-01-01 04:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis Shenghu Hu, Zilong Wang, Liu Zhang He et al. (
+  https://iacr.org/news/item/31420
+  https://eprint.iacr.org/2026/3720
+
+[NEW] Fast Exact Gaussian Elimination and LU Decomposition over the Integers
+  2027-01-01 04:24Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Fast Exact Gaussian Elimination and LU Decomposition over the Integers Jianwei Li We determine the worst-case bit complexity 
+  https://iacr.org/news/item/31419
+  https://eprint.iacr.org/2026/3719
+
+[NEW] Key Recovery from Noise Refreshing in Diamond iO
+  2027-01-01 02:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Key Recovery from Noise Refreshing in Diamond iO Jiseung Kim, Changmin Lee We give a polynomial-time key-recovery attack on t
+  https://iacr.org/news/item/31418
+  https://eprint.iacr.org/2026/3718
+
+[NEW] Head Start programs face Trump administration overhaul
+  2026-12-31 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
+  A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: 
+  https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
+  https://stateline.org/2026/12/30/head-start-programs-face-trump-administration-overhaul/
+
+[SEEN SINCE 2026-12-31] Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint
   2026-12-31 04:36Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint Bao Ninh Rewind and Replay let a FrodoPIR or SimplePIR cli
   https://iacr.org/news/item/31417
   https://eprint.iacr.org/2026/3717
 
-[NEW] LanePIR: Keyword PIR at the Cost of One Index PIR Query
+[SEEN SINCE 2026-12-31] LanePIR: Keyword PIR at the Cost of One Index PIR Query
   2026-12-31 04:36Z | IACR News (Center?); IACR ePrint (Center?)
   ePrint Report: LanePIR: Keyword PIR at the Cost of One Index PIR Query Bao Ninh LanePIR looks up a key with one FrodoPIR or SimplePIR query,
   https://iacr.org/news/item/31416
   https://eprint.iacr.org/2026/3716
-
-[NEW] Near-Optimal One-Way Functions, Direct Product Hardness and Hash Functions from iO and NP versus coNP
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Near-Optimal One-Way Functions, Direct Product Hardness and Hash Functions from iO and NP versus coNP Rahul Ilango, Alex Lomb
-  https://iacr.org/news/item/31415
-  https://eprint.iacr.org/2026/3715
-
-[NEW] Practical-Memory Algebraic Preimage Analysis of 6- and 7-Round SHA3-384 and 6-Round SHA3-512
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Practical-Memory Algebraic Preimage Analysis of 6- and 7-Round SHA3-384 and 6-Round SHA3-512 Liyuan Tang, Lingyue Qin, Xiaoya
-  https://iacr.org/news/item/31414
-  https://eprint.iacr.org/2026/3714
-
-[NEW] An exhaustive census of power functions of low differential uniformity over small finite fields of odd characteristic
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: An exhaustive census of power functions of low differential uniformity over small finite fields of odd characteristic Bambang
-  https://iacr.org/news/item/31413
-  https://eprint.iacr.org/2026/3713
-
-[NEW] How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK Chris Peikert Given a lattice basis and a 
-  https://iacr.org/news/item/31412
-  https://eprint.iacr.org/2026/3712
-
-[NEW] Direct-Box Zero-Shell Elliptic Curve Logarithms and Quartic-Jet Crossovers
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Direct-Box Zero-Shell Elliptic Curve Logarithms and Quartic-Jet Crossovers Nick Sullivan Analytic algorithms by Zhang and Kil
-  https://iacr.org/news/item/31411
-  https://eprint.iacr.org/2026/3711
-
-[NEW] This Day in Ancient History: ante diem iii kalendas januarias
-  2026-12-30 14:43Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  39 A.D. (?) — birth of the future emperor Titus
-  https://rogueclassicism.com/2026/12/30/this-day-in-ancient-history-ante-diem-iii-kalendas-januarias-3/
-  https://rogueclassicism.com/2026/12/29/this-day-in-ancient-history-ante-diem-iv-kalendas-januarias-3/
-
-[NEW] Double Maths First Thing: Issue 79
-  2026-12-30 08:45Z | The Aperiodical (Center?); The Aperiodical (Center?)
-  Double Maths First Thing is providing a valuable service Hello! My name is Colin and I am a mathematician on a mission to spread the joy of 
-  https://aperiodical.com/2026/12/double-maths-first-thing-issue-79/
-  https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/

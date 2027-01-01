@@ -1,37 +1,31 @@
-Untold digest file: faithlocal. Built 2026-12-31 10:04Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: faithlocal. Built 2027-01-01 10:04Z. Sections: faith, local, health. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## faith (6)
-[NEW] The Pagan T. S. Eliot
-  2026-12-30 06:00Z | First Things (Lean Right?)
-  In the late 1960s, when I was studying at Yeshiva University, T. S. Eliot was seen as a prime example of the Christian literary renaissance 
-  https://firstthings.com/the-pagan-t-s-eliot/
-[NEW] Werwulf’s Director Needs a Priest
-  2026-12-31 06:00Z | First Things (Lean Right?)
-  In 1957, Screen Gems released a package of fifty-two classic horror movies to television stations across the country. I was nine at the time
-  https://firstthings.com/werwulfs-director-needs-a-priest/
-[NEW] Our Year in Film & Television—2026
-  2026-12-31 06:00Z | First Things (Lean Right?)
-  First Things editors and writers share the most memorable films and TV shows they watched this year... The post Our Year in Film & Televisio
-  https://firstthings.com/our-year-in-film-television-2026/
-[SEEN SINCE 2026-12-30] The Mission Hospital Love Boat
-  2026-12-30 09:00Z | Christianity Today (Center?)
-  Kate Pitchford was in Senegal—4,000 miles from home—and someone had taken her phone. Fortunately, she was accompanied by a small team while 
-  https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/
-- [S] Evangelist to Furries and Frat Bros Alike | Christianity Today | 12-30 | https://www.christianitytoday.com/2026/12/bryce-crawford-evangelist-to-furries-and-frat-bros-alike/
-- [S] The Disappearance of Dorothy Arnold | Christianity Today | 12-30 | https://www.christianitytoday.com/2026/12/disappearance-dorothy-arnold/
+## faith (3)
+[NEW] Boomers, Zoomers, and Doomers
+  2027-01-01 10:00Z | First Things (Lean Right?)
+  The editors discuss the U.S. strikes on Cuba, the backlash against AI, JD Vance’s uncertain future with young voters, and their favorite Fir
+  https://firstthings.com/boomers-zoomers-and-doomers/
+[NEW] Curiositas Enthroned
+  2027-01-01 07:31Z | First Things (Lean Right?)
+  The mathematician David Hilbert once said that, were he to awake after a thousand years of sleep, his first question would be: “Has the Riem
+  https://firstthings.com/curiositas-enthroned/
+[NEW] Cuba’s Hour of Reckoning
+  2026-12-31 18:36Z | First Things (Lean Right?)
+  An intriguing coincidence surrounds the timing of the U.S. attack on Cuba’s military dictatorship, one that has struck many Cubans, includin
+  https://firstthings.com/cubas-hour-of-reckoning/
 
 ## local (3)
-[NEW] Storm Eric set to disrupt New Year rail travel in France
-  2026-12-31 09:13Z | KFGO (Fargo) (Not rated)
-  PARIS, Dec 31 (Reuters) - Winter storm Eric, which will hit France in the early hours of New Year's Day, bringing strong winds and heavy rai
-  https://kfgo.com/2026/12/31/storm-eric-set-to-disrupt-new-year-rail-travel-in-france/
-[NEW] Ethiopia says Sudan shelling killed scores of civilians in border town
-  2026-12-31 09:08Z | KFGO (Fargo) (Not rated)
-  NAIROBI, Dec 31 (Reuters) - Ethiopia has accused Sudan's army of killing "scores of civilians" in shelling on the border town of Metema, the
-  https://kfgo.com/2026/12/31/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town/
-[NEW] Turkey says US must lift sanctions, restrictions after removal of S-400 systems
-  2026-12-31 09:06Z | KFGO (Fargo) (Not rated)
-  ANKARA, Dec 31 (Reuters) - Turkey expects the United States to carry out the necessary legal and administrative processes as soon as possibl
-  https://kfgo.com/2026/12/31/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems/
+[NEW] Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site
+  2027-01-01 09:55Z | KFGO (Fargo) (Not rated)
+  By Fayaz Bukhari SRINAGAR, India, Jan 1 (Reuters) - Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-h
+  https://kfgo.com/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site/
+[NEW] Tennis-Mboko raring to go after recovering from knee injury
+  2027-01-01 08:54Z | KFGO (Fargo) (Not rated)
+  Jan 1 (Reuters) - Canada's Victoria Mboko said her knee is "feeling great" as she prepares to return to competition at the United Cup after 
+  https://kfgo.com/2027/01/01/tennis-mboko-raring-to-go-after-recovering-from-knee-injury/
+[NEW] For 2027. Don’t Give Up
+  2027-01-01 08:22Z | KFGO (Fargo) (Not rated)
+  Forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of th
+  https://kfgo.com/2027/01/01/for-2027-dont-give-up/
 
 ## health (0)

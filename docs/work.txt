@@ -1,6 +1,6 @@
-Untold digest file: work. Built 2026-12-31 10:04Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2027-01-01 10:04Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (3)
+## concrete (2)
 [SEEN SINCE 2026-12-23] Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers
   2026-12-22 05:00Z | Federal Register: cement (Not rated)
   FRA proposes to amend the Federal railroad safety glazing standards to exclude Rail Equipment Movers when used at only low speeds for short 
@@ -9,49 +9,54 @@ Untold digest file: work. Built 2026-12-31 10:04Z. Sections: concrete, supplycha
   2026-12-18 15:34Z | Dodge Construction Network (Center?)
   Total construction starts improved 34.1% in May to a seasonally adjusted annual rate of $1.78 trillion, according to Dodge Construction Netw
   https://www.construction.com/construction-starts-rise-0-8-in-november/
-[SEEN SINCE 2026-12-18] Interstate Transport Plan Review for the 2015 Ozone NAAQS
-  2026-12-18 05:00Z | Federal Register: cement (Not rated)
-  Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions
-  https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs
 
-## supplychain (4)
-[NEW] FMC urged to modernize NVOCC rules for LCL shipping
-  2026-12-30 14:22Z | FreightWaves (Center?)
-  Leading NVOCCs are urging the Federal Maritime Commission to regulate volume incentive discounts and modernize rules that govern freight con
-  https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping
-[NEW] Over 1,700 transportation, logistics-related workers laid off as 2027 looms
-  2026-12-30 19:01Z | FreightWaves (Center?)
-  Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over
-  https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms
-[NEW] Small brands, individuals fear shipping losses as UniUni liquidation proceeds
-  2026-12-30 18:13Z | FreightWaves (Center?)
-  As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quick
-  https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds
-[SEEN SINCE 2026-12-30] UniUni winding down business, owes Gofo over $34M
-  2026-12-29 13:06Z | Supply Chain Dive (Center?)
-  The parcel carrier has already ceased U.S. operations as competitor Gofo works to retrieve and deliver stranded packages.
-  https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/
+## supplychain (5)
+[NEW] FMCSA loses key figure in fight against trucking fraud
+  2026-12-31 15:23Z | FreightWaves (Center?)
+  Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is
+  https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud
+[NEW] US to install 15% tariff on refined copper starting Jan. 1
+  2026-12-31 19:43Z | Supply Chain Dive (Center?)
+  The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, 
+  https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/
+[NEW] Trucking company owner collected $4.75 million for shipments that never happened
+  2026-12-31 12:27Z | FreightWaves (Center?)
+  Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more
+  https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened
+[NEW] Trump hikes tariffs on cars, auto parts from Canada
+  2026-12-31 18:24Z | Supply Chain Dive (Center?)
+  The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation s
+  https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/
+- [N] C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks | FreightWaves | 12-31 | https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks
 
-## business (2)
-[NEW] DXL calls off merger with plus-apparel conglomerate FullBeauty
+## business (4)
+[NEW] US authorities urge abandonment of older encryption algorithms that AI can crack
+  2026-12-31 08:27Z | Cybersecurity Dive (Center?)
+  The vulnerable algorithms are no longer widely used, but officials are concerned about lingering use in critical infrastructure.
+  https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/
+[NEW] ICIMS has been down for weeks. What should HR do now?
+  2026-12-31 10:12Z | HR Dive (Center?)
+  The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.
+  https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/
+[NEW] Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor
+  2026-12-31 08:30Z | Marketing Dive (Center?)
+  After whiffing on its 2026 New Year’s push, the chain — which also recently refreshed its brand — is doubling down on entertainment and rela
+  https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/
+[SEEN SINCE 2026-12-31] DXL calls off merger with plus-apparel conglomerate FullBeauty
   2026-12-30 17:14Z | Retail Dive (Center?)
   A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second though
   https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/
-[SEEN SINCE 2026-12-30] Sweetgreen steps up customization with celeb-backed marketing
-  2026-12-29 09:00Z | Marketing Dive (Center?)
-  Tie-ups with Tinashe and Law Roach are an opportunity to broaden awareness with younger audiences, says Chief Commercial Officer Zipporah Al
-  https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/
 
 ## agriculture (3)
-[NEW] Condolences
-  2026-12-30 18:01Z | Red River Farm Network (Not rated)
-  Ben Johnston, who was an announcer for KCAJ-Roseau, passed away on December 23. Johnston was 37. RRFN extends our condolences[more] The post
-  https://www.rrfn.com/2026/12/30/condolences-2/
-[NEW] Lamb Trade Decision Moves to the White House
-  2026-12-30 14:19Z | Red River Farm Network (Not rated)
-  The American Sheep Industry Association is seeking trade relief through a Section 201 investigation into lamb imports. ASI Region 4[more] Th
-  https://www.rrfn.com/2026/12/30/lamb-trade-decision-moves-to-the-white-house/
-[NEW] Every Growing Season is a Learning Opportunity
-  2026-12-30 14:17Z | Red River Farm Network (Not rated)
-  Mother Nature threw just about everything at the grower this year. Mustang Seeds Commercial Brand Lead Austin Horn says it[more] The post Ev
-  https://www.rrfn.com/2026/12/30/every-growing-season-is-a-learning-opportunity/
+[NEW] January USDA Reports Loom Large
+  2026-12-31 19:15Z | Red River Farm Network (Not rated)
+  With the holidays behind us, attention in the grain markets will shift to USDA’s January 12 reports. Allendale Chief Strategist[more] The po
+  https://www.rrfn.com/2026/12/31/january-usda-reports-loom-large/
+[NEW] A Safety Net for Retaining Heifers
+  2026-12-31 19:17Z | Red River Farm Network (Not rated)
+  With the nation’s cattle herd at historically low levels, a new risk management tool is designed to encourage producers to[more] The post A 
+  https://www.rrfn.com/2026/12/31/a-safety-net-for-retaining-heifers/
+[NEW] Corteva Faces Investor Lawsuit
+  2026-12-31 19:11Z | Red River Farm Network (Not rated)
+  A lawsuit has been filed in federal court alleging Corteva failed to disclose an inventory issue in Brazil that negatively[more] The post Co
+  https://www.rrfn.com/2026/12/31/corteva-faces-investor-lawsuit/

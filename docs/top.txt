@@ -1,129 +1,130 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] Fargo Republicans name replacement for late Rep. Jared Hendrix
-  2026-12-30 16:50Z | North Dakota Monitor (Not rated)
-  Republicans in a Fargo legislative district have named a replacement for Jared Hendrix, who died earlier this month. Caleb Collado will take
-  https://northdakotamonitor.com/2026/12/30/fargo-republicans-name-replacement-for-late-rep-jared-hendrix/
+(government) [NEW] Work requirements for Medicaid Expansion members loom in North Dakota
+  2026-12-31 11:00Z | North Dakota Monitor (Not rated)
+  New work requirements for Medicaid Expansion in North Dakota take effect Jan. 1, but healthcare officials say the changes don’t apply to eve
+  https://northdakotamonitor.com/2026/12/31/work-requirements-for-medicaid-expansion-members-loom-in-north-dakota/
 
-(atom) [NEW] Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration
-  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.48346v1 Announce Type: cross Abstract: Spin depolarization during injection poses a major challenge to generating highly polarize
-  https://arxiv.org/abs/2612.48346
+(atom) [NEW] Design and Beam Dynamics of Mirror-Symmetric 4-Fold Superperiod Lattices for a 300-600 MeV Compact Scaling Fixed-Field Alternating-Gradient Accelerator
+  2027-01-01 00:00Z | arXiv physics.acc-ph (Not rated)
+  arXiv:2612.49605v1 Announce Type: new Abstract: A 4-fold superperiod in a 300-600 MeV compact normal-conducting scaling fixed-field alternat
+  https://arxiv.org/abs/2612.49605
 
-(crypto) [NEW] Decoding-Enforced Verification in Code-Based Digital Signatures
-  2026-12-30 06:33Z | IACR ePrint (Center?)
-  Code-based cryptography is a well-established candidate for post-quantum security, with the McEliece cryptosystem offering decades of resist
-  https://eprint.iacr.org/2026/3677
+(atom) [NEW] Collider Searches for Physics Beyond the Standard Model
+  2027-01-01 00:00Z | arXiv hep-ex (Not rated)
+  arXiv:2612.49394v1 Announce Type: cross Abstract: The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the par
+  https://arxiv.org/abs/2612.49394
 
-(defense) [NEW] SOCOM, Marines get autonomous drone killer that can take out Shaheds
-  2026-12-30 19:36Z | Defense News (Center?)
-  Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.
-  https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/
+(supplychain) [NEW] FMCSA loses key figure in fight against trucking fraud
+  2026-12-31 15:23Z | FreightWaves (Center?)
+  Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is
+  https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud
 
-(supplychain) [NEW] FMC urged to modernize NVOCC rules for LCL shipping
-  2026-12-30 14:22Z | FreightWaves (Center?)
-  Leading NVOCCs are urging the Federal Maritime Commission to regulate volume incentive discounts and modernize rules that govern freight con
-  https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping
+(agriculture) [NEW] January USDA Reports Loom Large
+  2026-12-31 19:15Z | Red River Farm Network (Not rated)
+  With the holidays behind us, attention in the grain markets will shift to USDA’s January 12 reports. Allendale Chief Strategist[more] The po
+  https://www.rrfn.com/2026/12/31/january-usda-reports-loom-large/
 
-(crypto) [NEW] How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK
-  2026-12-31 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK Chris Peikert Given a lattice basis and a 
-  https://iacr.org/news/item/31412
-  https://eprint.iacr.org/2026/3712
+(supplychain) [NEW] US to install 15% tariff on refined copper starting Jan. 1
+  2026-12-31 19:43Z | Supply Chain Dive (Center?)
+  The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, 
+  https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/
 
-(government) [NEW] Commentary: Excavating a buried political identity: 2026 year in review
-  2026-12-30 15:00Z | Minnesota Reformer (Lean Left?)
-  I’ve lived in Minnesota for more than a decade, but I’ve always felt like a tourist, or maybe an anthropologist in a foreign land, with its 
-  https://minnesotareformer.com/2026/12/30/excavating-a-buried-political-identity-2026-year-in-review/
+(supplychain) [NEW] Trucking company owner collected $4.75 million for shipments that never happened
+  2026-12-31 12:27Z | FreightWaves (Center?)
+  Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more
+  https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened
 
-(government) [NEW] The Supreme Court, Christa Pike, and the death penalty in 2026
-  2026-12-30 15:00Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/
+(government) [NEW] Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?
+  2026-12-31 21:07Z | Reason (Lean Right?)
+  Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.
+  https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/
 
-(news) [NEW] Trump reinstates Minnesota mining leases canceled by Biden
-  2026-12-30 23:07Z | The Hill (Center)
-  The Trump administration reinstated two leases Wednesday to mine in Superior National Forest in Minnesota that were canceled by the Biden ad
-  https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/
+(government) [NEW] Minot pig iron plant secures air quality permit
+  2026-12-31 20:37Z | North Dakota Monitor (Not rated)
+  North Dakota environmental regulators have approved a permit for a plant to refine iron mine waste into pig iron, a precursor to steel. Nort
+  https://northdakotamonitor.com/2026/12/31/minot-pig-iron-plant-secures-air-quality-permit/
 
-(science) [NEW] The quirkiest stories from the world of physics in 2026
-  2026-12-30 11:00Z | Physics World (Center?)
-  Michael Banks picks his favourite articles this year from the world of everyday physics The post The quirkiest stories from the world of phy
-  https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/
+(government) [NEW] Crisis pregnancy centers could see new regulations in 2027
+  2026-12-31 14:00Z | Stateline (Not rated)
+  Crisis pregnancy centers could see new regulations or changes to public funding in the new year, especially in states with big Democratic le
+  https://stateline.org/2026/12/31/crisis-pregnancy-centers-could-see-new-regulations-in-2027/
 
-(atom) [NEW] All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration
-  2026-12-31 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.48241v1 Announce Type: new Abstract: Controlling transverse wakefields and electron dynamics is essential for tailoring betatron 
-  https://arxiv.org/abs/2612.48241
+(government) [NEW] The Supreme Court wraps up 2026
+  2026-12-31 14:00Z | SCOTUSblog (Not rated)
+  Plus, the history of the chief justice’s New Year’s tradition.
+  https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/
 
-(atom) [NEW] Lepton Flavor Universality tests in tree-level b-hadron decays at LHCb
-  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.47298v1 Announce Type: new Abstract: In the Standard Model of particle physics, the three lepton flavors couple equally to the el
-  https://arxiv.org/abs/2612.47298
+(science) [NEW] Experiment finds first evidence of solar neutrino absorption on argon
+  2026-12-31 09:40Z | Phys.org Physics (Center?)
+  Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the su
+  https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html
 
-(atom) [NEW] CEvNS in GeV-scale neutrino beams
-  2026-12-31 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.47432v1 Announce Type: new Abstract: Coherent elastic neutrino-nucleus scattering (CEvNS) has been observed for neutrino energies
-  https://arxiv.org/abs/2612.47432
+(science) [NEW] From sci-fi to spy-fi: the 10 most-read physics stories of 2026
+  2026-12-31 10:00Z | Physics World (Center?)
+  Which new developments in physics grabbed the Internet’s attention this year? Online editor Margaret Harris takes a look The post From sci-f
+  https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/
 
-(defense) [NEW] Defense Business Brief: Pentagon investments + 2026 recap
-  2026-12-30 17:30Z | Defense One (Not rated)
-  
-  https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/
+(defense) [NEW] China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says
+  2026-12-31 14:44Z | Defense News (Center?)
+  Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.
+  https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
 
-(defense) [NEW] US Army accepts first M1E3 Abrams prototype
-  2026-12-30 18:49Z | Defense News (Center?)
-  General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid prop
-  https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/
+(supplychain) [NEW] Trump hikes tariffs on cars, auto parts from Canada
+  2026-12-31 18:24Z | Supply Chain Dive (Center?)
+  The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation s
+  https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/
 
-(defense) [NEW] China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon
-  2026-12-30 18:09Z | Breaking Defense (Not rated)
-  The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” 
-  https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/
+(agriculture) [NEW] A Safety Net for Retaining Heifers
+  2026-12-31 19:17Z | Red River Farm Network (Not rated)
+  With the nation’s cattle herd at historically low levels, a new risk management tool is designed to encourage producers to[more] The post A 
+  https://www.rrfn.com/2026/12/31/a-safety-net-for-retaining-heifers/
 
-(defense) [NEW] A critical year for Air Force pilot training: 2027 preview
-  2026-12-30 14:00Z | Breaking Defense (Not rated)
-  After a years-long pilot shortage, 2027 will show whether officials can keep up a pace for graduating new pilots, and whether a new training
-  https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/
+(agriculture) [NEW] Corteva Faces Investor Lawsuit
+  2026-12-31 19:11Z | Red River Farm Network (Not rated)
+  A lawsuit has been filed in federal court alleging Corteva failed to disclose an inventory issue in Brazil that negatively[more] The post Co
+  https://www.rrfn.com/2026/12/31/corteva-faces-investor-lawsuit/
 
-(law) [NEW] Supreme Court Moves To Shield Itself From Leak Investigation
-  2026-12-30 15:51Z | Above the Law (Lean Left?)
-  Nothing to see here. The post Supreme Court Moves To Shield Itself From Leak Investigation appeared first on Above the Law .
-  https://abovethelaw.com/2026/12/supreme-court-moves-to-shield-itself-from-leak-investigation/
-
-(supplychain) [NEW] Over 1,700 transportation, logistics-related workers laid off as 2027 looms
-  2026-12-30 19:01Z | FreightWaves (Center?)
-  Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over
-  https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms
-
-(supplychain) [NEW] Small brands, individuals fear shipping losses as UniUni liquidation proceeds
-  2026-12-30 18:13Z | FreightWaves (Center?)
-  As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quick
-  https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds
-
-(economics) [NEW] Minutes of the Federal Open Market Committee, December 8-9, 2026
-  2026-12-30 19:00Z | Federal Reserve press releases (Not rated)
-  Minutes of the Federal Open Market Committee, December 8-9, 2026
-  https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
-
-(agriculture) [NEW] Condolences
-  2026-12-30 18:01Z | Red River Farm Network (Not rated)
-  Ben Johnston, who was an announcer for KCAJ-Roseau, passed away on December 23. Johnston was 37. RRFN extends our condolences[more] The post
-  https://www.rrfn.com/2026/12/30/condolences-2/
-
-(agriculture) [NEW] Lamb Trade Decision Moves to the White House
-  2026-12-30 14:19Z | Red River Farm Network (Not rated)
-  The American Sheep Industry Association is seeking trade relief through a Section 201 investigation into lamb imports. ASI Region 4[more] Th
-  https://www.rrfn.com/2026/12/30/lamb-trade-decision-moves-to-the-white-house/
-
-(agriculture) [NEW] Every Growing Season is a Learning Opportunity
-  2026-12-30 14:17Z | Red River Farm Network (Not rated)
-  Mother Nature threw just about everything at the grower this year. Mustang Seeds Commercial Brand Lead Austin Horn says it[more] The post Ev
-  https://www.rrfn.com/2026/12/30/every-growing-season-is-a-learning-opportunity/
-
-(latin) [NEW] RC Bulletin ~ December 30, 2026
-  2026-12-30 16:36Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Ptolemaic and Roman tombs containing rare funerary artefacts unearthed in Alexandria Archaeologists uncover traces of lost cit
+(latin) [NEW] RC Bulletin ~ December 31, 2026
+  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Did Bronze Age Greeks Drink Beer? First Mycenaean-Era Malt Found a Few Kilometers from Nestor’s Palace Ancient Greek Scroll Ma
+  https://rogueclassicism.com/2026/12/31/rc-bulletin-december-31-2026/
   https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
   https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
-  https://rogueclassicism.com/2026/12/28/rc-bulletin-december-28-2026-2/
+
+(math) [NEW] 2027: the 21st century in its prime
+  2026-12-31 11:26Z | The Aperiodical (Center?)
+  Tuesday 23 March 2027 is an extremely prime date. It’s prime in four different date formats beloved by people who don’t like leading zeros, 
+  https://aperiodical.com/2026/12/2027-the-21st-century-in-its-prime/
+
+(government) [NEW] Head Start programs face Trump administration overhaul
+  2026-12-31 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
+  A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: 
+  https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
+  https://stateline.org/2026/12/30/head-start-programs-face-trump-administration-overhaul/
+
+(crypto) [NEW] Key Recovery from Noise Refreshing in Diamond iO
+  2027-01-01 02:00Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Key Recovery from Noise Refreshing in Diamond iO Jiseung Kim, Changmin Lee We give a polynomial-time key-recovery attack on t
+  https://iacr.org/news/item/31418
+  https://eprint.iacr.org/2026/3718
+
+(news) [NEW] NSA issues rare public warning on AI's threat to digital security
+  2026-12-31 18:55Z | PBS NewsHour (Center?)
+  The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services lik
+  https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security
+
+(news) [NEW] Exclusive–HSI in 2026 Made Highest Number of Criminal Arrests in 6 Years Along with Record Crackdown on Child Exploitation
+  2026-12-31 23:25Z | Breitbart (Right?)
+  Homeland Security Investigations (HSI) in fiscal year 2026 (FY 2026) made its highest number of criminal arrests in the past six years. It a
+  https://www.breitbart.com/crime/2026/12/31/exclusive-2026-had-highest-number-of-criminal-arrests-in-6-years-with-record-crackdown-on-child-exploitation/
+
+(news) [NEW] 2026 was the year that AI became impossible to ignore
+  2026-12-31 12:31Z | NPR (Center)
+  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered c
+  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
+
+(defense) [NEW] Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast
+  2026-12-31 17:45Z | Defense News (Center?)
+  Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an a
+  https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/

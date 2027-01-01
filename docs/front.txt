@@ -1,72 +1,71 @@
-Untold digest file: front. Built 2026-12-31 10:04Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2027-01-01 10:04Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] Trump reinstates Minnesota mining leases canceled by Biden
-  2026-12-30 23:07Z | The Hill (Center)
-  The Trump administration reinstated two leases Wednesday to mine in Superior National Forest in Minnesota that were canceled by the Biden ad
-  https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/
-[NEW] Report: Trump Seriously Weighs Major Strikes on Iran — Israel on High Alert
-  2026-12-31 01:25Z | Breitbart (Right?)
-  President Donald Trump is seriously weighing another round of major military strikes against Iran as Israel remains on high alert amid growi
-  https://www.breitbart.com/politics/2026/12/30/report-trump-seriously-weighs-major-strikes-iran-israel-high-alert/
-[NEW] Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock
-  2026-12-31 05:00Z | Fox News (Lean Right?)
-  SpaceX began depositing shares into Trump Accounts for 9 million American kids, with CEO Elon Musk matching each gift, totaling roughly $300
-  https://www.foxnews.com/opinion/elon-musks-greatest-gift-americas-children-didnt-come-spacex-stock
-[NEW] Pop culture 2026: Epics, a legend, and a search for authenticity
-  2026-12-31 05:00Z | Christian Science Monitor (Center)
-  Throughout 2026, there was a hunger for more of what Dolly Parton did. A hunger for art that feels handcrafted and unpredictable. Our senior
-  https://www.csmonitor.com/Arts-Culture/2026/1231/pop-culture-2026-dolly-parton-dungeon-crawler-carl?icid=rss
-- [N] Corporate mergers make roaring comeback in 2026: Here are the biggest deals | Washington Examiner | 12-31 | https://www.washingtonexaminer.com/news/business/4838680/corporate-merger-comeback-2026-big-deal-from-electric-utility-to-airlines/
-- [N] Top 10 editorials of 2026 | Washington Examiner | 12-31 | https://www.washingtonexaminer.com/opinion/editorials/4846689/top-10-editorials-2026/
-- [N] Mamdani picks a fight with Amazon. New Yorkers could get the legal bill | Fox News | 12-31 | https://www.foxnews.com/opinion/mamdani-picks-fight-amazon-new-yorkers-could-get-legal-bill
-- [N] From heaven or right next door? Why a stranger could be your angel | Fox News | 12-31 | https://www.foxnews.com/opinion/heaven-or-right-next-door-why-stranger-could-be-your-angel
-- [N] Morning news brief | NPR | 12-31 | https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief
-- [N] Live from Austin: Constitutions, Influential SCOTUS Decisions, and Structural Reform | The Dispatch | 12-31 | https://thedispatch.com/podcast/advisoryopinions/live-from-austin-constitutions-influential-scotus-decisions-and-structural-reform/
-- [N] Rose Parade postponed amid storm, new date to be confirmed | CBS News | 12-31 | https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/
-- [N] What Mattered in Culture in 2026 | The Dispatch | 12-31 | https://thedispatch.com/article/culture-2026-year-in-review/
-- [N] What We Loved in 2026 | The Dispatch | 12-31 | https://thedispatch.com/article/what-we-loved-in-2026/
-- [N] Border Czar Says Cuban Deportees Go to Africa, Not Havana | Breitbart | 12-31 | https://www.breitbart.com/immigration/2026/12/30/border-czar-cuban-deportees-africa-not-havana/
-- [N] Rubio spoke with Raúl Castro's grandson after U.S. strikes | CBS News | 12-30 | https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/
-- [N] State Dept. Spox: Cuba's a Terror Sponsor, Drones Could End Up with Cartels | Breitbart | 12-31 | https://www.breitbart.com/clips/2026/12/30/state-dept-spox-cubas-a-terror-sponsor-drones-could-end-up-with-cartels/
-- [N] People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report | Washington Examiner | 12-31 | https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/
-- [N] Trump weighing resumption of major military strikes on Iran: Report | The Hill | 12-31 | https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/
-- [N] CIA assessed Cuban-made drones couldn't reach U.S., officials say | CBS News | 12-30 | https://www.cbsnews.com/news/cia-cuba-made-drones-us/
-- [N] New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch | The Hill | 12-31 | https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/
+[NEW] NSA issues rare public warning on AI's threat to digital security
+  2026-12-31 18:55Z | PBS NewsHour (Center?)
+  The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services lik
+  https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security
+[NEW] Exclusive–HSI in 2026 Made Highest Number of Criminal Arrests in 6 Years Along with Record Crackdown on Child Exploitation
+  2026-12-31 23:25Z | Breitbart (Right?)
+  Homeland Security Investigations (HSI) in fiscal year 2026 (FY 2026) made its highest number of criminal arrests in the past six years. It a
+  https://www.breitbart.com/crime/2026/12/31/exclusive-2026-had-highest-number-of-criminal-arrests-in-6-years-with-record-crackdown-on-child-exploitation/
+[NEW] 2026 was the year that AI became impossible to ignore
+  2026-12-31 12:31Z | NPR (Center)
+  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered c
+  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
+[NEW] What's open and closed on New Year's Day 2027?
+  2027-01-01 05:00Z | CBS News (Lean Left?)
+  Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.
+  https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/
+- [N] Democrats eye Trump administration’s no-bid contracts as they prepare oversight investigations | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/news/investigations/4837988/democrats-eye-trump-administrations-no-bid-contracts-as-they-prepare-oversight-investigations/
+- [N] Big things in store for nuclear power in 2027 | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/policy/energy-and-environment/4838713/nuclear-2027-site-reviews-reopening-power-plants/
+- [N] Five hopes for 2027 | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/opinion/editorials/4847104/five-hopes-for-2027/
+- [N] How woke Hollywood intends to butcher the shows and movies you love | Fox News | 01-01 | https://www.foxnews.com/opinion/how-woke-hollywood-intends-butcher-shows-movies-you-love
+- [N] Morning news brief | NPR | 01-01 | https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief
+- [N] New Year's celebrations ring in 2027 around the world. See the photos. | CBS News | 01-01 | https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/
+- [N] Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban | Fox News | 01-01 | https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban
+- [N] New Year’s twice: 37 flights cross the clock from 2027 back to 2026 | Fox News | 01-01 | https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026
+- [N] What We Got Wrong in December | The Dispatch | 01-01 | https://thedispatch.com/article/what-we-got-wrong-in-december/
+- [N] A Cooking Egg | The Dispatch | 01-01 | https://thedispatch.com/article/christianity-mortality-new-year/
+- [N] California high court rejects governor's request to commute hundreds of death row sentences | NPR | 01-01 | https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences
+- [N] The biggest pop culture and viral moments of 2026 | CBS News | 01-01 | https://www.cbsnews.com/video/biggest-pop-culture-viral-moments-of-2026/
+- [N] U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes | Breitbart | 01-01 | https://www.breitbart.com/politics/2026/12/31/us-allies-foreign-ministers-tehran-visit-trump-iran-strikes/
+- [N] Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving' | The Hill | 01-01 | https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/
+- [N] Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties | Breitbart | 01-01 | https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/
+- [N] Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism | PBS NewsHour | 12-31 | https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism
 
-## government (17)
-[NEW] Fargo Republicans name replacement for late Rep. Jared Hendrix
-  2026-12-30 16:50Z | North Dakota Monitor (Not rated)
-  Republicans in a Fargo legislative district have named a replacement for Jared Hendrix, who died earlier this month. Caleb Collado will take
-  https://northdakotamonitor.com/2026/12/30/fargo-republicans-name-replacement-for-late-rep-jared-hendrix/
-[NEW] Commentary: Excavating a buried political identity: 2026 year in review
-  2026-12-30 15:00Z | Minnesota Reformer (Lean Left?)
-  I’ve lived in Minnesota for more than a decade, but I’ve always felt like a tourist, or maybe an anthropologist in a foreign land, with its 
-  https://minnesotareformer.com/2026/12/30/excavating-a-buried-political-identity-2026-year-in-review/
-[NEW] The Supreme Court, Christa Pike, and the death penalty in 2026
-  2026-12-30 15:00Z | SCOTUSblog (Not rated)
-  
-  https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/
-[NEW] Head Start programs face Trump administration overhaul
-  2026-12-30 12:00Z | Stateline (Not rated)
-  A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: 
-  https://stateline.org/2026/12/30/head-start-programs-face-trump-administration-overhaul/
-- [N] Poll: Democratic voters have a long list of deal-breakers. Republicans don’t. | Politico Politics | 12-31 | https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176
-- [N] Brickbat: In the General Vicinity | Reason | 12-31 | https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/
-- [N] Open Thread | Reason | 12-31 | https://reason.com/volokh/2026/12/31/open-thread-435/
-- [N] 26 Wuerker cartoons that defined 2026 | Politico Politics | 12-30 | https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260
-- [N] Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It? | Reason | 12-30 | https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/
-- [N] Ro Khanna and Andy Beshear plan to announce presidential runs in January | Politico Politics | 12-30 | https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234
-- [N] States pursued competing visions of criminal justice, public safety in 2026 | Stateline | 12-30 | https://stateline.org/2026/12/30/states-pursued-competing-visions-of-criminal-justice-public-safety-in-2026/
-- [N] The chief justice’s New Year’s Eve tradition | SCOTUSblog | 12-30 | https://www.scotusblog.com/2026/12/the-chief-justices-new-years-eve-tradition/
-- [N] Will the threat of court reform make SCOTUS more cautious? | SCOTUSblog | 12-30 | https://www.scotusblog.com/2026/12/will-the-threat-of-court-reform-make-scotus-more-cautious/
-- [N] Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis | North Dakota Monitor | 12-30 | https://northdakotamonitor.com/2026/12/30/repub/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/
-- [S] More Theodore Roosevelt artifacts to come to North Dakota – a suit is first | North Dakota Monitor | 12-29 | https://northdakotamonitor.com/2026/12/29/more-theodore-roosevelt-artifacts-to-come-to-north-dakota-a-suit-is-first/
-- [S] The hard line on softwood lumber: How New Hampshire and Canada arrived at a timber divide | Stateline | 12-29 | https://stateline.org/2026/12/29/repub/the-hard-line-on-softwood-lumber-how-new-hampshire-and-canada-arrived-at-a-timber-divide/
-- [S] My early exit from journalism: 2026 year in review | Minnesota Reformer | 12-29 | https://minnesotareformer.com/2026/12/29/my-early-exit-from-journalism-2026-year-in-review/
+## government (16)
+[NEW] Work requirements for Medicaid Expansion members loom in North Dakota
+  2026-12-31 11:00Z | North Dakota Monitor (Not rated)
+  New work requirements for Medicaid Expansion in North Dakota take effect Jan. 1, but healthcare officials say the changes don’t apply to eve
+  https://northdakotamonitor.com/2026/12/31/work-requirements-for-medicaid-expansion-members-loom-in-north-dakota/
+[NEW] Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?
+  2026-12-31 21:07Z | Reason (Lean Right?)
+  Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.
+  https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/
+[NEW] Minot pig iron plant secures air quality permit
+  2026-12-31 20:37Z | North Dakota Monitor (Not rated)
+  North Dakota environmental regulators have approved a permit for a plant to refine iron mine waste into pig iron, a precursor to steel. Nort
+  https://northdakotamonitor.com/2026/12/31/minot-pig-iron-plant-secures-air-quality-permit/
+[NEW] Crisis pregnancy centers could see new regulations in 2027
+  2026-12-31 14:00Z | Stateline (Not rated)
+  Crisis pregnancy centers could see new regulations or changes to public funding in the new year, especially in states with big Democratic le
+  https://stateline.org/2026/12/31/crisis-pregnancy-centers-could-see-new-regulations-in-2027/
+- [N] The Supreme Court wraps up 2026 | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/
+- [N] Head Start programs face Trump administration overhaul | North Dakota Monitor +1 | 12-31 | https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
+- [N] The nation’s cartoonists on the week in politics | Politico Politics | 01-01 | https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920
+- [N] Brickbat: High Price of Glamour | Reason | 01-01 | https://reason.com/2027/01/01/brickbat-high-price-of-glamour/
+- [N] Open Thread | Reason | 01-01 | https://reason.com/volokh/2027/01/01/open-thread-436/
+- [N] Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/
+- [N] ICE, midterms and not-so-undercover officers: 2026 year in review | Minnesota Reformer | 12-31 | https://minnesotareformer.com/2026/12/31/ice-midterms-and-not-so-undercover-officers-2026-year-in-review/
+- [S] Commentary: Excavating a buried political identity: 2026 year in review | Minnesota Reformer | 12-30 | https://minnesotareformer.com/2026/12/30/excavating-a-buried-political-identity-2026-year-in-review/
+- [S] The Supreme Court, Christa Pike, and the death penalty in 2026 | SCOTUSblog | 12-30 | https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/
+- [S] Poll: Democratic voters have a long list of deal-breakers. Republicans don’t. | Politico Politics | 12-31 | https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176
+- [S] 26 Wuerker cartoons that defined 2026 | Politico Politics | 12-30 | https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260
+- [S] States pursued competing visions of criminal justice, public safety in 2026 | Stateline | 12-30 | https://stateline.org/2026/12/30/states-pursued-competing-visions-of-criminal-justice-public-safety-in-2026/
 
-## economics (5)
-[NEW] Minutes of the Federal Open Market Committee, December 8-9, 2026
+## economics (3)
+[SEEN SINCE 2026-12-31] Minutes of the Federal Open Market Committee, December 8-9, 2026
   2026-12-30 19:00Z | Federal Reserve press releases (Not rated)
   Minutes of the Federal Open Market Committee, December 8-9, 2026
   https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
@@ -74,50 +73,45 @@ Untold digest file: front. Built 2026-12-31 10:04Z. Sections: news, government, 
   2026-12-23 12:00Z | Liberty Street Economics (Not rated)
   In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changin
   https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/
-[SEEN SINCE 2026-12-30] Agencies release annual asset-size thresholds under Community Reinvestment Act regulations
-  2026-12-29 19:00Z | Federal Reserve press releases (Not rated)
-  Agencies release annual asset-size thresholds under Community Reinvestment Act regulations
-  https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 [SEEN SINCE 2026-12-19] Stablecoins, Tokenized Deposits, or Both?
   2026-12-18 12:00Z | Liberty Street Economics (Not rated)
   The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in differen
   https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
-- [S] Creating Tokenized Money | Liberty Street Economics | 12-17 | https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
 
 ## defense (10)
-[NEW] SOCOM, Marines get autonomous drone killer that can take out Shaheds
-  2026-12-30 19:36Z | Defense News (Center?)
-  Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.
-  https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/
-[NEW] Defense Business Brief: Pentagon investments + 2026 recap
-  2026-12-30 17:30Z | Defense One (Not rated)
-  
-  https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/
-[NEW] US Army accepts first M1E3 Abrams prototype
-  2026-12-30 18:49Z | Defense News (Center?)
-  General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid prop
-  https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/
-[NEW] China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon
-  2026-12-30 18:09Z | Breaking Defense (Not rated)
-  The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” 
-  https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/
-- [N] A critical year for Air Force pilot training: 2027 preview | Breaking Defense | 12-30 | https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/
-- [N] Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond | Breaking Defense | 12-30 | https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/
-- [N] US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says | Defense News | 12-31 | https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/
-- [N] 2026 in review: Marine Corps | Defense One | 12-30 | https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/
-- [S] 2026 in review: Air Force | Defense One | 12-29 | https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/
-- [S] From Taboo to Talking Point: The Nordic Nuclear Debate | War on the Rocks | 12-29 | https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/
+[NEW] China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says
+  2026-12-31 14:44Z | Defense News (Center?)
+  Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.
+  https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
+[NEW] Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast
+  2026-12-31 17:45Z | Defense News (Center?)
+  Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an a
+  https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/
+[NEW] Will Europe’s CCA push instill industry confidence? 2027 preview
+  2026-12-31 17:00Z | Breaking Defense (Not rated)
+  Like the US, European nations are gearing up for the great drone wingman race.
+  https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/
+[NEW] Old Advice on Technology for a New Year
+  2027-01-01 09:00Z | War on the Rocks (Not rated)
+  Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base. Our authors dive into legis
+  https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/
+- [N] Most Read War on the Rocks Articles of 2026 | War on the Rocks | 12-31 | https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/
+- [N] Democrats take the defense budget reins: 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/
+- [N] DARPA explores mining asteroids for rocket propellant | Defense News | 12-31 | https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/
+- [N] Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/
+- [S] Defense Business Brief: Pentagon investments + 2026 recap | Defense One | 12-30 | https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/
+- [S] 2026 in review: Marine Corps | Defense One | 12-30 | https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/
 
 ## law (3)
-[NEW] Supreme Court Moves To Shield Itself From Leak Investigation
-  2026-12-30 15:51Z | Above the Law (Lean Left?)
-  Nothing to see here. The post Supreme Court Moves To Shield Itself From Leak Investigation appeared first on Above the Law .
-  https://abovethelaw.com/2026/12/supreme-court-moves-to-shield-itself-from-leak-investigation/
-[NEW] AI And The Future Of The Small Law Firm
-  2026-12-30 19:03Z | Above the Law (Lean Left?)
-  Client emails have grown longer, more detailed, and more formal. The post AI And The Future Of The Small Law Firm appeared first on Above th
-  https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/
-[NEW] Put All Your Money On The CFTC Humiliating Itself More
-  2026-12-30 20:04Z | Above the Law (Lean Left?)
-  This is not gambling advice... because the CFTC told us it's not gambling! The post Put All Your Money On The CFTC Humiliating Itself More a
-  https://abovethelaw.com/2026/12/put-all-your-money-on-the-cftc-humiliating-itself-more/
+[NEW] Sex, Spies, And WilmerHale — See Also
+  2026-12-31 23:03Z | Above the Law (Lean Left?)
+  Former WilmerHale Attorney Under Investigation In Alleged Chinese Honeypot Plot: The Biden DOJ was on it in 2024. Best Holiday Card Of The Y
+  https://abovethelaw.com/2026/12/sex-spies-and-wilmerhale-see-also/
+[NEW] Above The Law’s Top 10 Stories Of 2026
+  2026-12-31 22:35Z | Above the Law (Lean Left?)
+  Weil died, Yale lost, and Milbank paid. The post Above The Law’s Top 10 Stories Of 2026 appeared first on Above the Law .
+  https://abovethelaw.com/2026/12/above-the-laws-top-10-stories-of-2026/
+[NEW] Young Lawyers, Skip The Resolutions And Make A Plan For 2027
+  2026-12-31 21:44Z | Above the Law (Lean Left?)
+  A good plan helps you turn some of your work into the experience you want, even when nobody is handing out ideal assignments. The post Young
+  https://abovethelaw.com/2026/12/young-lawyers-skip-the-resolutions-and-make-a-plan-for-2027/
