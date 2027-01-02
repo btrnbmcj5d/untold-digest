@@ -1,130 +1,130 @@
 Top items across all sections, best first. Read this and index.txt first; open a section file only if its desk needs more.
 
-(government) [NEW] Work requirements for Medicaid Expansion members loom in North Dakota
-  2026-12-31 11:00Z | North Dakota Monitor (Not rated)
-  New work requirements for Medicaid Expansion in North Dakota take effect Jan. 1, but healthcare officials say the changes don’t apply to eve
-  https://northdakotamonitor.com/2026/12/31/work-requirements-for-medicaid-expansion-members-loom-in-north-dakota/
+(government) [NEW] Married, with constituents: Couple to serve in Legislature believed to be a first for North Dakota
+  2027-01-01 11:00Z | North Dakota Monitor (Not rated)
+  A husband and wife from Devils Lake are about to embark on the next chapter of their partnership as they serve in the Legislature at the sam
+  https://northdakotamonitor.com/2027/01/01/married-with-constituents-couple-to-serve-in-legislature-believed-to-be-a-first-for-north-dakota/
 
-(atom) [NEW] Design and Beam Dynamics of Mirror-Symmetric 4-Fold Superperiod Lattices for a 300-600 MeV Compact Scaling Fixed-Field Alternating-Gradient Accelerator
-  2027-01-01 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.49605v1 Announce Type: new Abstract: A 4-fold superperiod in a 300-600 MeV compact normal-conducting scaling fixed-field alternat
-  https://arxiv.org/abs/2612.49605
+(government) [NEW] Today in Supreme Court History: January 1, 1863
+  2027-01-01 12:00Z | Reason (Lean Right?)
+  1/1/1863: Emancipation Proclamation issued. The post Today in Supreme Court History: January 1, 1863 appeared first on Reason.com.
+  https://reason.com/volokh/2027/01/01/today-in-supreme-court-history-january-1-1863-9/
 
-(atom) [NEW] Collider Searches for Physics Beyond the Standard Model
-  2027-01-01 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.49394v1 Announce Type: cross Abstract: The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the par
-  https://arxiv.org/abs/2612.49394
-
-(supplychain) [NEW] FMCSA loses key figure in fight against trucking fraud
-  2026-12-31 15:23Z | FreightWaves (Center?)
-  Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is
-  https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud
-
-(agriculture) [NEW] January USDA Reports Loom Large
-  2026-12-31 19:15Z | Red River Farm Network (Not rated)
-  With the holidays behind us, attention in the grain markets will shift to USDA’s January 12 reports. Allendale Chief Strategist[more] The po
-  https://www.rrfn.com/2026/12/31/january-usda-reports-loom-large/
-
-(supplychain) [NEW] US to install 15% tariff on refined copper starting Jan. 1
-  2026-12-31 19:43Z | Supply Chain Dive (Center?)
-  The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, 
-  https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/
-
-(supplychain) [NEW] Trucking company owner collected $4.75 million for shipments that never happened
-  2026-12-31 12:27Z | FreightWaves (Center?)
-  Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more
-  https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened
-
-(government) [NEW] Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?
-  2026-12-31 21:07Z | Reason (Lean Right?)
-  Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.
-  https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/
-
-(government) [NEW] Minot pig iron plant secures air quality permit
-  2026-12-31 20:37Z | North Dakota Monitor (Not rated)
-  North Dakota environmental regulators have approved a permit for a plant to refine iron mine waste into pig iron, a precursor to steel. Nort
-  https://northdakotamonitor.com/2026/12/31/minot-pig-iron-plant-secures-air-quality-permit/
-
-(government) [NEW] Crisis pregnancy centers could see new regulations in 2027
-  2026-12-31 14:00Z | Stateline (Not rated)
-  Crisis pregnancy centers could see new regulations or changes to public funding in the new year, especially in states with big Democratic le
-  https://stateline.org/2026/12/31/crisis-pregnancy-centers-could-see-new-regulations-in-2027/
-
-(government) [NEW] The Supreme Court wraps up 2026
-  2026-12-31 14:00Z | SCOTUSblog (Not rated)
-  Plus, the history of the chief justice’s New Year’s tradition.
-  https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/
-
-(science) [NEW] Experiment finds first evidence of solar neutrino absorption on argon
-  2026-12-31 09:40Z | Phys.org Physics (Center?)
-  Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the su
-  https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html
-
-(science) [NEW] From sci-fi to spy-fi: the 10 most-read physics stories of 2026
-  2026-12-31 10:00Z | Physics World (Center?)
-  Which new developments in physics grabbed the Internet’s attention this year? Online editor Margaret Harris takes a look The post From sci-f
-  https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/
-
-(defense) [NEW] China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says
-  2026-12-31 14:44Z | Defense News (Center?)
-  Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.
-  https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
-
-(supplychain) [NEW] Trump hikes tariffs on cars, auto parts from Canada
-  2026-12-31 18:24Z | Supply Chain Dive (Center?)
-  The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation s
-  https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/
-
-(agriculture) [NEW] A Safety Net for Retaining Heifers
-  2026-12-31 19:17Z | Red River Farm Network (Not rated)
-  With the nation’s cattle herd at historically low levels, a new risk management tool is designed to encourage producers to[more] The post A 
-  https://www.rrfn.com/2026/12/31/a-safety-net-for-retaining-heifers/
-
-(agriculture) [NEW] Corteva Faces Investor Lawsuit
-  2026-12-31 19:11Z | Red River Farm Network (Not rated)
-  A lawsuit has been filed in federal court alleging Corteva failed to disclose an inventory issue in Brazil that negatively[more] The post Co
-  https://www.rrfn.com/2026/12/31/corteva-faces-investor-lawsuit/
-
-(latin) [NEW] RC Bulletin ~ December 31, 2026
-  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  IN THE NEWS … Did Bronze Age Greeks Drink Beer? First Mycenaean-Era Malt Found a Few Kilometers from Nestor’s Palace Ancient Greek Scroll Ma
-  https://rogueclassicism.com/2026/12/31/rc-bulletin-december-31-2026/
-  https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
-  https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
-
-(math) [NEW] 2027: the 21st century in its prime
-  2026-12-31 11:26Z | The Aperiodical (Center?)
-  Tuesday 23 March 2027 is an extremely prime date. It’s prime in four different date formats beloved by people who don’t like leading zeros, 
-  https://aperiodical.com/2026/12/2027-the-21st-century-in-its-prime/
+(poetry) [NEW] A BIG HUGE LIST of Magazines to Submit to in January 2027!
+  2027-01-01 19:21Z | Sub Club (new calls) (Center?)
+  Get a head start on our 2027 writing resolutions with our handy list.
+  https://www.submityourwriting.com/p/a-big-huge-list-of-magazines-to-submit-c57
 
 (government) [NEW] Head Start programs face Trump administration overhaul
-  2026-12-31 11:00Z | North Dakota Monitor (Not rated); Stateline (Not rated)
+  2027-01-01 12:00Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
   A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: 
+  https://minnesotareformer.com/2027/01/01/repub/head-start-programs-face-trump-administration-overhaul/
   https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
-  https://stateline.org/2026/12/30/head-start-programs-face-trump-administration-overhaul/
 
-(crypto) [NEW] Key Recovery from Noise Refreshing in Diamond iO
-  2027-01-01 02:00Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Key Recovery from Noise Refreshing in Diamond iO Jiseung Kim, Changmin Lee We give a polynomial-time key-recovery attack on t
-  https://iacr.org/news/item/31418
-  https://eprint.iacr.org/2026/3718
+(news) [NEW] Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes
+  2027-01-02 03:13Z | The Hill (Center)
+  Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, as
+  https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/
 
-(news) [NEW] NSA issues rare public warning on AI's threat to digital security
-  2026-12-31 18:55Z | PBS NewsHour (Center?)
-  The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services lik
-  https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security
+(local) [NEW] No. 9/10 UND opens 2027 with 4-0 blanking of Clarkson
+  2027-01-02 08:21Z | KFGO (Fargo) (Not rated)
+  GRAND FORKS, N.D. (KNFL/KFGO/UND Athletics) - No. 9/10 North Dakota pulled back the curtain on 2027 with a 4-0 victory over Clarkson on Frid
+  https://kfgo.com/2027/01/02/no-9-10-und-opens-2027-with-4-0-blanking-of-clarkson/
 
-(news) [NEW] Exclusive–HSI in 2026 Made Highest Number of Criminal Arrests in 6 Years Along with Record Crackdown on Child Exploitation
-  2026-12-31 23:25Z | Breitbart (Right?)
-  Homeland Security Investigations (HSI) in fiscal year 2026 (FY 2026) made its highest number of criminal arrests in the past six years. It a
-  https://www.breitbart.com/crime/2026/12/31/exclusive-2026-had-highest-number-of-criminal-arrests-in-6-years-with-record-crackdown-on-child-exploitation/
+(local) [NEW] Quinn Hughes scores twice and adds an assist to power the Wild past the Penguins 5-2
+  2027-01-02 08:19Z | KFGO (Fargo) (Not rated)
+  PITTSBURGH, Pennsylvania (KNFL/KFGO/AP) - Quinn Hughes had two goals and an assist as the Minnesota Wild beat the skidding Pittsburgh Pengui
+  https://kfgo.com/2027/01/02/quinn-hughes-scores-twice-and-adds-an-assist-to-power-the-wild-past-the-penguins-5-2/
 
-(news) [NEW] 2026 was the year that AI became impossible to ignore
-  2026-12-31 12:31Z | NPR (Center)
-  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered c
-  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
+(science) [NEW] [Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space
+  2027-01-01 18:00Z | Hackaday (Not rated)
+  [Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier 
+  https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/
 
-(defense) [NEW] Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast
-  2026-12-31 17:45Z | Defense News (Center?)
-  Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an a
-  https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/
+(crypto) [NEW] GI-Qlapoti: Improved Ideal-to-Isogeny Translation with Gaussian Integer Coefficients
+  2027-01-02 07:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: GI-Qlapoti: Improved Ideal-to-Isogeny Translation with Gaussian Integer Coefficients Zheng Xu, Keteng Huang, Yi Ouyang, Wei W
+  https://iacr.org/news/item/31425
+  https://eprint.iacr.org/2026/3725
+
+(crypto) [NEW] Flapoti: A New Algorithm for Ideal-to-Isogeny Translation with Fixed Ideal
+  2027-01-02 07:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Flapoti: A New Algorithm for Ideal-to-Isogeny Translation with Fixed Ideal Zheng Xu, Keteng Huang, Yi Ouyang, Wei Wei, Guizhe
+  https://iacr.org/news/item/31424
+  https://eprint.iacr.org/2026/3724
+
+(crypto) [NEW] Improved Algebraic Collision Attack on 2-Round Ascon-Hash256
+  2027-01-02 07:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Improved Algebraic Collision Attack on 2-Round Ascon-Hash256 Guoxiao Liu, Zhiheng Ma, Xiaoen Lin, Hongbo Yu Ascon-Hash256 is 
+  https://iacr.org/news/item/31423
+  https://eprint.iacr.org/2026/3723
+
+(news) [NEW] U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader
+  2027-01-02 04:16Z | CBS News (Lean Left?)
+  The strikes in Mashhad and Tehran come after President Trump said Iran was "misbehaving" and he was considering further military action.
+  https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+
+(news) [NEW] Trump in the Gaps | Ruminant
+  2027-01-02 08:00Z | The Dispatch (Lean Right)
+  Distrust and verify.
+  https://thedispatch.com/podcast/remnant/trump-in-the-gaps-ruminant/
+
+(news) [NEW] IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman
+  2027-01-02 06:17Z | Washington Examiner (Right)
+  The Islamic Revolutionary Guard Corps announced a prohibition on the docking of all oil tankers in the Persian Gulf and the Sea of Oman, its
+  https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/
+
+(news) [NEW] Harry Potter Is Back—and Better
+  2027-01-02 06:00Z | The Dispatch (Lean Right)
+  HBO’s attention to detail has made the new wizarding series (so far) a smash success.
+  https://thedispatch.com/article/harry-potter-hbo-rowling/
+
+(news) [NEW] The Apoplectic Suburbs of Dallas, Texas
+  2027-01-02 06:00Z | The Dispatch (Lean Right)
+  It’s easy to romanticize the American West. But can you decipher its suburbs?
+  https://thedispatch.com/article/dallas-texas-suburbs-expansion/
+
+(news) [NEW] U.S. releases report on Iran's "efforts to target US officials"
+  2027-01-02 00:52Z | CBS News (Lean Left?)
+  The Trump administration released an intelligence analysis that alleged Iran is "expanding its efforts to target US officials, military site
+  https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+
+(news) [NEW] JetBlue plane makes emergency landing at FLL after hydraulic issue
+  2027-01-02 00:03Z | CBS News (Lean Left?)
+  Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.
+  https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/
+
+(news) [NEW] Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials
+  2027-01-02 04:44Z | Breitbart (Right?)
+  Iran has widened its terrorist plotting over the past two years to target U.S. officials, military sites, and U.S. and allied interests worl
+  https://www.breitbart.com/national-security/2027/01/01/declassified-intel-says-iran-widens-terror-plotting-against-u-s-officials/
+
+(news) [NEW] Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes
+  2027-01-01 23:16Z | Fox News (Lean Right?)
+  Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confir
+  https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes
+
+(news) [NEW] Read: White House declassifies intelligence documents on Iran
+  2027-01-02 03:55Z | The Hill (Center)
+  A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launc
+  https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/
+
+(news) [NEW] Fetterman backs Trump’s Iran strikes: ‘We are the force of good’
+  2027-01-02 03:51Z | The Hill (Center)
+  Democratic Sen. John Fetterman (Pa.) broke with his party to support the Trump administration’s latest strikes against Iran on Friday. Fette
+  https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/
+
+(news) [NEW] Vance calls US troops best in the world in first comments since new strikes
+  2027-01-02 03:45Z | Washington Examiner (Right)
+  Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the i
+  https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/
+
+(news) [NEW] Cuba shows strike damage as U.S. intelligence offers cautious assessment
+  2027-01-01 22:38Z | NPR (Center)
+  As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened,
+  https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana
+
+(news) [NEW] 'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over
+  2027-01-01 22:29Z | Fox News (Lean Right?)
+  Donald Trump says the Iran campaign is "not finished by a long shot" as the U.S. drops the MOAB, the "mother of all bombs," in a dramatic es
+  https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over

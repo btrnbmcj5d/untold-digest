@@ -1,6 +1,18 @@
-Untold digest file: letters. Built 2027-01-01 10:04Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: letters. Built 2027-01-02 09:55Z. Sections: poetry, deepdives, latin. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## poetry (1)
+## poetry (4)
+[NEW] A BIG HUGE LIST of Magazines to Submit to in January 2027!
+  2027-01-01 19:21Z | Sub Club (new calls) (Center?)
+  Get a head start on our 2027 writing resolutions with our handy list.
+  https://www.submityourwriting.com/p/a-big-huge-list-of-magazines-to-submit-c57
+[NEW] NPR Is Hiring a Remote Editor for $102k+
+  2027-01-01 16:39Z | Sub Club (new calls) (Center?)
+  + 28 more jobs, pitch calls, internships & residencies for writers
+  https://www.submityourwriting.com/p/get-paid-to-write-up-to-750piece
+[NEW] Could Your Book Sell for $100,000?
+  2026-12-30 18:30Z | Sub Club (new calls) (Center?)
+  What sold big in 2026 & 15 of the literary agents who sold it
+  https://www.submityourwriting.com/p/15-literary-agents-with-big-book
 [SEEN SINCE 2026-12-27] Lit Hub Weekly: December 21 – 25, 2026
   2026-12-26 11:30Z | Literary Hub (Not rated)
   Megan Marshall explores the history of women biographers (who write biographies of women). | Lit Hub Criticism Ed Simon in praise of writing
@@ -8,16 +20,17 @@ Untold digest file: letters. Built 2027-01-01 10:04Z. Sections: poetry, deepdive
 
 ## deepdives (0)
 
-## latin (2)
-[NEW] RC Bulletin ~ December 31, 2026
-  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
+## latin (3)
+[NEW] RC Bulletin ~ January 1, 2027
+  2027-01-01 16:55Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  IN THE NEWS … Early Christian tombstone in Turkey? A cross, swastika, and line from Homer offer clues | Archaeology News Online Magazine Anc
+  https://rogueclassicism.com/2027/01/01/rc-bulletin-january-1-2027/
+[NEW] This Day in Ancient History ~ kalendae ianuariae
+  2027-01-01 14:45Z | Rogue Classicism (Nuntii Latini Graecique) (Center?)
+  291 B.C.– dedication of the temple to Aesculapius on the Tiber Island 194 B.C. — dedication of the temple to Vediovis on the Tiber Island 15
+  https://rogueclassicism.com/2027/01/01/this-day-in-ancient-history-kalendae-ianuariae-3/
+[SEEN SINCE 2027-01-01] RC Bulletin ~ December 31, 2026
+  2026-12-31 17:04Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
   IN THE NEWS … Did Bronze Age Greeks Drink Beer? First Mycenaean-Era Malt Found a Few Kilometers from Nestor’s Palace Ancient Greek Scroll Ma
   https://rogueclassicism.com/2026/12/31/rc-bulletin-december-31-2026/
   https://rogueclassicism.com/2026/12/30/rc-bulletin-december-30-2026/
-  https://rogueclassicism.com/2026/12/29/rc-bulletin-december-29-2026/
-[NEW] This Day in Ancient History ~ pridie kalendas januarias
-  2026-12-31 14:47Z | Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?); Rogue Classicism (Nuntii Latini Graecique) (Center?)
-  192 A.D. — death of Commodus; dies imperii of Pertinax 1855 — death of Karl Friedrich Hermann (Classicist and antiquary) 1910 — birth of Jea
-  https://rogueclassicism.com/2026/12/31/this-day-in-ancient-history-pridie-kalendas-januarias-4/
-  https://rogueclassicism.com/2026/12/30/this-day-in-ancient-history-ante-diem-iii-kalendas-januarias-3/
-  https://rogueclassicism.com/2026/12/29/this-day-in-ancient-history-ante-diem-iv-kalendas-januarias-3/

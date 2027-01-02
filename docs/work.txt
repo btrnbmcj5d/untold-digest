@@ -1,62 +1,54 @@
-Untold digest file: work. Built 2027-01-01 10:04Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: work. Built 2027-01-02 09:55Z. Sections: concrete, supplychain, business, agriculture. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## concrete (2)
+## concrete (1)
 [SEEN SINCE 2026-12-23] Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers
   2026-12-22 05:00Z | Federal Register: cement (Not rated)
   FRA proposes to amend the Federal railroad safety glazing standards to exclude Rail Equipment Movers when used at only low speeds for short 
   https://www.federalregister.gov/documents/2026/12/22/2026-26026/amendments-to-safety-glazing-standards-incorporating-a-longstanding-waiver-for-rail-equipment-movers
-[SEEN SINCE 2026-12-19] Construction Starts Rise 0.8% in November
-  2026-12-18 15:34Z | Dodge Construction Network (Center?)
-  Total construction starts improved 34.1% in May to a seasonally adjusted annual rate of $1.78 trillion, according to Dodge Construction Netw
-  https://www.construction.com/construction-starts-rise-0-8-in-november/
 
 ## supplychain (5)
-[NEW] FMCSA loses key figure in fight against trucking fraud
+[SEEN SINCE 2027-01-01] FMCSA loses key figure in fight against trucking fraud
   2026-12-31 15:23Z | FreightWaves (Center?)
   Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is
   https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud
-[NEW] US to install 15% tariff on refined copper starting Jan. 1
+[SEEN SINCE 2027-01-01] US to install 15% tariff on refined copper starting Jan. 1
   2026-12-31 19:43Z | Supply Chain Dive (Center?)
   The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, 
   https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/
-[NEW] Trucking company owner collected $4.75 million for shipments that never happened
+[SEEN SINCE 2027-01-01] Trucking company owner collected $4.75 million for shipments that never happened
   2026-12-31 12:27Z | FreightWaves (Center?)
   Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more
   https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened
-[NEW] Trump hikes tariffs on cars, auto parts from Canada
+[SEEN SINCE 2027-01-01] Trump hikes tariffs on cars, auto parts from Canada
   2026-12-31 18:24Z | Supply Chain Dive (Center?)
   The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation s
   https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/
-- [N] C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks | FreightWaves | 12-31 | https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks
+- [S] C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks | FreightWaves | 12-31 | https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks
 
-## business (4)
-[NEW] US authorities urge abandonment of older encryption algorithms that AI can crack
+## business (3)
+[SEEN SINCE 2027-01-01] US authorities urge abandonment of older encryption algorithms that AI can crack
   2026-12-31 08:27Z | Cybersecurity Dive (Center?)
   The vulnerable algorithms are no longer widely used, but officials are concerned about lingering use in critical infrastructure.
   https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/
-[NEW] ICIMS has been down for weeks. What should HR do now?
+[SEEN SINCE 2027-01-01] ICIMS has been down for weeks. What should HR do now?
   2026-12-31 10:12Z | HR Dive (Center?)
   The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.
   https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/
-[NEW] Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor
+[SEEN SINCE 2027-01-01] Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor
   2026-12-31 08:30Z | Marketing Dive (Center?)
   After whiffing on its 2026 New Year’s push, the chain — which also recently refreshed its brand — is doubling down on entertainment and rela
   https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/
-[SEEN SINCE 2026-12-31] DXL calls off merger with plus-apparel conglomerate FullBeauty
-  2026-12-30 17:14Z | Retail Dive (Center?)
-  A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second though
-  https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/
 
 ## agriculture (3)
-[NEW] January USDA Reports Loom Large
+[SEEN SINCE 2027-01-01] January USDA Reports Loom Large
   2026-12-31 19:15Z | Red River Farm Network (Not rated)
   With the holidays behind us, attention in the grain markets will shift to USDA’s January 12 reports. Allendale Chief Strategist[more] The po
   https://www.rrfn.com/2026/12/31/january-usda-reports-loom-large/
-[NEW] A Safety Net for Retaining Heifers
+[SEEN SINCE 2027-01-01] A Safety Net for Retaining Heifers
   2026-12-31 19:17Z | Red River Farm Network (Not rated)
   With the nation’s cattle herd at historically low levels, a new risk management tool is designed to encourage producers to[more] The post A 
   https://www.rrfn.com/2026/12/31/a-safety-net-for-retaining-heifers/
-[NEW] Corteva Faces Investor Lawsuit
+[SEEN SINCE 2027-01-01] Corteva Faces Investor Lawsuit
   2026-12-31 19:11Z | Red River Farm Network (Not rated)
   A lawsuit has been filed in federal court alleging Corteva failed to disclose an inventory issue in Brazil that negatively[more] The post Co
   https://www.rrfn.com/2026/12/31/corteva-faces-investor-lawsuit/

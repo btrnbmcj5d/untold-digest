@@ -1,54 +1,48 @@
-Untold digest file: science. Built 2027-01-01 10:04Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: science. Built 2027-01-02 09:55Z. Sections: science, atom, chemistry, math, crypto. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
-## science (13)
-[NEW] Experiment finds first evidence of solar neutrino absorption on argon
-  2026-12-31 09:40Z | Phys.org Physics (Center?)
-  Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the su
-  https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html
-[NEW] From sci-fi to spy-fi: the 10 most-read physics stories of 2026
-  2026-12-31 10:00Z | Physics World (Center?)
-  Which new developments in physics grabbed the Internet’s attention this year? Online editor Margaret Harris takes a look The post From sci-f
-  https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/
-[NEW] Blendy, CAD for Android
-  2027-01-01 09:00Z | Hackaday (Not rated)
-  Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, w
-  https://hackaday.com/2027/01/01/blendy-cad-for-android/
-[NEW] DIY E-Paper Clamshell Typer
-  2027-01-01 06:00Z | Hackaday (Not rated)
-  What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer th
-  https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/
-- [N] Nanobots On The Brain | Hackaday | 01-01 | https://hackaday.com/2026/12/31/nanobots-on-the-brain/
-- [N] Engineer Turns Basic Computer Science Into a Family Board Game | IEEE Spectrum | 12-31 | https://spectrum.ieee.org/computer-science-board-game
-- [N] Here’s to a Year of Innovating Interestingly | IEEE Spectrum | 12-31 | https://spectrum.ieee.org/weird-times-in-tech
-- [S] The quirkiest stories from the world of physics in 2026 | Physics World | 12-30 | https://physicsworld.com/a/the-quirkiest-stories-from-the-world-of-physics-in-2026/
-- [S] Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force | Phys.org Physics | 12-30 | https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
-- [S] A new family of exotic particles made entirely of charm quarks | Phys.org Physics | 12-30 | https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html
-- [S] 11 Engineering Milestones to Expect in 2027 | IEEE Spectrum | 12-30 | https://spectrum.ieee.org/engineering-milestones-in-2027
+## science (10)
+[NEW] [Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space
+  2027-01-01 18:00Z | Hackaday (Not rated)
+  [Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier 
+  https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/
+[NEW] Open Source DIY Smart Candle
+  2027-01-02 09:00Z | Hackaday (Not rated)
+  There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve t
+  https://hackaday.com/2027/01/02/open-source-diy-smart-candle/
+[NEW] Eight Bits, Eight CPUs, One Mini-Mainframe
+  2027-01-02 06:00Z | Hackaday (Not rated)
+  Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There’d be a pro
+  https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/
+[NEW] The Trillion-Dollar Dead Heat in R&D Spending
+  2027-01-01 14:00Z | IEEE Spectrum (Not rated)
+  The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingl
+  https://spectrum.ieee.org/rd-spending
+- [S] Experiment finds first evidence of solar neutrino absorption on argon | Phys.org Physics | 12-31 | https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html
+- [S] From sci-fi to spy-fi: the 10 most-read physics stories of 2026 | Physics World | 12-31 | https://physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026/
+- [S] Engineer Turns Basic Computer Science Into a Family Board Game | IEEE Spectrum | 12-31 | https://spectrum.ieee.org/computer-science-board-game
+- [S] Here’s to a Year of Innovating Interestingly | IEEE Spectrum | 12-31 | https://spectrum.ieee.org/weird-times-in-tech
 - [S] Return of the little brown bat? | Knowable Magazine | 12-23 | https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome
 - [S] Aquatic insects are getting smaller. Here’s why. | Knowable Magazine | 12-21 | https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why
 
-## atom (7)
-[NEW] Design and Beam Dynamics of Mirror-Symmetric 4-Fold Superperiod Lattices for a 300-600 MeV Compact Scaling Fixed-Field Alternating-Gradient Accelerator
-  2027-01-01 00:00Z | arXiv physics.acc-ph (Not rated)
-  arXiv:2612.49605v1 Announce Type: new Abstract: A 4-fold superperiod in a 300-600 MeV compact normal-conducting scaling fixed-field alternat
-  https://arxiv.org/abs/2612.49605
-[NEW] Collider Searches for Physics Beyond the Standard Model
-  2027-01-01 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.49394v1 Announce Type: cross Abstract: The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the par
-  https://arxiv.org/abs/2612.49394
-[NEW] Systematic robustness of a boosted top-quark tagger on ATLAS open data: a constituent-level feature reconstruction, paired SHAP-Delta attribution drift, and conformal coverage
-  2027-01-01 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.49300v1 Announce Type: cross Abstract: Boosted top-quark taggers play a central role in collider searches and Standard Model meas
-  https://arxiv.org/abs/2612.49300
-[NEW] LAC-TEL: A two-layer Water Cherenkov Detector Array (WCDA) for detecting cosmic ray electrons and $\gamma-$rays
-  2027-01-01 00:00Z | arXiv hep-ex (Not rated)
-  arXiv:2612.49224v1 Announce Type: new Abstract: The Lake telescope (LAC-TEL) project proposes the development of a Water Cherenkov Detector 
-  https://arxiv.org/abs/2612.49224
-- [S] Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/5m48-dc9z
-- [S] Cosmological Hydrodynamical Simulations of Clustering Dark Energy with n efertiti | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/rgxz-pmrb
-- [S] Analytic Bootstrap of the Veneziano Amplitude | Physical Review Letters | 12-30 | http://link.aps.org/doi/10.1103/3fw8-s1ws
+## atom (3)
+[SEEN SINCE 2026-12-31] Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression
+  2026-12-30 10:00Z | Physical Review Letters (Center?)
+  Author(s): Erenay Karacan, Isabel Nha Minh Le, Matteo D’Anna, Juan Carrasquilla, Christian B. Mendl, and Ivan Rojkov Variational compression
+  http://link.aps.org/doi/10.1103/5m48-dc9z
+[SEEN SINCE 2026-12-31] Cosmological Hydrodynamical Simulations of Clustering Dark Energy with n efertiti
+  2026-12-30 10:00Z | Physical Review Letters (Center?)
+  Author(s): Linda Blot, Théo Gayoux, Fabian Schmidt, Pier Stefano Corasaniti, and Bastien de Ligondes We present the first cosmological simul
+  http://link.aps.org/doi/10.1103/rgxz-pmrb
+[SEEN SINCE 2026-12-31] Analytic Bootstrap of the Veneziano Amplitude
+  2026-12-30 10:00Z | Physical Review Letters (Center?)
+  Author(s): Shi-Lin Wan and Shuang-Yong Zhou We analytically prove that the Veneziano amplitude is the unique outcome of a dual bootstrap bas
+  http://link.aps.org/doi/10.1103/3fw8-s1ws
 
 ## chemistry (4)
+[NEW] An NHC-stabilized heavier isocyanate and its conversion into analogues of carbamic acid, urea and urethane
+  2026-12-29 00:00Z | Nature Chemistry (Center?)
+  Nature Chemistry, Published online: 29 December 2026; doi:10.1038/s41557-026-02308-1 Despite the central role of isocyanates in synthesis, t
+  https://www.nature.com/articles/s41557-026-02308-1
 [SEEN SINCE 2026-12-23] Boosting near-infrared emission by strategic donor placement
   2026-12-22 00:00Z | Nature Chemistry (Center?)
   Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02309-0 Near-infrared fluorophores readily lose excited-state e
@@ -57,70 +51,64 @@ Untold digest file: science. Built 2027-01-01 10:04Z. Sections: science, atom, c
   2026-12-22 00:00Z | Nature Chemistry (Center?)
   Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02289-1 Near-infrared fluorescent dyes are valuable imaging too
   https://www.nature.com/articles/s41557-026-02289-1
-[SEEN SINCE 2026-12-22] Retraction Note: Janus-type emission from a cyclometalated iron( iii ) complex
-  2026-12-21 00:00Z | Nature Chemistry (Center?)
-  Nature Chemistry, Published online: 21 December 2026; doi:10.1038/s41557-026-02335-y Retraction Note: Janus-type emission from a cyclometala
-  https://www.nature.com/articles/s41557-026-02335-y
 [SEEN SINCE 2026-12-12] DOC Virtual Symposium: Richard Liu and Lara Zetzsche (PharmaBlock)
   2026-12-11 20:34Z | ACS Organic Chemistry Division (Center?)
   Join us for the next DOC Virtual Symposium on Wednesday, January 13, 2027 · 12:00 – 1:30 PM ET. Featuring: Richard Liu Harvard University Al
   https://www.organicdivision.org/blog/news/doc-virtual-symposium-richard-liu-and-lara-zetzsche-pharmablock/
 
 ## math (15)
-[NEW] 2027: the 21st century in its prime
-  2026-12-31 11:26Z | The Aperiodical (Center?)
-  Tuesday 23 March 2027 is an extremely prime date. It’s prime in four different date formats beloved by people who don’t like leading zeros, 
-  https://aperiodical.com/2026/12/2027-the-21st-century-in-its-prime/
-[NEW] Particularly mathematical New Years Honours 2027
-  2026-12-31 14:34Z | The Aperiodical (Center?)
-  The UK Government have announced the latest list of honours, and we’ve taken a look for the particularly mathematical entries. Here is the s
-  https://aperiodical.com/2026/12/particularly-mathematical-new-years-honours-2027/
-[NEW] Anonymath.ai
-  2026-12-09 02:38Z | Terence Tao (Center?)
-  [This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result y
-  https://terrytao.wordpress.com/2026/12/08/anonymath-ai/
+[NEW] Forcing His Way to the Top
+  2027-01-01 14:00Z | MAA (Center?)
+  By Keith Devlin @KeithDevlin@fediscience.org, @profkeithdevlin.bsky.social This year marks the twentieth anniversary of the death of Paul Co
+  https://maa.org/math-values/forcing-his-way-to-the-top/
 [SEEN SINCE 2026-12-27] “…and the proof is checked in Lean”
   2026-11-12 00:50Z | Xena Project (Center?)
   This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Le
   https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
-- [S] Lean kernel challenge – stage 1 report | Terence Tao | 12-20 | https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+[SEEN SINCE 2027-01-01] 2027: the 21st century in its prime
+  2026-12-31 11:26Z | The Aperiodical (Center?)
+  Tuesday 23 March 2027 is an extremely prime date. It’s prime in four different date formats beloved by people who don’t like leading zeros, 
+  https://aperiodical.com/2026/12/2027-the-21st-century-in-its-prime/
+[SEEN SINCE 2026-12-20] Lean kernel challenge – stage 1 report
+  2026-12-20 03:44Z | Terence Tao (Center?)
+  Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competiti
+  https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
 - [S] Lean for the working mathematician | Xena Project | 11-21 | https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/
 - [S] Slow Down and Enjoy the Craft | MAA | 12-29 | https://maa.org/math-values/slow-down-and-enjoy-the-craft/
 - [S] More posts, repositories, interviews | Terence Tao | 12-13 | https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/
+- [S] More posts, letters, talks, petitions, resources | Terence Tao | 12-05 | https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
 - [S] Double Maths First Thing: Issue 79 | The Aperiodical +1 | 12-30 | https://aperiodical.com/2026/12/double-maths-first-thing-issue-79/
+- [S] Particularly mathematical New Years Honours 2027 | The Aperiodical | 12-31 | https://aperiodical.com/2026/12/particularly-mathematical-new-years-honours-2027/
 - [S] MAA’s Mathic Gamelet: Call for Puzzle Submissions | MAA | 12-26 | https://maa.org/math-values/maamg-call-for-puzzle-submissions/
-- [S] MathBase: Making Advanced Mathematics Accessible to High Schoolers | MAA | 12-22 | https://maa.org/math-values/mathbase-making-advanced-mathematics-accessible-to-high-schoolers/
 - [S] The Langlands Lab | Xena Project | 12-22 | https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/
 - [S] Computing an inverse modulo a power of two | Math N Programming | 12-15 | https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/
 - [S] Circuitboard Quilts | Math N Programming | 12-06 | https://www.jeremykun.com/shortform/2026-12-06-2216/
 - [S] Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE | Math N Programming | 11-30 | https://www.jeremykun.com/shortform/2026-11-30-1600/
 
-## crypto (13)
-[NEW] Key Recovery from Noise Refreshing in Diamond iO
-  2027-01-01 02:00Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Key Recovery from Noise Refreshing in Diamond iO Jiseung Kim, Changmin Lee We give a polynomial-time key-recovery attack on t
-  https://iacr.org/news/item/31418
-  https://eprint.iacr.org/2026/3718
-[NEW] Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited
-  2027-01-01 04:36Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited Haoxiang Jin, Zhiheng Wang Leftover Hash Lemma (LHL) ha
-  https://iacr.org/news/item/31422
-  https://eprint.iacr.org/2026/3722
-[NEW] Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs
-  2027-01-01 04:24Z | IACR News (Center?); IACR ePrint (Center?)
-  ePrint Report: Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs Kaizhan Lin, Yunlei Zhao Ideal-to-isogeny translation is a fund
-  https://iacr.org/news/item/31421
-  https://eprint.iacr.org/2026/3721
-[NEW] Dutch Court Bans Meta Smart Glasses
-  2026-12-31 17:03Z | Schneier on Security (Center?)
-  A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.
-  https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html
-- [S] Decoding-Enforced Verification in Code-Based Digital Signatures | IACR ePrint | 12-30 | https://eprint.iacr.org/2026/3677
+## crypto (11)
+[NEW] GI-Qlapoti: Improved Ideal-to-Isogeny Translation with Gaussian Integer Coefficients
+  2027-01-02 07:48Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: GI-Qlapoti: Improved Ideal-to-Isogeny Translation with Gaussian Integer Coefficients Zheng Xu, Keteng Huang, Yi Ouyang, Wei W
+  https://iacr.org/news/item/31425
+  https://eprint.iacr.org/2026/3725
+[NEW] Flapoti: A New Algorithm for Ideal-to-Isogeny Translation with Fixed Ideal
+  2027-01-02 07:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Flapoti: A New Algorithm for Ideal-to-Isogeny Translation with Fixed Ideal Zheng Xu, Keteng Huang, Yi Ouyang, Wei Wei, Guizhe
+  https://iacr.org/news/item/31424
+  https://eprint.iacr.org/2026/3724
+[NEW] Improved Algebraic Collision Attack on 2-Round Ascon-Hash256
+  2027-01-02 07:36Z | IACR News (Center?); IACR ePrint (Center?)
+  ePrint Report: Improved Algebraic Collision Attack on 2-Round Ascon-Hash256 Guoxiao Liu, Zhiheng Ma, Xiaoen Lin, Hongbo Yu Ascon-Hash256 is 
+  https://iacr.org/news/item/31423
+  https://eprint.iacr.org/2026/3723
+[NEW] Friday Squid Blogging: New Information on Prehistoric Squid Ancestors
+  2027-01-01 22:01Z | Schneier on Security (Center?)
+  Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog 
+  https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html
 - [S] Build a cryptographic inventory with Cryptogrep | Trail of Bits | 12-23 | https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/
+- [S] Dutch Court Bans Meta Smart Glasses | Schneier on Security | 12-31 | https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html
 - [S] USG Follow-Up Joint Statement on Post Quantum Cryptography | NIST Cryptography | 12-30 | https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
 - [S] On the AI Cryptography “Crisis” | Schneier on Security | 12-29 | https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html
-- [S] Backdoor in Debian Linux | Schneier on Security | 12-28 | https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
 - [S] A requiem for cryptography research | Cryptographic Engineering (Green) | 12-24 | https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 - [S] Escaping the Lean web editor's sandbox | Trail of Bits | 12-22 | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
-- [S] NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Cryptography | 12-18 | https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida
 - [S] Stop the STOP CSAM Act | Cryptographic Engineering (Green) | 12-11 | https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/

@@ -1,117 +1,108 @@
-Untold digest file: front. Built 2027-01-01 10:04Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
+Untold digest file: front. Built 2027-01-02 09:55Z. Sections: news, government, economics, defense, law. First 4 items per section have summaries and all links; the rest are one-line headlines ([N]=new today, [S]=seen on an earlier day; +n = also run by n other outlets). Open the original page before using any fact.
 
 ## news (20)
-[NEW] NSA issues rare public warning on AI's threat to digital security
-  2026-12-31 18:55Z | PBS NewsHour (Center?)
-  The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services lik
-  https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security
-[NEW] Exclusive–HSI in 2026 Made Highest Number of Criminal Arrests in 6 Years Along with Record Crackdown on Child Exploitation
-  2026-12-31 23:25Z | Breitbart (Right?)
-  Homeland Security Investigations (HSI) in fiscal year 2026 (FY 2026) made its highest number of criminal arrests in the past six years. It a
-  https://www.breitbart.com/crime/2026/12/31/exclusive-2026-had-highest-number-of-criminal-arrests-in-6-years-with-record-crackdown-on-child-exploitation/
-[NEW] 2026 was the year that AI became impossible to ignore
-  2026-12-31 12:31Z | NPR (Center)
-  From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered c
-  https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai
-[NEW] What's open and closed on New Year's Day 2027?
-  2027-01-01 05:00Z | CBS News (Lean Left?)
-  Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.
-  https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/
-- [N] Democrats eye Trump administration’s no-bid contracts as they prepare oversight investigations | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/news/investigations/4837988/democrats-eye-trump-administrations-no-bid-contracts-as-they-prepare-oversight-investigations/
-- [N] Big things in store for nuclear power in 2027 | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/policy/energy-and-environment/4838713/nuclear-2027-site-reviews-reopening-power-plants/
-- [N] Five hopes for 2027 | Washington Examiner | 01-01 | https://www.washingtonexaminer.com/opinion/editorials/4847104/five-hopes-for-2027/
-- [N] How woke Hollywood intends to butcher the shows and movies you love | Fox News | 01-01 | https://www.foxnews.com/opinion/how-woke-hollywood-intends-butcher-shows-movies-you-love
-- [N] Morning news brief | NPR | 01-01 | https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief
-- [N] New Year's celebrations ring in 2027 around the world. See the photos. | CBS News | 01-01 | https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/
-- [N] Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban | Fox News | 01-01 | https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban
-- [N] New Year’s twice: 37 flights cross the clock from 2027 back to 2026 | Fox News | 01-01 | https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026
-- [N] What We Got Wrong in December | The Dispatch | 01-01 | https://thedispatch.com/article/what-we-got-wrong-in-december/
-- [N] A Cooking Egg | The Dispatch | 01-01 | https://thedispatch.com/article/christianity-mortality-new-year/
-- [N] California high court rejects governor's request to commute hundreds of death row sentences | NPR | 01-01 | https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences
-- [N] The biggest pop culture and viral moments of 2026 | CBS News | 01-01 | https://www.cbsnews.com/video/biggest-pop-culture-viral-moments-of-2026/
-- [N] U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes | Breitbart | 01-01 | https://www.breitbart.com/politics/2026/12/31/us-allies-foreign-ministers-tehran-visit-trump-iran-strikes/
-- [N] Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving' | The Hill | 01-01 | https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/
-- [N] Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties | Breitbart | 01-01 | https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/
-- [N] Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism | PBS NewsHour | 12-31 | https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism
+[NEW] Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes
+  2027-01-02 03:13Z | The Hill (Center)
+  Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, as
+  https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/
+[NEW] U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader
+  2027-01-02 04:16Z | CBS News (Lean Left?)
+  The strikes in Mashhad and Tehran come after President Trump said Iran was "misbehaving" and he was considering further military action.
+  https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+[NEW] Trump in the Gaps | Ruminant
+  2027-01-02 08:00Z | The Dispatch (Lean Right)
+  Distrust and verify.
+  https://thedispatch.com/podcast/remnant/trump-in-the-gaps-ruminant/
+[NEW] IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman
+  2027-01-02 06:17Z | Washington Examiner (Right)
+  The Islamic Revolutionary Guard Corps announced a prohibition on the docking of all oil tankers in the Persian Gulf and the Sea of Oman, its
+  https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/
+- [N] Harry Potter Is Back—and Better | The Dispatch | 01-02 | https://thedispatch.com/article/harry-potter-hbo-rowling/
+- [N] The Apoplectic Suburbs of Dallas, Texas | The Dispatch | 01-02 | https://thedispatch.com/article/dallas-texas-suburbs-expansion/
+- [N] U.S. releases report on Iran's "efforts to target US officials" | CBS News | 01-02 | https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+- [N] JetBlue plane makes emergency landing at FLL after hydraulic issue | CBS News | 01-02 | https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/
+- [N] Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials | Breitbart | 01-02 | https://www.breitbart.com/national-security/2027/01/01/declassified-intel-says-iran-widens-terror-plotting-against-u-s-officials/
+- [N] Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes | Fox News | 01-01 | https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes
+- [N] Read: White House declassifies intelligence documents on Iran | The Hill | 01-02 | https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/
+- [N] Fetterman backs Trump’s Iran strikes: ‘We are the force of good’ | The Hill | 01-02 | https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/
+- [N] Vance calls US troops best in the world in first comments since new strikes | Washington Examiner | 01-02 | https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/
+- [N] Cuba shows strike damage as U.S. intelligence offers cautious assessment | NPR | 01-01 | https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana
+- [N] 'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over | Fox News | 01-01 | https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over
+- [N] U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck | Breitbart | 01-02 | https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/
+- [N] Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’ | Fox News | 01-01 | https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you
+- [N] ‘Mother of All Bombs’ used on Iran for first time in new year strikes | Washington Examiner | 01-02 | https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/
+- [N] WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran | PBS NewsHour | 01-01 | https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran
+- [N] Israeli PM Says Iran Accelerated Push for Weapons of Mass Destruction | Breitbart | 01-02 | https://www.breitbart.com/politics/2027/01/01/eisenkot-iran-weapons-mass-destruction-joint-strikes/
 
-## government (16)
-[NEW] Work requirements for Medicaid Expansion members loom in North Dakota
-  2026-12-31 11:00Z | North Dakota Monitor (Not rated)
-  New work requirements for Medicaid Expansion in North Dakota take effect Jan. 1, but healthcare officials say the changes don’t apply to eve
-  https://northdakotamonitor.com/2026/12/31/work-requirements-for-medicaid-expansion-members-loom-in-north-dakota/
-[NEW] Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?
-  2026-12-31 21:07Z | Reason (Lean Right?)
-  Allowing Virginia families to obtain tax credits for education may be the right thing to do, but Virginia is not required to do it.
-  https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/
-[NEW] Minot pig iron plant secures air quality permit
-  2026-12-31 20:37Z | North Dakota Monitor (Not rated)
-  North Dakota environmental regulators have approved a permit for a plant to refine iron mine waste into pig iron, a precursor to steel. Nort
-  https://northdakotamonitor.com/2026/12/31/minot-pig-iron-plant-secures-air-quality-permit/
-[NEW] Crisis pregnancy centers could see new regulations in 2027
-  2026-12-31 14:00Z | Stateline (Not rated)
-  Crisis pregnancy centers could see new regulations or changes to public funding in the new year, especially in states with big Democratic le
-  https://stateline.org/2026/12/31/crisis-pregnancy-centers-could-see-new-regulations-in-2027/
-- [N] The Supreme Court wraps up 2026 | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/
-- [N] Head Start programs face Trump administration overhaul | North Dakota Monitor +1 | 12-31 | https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
-- [N] The nation’s cartoonists on the week in politics | Politico Politics | 01-01 | https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920
-- [N] Brickbat: High Price of Glamour | Reason | 01-01 | https://reason.com/2027/01/01/brickbat-high-price-of-glamour/
-- [N] Open Thread | Reason | 01-01 | https://reason.com/volokh/2027/01/01/open-thread-436/
-- [N] Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/
-- [N] ICE, midterms and not-so-undercover officers: 2026 year in review | Minnesota Reformer | 12-31 | https://minnesotareformer.com/2026/12/31/ice-midterms-and-not-so-undercover-officers-2026-year-in-review/
-- [S] Commentary: Excavating a buried political identity: 2026 year in review | Minnesota Reformer | 12-30 | https://minnesotareformer.com/2026/12/30/excavating-a-buried-political-identity-2026-year-in-review/
-- [S] The Supreme Court, Christa Pike, and the death penalty in 2026 | SCOTUSblog | 12-30 | https://www.scotusblog.com/2026/12/the-supreme-court-christa-pike-and-the-death-penalty-in-2026/
+## government (14)
+[NEW] Married, with constituents: Couple to serve in Legislature believed to be a first for North Dakota
+  2027-01-01 11:00Z | North Dakota Monitor (Not rated)
+  A husband and wife from Devils Lake are about to embark on the next chapter of their partnership as they serve in the Legislature at the sam
+  https://northdakotamonitor.com/2027/01/01/married-with-constituents-couple-to-serve-in-legislature-believed-to-be-a-first-for-north-dakota/
+[NEW] Today in Supreme Court History: January 1, 1863
+  2027-01-01 12:00Z | Reason (Lean Right?)
+  1/1/1863: Emancipation Proclamation issued. The post Today in Supreme Court History: January 1, 1863 appeared first on Reason.com.
+  https://reason.com/volokh/2027/01/01/today-in-supreme-court-history-january-1-1863-9/
+[NEW] Head Start programs face Trump administration overhaul
+  2027-01-01 12:00Z | Minnesota Reformer (Lean Left?); North Dakota Monitor (Not rated)
+  A few months after a little boy started attending Starla Bailey’s Head Start program in Atlanta, his teachers noticed something concerning: 
+  https://minnesotareformer.com/2027/01/01/repub/head-start-programs-face-trump-administration-overhaul/
+  https://northdakotamonitor.com/2026/12/31/repub/head-start-programs-face-trump-administration-overhaul/
+[NEW] Open Thread
+  2027-01-02 08:00Z | Reason (Lean Right?)
+  What’s on your mind?
+  https://reason.com/volokh/2027/01/02/open-thread-437/
+- [N] Trump's New 35% Tariffs on Canadian Auto Imports | Reason | 01-01 | https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/
+- [N] On cusp of congressional control, Dems ready early action on Cuba, health, oversight | North Dakota Monitor | 01-01 | https://northdakotamonitor.com/2027/01/01/repub/on-cusp-of-congressional-control-dems-ready-early-action-on-cuba-health-oversight/
+- [N] Commentary: The contributors and freelancers who delivered big time for the Reformer: 2026 year in review | Minnesota Reformer | 01-01 | https://minnesotareformer.com/2027/01/01/the-contributors-and-freelancers-who-delivered-big-time-for-the-reformer-2026-year-in-review/
+- [N] States pursued competing visions of criminal justice, public safety in 2026 | Minnesota Reformer | 01-01 | https://minnesotareformer.com/2027/01/01/repub/states-pursued-competing-visions-of-criminal-justice-public-safety-in-2026/
+- [S] Work requirements for Medicaid Expansion members loom in North Dakota | North Dakota Monitor | 12-31 | https://northdakotamonitor.com/2026/12/31/work-requirements-for-medicaid-expansion-members-loom-in-north-dakota/
+- [S] Crisis pregnancy centers could see new regulations in 2027 | Stateline | 12-31 | https://stateline.org/2026/12/31/crisis-pregnancy-centers-could-see-new-regulations-in-2027/
+- [S] The Supreme Court wraps up 2026 | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/
+- [S] The nation’s cartoonists on the week in politics | Politico Politics | 01-01 | https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920
+- [S] Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary | SCOTUSblog | 12-31 | https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/
 - [S] Poll: Democratic voters have a long list of deal-breakers. Republicans don’t. | Politico Politics | 12-31 | https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176
-- [S] 26 Wuerker cartoons that defined 2026 | Politico Politics | 12-30 | https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260
-- [S] States pursued competing visions of criminal justice, public safety in 2026 | Stateline | 12-30 | https://stateline.org/2026/12/30/states-pursued-competing-visions-of-criminal-justice-public-safety-in-2026/
 
-## economics (3)
-[SEEN SINCE 2026-12-31] Minutes of the Federal Open Market Committee, December 8-9, 2026
-  2026-12-30 19:00Z | Federal Reserve press releases (Not rated)
-  Minutes of the Federal Open Market Committee, December 8-9, 2026
-  https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
+## economics (1)
 [SEEN SINCE 2026-12-24] Who Pays, Who Gains: Our Top Five Posts of 2026
   2026-12-23 12:00Z | Liberty Street Economics (Not rated)
   In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changin
   https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/
-[SEEN SINCE 2026-12-19] Stablecoins, Tokenized Deposits, or Both?
-  2026-12-18 12:00Z | Liberty Street Economics (Not rated)
-  The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in differen
-  https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
 
 ## defense (10)
-[NEW] China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says
-  2026-12-31 14:44Z | Defense News (Center?)
-  Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.
-  https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
-[NEW] Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast
-  2026-12-31 17:45Z | Defense News (Center?)
-  Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe’s search for an a
-  https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/
-[NEW] Will Europe’s CCA push instill industry confidence? 2027 preview
-  2026-12-31 17:00Z | Breaking Defense (Not rated)
-  Like the US, European nations are gearing up for the great drone wingman race.
-  https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/
-[NEW] Old Advice on Technology for a New Year
-  2027-01-01 09:00Z | War on the Rocks (Not rated)
-  Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base. Our authors dive into legis
-  https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/
-- [N] Most Read War on the Rocks Articles of 2026 | War on the Rocks | 12-31 | https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/
-- [N] Democrats take the defense budget reins: 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/
-- [N] DARPA explores mining asteroids for rocket propellant | Defense News | 12-31 | https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/
-- [N] Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/
-- [S] Defense Business Brief: Pentagon investments + 2026 recap | Defense One | 12-30 | https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/
-- [S] 2026 in review: Marine Corps | Defense One | 12-30 | https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/
+[NEW] US, Israel launch new airstrikes against Iran after months-long lull in fighting
+  2027-01-02 01:05Z | Defense News (Center?)
+  U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks.
+  https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/
+[NEW] US, Israel launch new wave of strikes on Iran, as conflict flares in new year
+  2027-01-02 00:43Z | Breaking Defense (Not rated)
+  US Central Command released videos of a MOAB being released over Iran.
+  https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/
+[NEW] 2026 in review: Defense Systems
+  2027-01-01 06:00Z | Defense One (Not rated)
+  
+  https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/
+[NEW] 2026 in review: Space Force
+  2026-12-31 06:00Z | Defense One (Not rated)
+  
+  https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/
+- [S] China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says | Defense News | 12-31 | https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
+- [S] Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast | Defense News | 12-31 | https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/
+- [S] Will Europe’s CCA push instill industry confidence? 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/
+- [S] Old Advice on Technology for a New Year | War on the Rocks | 01-01 | https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/
+- [S] Most Read War on the Rocks Articles of 2026 | War on the Rocks | 12-31 | https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/
+- [S] Democrats take the defense budget reins: 2027 preview | Breaking Defense | 12-31 | https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/
 
 ## law (3)
-[NEW] Sex, Spies, And WilmerHale — See Also
+[SEEN SINCE 2027-01-01] Sex, Spies, And WilmerHale — See Also
   2026-12-31 23:03Z | Above the Law (Lean Left?)
   Former WilmerHale Attorney Under Investigation In Alleged Chinese Honeypot Plot: The Biden DOJ was on it in 2024. Best Holiday Card Of The Y
   https://abovethelaw.com/2026/12/sex-spies-and-wilmerhale-see-also/
-[NEW] Above The Law’s Top 10 Stories Of 2026
+[SEEN SINCE 2027-01-01] Above The Law’s Top 10 Stories Of 2026
   2026-12-31 22:35Z | Above the Law (Lean Left?)
   Weil died, Yale lost, and Milbank paid. The post Above The Law’s Top 10 Stories Of 2026 appeared first on Above the Law .
   https://abovethelaw.com/2026/12/above-the-laws-top-10-stories-of-2026/
-[NEW] Young Lawyers, Skip The Resolutions And Make A Plan For 2027
+[SEEN SINCE 2027-01-01] Young Lawyers, Skip The Resolutions And Make A Plan For 2027
   2026-12-31 21:44Z | Above the Law (Lean Left?)
   A good plan helps you turn some of your work into the experience you want, even when nobody is handing out ideal assignments. The post Young
   https://abovethelaw.com/2026/12/young-lawyers-skip-the-resolutions-and-make-a-plan-for-2027/
